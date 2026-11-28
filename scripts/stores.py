@@ -67,6 +67,7 @@ GEMINI = ("GEMINI_API_KEY",)
 # Order is the order the site loads feeds in and the runner groups lanes in.
 STORES: tuple[Store, ...] = (
     Store("maxima", "Maxima", "scrape_maxima.py", "data/offers.json", "maxima", required=True,
+          extractor="hybrid", secrets=GEMINI,
           vision_hint="The small red price in the 'paldies' badge is the promotional price for "
                       "PALDIES card holders (requiresCard true, cardName PALDIES); the big price "
                       "under it is the regular price."),

@@ -626,11 +626,17 @@ def meta_for_booklet(booklet: dict, source: str) -> dict:
     }
 
 
-def replace_read_pages(parser_items: list[dict], source: str, resolved: set[int],
+def replace_read_pages(parser_items: list[dict], source: str | None, resolved: set[int],
                        vision_items: list[dict]) -> list[dict]:
-    """Parser items of pages vision did not read yet, followed by vision's items."""
+    """Parser items of pages vision did not read yet, followed by vision's items.
+
+    With ``source=None`` every parser item is taken to come from this PDF and
+    only its page number counts (a combined PDF may name other campaigns'
+    PDFs as their source).
+    """
     kept = [item for item in parser_items
-            if not (item.get("source") == source and item.get("pdfPage") in resolved)]
+            if not ((source is None or item.get("source") == source)
+                    and item.get("pdfPage") in resolved)]
     return kept + vision_items
 
 
@@ -666,17 +672,28 @@ class HybridReader:
         if self._cache is not None:
             self._cache.save()
 
-    def merge(self, content: bytes, meta: dict, offers: list[dict],
-              reviews: list[dict]) -> tuple[list[dict], list[dict], dict]:
-        """Offers and review items for one booklet, plus how many pages vision read."""
+    def merge(self, content: bytes, meta, offers: list[dict], reviews: list[dict],
+              match_source: bool = True) -> tuple[list[dict], list[dict], dict]:
+        """Offers and review items for one booklet, plus how many pages vision read.
+
+        ``meta`` is the booklet's page metadata, or a ``meta_for(page_number,
+        page_text)`` callable when pages belong to different campaigns (``None``
+        skips a page). With ``match_source=False`` the parser lists are taken to
+        hold only this PDF's items, matched by page number alone.
+        """
         if self.reader is None:
             return offers, reviews, {}
-        with open_pdf_pages(content, lambda number, text: dict(meta)) as pages:
-            outcome = read_booklet(pages, self.reader)
-            if self.photo_dir is not None:
-                attach_photos(pages, outcome.offers, self.photo_dir)
-            total = len(pages)
-        source = meta.get("source")
+        meta_for = meta if callable(meta) else (lambda number, text: dict(meta))
+        try:
+            with open_pdf_pages(content, meta_for) as pages:
+                outcome = read_booklet(pages, self.reader)
+                if self.photo_dir is not None:
+                    attach_photos(pages, outcome.offers, self.photo_dir)
+                total = len(pages)
+        except Exception as exc:  # the parser's offers always survive an engine failure
+            print(f"Warning: vision reading failed ({exc!r}); keeping the parser's offers")
+            return offers, reviews, {}
+        source = meta.get("source") if (match_source and isinstance(meta, dict)) else None
         merged_offers = replace_read_pages(offers, source, outcome.resolved, outcome.offers)
         merged_reviews = replace_read_pages(reviews, source, outcome.resolved, outcome.reviews)
         stats = {"pageCount": total, "visionPages": len(outcome.resolved),
