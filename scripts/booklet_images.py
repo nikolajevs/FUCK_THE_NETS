@@ -62,6 +62,50 @@ def save_product_photo(page, col_lo: float, col_hi: float,
     if found is None:
         return None
     xref, ext, _, _ = found
+    return _save_xref(page, xref, ext, out_dir, offer_id)
+
+
+# Vision offers carry the card's box (fractions of the page) instead of text
+# coordinates: the photo is the largest embedded image lying inside that box.
+BOX_PAD = 0.02          # the model's box may be a little tight
+MAX_PAGE_SHARE = 0.6    # wider images are page art, not a product photo
+MIN_INSIDE = 0.8        # most of the image must lie within the card
+
+
+def find_photo_in_box(page, box) -> tuple[int, str] | None:
+    """(xref, ext) of the largest product-sized image inside ``box``, or None."""
+    width, height = page.rect.width, page.rect.height
+    x0, y0, x1, y1 = box
+    card = fitz.Rect((x0 - BOX_PAD) * width, (y0 - BOX_PAD) * height,
+                     (x1 + BOX_PAD) * width, (y1 + BOX_PAD) * height)
+    best = None
+    for item in page.get_images(full=True):
+        xref, image_w, image_h = item[0], item[2], item[3]
+        if image_w < MIN_W or image_h < MIN_H:
+            continue
+        for rect in page.get_image_rects(xref):
+            area = rect.width * rect.height
+            if area <= 0 or rect.width > MAX_PAGE_SHARE * width:
+                continue
+            inside = fitz.Rect(rect) & card
+            if inside.is_empty or inside.width * inside.height < MIN_INSIDE * area:
+                continue
+            if best is None or area > best[0]:
+                best = (area, xref)
+    if best is None:
+        return None
+    return best[1], page.parent.extract_image(best[1])["ext"]
+
+
+def save_photo_in_box(page, box, out_dir: Path, offer_id: str) -> str | None:
+    """Write the photo inside a vision card box and return its site-relative URL."""
+    found = find_photo_in_box(page, box)
+    if found is None:
+        return None
+    return _save_xref(page, found[0], found[1], out_dir, offer_id)
+
+
+def _save_xref(page, xref: int, ext: str, out_dir: Path, offer_id: str) -> str | None:
     doc = page.parent
     pix = fitz.Pixmap(doc, xref)
     if pix.alpha:

@@ -24,6 +24,7 @@ import tempfile
 import time
 import urllib.error
 import urllib.request
+from contextlib import contextmanager
 from pathlib import Path
 
 try:
@@ -89,8 +90,12 @@ class GeminiClient:
         min_interval: float = 4.5,
         timeout: int = 90,
         sleep=time.sleep,
+        pace=None,
     ):
         self.api_key = api_key
+        # ``pace()`` replaces the per-client spacing when several processes share
+        # one API key (see ``wait_turn``).
+        self.pace = pace
         self.model = model
         self.max_requests = max_requests
         self.min_interval = min_interval
@@ -142,9 +147,12 @@ class GeminiClient:
                 print("Gemini run budget reached; remaining cards go to local Qwen")
                 self.quota_exhausted = True
                 return None
-            wait = self.min_interval - (time.monotonic() - self._last_request)
-            if wait > 0:
-                self._sleep(wait)
+            if self.pace is not None:
+                self.pace()
+            else:
+                wait = self.min_interval - (time.monotonic() - self._last_request)
+                if wait > 0:
+                    self._sleep(wait)
             self._last_request = time.monotonic()
             self.requests_used += 1
             status, payload, detail = self._post(body)
@@ -201,6 +209,76 @@ def _save_ledger(ledger: dict) -> None:
         path.write_text(json.dumps(ledger, indent=2) + "\n", encoding="utf-8")
     except OSError as exc:
         print(f"Warning: cannot write Gemini usage ledger: {exc}")
+
+
+LOCK_TIMEOUT_SECONDS = 120
+STALE_LOCK_SECONDS = 300
+
+
+@contextmanager
+def _ledger_lock():
+    """Serialise ledger updates between scrapers running in parallel lanes."""
+    lock = _daily_ledger_path().with_suffix(".lock")
+    lock.parent.mkdir(parents=True, exist_ok=True)
+    deadline = time.monotonic() + LOCK_TIMEOUT_SECONDS
+    while True:
+        try:
+            handle = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - lock.stat().st_mtime > STALE_LOCK_SECONDS:
+                    lock.unlink(missing_ok=True)  # a crashed run left it behind
+                    continue
+            except OSError:
+                pass
+            if time.monotonic() > deadline:
+                raise TimeoutError(f"Gemini ledger lock {lock} is held too long")
+            time.sleep(0.2)
+    try:
+        yield
+    finally:
+        os.close(handle)
+        lock.unlink(missing_ok=True)
+
+
+def wait_turn(min_interval: float = 4.5, sleep=time.sleep, clock=time.time) -> None:
+    """Space requests from all scrapers sharing the key (the free tier also
+    limits requests per minute), using a timestamp next to the ledger."""
+    stamp = _daily_ledger_path().with_suffix(".pace")
+    with _ledger_lock():
+        try:
+            last = float(stamp.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            last = 0.0
+        wait = last + min_interval - clock()
+        if wait > 0:
+            sleep(wait)
+        stamp.write_text(f"{clock():.3f}", encoding="utf-8")
+
+
+def reserve_requests(wanted: int, today: str) -> int:
+    """Take up to ``wanted`` requests from today's budget; returns how many."""
+    if wanted <= 0:
+        return 0
+    with _ledger_lock():
+        ledger = _load_ledger(today)
+        used = int(ledger.get("requests", 0))
+        granted = max(0, min(wanted, _daily_budget() - used))
+        if granted:
+            ledger["requests"] = used + granted
+            _save_ledger(ledger)
+    return granted
+
+
+def release_requests(unused: int, today: str) -> int:
+    """Give back reserved requests that were not sent; returns today's usage."""
+    with _ledger_lock():
+        ledger = _load_ledger(today)
+        if unused > 0:
+            ledger["requests"] = max(0, int(ledger.get("requests", 0)) - unused)
+            _save_ledger(ledger)
+        return int(ledger.get("requests", 0))
 
 
 def add_gemini_review_suggestions(

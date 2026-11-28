@@ -61,14 +61,6 @@ class LaneConfigTests(unittest.TestCase):
         self.assertEqual(len(names), len(set(names)))
         self.assertEqual(len(names), 13)
 
-    def test_gemini_ledger_writers_share_one_lane(self):
-        writers = {"scrape_spar.py", "scrape_beta.py", "scrape_rimi_booklets.py"}
-        lanes_with_writers = [
-            lane for lane in LANES
-            if writers & {job.command[-1].replace("\\", "/").rsplit("/", 1)[-1] for job in lane}
-        ]
-        self.assertEqual(len(lanes_with_writers), 1)
-
     def test_only_maxima_is_required(self):
         self.assertEqual([job.name for lane in LANES for job in lane if job.required], ["Maxima"])
 

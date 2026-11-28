@@ -59,13 +59,15 @@ except ImportError:  # pragma: no cover
 try:
     from scripts.common import fold, is_alcohol_name, riga_today
     from scripts.gemini_pdf_review import (
-        DEFAULT_MODEL, GeminiClient, _daily_budget, _load_ledger, _save_ledger, load_api_key,
+        DEFAULT_MODEL, GeminiClient, _daily_budget, load_api_key, release_requests, reserve_requests,
+        wait_turn,
     )
     from scripts.stores import ROOT, Store, by_id
 except ModuleNotFoundError:
     from common import fold, is_alcohol_name, riga_today
     from gemini_pdf_review import (
-        DEFAULT_MODEL, GeminiClient, _daily_budget, _load_ledger, _save_ledger, load_api_key,
+        DEFAULT_MODEL, GeminiClient, _daily_budget, load_api_key, release_requests, reserve_requests,
+        wait_turn,
     )
     from stores import ROOT, Store, by_id
 
@@ -98,6 +100,7 @@ class Page:
     mime: str = "image/png"
     words: list = field(default_factory=list)
     source_page: str | None = None
+    pdf_page: object = None        # the PyMuPDF page, for card photos
 
 
 @dataclass
@@ -137,7 +140,8 @@ def open_pdf_pages(content: bytes, meta_for: Callable[[int, str], dict | None],
             def render(page=pdf_page) -> bytes:
                 return page.get_pixmap(dpi=dpi, alpha=False).tobytes("png")
 
-            pages.append(Page(f"pdf:{digest}:p{index + 1}", index + 1, meta, render, "image/png", words))
+            pages.append(Page(f"pdf:{digest}:p{index + 1}", index + 1, meta, render, "image/png", words,
+                              pdf_page=pdf_page))
         yield pages
     finally:
         document.close()
@@ -378,6 +382,8 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
         }
         if page.source_page:
             offer["sourcePage"] = page.source_page
+        if box is not None:
+            offer["cardBox"] = [round(value, 3) for value in box]
         if offer["requiresCard"] and item.get("cardName"):
             offer["cardName"] = str(item["cardName"]).strip()[:60]
         if count:
@@ -566,26 +572,117 @@ def gemini_client(store: Store, max_requests: int | None = None):
         yield None
         return
     today = time.strftime("%Y-%m-%d", time.gmtime())
-    ledger = _load_ledger(today)
-    remaining = max(0, _daily_budget() - int(ledger.get("requests", 0)))
-    cap = min(max_requests or int(os.environ.get("BOOKLET_VISION_MAX_REQUESTS", "40")), remaining)
+    # Reserve this run's share up front under the ledger lock, so scrapers in
+    # parallel lanes never overspend the shared daily budget; unused requests
+    # are given back at the end.
+    wanted = max_requests or int(os.environ.get("BOOKLET_VISION_MAX_REQUESTS", "40"))
+    cap = reserve_requests(wanted, today)
     if cap <= 0:
         print(f"Gemini daily budget used up; {store.label} pages are left for local Qwen")
         yield None
         return
+    interval = float(os.environ.get("GEMINI_MIN_INTERVAL", "4.5"))
     client = GeminiClient(api_key, max_requests=cap,
-                          model=os.environ.get("GEMINI_REVIEW_MODEL", DEFAULT_MODEL))
+                          model=os.environ.get("GEMINI_REVIEW_MODEL", DEFAULT_MODEL),
+                          pace=lambda: wait_turn(interval))
     try:
         yield client
     finally:
-        ledger["requests"] = int(ledger.get("requests", 0)) + client.requests_used
-        _save_ledger(ledger)
-        print(f"Gemini usage today: {ledger['requests']}/{_daily_budget()}")
+        used = release_requests(cap - client.requests_used, today)
+        print(f"Gemini usage today: {used}/{_daily_budget()} ({client.requests_used} by {store.label})")
 
 
 def pending_dir_from_env() -> Path | None:
     value = os.environ.get(PENDING_ENV)
     return Path(value) if value else None
+
+
+# --- hybrid chains -------------------------------------------------------------------------
+
+def attach_photos(pages: list[Page], offers: list[dict], photo_dir: Path) -> int:
+    """Give vision offers the product photo embedded inside their card box."""
+    try:
+        from scripts.booklet_images import save_photo_in_box
+    except ModuleNotFoundError:
+        from booklet_images import save_photo_in_box
+    by_number = {page.number: page for page in pages if page.pdf_page is not None}
+    saved = 0
+    for offer in offers:
+        page = by_number.get(offer.get("pdfPage"))
+        if page is None or not offer.get("cardBox") or offer.get("image"):
+            continue
+        url = save_photo_in_box(page.pdf_page, offer["cardBox"], Path(photo_dir), offer["offerId"])
+        if url:
+            offer["image"] = url
+            saved += 1
+    return saved
+
+
+def meta_for_booklet(booklet: dict, source: str) -> dict:
+    """Page metadata for a booklet whose offers all share its name and period."""
+    return {
+        "campaign": booklet.get("name"), "campaignId": booklet.get("id"), "source": source,
+        "validFrom": booklet.get("validFrom"), "validUntil": booklet.get("validUntil"),
+    }
+
+
+def replace_read_pages(parser_items: list[dict], source: str, resolved: set[int],
+                       vision_items: list[dict]) -> list[dict]:
+    """Parser items of pages vision did not read yet, followed by vision's items."""
+    kept = [item for item in parser_items
+            if not (item.get("source") == source and item.get("pdfPage") in resolved)]
+    return kept + vision_items
+
+
+class HybridReader:
+    """Read a chain's PDF booklets with the engine, page by page over its parser.
+
+    Used by chains whose registry ``extractor`` is ``"hybrid"``: the chain's
+    own parser still runs, and every page the engine has an answer for
+    (cache, today's Gemini quota or yesterday's Qwen run) replaces the
+    parser's offers on that page. Pages not read yet keep the parser's
+    offers, so the site never loses a booklet while the free quota reads it
+    over a few days. For ``"parser"`` chains ``merge`` changes nothing.
+    """
+
+    def __init__(self, store: Store, photo_dir: Path | None = None):
+        self.store = store
+        self.photo_dir = Path(photo_dir) if photo_dir else None
+        self.reader: PageReader | None = None
+        self._client = None
+        self._cache: VisionCache | None = None
+
+    def __enter__(self) -> "HybridReader":
+        if self.store.extractor == "hybrid":
+            self._cache = VisionCache(self.store.id)
+            self._client = gemini_client(self.store)
+            client = self._client.__enter__()
+            self.reader = PageReader(self.store, self._cache, client, pending_dir_from_env())
+        return self
+
+    def __exit__(self, *exc_info) -> None:
+        if self._client is not None:
+            self._client.__exit__(*exc_info)
+        if self._cache is not None:
+            self._cache.save()
+
+    def merge(self, content: bytes, meta: dict, offers: list[dict],
+              reviews: list[dict]) -> tuple[list[dict], list[dict], dict]:
+        """Offers and review items for one booklet, plus how many pages vision read."""
+        if self.reader is None:
+            return offers, reviews, {}
+        with open_pdf_pages(content, lambda number, text: dict(meta)) as pages:
+            outcome = read_booklet(pages, self.reader)
+            if self.photo_dir is not None:
+                attach_photos(pages, outcome.offers, self.photo_dir)
+            total = len(pages)
+        source = meta.get("source")
+        merged_offers = replace_read_pages(offers, source, outcome.resolved, outcome.offers)
+        merged_reviews = replace_read_pages(reviews, source, outcome.resolved, outcome.reviews)
+        stats = {"pageCount": total, "visionPages": len(outcome.resolved),
+                 "visionComplete": bool(total) and len(outcome.resolved) == total}
+        print(f"  vision read {len(outcome.resolved)}/{total} pages; the parser covers the rest")
+        return merged_offers, merged_reviews, stats
 
 
 # --- local Qwen step ----------------------------------------------------------------------------
@@ -619,36 +716,61 @@ def qwen_runner() -> Callable[[Path, str], dict | None] | None:
     return run
 
 
-def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR) -> set[str]:
-    """Read pending pages with Qwen into the cache; return the stores that gained pages."""
+def pending_queue(pending_dir: Path) -> list[tuple[Store, Path]]:
+    """Pending pages taken in turn from each chain, so one big booklet cannot
+    use up the Qwen time budget alone."""
+    per_store: list[tuple[Store, list[Path]]] = []
+    for store_dir in sorted(p for p in Path(pending_dir).iterdir() if p.is_dir()):
+        try:
+            per_store.append((by_id(store_dir.name), sorted(store_dir.glob("*.json"))))
+        except KeyError:
+            continue
+    queue = []
+    for index in range(max((len(files) for _, files in per_store), default=0)):
+        queue.extend((store, files[index]) for store, files in per_store if index < len(files))
+    return queue
+
+
+def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR,
+                    minutes: float | None = None, clock=time.monotonic) -> set[str]:
+    """Read pending pages with Qwen into the cache; return the stores that gained pages.
+
+    CPU Qwen needs minutes per page, so the step stops after ``minutes``
+    (``BOOKLET_VISION_QWEN_MINUTES``, default 45); the rest waits for the
+    next day's Gemini quota.
+    """
     run = run or qwen_runner()
     if run is None:
         print("Warning: llama.cpp or Qwen model files unavailable; pages stay pending")
         return set()
+    if minutes is None:
+        minutes = float(os.environ.get("BOOKLET_VISION_QWEN_MINUTES", "45"))
+    deadline = clock() + minutes * 60
+    caches: dict[str, VisionCache] = {}
     updated: set[str] = set()
-    for store_dir in sorted(p for p in Path(pending_dir).iterdir() if p.is_dir()):
+    queue = pending_queue(pending_dir)
+    for done, (store, sidecar) in enumerate(queue):
+        if clock() >= deadline:
+            print(f"Qwen time budget used up; {len(queue) - done} page(s) wait for Gemini")
+            break
+        image = sidecar.with_suffix(".png")
         try:
-            store = by_id(store_dir.name)
-        except KeyError:
+            meta = json.loads(sidecar.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
             continue
-        cache = VisionCache(store.id, cache_dir)
-        for sidecar in sorted(store_dir.glob("*.json")):
-            image = sidecar.with_suffix(".png")
-            try:
-                meta = json.loads(sidecar.read_text(encoding="utf-8"))
-            except (OSError, json.JSONDecodeError):
-                continue
-            if not image.is_file() or not meta.get("key"):
-                continue
-            result = run(image, page_prompt(store))
-            if not is_result(result):
-                print(f"  {store.label} page {meta.get('number')}: Qwen returned no offer list")
-                continue
-            cache.put(meta["key"], result, QWEN_LABEL)
-            updated.add(store.id)
-            sidecar.unlink(missing_ok=True)
-            image.unlink(missing_ok=True)
-            print(f"  {store.label} page {meta.get('number')}: {len(result['results'])} cards (Qwen)")
+        if not image.is_file() or not meta.get("key"):
+            continue
+        result = run(image, page_prompt(store))
+        if not is_result(result):
+            print(f"  {store.label} page {meta.get('number')}: Qwen returned no offer list")
+            continue
+        cache = caches.setdefault(store.id, VisionCache(store.id, cache_dir))
+        cache.put(meta["key"], result, QWEN_LABEL)
+        updated.add(store.id)
+        sidecar.unlink(missing_ok=True)
+        image.unlink(missing_ok=True)
+        print(f"  {store.label} page {meta.get('number')}: {len(result['results'])} cards (Qwen)")
+    for cache in caches.values():
         cache.save()
     return updated
 

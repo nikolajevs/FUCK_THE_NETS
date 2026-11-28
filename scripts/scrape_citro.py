@@ -49,6 +49,15 @@ except ModuleNotFoundError:
     from common import write_feed, is_alcohol_name
 
 try:
+    from scripts.booklet_vision import HybridReader, meta_for_booklet
+    from scripts.stores import by_id
+except ModuleNotFoundError:
+    from booklet_vision import HybridReader, meta_for_booklet
+    from stores import by_id
+
+STORE = by_id("citro")
+
+try:
     from scripts.booklet_images import prune_images, save_product_photo
 except ModuleNotFoundError:
     from booklet_images import prune_images, save_product_photo
@@ -386,6 +395,9 @@ def main() -> None:
         pdf_path.unlink(missing_ok=True)
     print(f"  -> {len(offers)} offers, {len(review)} review "
           f"[{booklet.get('validFrom')} – {booklet.get('validUntil')}]")
+    with HybridReader(STORE, IMG_DIR) as hybrid:
+        offers, review, vision = hybrid.merge(
+            r.content, meta_for_booklet(booklet, booklet["pdf"]), offers, review)
 
     unique = {o["offerId"]: o for o in offers}
     offers = sorted(unique.values(), key=lambda x: (x["name"].casefold(), x["price"]))
@@ -399,6 +411,7 @@ def main() -> None:
         "validFrom": booklet.get("validFrom"), "validUntil": booklet.get("validUntil"),
         "verifiedOffers": len(offers), "reviewOffers": len(reviews),
         "complete": len(offers) > 0,
+        **vision,
     }]
     payload = {
         "source": OFFERS_PAGE, "store": "citro",

@@ -32,6 +32,15 @@ except ModuleNotFoundError:
     from common import write_feed
 
 try:
+    from scripts.booklet_vision import HybridReader, meta_for_booklet
+    from scripts.stores import by_id
+except ModuleNotFoundError:
+    from booklet_vision import HybridReader, meta_for_booklet
+    from stores import by_id
+
+STORE = by_id("mego")
+
+try:
     from scripts.booklet_images import prune_images, save_product_photo
 except ModuleNotFoundError:
     from booklet_images import prune_images, save_product_photo
@@ -444,42 +453,46 @@ def main() -> None:
     catalogues = []
 
     today = date.today().isoformat()
-    for booklet in booklets:
-        # Prefer main weekly booklets
-        if "zem-zem" in booklet["pdf"].lower() and len(booklets) > 1:
-            # Skip long-running static catalogues for first version
-            continue
-        if booklet.get("validUntil") and booklet["validUntil"] < today:
-            # mego.lv keeps ended booklets listed for a while; downloading them
-            # would only re-parse expired prices and re-save their photos.
-            print(f"Skipping ended booklet {booklet['name']} (until {booklet['validUntil']})")
-            continue
-        print(f"Downloading {booklet['pdf']} ...")
-        r = sess.get(booklet["pdf"], timeout=60)
-        r.raise_for_status()
-        pdf_path = Path("tmp/pdfs") / f"mego_{booklet['id']}.pdf"
-        pdf_path.parent.mkdir(parents=True, exist_ok=True)
-        pdf_path.write_bytes(r.content)
+    with HybridReader(STORE, Path("data/mego-img")) as hybrid:
+        for booklet in booklets:
+            # Prefer main weekly booklets
+            if "zem-zem" in booklet["pdf"].lower() and len(booklets) > 1:
+                # Skip long-running static catalogues for first version
+                continue
+            if booklet.get("validUntil") and booklet["validUntil"] < today:
+                # mego.lv keeps ended booklets listed for a while; downloading them
+                # would only re-parse expired prices and re-save their photos.
+                print(f"Skipping ended booklet {booklet['name']} (until {booklet['validUntil']})")
+                continue
+            print(f"Downloading {booklet['pdf']} ...")
+            r = sess.get(booklet["pdf"], timeout=60)
+            r.raise_for_status()
+            pdf_path = Path("tmp/pdfs") / f"mego_{booklet['id']}.pdf"
+            pdf_path.parent.mkdir(parents=True, exist_ok=True)
+            pdf_path.write_bytes(r.content)
 
-        print(f"Parsing {pdf_path.name} ...")
-        try:
-            offers, review = extract_offers_from_pdf(pdf_path, booklet, Path("data/mego-img"))
-        finally:
+            print(f"Parsing {pdf_path.name} ...")
             try:
-                pdf_path.unlink(missing_ok=True)
-            except OSError:
-                pass
-        print(f"  -> {len(offers)} offers, {len(review)} need review")
-        all_offers.extend(offers)
-        all_review.extend(review)
-        catalogues.append(
-            {
-                **booklet,
-                "verifiedOffers": len(offers),
-                "reviewOffers": len(review),
-                "complete": len(offers) > 0,
-            }
-        )
+                offers, review = extract_offers_from_pdf(pdf_path, booklet, Path("data/mego-img"))
+            finally:
+                try:
+                    pdf_path.unlink(missing_ok=True)
+                except OSError:
+                    pass
+            print(f"  -> {len(offers)} offers, {len(review)} need review")
+            offers, review, vision = hybrid.merge(
+                r.content, meta_for_booklet(booklet, booklet["pdf"]), offers, review)
+            all_offers.extend(offers)
+            all_review.extend(review)
+            catalogues.append(
+                {
+                    **booklet,
+                    "verifiedOffers": len(offers),
+                    "reviewOffers": len(review),
+                    "complete": len(offers) > 0,
+                    **vision,
+                }
+            )
 
     # Deduplicate by offerId
     unique = {o["offerId"]: o for o in all_offers}
