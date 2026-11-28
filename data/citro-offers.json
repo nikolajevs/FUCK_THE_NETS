@@ -1,7 +1,7 @@
 {
   "source": "https://citro.lv/akcijas/",
   "store": "citro",
-  "updatedAt": "2026-11-28T13:53:03+00:00",
+  "updatedAt": "2026-11-28T20:00:34+00:00",
   "catalogues": [
     {
       "id": "citro-avize",
@@ -9,9 +9,12 @@
       "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
       "validFrom": "2026-11-19",
       "validUntil": "2026-12-02",
-      "verifiedOffers": 233,
-      "reviewOffers": 8,
-      "complete": true
+      "verifiedOffers": 232,
+      "reviewOffers": 9,
+      "complete": true,
+      "pageCount": 24,
+      "visionPages": 1,
+      "visionComplete": false
     }
   ],
   "offers": [
@@ -1114,25 +1117,6 @@
       "packageSize": "2 l"
     },
     {
-      "offerId": "citro-citro-avize-p23-7327d9f8",
-      "name": "Estrella",
-      "brand": null,
-      "price": 0.39,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
-      "pdfPage": 24,
-      "validFrom": "2026-11-19",
-      "validUntil": "2026-12-02",
-      "store": "citro",
-      "canonicalProductId": "estrella-6585c3a350f7",
-      "identityKey": "estrella|",
-      "packageSize": ""
-    },
-    {
       "offerId": "citro-citro-avize-p13-41264846",
       "name": "Estrella 90 g",
       "brand": null,
@@ -1151,25 +1135,6 @@
       "canonicalProductId": "estrella-mass-90g-056943413ec6",
       "identityKey": "estrella|mass:90g",
       "packageSize": "90 g"
-    },
-    {
-      "offerId": "citro-citro-avize-p23-9029418b",
-      "name": "Estrella l 500 g 3 gab. 4 gab.",
-      "brand": null,
-      "price": 1.79,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
-      "pdfPage": 24,
-      "validFrom": "2026-11-19",
-      "validUntil": "2026-12-02",
-      "store": "citro",
-      "canonicalProductId": "estrella-l-count-3-count-4-mass-500-d950f5a10534",
-      "identityKey": "estrella l|count:3 count:4 mass:500g",
-      "packageSize": "3 gab., 4 gab., 500 g"
     },
     {
       "offerId": "citro-citro-avize-p11-7a42564f",
@@ -2494,7 +2459,7 @@
       "name": "Mazā Pica 140 g",
       "brand": null,
       "price": 0.89,
-      "regularPrice": 0.89,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Citro akciju avīze",
@@ -3747,6 +3712,39 @@
       "packageSize": "370 g"
     },
     {
+      "offerId": "citro-citro-avize-p24-95d9e566",
+      "name": "SĀLĪTI ZEMESRIEKSTI ESTRELLA 500 g",
+      "brand": "Estrella",
+      "packageSize": "500 g",
+      "price": 1.79,
+      "regularPrice": 4.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
+      "pdfPage": 24,
+      "validFrom": "2026-11-19",
+      "validUntil": "2026-12-02",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.58,
+        0.5,
+        0.82,
+        0.9
+      ],
+      "priceEvidence": "179 €",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "estrella-saliti-zemesrieksti-mass-500g-1d911519fbb6",
+      "identityKey": "estrella saliti zemesrieksti|mass:500g"
+    },
+    {
       "offerId": "citro-citro-avize-p1-2dff3768",
       "name": "Sātīgie Gaļas Salāti 300 g",
       "brand": null,
@@ -3771,7 +3769,7 @@
       "name": "Sēklas Y.e.s. Vafeļu Trubiņas 150 g",
       "brand": null,
       "price": 1.29,
-      "regularPrice": 1.29,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Citro akciju avīze",
@@ -4009,7 +4007,7 @@
       "name": "Twój Kubek Skābais 1 l",
       "brand": null,
       "price": 0.75,
-      "regularPrice": 0.75,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Citro akciju avīze",
@@ -4665,40 +4663,6 @@
   ],
   "reviewOffers": [
     {
-      "offerId": "citro-citro-avize-p23-9cd3b312",
-      "name": "2 160 g 6 gab.",
-      "brand": null,
-      "price": 0.99,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
-      "pdfPage": 24,
-      "validFrom": "2026-11-19",
-      "validUntil": "2026-12-02",
-      "store": "citro",
-      "reviewReason": "weak_name"
-    },
-    {
-      "offerId": "citro-citro-avize-p23-fb60e620",
-      "name": "2 28 g 6 gab.",
-      "brand": null,
-      "price": 1.29,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
-      "pdfPage": 24,
-      "validFrom": "2026-11-19",
-      "validUntil": "2026-12-02",
-      "store": "citro",
-      "reviewReason": "weak_name"
-    },
-    {
       "offerId": "citro-citro-avize-p10-391623d8",
       "name": "Ar Sieru 550 g",
       "brand": null,
@@ -4715,6 +4679,39 @@
       "store": "citro",
       "discountPercent": 10,
       "reviewReason": "weak_name"
+    },
+    {
+      "offerId": "citro-citro-avize-p24-217ab557",
+      "name": "DZĒRIENS SUPER MANKI RASPBERRY ICE CREAM 0,33 l",
+      "brand": "SUPER MANKI",
+      "packageSize": "0,33 l",
+      "price": 0.39,
+      "regularPrice": 0.89,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
+      "pdfPage": 24,
+      "validFrom": "2026-11-19",
+      "validUntil": "2026-12-02",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.58,
+        0.1,
+        0.82,
+        0.5
+      ],
+      "cardName": "depozita maks + 0,10 €",
+      "priceEvidence": "039 €",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
     },
     {
       "offerId": "citro-citro-avize-p12-de17ef76",
@@ -4789,6 +4786,70 @@
       "reviewReason": "weak_name"
     },
     {
+      "offerId": "citro-citro-avize-p24-634123e2",
+      "name": "TUNČA KONSERVI BANGA 2 veidi, 160 g",
+      "brand": "banga",
+      "packageSize": "2 veidi, 160 g",
+      "price": 0.99,
+      "regularPrice": 2.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
+      "pdfPage": 24,
+      "validFrom": "2026-11-19",
+      "validUntil": "2026-12-02",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.24,
+        0.5,
+        0.48,
+        0.9
+      ],
+      "priceEvidence": "099 €",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "citro-citro-avize-p24-75963364",
+      "name": "TĒJA LIPTON 2 veidi, no 28 g",
+      "brand": "Lipton",
+      "packageSize": "2 veidi, no 28 g",
+      "price": 1.29,
+      "regularPrice": 2.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/11/Citro_Avize_PDF_lidz_10MB.pdf",
+      "pdfPage": 24,
+      "validFrom": "2026-11-19",
+      "validUntil": "2026-12-02",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.24,
+        0.1,
+        0.48,
+        0.5
+      ],
+      "priceEvidence": "129 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "citro-citro-avize-p14-43984785",
       "name": "Vai Zemesrieksti Zemesrieksti Vai Indijas Rieksti 100 g",
       "brand": null,
@@ -4808,9 +4869,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 233,
-    "uniqueProducts": 233,
-    "reviewOffers": 8,
+    "offerVariants": 232,
+    "uniqueProducts": 232,
+    "reviewOffers": 9,
     "catalogues": 1
   }
 }

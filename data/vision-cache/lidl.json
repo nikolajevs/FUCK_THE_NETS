@@ -1,0 +1,74 @@
+{
+ "pages": {
+  "pdf:606dc50ccd1b6aade0accd6972f092f3fa410326001c39c395d1874915bf89d5:p34|v2-040281a9": {
+   "at": "2026-11-28",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       460,
+       500,
+       680
+      ],
+      "brand": "Deluxe",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Deserts Tiramisu",
+      "packageSize": "70 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       430,
+       750,
+       680
+      ],
+      "brand": "Deluxe",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Kārtainais deserts ar Mascarpone sieru",
+      "packageSize": "85 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       700,
+       900,
+       900
+      ],
+      "brand": "Deluxe",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Saldējuma deserts Tartufo",
+      "packageSize": "180 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-28"
+  }
+ },
+ "promptVersion": "2"
+}

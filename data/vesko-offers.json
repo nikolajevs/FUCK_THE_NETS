@@ -1,7 +1,7 @@
 {
   "source": "https://veskoveikals.lv/",
   "store": "vesko",
-  "updatedAt": "2026-11-28T13:52:59+00:00",
+  "updatedAt": "2026-11-28T20:00:30+00:00",
   "catalogues": [
     {
       "id": "vesko-91",
@@ -9,9 +9,12 @@
       "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
       "validFrom": "2026-11-02",
       "validUntil": "2026-11-29",
-      "verifiedOffers": 72,
-      "reviewOffers": 8,
-      "complete": true
+      "verifiedOffers": 60,
+      "reviewOffers": 20,
+      "complete": true,
+      "pageCount": 8,
+      "visionPages": 1,
+      "visionComplete": false
     }
   ],
   "offers": [
@@ -136,66 +139,6 @@
       "packageSize": "500 g"
     },
     {
-      "offerId": "vesko-vesko-91-p1-519e9f1e",
-      "name": "Biezpiena Sieriņš Alma dažādi veidi Valio 40 g",
-      "brand": null,
-      "price": 0.35,
-      "regularPrice": 0.55,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 36,
-      "canonicalProductId": "alma-biezpiena-dazadi-sierins-valio-veidi-mass-40g-2506f40bdea8",
-      "identityKey": "alma biezpiena dazadi sierins valio veidi|mass:40g",
-      "packageSize": "40 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-ca74aea8",
-      "name": "Biezpiens Annele graudainais 7% 350 g",
-      "brand": null,
-      "price": 1.89,
-      "regularPrice": 2.59,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 27,
-      "canonicalProductId": "7-annele-biezpiens-graudainais-mass-350g-6bc88d773eed",
-      "identityKey": "7 annele biezpiens graudainais|mass:350g",
-      "packageSize": "350 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-5adfa215",
-      "name": "Biezpiens Annele graudainais ar augļu vai ogu piedevu 3 veidi 150 g",
-      "brand": null,
-      "price": 1.09,
-      "regularPrice": 1.49,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 26,
-      "canonicalProductId": "3-annele-ar-auglu-biezpiens-graudainais-ogu-piedevu-va-mass-150g-4b77747eff2e",
-      "identityKey": "3 annele ar auglu biezpiens graudainais ogu piedevu vai veidi|mass:150g",
-      "packageSize": "150 g"
-    },
-    {
       "offerId": "vesko-vesko-91-p4-2e3eff95",
       "name": "Cepumi Pinokio 1 kg",
       "brand": null,
@@ -254,26 +197,6 @@
       "canonicalProductId": "citroni-lamas-mass-1000g-ff073b184188",
       "identityKey": "citroni lamas|mass:1000g",
       "packageSize": "1 kg"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-f4e27f64",
-      "name": "Desa Kurzemes vārīta, 2 veidi Kurzemes Gaļsaimnieks 400 g",
-      "brand": null,
-      "price": 1.05,
-      "regularPrice": 2.59,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 59,
-      "canonicalProductId": "2-desa-galsaimnieks-kurzemes-kurzemes-varita-veidi-mass-400g-feefa5680789",
-      "identityKey": "2 desa galsaimnieks kurzemes kurzemes varita veidi|mass:400g",
-      "packageSize": "400 g"
     },
     {
       "offerId": "vesko-vesko-91-p2-7e32946e",
@@ -436,49 +359,10 @@
       "packageSize": "250 g, 750 g"
     },
     {
-      "offerId": "vesko-vesko-91-p1-60ad5d15",
-      "name": "Kausētais Siers Annele kūpināts 45% šķēlēs 150 g",
-      "brand": null,
-      "price": 1.69,
-      "regularPrice": 2.85,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 40,
-      "canonicalProductId": "45-annele-kausetais-kupinats-siers-skeles-mass-150g-e163dcfada95",
-      "identityKey": "45 annele kausetais kupinats siers skeles|mass:150g",
-      "packageSize": "150 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-a717390b",
-      "name": "Kefīrs Alma 2,5% Valio 1 kg",
-      "brand": null,
-      "price": 1.05,
-      "regularPrice": 1.59,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 33,
-      "canonicalProductId": "2-5-alma-kefirs-valio-mass-1000g-78de1ae89604",
-      "identityKey": "2 5 alma kefirs valio|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-89cbb5b0",
-      "name": "Kotletes Ikdienas ceptas Forevers 1 kg",
-      "brand": null,
+      "offerId": "vesko-vesko-91-p2-178a7cba",
+      "name": "KOTLETES IKDIENAS 1 kg",
+      "brand": "Forever",
+      "packageSize": "1 kg",
       "price": 3.99,
       "regularPrice": 5.05,
       "requiresCard": false,
@@ -490,10 +374,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-11-29",
       "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.6,
+        0.666,
+        0.8,
+        1.0
+      ],
       "discountPercent": 20,
-      "canonicalProductId": "ceptas-forevers-ikdienas-kotletes-mass-1000g-3f5b68e9adc8",
-      "identityKey": "ceptas forevers ikdienas kotletes|mass:1000g",
-      "packageSize": "1 kg"
+      "priceEvidence": "399 505",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ikdienas-kotletes-mass-1000g-89fb417c023a",
+      "identityKey": "ikdienas kotletes|mass:1000g"
     },
     {
       "offerId": "vesko-vesko-91-p4-caeef73e",
@@ -656,26 +553,6 @@
       "packageSize": "250 g"
     },
     {
-      "offerId": "vesko-vesko-91-p1-7d9017be",
-      "name": "Maltā Cūkgaļas Masa Kurzemes Gaļsaimnieks 1 kg",
-      "brand": null,
-      "price": 3.49,
-      "regularPrice": 4.49,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 22,
-      "canonicalProductId": "cukgalas-galsaimnieks-kurzemes-malta-masa-mass-1000g-bf9eb07407fa",
-      "identityKey": "cukgalas galsaimnieks kurzemes malta masa|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
       "offerId": "vesko-vesko-91-p4-41e12d2e",
       "name": "Nūdeles Maggi 5 minutes dažādi veidi 59,2 g",
       "brand": null,
@@ -836,9 +713,10 @@
       "packageSize": "310 g"
     },
     {
-      "offerId": "vesko-vesko-91-p1-901c9167",
-      "name": "Piens Alma 2,5% Valio 1 l",
-      "brand": null,
+      "offerId": "vesko-vesko-91-p2-53ca0725",
+      "name": "PIENS ALMA 1 l",
+      "brand": "Alma",
+      "packageSize": "1 l",
       "price": 0.89,
       "regularPrice": 1.25,
       "requiresCard": false,
@@ -850,10 +728,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-11-29",
       "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.0,
+        0.2,
+        0.333
+      ],
       "discountPercent": 28,
-      "canonicalProductId": "2-5-alma-piens-valio-volume-1000ml-73031acf5b3c",
-      "identityKey": "2 5 alma piens valio|volume:1000ml",
-      "packageSize": "1 l"
+      "priceEvidence": "089 125",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "alma-piens-volume-1000ml-cb02ecf8d8f6",
+      "identityKey": "alma piens|volume:1000ml"
     },
     {
       "offerId": "vesko-vesko-91-p3-02786394",
@@ -936,26 +827,6 @@
       "packageSize": "70 g"
     },
     {
-      "offerId": "vesko-vesko-91-p1-e75a760c",
-      "name": "Sardeles Bērnu bez apvalka Forevers 1 kg",
-      "brand": null,
-      "price": 4.65,
-      "regularPrice": 6.15,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 24,
-      "canonicalProductId": "apvalka-bernu-bez-forevers-sardeles-mass-1000g-db2bea661d16",
-      "identityKey": "apvalka bernu bez forevers sardeles|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
       "offerId": "vesko-vesko-91-p6-632df67d",
       "name": "Sausā Barība Darling suņiem 2 veidi 3 kg",
       "brand": null,
@@ -976,29 +847,10 @@
       "packageSize": "3 kg"
     },
     {
-      "offerId": "vesko-vesko-91-p1-3308d39a",
-      "name": "Siera Uzkoda Collection Delikateses dažādi veidi Gn Ādaži 300 g",
-      "brand": null,
-      "price": 3.15,
-      "regularPrice": 3.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 21,
-      "canonicalProductId": "adazi-collection-dazadi-delikateses-gn-siera-uzkoda-ve-mass-300g-a0e7c4c02e24",
-      "identityKey": "adazi collection dazadi delikateses gn siera uzkoda veidi|mass:300g",
-      "packageSize": "300 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-b086857d",
-      "name": "Siers Cesvaine Tilsītes vai Holandes šķēlēs 120 g",
-      "brand": null,
+      "offerId": "vesko-vesko-91-p2-b23c26f6",
+      "name": "SIERS CESVAINE 120 g",
+      "brand": "Cesvaine",
+      "packageSize": "120 g",
       "price": 1.69,
       "regularPrice": 1.95,
       "requiresCard": false,
@@ -1010,10 +862,24 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-11-29",
       "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.4,
+        0.333,
+        0.6,
+        0.666
+      ],
       "discountPercent": 13,
-      "canonicalProductId": "cesvaine-holandes-siers-skeles-tilsites-vai-mass-120g-dc6b67cf38e8",
-      "identityKey": "cesvaine holandes siers skeles tilsites vai|mass:120g",
-      "packageSize": "120 g"
+      "priceEvidence": "169 195",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-91-p2-b23c26f6.jpg",
+      "canonicalProductId": "cesvaine-siers-mass-120g-29c044d1e832",
+      "identityKey": "cesvaine siers|mass:120g"
     },
     {
       "offerId": "vesko-vesko-91-p2-bc8f9632",
@@ -1034,26 +900,6 @@
       "canonicalProductId": "180-250-3-fileja-kaija-silku-vai-veidi-mass-143g-d138609486e5",
       "identityKey": "180 250 3 fileja kaija silku vai veidi|mass:143g",
       "packageSize": "143 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-08ee902e",
-      "name": "Skābais Krējums Alma 20% Valio 400 g",
-      "brand": null,
-      "price": 1.35,
-      "regularPrice": 1.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 24,
-      "canonicalProductId": "20-alma-krejums-skabais-valio-mass-400g-c0f8ca4683c5",
-      "identityKey": "20 alma krejums skabais valio|mass:400g",
-      "packageSize": "400 g"
     },
     {
       "offerId": "vesko-vesko-91-p5-670c1ef5",
@@ -1174,26 +1020,6 @@
       "canonicalProductId": "ar-pildijumu-trubinas-vafelu-mass-1000g-a23cb8a90897",
       "identityKey": "ar pildijumu trubinas vafelu|mass:1000g",
       "packageSize": "1 kg"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-4e0698cc",
-      "name": "Vistu Pusspārniņi Nākotne marinēti kūpināti 250 g",
-      "brand": null,
-      "price": 2.49,
-      "regularPrice": 3.19,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 21,
-      "canonicalProductId": "kupinati-marineti-nakotne-pussparnini-vistu-mass-250g-9a5974929f1d",
-      "identityKey": "kupinati marineti nakotne pussparnini vistu|mass:250g",
-      "packageSize": "250 g"
     },
     {
       "offerId": "vesko-vesko-91-p3-df8d4082",
@@ -1334,26 +1160,6 @@
       "canonicalProductId": "2-batonins-lion-sokolades-veidi-mass-42g-72aa5d3293ba",
       "identityKey": "2 batonins lion sokolades veidi|mass:42g",
       "packageSize": "42 g"
-    },
-    {
-      "offerId": "vesko-vesko-91-p1-87fda8b2",
-      "name": "Šķiņķis Sulīgais cūkgaļas ar ādu Rīgas Miesnieks 1 kg",
-      "brand": null,
-      "price": 4.39,
-      "regularPrice": 6.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-91",
-      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
-      "pdfPage": 2,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-11-29",
-      "store": "vesko",
-      "discountPercent": 37,
-      "canonicalProductId": "adu-ar-cukgalas-miesnieks-rigas-skinkis-suligais-mass-1000g-1cdc3c114ab0",
-      "identityKey": "adu ar cukgalas miesnieks rigas skinkis suligais|mass:1000g",
-      "packageSize": "1 kg"
     },
     {
       "offerId": "vesko-vesko-91-p0-87f48256",
@@ -1512,6 +1318,105 @@
       "reviewReason": "merged_name"
     },
     {
+      "offerId": "vesko-vesko-91-p2-9c1c402b",
+      "name": "BIEZPIENA SIERIŅŠ ALMA 40 g",
+      "brand": "Alma",
+      "packageSize": "40 g",
+      "price": 0.35,
+      "regularPrice": 0.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.2,
+        0.666,
+        0.4,
+        1.0
+      ],
+      "discountPercent": 36,
+      "priceEvidence": "035 055",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-de8c1838",
+      "name": "BIEZPIENS ANNELE graudainais 150 g",
+      "brand": "Annele",
+      "packageSize": "150 g",
+      "price": 1.09,
+      "regularPrice": 1.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.2,
+        0.333,
+        0.4,
+        0.666
+      ],
+      "discountPercent": 26,
+      "priceEvidence": "109 149",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-94076d26",
+      "name": "BIEZPIENS ANNELE graudainais 350 g",
+      "brand": "Annele",
+      "packageSize": "350 g",
+      "price": 1.89,
+      "regularPrice": 2.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.2,
+        0.0,
+        0.4,
+        0.333
+      ],
+      "discountPercent": 27,
+      "priceEvidence": "189 259",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "vesko-vesko-91-p4-226bb13f",
       "name": "Cepumi Lovita Brownie, 3 veidi, Roshen, 152 g",
       "brand": null,
@@ -1528,6 +1433,105 @@
       "store": "vesko",
       "discountPercent": 31,
       "reviewReason": "weak_name"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-1bde51dd",
+      "name": "DESA KURZEMES 400 g",
+      "brand": "Kurzemes Galsaimnieks",
+      "packageSize": "400 g",
+      "price": 1.05,
+      "regularPrice": 2.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.8,
+        0.666,
+        1.0,
+        1.0
+      ],
+      "discountPercent": 59,
+      "priceEvidence": "105 259",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-ca9ea629",
+      "name": "KAUSĒTAIS SIERS ANNELE 150 g",
+      "brand": "Annele",
+      "packageSize": "150 g",
+      "price": 1.69,
+      "regularPrice": 2.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.4,
+        0.0,
+        0.6,
+        0.333
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "169 285",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-60260934",
+      "name": "KEFIRS ALMA 1 kg",
+      "brand": "Alma",
+      "packageSize": "1 kg",
+      "price": 1.05,
+      "regularPrice": 1.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.333,
+        0.2,
+        0.666
+      ],
+      "discountPercent": 33,
+      "priceEvidence": "105 159",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
     },
     {
       "offerId": "vesko-vesko-91-p0-f7239c2f",
@@ -1548,6 +1552,39 @@
       "reviewReason": "weak_name"
     },
     {
+      "offerId": "vesko-vesko-91-p2-a7268d22",
+      "name": "MALTĀ CŪKGAĻAS MASA 1 kg",
+      "brand": "Galsaimnieks",
+      "packageSize": "1 kg",
+      "price": 3.49,
+      "regularPrice": 4.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.6,
+        0.333,
+        0.8,
+        0.666
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "349 449",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "vesko-vesko-91-p6-05a49b62",
       "name": "Mīkstā Barība Felix kaķiem, izlase, 3 veidi, 1 iepak. = 4",
       "brand": null,
@@ -1564,6 +1601,105 @@
       "store": "vesko",
       "discountPercent": 19,
       "reviewReason": "weak_name"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-81ec7f35",
+      "name": "SARDELES BĒRNU 1 kg",
+      "brand": "Forever",
+      "packageSize": "1 kg",
+      "price": 4.65,
+      "regularPrice": 6.15,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.8,
+        0.333,
+        1.0,
+        0.666
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "465 615",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-9a8bbaae",
+      "name": "SIERA UZKODA COLLECTION 300 g",
+      "brand": "Collection",
+      "packageSize": "300 g",
+      "price": 3.15,
+      "regularPrice": 3.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.4,
+        0.666,
+        0.6,
+        1.0
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "315 399",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-f4320aee",
+      "name": "SKĀBAIS KRĒJUMS ALMA 400 g",
+      "brand": "Alma",
+      "packageSize": "400 g",
+      "price": 1.35,
+      "regularPrice": 1.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.666,
+        0.2,
+        1.0
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "135 179",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
     },
     {
       "offerId": "vesko-vesko-91-p6-482cd3db",
@@ -1584,6 +1720,39 @@
       "reviewReason": "merged_name"
     },
     {
+      "offerId": "vesko-vesko-91-p2-db9a2e13",
+      "name": "VISTU PUSSPĀRNIŅI NĀKOTNE 250 g",
+      "brand": "Nakoin",
+      "packageSize": "250 g",
+      "price": 2.49,
+      "regularPrice": 3.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.6,
+        0.0,
+        0.8,
+        0.333
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "249 319",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "vesko-vesko-91-p6-575371dc",
       "name": "Zobu Pasta Colgate x 85 g Advanced White Charcoal, dubult- paka, 2 x 75 ml",
       "brand": null,
@@ -1600,12 +1769,45 @@
       "store": "vesko",
       "discountPercent": 38,
       "reviewReason": "merged_name"
+    },
+    {
+      "offerId": "vesko-vesko-91-p2-5cfabf7c",
+      "name": "ŠKINKIS SULĪGAIS 1 kg",
+      "brand": "Rigas Miesnieks",
+      "packageSize": "1 kg",
+      "price": 4.39,
+      "regularPrice": 6.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-91",
+      "source": "https://veskoveikals.lv/booklets/91/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-11-29",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.8,
+        0.0,
+        1.0,
+        0.333
+      ],
+      "discountPercent": 37,
+      "priceEvidence": "439 699",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
     }
   ],
   "summary": {
-    "offerVariants": 72,
-    "uniqueProducts": 72,
-    "reviewOffers": 8,
+    "offerVariants": 60,
+    "uniqueProducts": 60,
+    "reviewOffers": 20,
     "catalogues": 1
   }
 }

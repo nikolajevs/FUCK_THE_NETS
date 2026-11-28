@@ -1,0 +1,174 @@
+{
+ "pages": {
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p48|v2-a1b81d56": {
+   "at": "2026-11-28",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       340,
+       48,
+       630,
+       300
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Magnolijas zariņi 11510",
+      "packageSize": null,
+      "price": 54.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       630,
+       48,
+       920,
+       300
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "6999",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Rozā rožu pušķis 10374",
+      "packageSize": null,
+      "price": 69.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       34,
+       300,
+       340,
+       600
+      ],
+      "brand": "LEGO",
+      "cardName": "PALDIES",
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1099",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Ciparu vilciens 10954",
+      "packageSize": null,
+      "price": 10.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       340,
+       300,
+       630,
+       600
+      ],
+      "brand": "LEGO",
+      "cardName": "PALDIES",
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1399",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Celtnieku auto 10475",
+      "packageSize": null,
+      "price": 13.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       630,
+       300,
+       920,
+       600
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2699",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Rotālgais kakis 31163",
+      "packageSize": null,
+      "price": 26.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       34,
+       600,
+       340,
+       900
+      ],
+      "brand": "LEGO",
+      "cardName": "PALDIES",
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1599",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Radošais ziedu veikals 42693",
+      "packageSize": null,
+      "price": 15.99,
+      "regularPrice": 29.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       340,
+       600,
+       630,
+       900
+      ],
+      "brand": "LEGO",
+      "cardName": "PALDIES",
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Sapņu kafejnīca 42684",
+      "packageSize": null,
+      "price": 24.99,
+      "regularPrice": 44.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       630,
+       600,
+       920,
+       900
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2099",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors LEGO 1 gab., Vistu ferma 21585",
+      "packageSize": null,
+      "price": 20.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-28"
+  }
+ },
+ "promptVersion": "2"
+}

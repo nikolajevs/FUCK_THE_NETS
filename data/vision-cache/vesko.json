@@ -1,0 +1,314 @@
+{
+ "pages": {
+  "pdf:0978ed72cab38ccd89ecc2e68d4bc734de27b3b18af676ec1cb318c37e60ebea:p2|v2-d90a2ea4": {
+   "at": "2026-11-28",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       333,
+       200
+      ],
+      "brand": "Alma",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 28,
+      "evidence": "089\n125",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PIENS ALMA",
+      "packageSize": "1 l",
+      "price": 0.89,
+      "regularPrice": 1.25,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       0,
+       666,
+       200
+      ],
+      "brand": "Alma",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 33,
+      "evidence": "105\n159",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KEFIRS ALMA",
+      "packageSize": "1 kg",
+      "price": 1.05,
+      "regularPrice": 1.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       0,
+       1000,
+       200
+      ],
+      "brand": "Alma",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 24,
+      "evidence": "135\n179",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SKĀBAIS KRĒJUMS ALMA",
+      "packageSize": "400 g",
+      "price": 1.35,
+      "regularPrice": 1.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       200,
+       333,
+       400
+      ],
+      "brand": "Annele",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 27,
+      "evidence": "189\n259",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BIEZPIENS ANNELE graudainais",
+      "packageSize": "350 g",
+      "price": 1.89,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       200,
+       666,
+       400
+      ],
+      "brand": "Annele",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 26,
+      "evidence": "109\n149",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BIEZPIENS ANNELE graudainais",
+      "packageSize": "150 g",
+      "price": 1.09,
+      "regularPrice": 1.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       200,
+       1000,
+       400
+      ],
+      "brand": "Alma",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 36,
+      "evidence": "035\n055",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BIEZPIENA SIERIŅŠ ALMA",
+      "packageSize": "40 g",
+      "price": 0.35,
+      "regularPrice": 0.55,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       400,
+       333,
+       600
+      ],
+      "brand": "Annele",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 40,
+      "evidence": "169\n285",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KAUSĒTAIS SIERS ANNELE",
+      "packageSize": "150 g",
+      "price": 1.69,
+      "regularPrice": 2.85,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       400,
+       666,
+       600
+      ],
+      "brand": "Cesvaine",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 13,
+      "evidence": "169\n195",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SIERS CESVAINE",
+      "packageSize": "120 g",
+      "price": 1.69,
+      "regularPrice": 1.95,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       400,
+       1000,
+       600
+      ],
+      "brand": "Collection",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 21,
+      "evidence": "315\n399",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SIERA UZKODA COLLECTION",
+      "packageSize": "300 g",
+      "price": 3.15,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       600,
+       333,
+       800
+      ],
+      "brand": "Nakoin",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 21,
+      "evidence": "249\n319",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "VISTU PUSSPĀRNIŅI NĀKOTNE",
+      "packageSize": "250 g",
+      "price": 2.49,
+      "regularPrice": 3.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       600,
+       666,
+       800
+      ],
+      "brand": "Galsaimnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 22,
+      "evidence": "349\n449",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MALTĀ CŪKGAĻAS MASA",
+      "packageSize": "1 kg",
+      "price": 3.49,
+      "regularPrice": 4.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       600,
+       1000,
+       800
+      ],
+      "brand": "Forever",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 20,
+      "evidence": "399\n505",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KOTLETES IKDIENAS",
+      "packageSize": "1 kg",
+      "price": 3.99,
+      "regularPrice": 5.05,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       800,
+       333,
+       1000
+      ],
+      "brand": "Rigas Miesnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 37,
+      "evidence": "439\n699",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ŠKINKIS SULĪGAIS",
+      "packageSize": "1 kg",
+      "price": 4.39,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       800,
+       666,
+       1000
+      ],
+      "brand": "Forever",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 24,
+      "evidence": "465\n615",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SARDELES BĒRNU",
+      "packageSize": "1 kg",
+      "price": 4.65,
+      "regularPrice": 6.15,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       800,
+       1000,
+       1000
+      ],
+      "brand": "Kurzemes Galsaimnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 59,
+      "evidence": "105\n259",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DESA KURZEMES",
+      "packageSize": "400 g",
+      "price": 1.05,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-28"
+  }
+ },
+ "promptVersion": "2"
+}

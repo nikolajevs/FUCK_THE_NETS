@@ -1,0 +1,94 @@
+{
+ "pages": {
+  "pdf:1915998af315339a1fcc67e7b0037b24464b90ad6daef6710a15120eb86d47ce:p24|v2-3dc0e7b0": {
+   "at": "2026-11-28",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       100,
+       240,
+       500,
+       480
+      ],
+      "brand": "Lipton",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "129 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TĒJA LIPTON",
+      "packageSize": "2 veidi, no 28 g",
+      "price": 1.29,
+      "regularPrice": 2.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       240,
+       900,
+       480
+      ],
+      "brand": "banga",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "099 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TUNČA KONSERVI BANGA",
+      "packageSize": "2 veidi, 160 g",
+      "price": 0.99,
+      "regularPrice": 2.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       100,
+       580,
+       500,
+       820
+      ],
+      "brand": "SUPER MANKI",
+      "cardName": "depozita maks + 0,10 €",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "039 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DZĒRIENS SUPER MANKI RASPBERRY ICE CREAM",
+      "packageSize": "0,33 l",
+      "price": 0.39,
+      "regularPrice": 0.89,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       500,
+       580,
+       900,
+       820
+      ],
+      "brand": "Estrella",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "179 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SĀLĪTI ZEMESRIEKSTI ESTRELLA",
+      "packageSize": "500 g",
+      "price": 1.79,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-28"
+  }
+ },
+ "promptVersion": "2"
+}
