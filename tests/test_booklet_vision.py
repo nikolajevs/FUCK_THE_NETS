@@ -79,6 +79,32 @@ class OfferRuleTests(unittest.TestCase):
                                             regularPrice=1.99, discountPercent=None))
         self.assertEqual((offers[0]["price"], offers[0]["multiBuy"]), (1.5, "2"))
 
+    def test_swapped_card_price_is_put_back(self):
+        # Maxima: the model read the regular price as the PALDIES card price.
+        offers, _ = judge(IMAGE_STORE, card(price=2.99, regularPrice=1.79, discountPercent=None,
+                                            requiresCard=True, cardName="PALDIES"))
+        self.assertEqual((offers[0]["price"], offers[0]["regularPrice"]), (1.79, 2.99))
+        # Without a card condition a lower "regular" price is simply dropped.
+        offers, _ = judge(IMAGE_STORE, card(price=2.99, regularPrice=1.79, discountPercent=None))
+        self.assertEqual((offers[0]["price"], offers[0]["regularPrice"]), (2.99, None))
+
+    def test_price_just_outside_a_tight_box_still_counts(self):
+        shifted = [(0.12, 0.12, 0.2, 0.14, "PIENS"), (0.21, 0.12, 0.3, 0.14, "ALMA"),
+                   (0.12, 0.35, 0.18, 0.37, "099")]
+        offers, _ = judge(TEXT_STORE, card(discountPercent=None, regularPrice=None), shifted)
+        self.assertEqual(offers[0]["textCheck"], {"name": True, "price": True})
+
+    def test_buy_n_or_more_keeps_the_per_item_price(self):
+        # "PĒRC 2 vai vairāk 1,29 €": 1.29 each when buying two or more.
+        item = card(price=1.29, regularPrice=1.69, discountPercent=None, multiBuyCount=2,
+                     multiBuyTotal=None)
+        offers, _ = judge(IMAGE_STORE, item)
+        self.assertEqual((offers[0]["price"], offers[0]["multiBuy"]), (1.29, "2"))
+        words = [(0.12, 0.12, 0.2, 0.14, "PIENS"), (0.21, 0.12, 0.3, 0.14, "ALMA"),
+                 (0.12, 0.25, 0.18, 0.28, "1,29"), (0.20, 0.25, 0.26, 0.28, "1,69")]
+        offers, _ = judge(TEXT_STORE, item, words)
+        self.assertEqual(offers[0]["textCheck"]["price"], True)
+
     def test_review_reasons(self):
         cases = {
             "missing_price": card(price=None, discountPercent=None),
@@ -155,10 +181,29 @@ class OfferRuleTests(unittest.TestCase):
         self.assertTrue(price_in_words(1.29, words("€1.29")))
         self.assertTrue(price_in_words(1.29, words("129")))
         self.assertTrue(price_in_words(1.29, words("1", "29")))
+        self.assertTrue(price_in_words(0.99, words("099")))  # Mego / Vesko / Citro cents
+        self.assertTrue(price_in_words(0.25, words("025", "€")))
         self.assertFalse(price_in_words(1.29, words("1,92", "2,29")))
         self.assertTrue(name_in_words("Rēzeknes desiņas", words("REZEKNES", "DESIŅAS")))
         self.assertTrue(name_in_words("Šokolāde Laima", words("ŠOKOLĀ-", "DE", "LAIMA")))
         self.assertFalse(name_in_words("Kefīrs Valio", words("PIENS", "ALMA")))
+
+
+class PromptIdTests(unittest.TestCase):
+    def test_prompt_id_follows_the_chain_hint(self):
+        from scripts.booklet_vision import prompt_id
+        plain, hinted = prompt_id(TEXT_STORE), prompt_id(IMAGE_STORE)
+        self.assertTrue(plain.startswith(f"v{PROMPT_VERSION}-"))
+        self.assertNotEqual(plain, hinted)
+        self.assertEqual(plain, prompt_id(ART_STORE))  # same prompt text, same id
+
+    def test_cache_keys_carry_the_prompt_id(self):
+        with tempfile.TemporaryDirectory() as temp:
+            old = VisionCache("demo", Path(temp), prompt="v1-aaaa")
+            old.put("k", {"results": []}, "m")
+            old.save()
+            self.assertIsNone(VisionCache("demo", Path(temp), prompt="v1-bbbb").get("k"))
+            self.assertIsNotNone(VisionCache("demo", Path(temp), prompt="v1-aaaa").get("k"))
 
 
 class CacheTests(unittest.TestCase):
@@ -235,10 +280,21 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(json.loads(sidecars[0].read_text(encoding="utf-8"))["key"], jpeg_page.key)
         self.assertTrue(sidecars[0].with_suffix(".png").read_bytes().startswith(b"\x89PNG"))
 
-    def test_failed_gemini_call_also_leaves_page_pending(self):
-        reader = PageReader(IMAGE_STORE, self.cache, FakeClient(answer={"oops": 1}), self.root / "p")
+    def test_failed_gemini_call_is_retried_once_then_left_pending(self):
+        client = FakeClient(answer={"oops": 1})
+        reader = PageReader(IMAGE_STORE, self.cache, client, self.root / "p")
         self.assertEqual(reader.read(page()), (None, None))
+        self.assertEqual(client.calls, 2)
         self.assertEqual(len(list((self.root / "p" / "demo").glob("*.png"))), 1)
+
+    def test_retry_recovers_a_cut_answer(self):
+        class Flaky(FakeClient):
+            def generate(self, image, prompt, mime_type="image/png"):
+                self.calls += 1
+                return None if self.calls == 1 else {"results": [card()]}
+        client = Flaky()
+        result, _ = PageReader(IMAGE_STORE, self.cache, client).read(page())
+        self.assertEqual((client.calls, len(result["results"])), (2, 1))
 
     def test_weak_qwen_page_is_read_again_by_gemini(self):
         self.cache.put("test:1", {"results": [{"confidence": 0.2}]}, QWEN_LABEL)

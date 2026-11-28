@@ -1,0 +1,43 @@
+name: Measure the booklet vision engine
+
+# Manual only: scoring the golden pages is free (the model answers are
+# committed in tests/golden/), reading them again spends the shared Gemini quota.
+on:
+  workflow_dispatch:
+    inputs:
+      read:
+        description: "Ask Gemini for golden pages without an answer for the current prompt"
+        type: boolean
+        default: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      PYTHONUNBUFFERED: "1"
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 pymupdf pillow
+      - name: Read unanswered golden pages with Gemini
+        if: inputs.read
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/eval_vision.py read
+      - name: Score vision and the parsers against the checked offers
+        run: |
+          python scripts/eval_vision.py score | tee report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the new answers
+        # Commit these JSON files to make the answers part of the golden set.
+        if: inputs.read
+        uses: actions/upload-artifact@v4
+        with:
+          name: golden-answers
+          path: tests/golden/*/*.json
