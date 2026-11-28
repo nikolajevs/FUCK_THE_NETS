@@ -18,7 +18,8 @@ page images. Everything else is the same for every chain:
    must its price. Cards that fail go to ``reviewOffers`` with a reason.
 3. **A cache per page** (``data/vision-cache/<store>.json``) keyed by the page
    content (PDF sha256 + page number, or the image's sha256) and
-   ``PROMPT_VERSION``. A page is sent to a model once; unchanged booklets
+   the chain's prompt (``prompt_id``: ``PROMPT_VERSION`` plus a hash of the
+   prompt with its hint). A page is sent to a model once; unchanged booklets
    cost nothing on later runs, and changing the prompt deliberately re-reads.
 4. **Free Gemini quota first, local Qwen after**: pages go to Gemini while the
    shared daily budget (``data/gemini-usage.json``) lasts. The rest are left
@@ -68,11 +69,12 @@ except ModuleNotFoundError:
     )
     from stores import ROOT, Store, by_id
 
-PROMPT_VERSION = "1"
+PROMPT_VERSION = "2"
 CACHE_DIR = ROOT / "data" / "vision-cache"
 CACHE_KEEP_DAYS = 45
 PAGE_DPI = 150
 BOX_MARGIN = 0.02            # widen the model's card box by 2 % of the page
+WIDE_BOX_MARGIN = 0.08       # second look when the box was tight or shifted
 MIN_CONFIDENCE = 0.8         # cards nothing else confirmed
 MIN_CONFIDENCE_CHECKED = 0.5  # cards confirmed by the text layer or a consistent price/badge triple
 UNKNOWN_CONFIDENCE = 0.5     # used when the model gives no confidence
@@ -164,14 +166,19 @@ def page_prompt(store: Store) -> str:
         "price) - never a per-kg or per-litre unit price and never the crossed-out price; "
         "regularPrice = the crossed-out or regular price for one item when clearly printed, "
         "else null; discountPercent = the number in a printed -NN% badge, else null; "
-        "for 'N for X EUR' deals set multiBuyCount = N and multiBuyTotal = X (the bundle "
-        "total) and price = null; requiresCard = true only when this card's price needs a "
+        "for 'N for X EUR' deals (one price for the whole bundle) set multiBuyCount = N "
+        "and multiBuyTotal = X and price = null; for 'buy N or more' deals ('PERC N vai "
+        "vairak', 'perkot N+', 'no N gab.') the printed price is per item: give it as price "
+        "and set multiBuyCount = N with multiBuyTotal = null; "
+        "requiresCard = true only when this card's price needs a "
         "loyalty card or app, with cardName = that card's name, else false and null; "
         "box_2d = [ymin, xmin, ymax, xmax] of the whole card as integers 0-1000 relative "
         "to the page; confidence = 0..1, how sure you are of the name and price; "
         "evidence = the price text exactly as printed. "
         "Prices printed with superscript cents (1 29) mean 1.29. Skip headings, banners, "
         "recipes, general promotions, alcoholic drinks and cards without a legible price. "
+        "A card that prints only a -NN% badge and no price of its own gets price = null: "
+        "never take a price from a neighbouring card. "
         "Do not guess: use null for anything unreadable."
         f"{hint} "
         "Return only JSON shaped as {\"results\":[{\"name\":\"\",\"brand\":null,"
@@ -180,6 +187,17 @@ def page_prompt(store: Store) -> str:
         "\"cardName\":null,\"box_2d\":[0,0,0,0],\"confidence\":0.0,\"evidence\":\"\"}]}, "
         "using decimal points in numbers."
     )
+
+
+def prompt_id(store: Store) -> str:
+    """Identifies the exact prompt a chain's pages were read with.
+
+    Cache entries and golden answers are keyed by it, so changing the shared
+    prompt (bump ``PROMPT_VERSION``) or one chain's ``vision_hint`` makes the
+    affected pages be read again.
+    """
+    digest = hashlib.sha1(page_prompt(store).encode("utf-8")).hexdigest()[:8]
+    return f"v{PROMPT_VERSION}-{digest}"
 
 
 def is_result(value) -> bool:
@@ -226,11 +244,11 @@ def card_box(item: dict) -> tuple[float, float, float, float] | None:
     return xmin, ymin, xmax, ymax
 
 
-def words_in_box(words: list, box: tuple | None) -> list:
+def words_in_box(words: list, box: tuple | None, margin: float = BOX_MARGIN) -> list:
     if box is None:
         return list(words)
     x0, y0, x1, y1 = box
-    x0, y0, x1, y1 = x0 - BOX_MARGIN, y0 - BOX_MARGIN, x1 + BOX_MARGIN, y1 + BOX_MARGIN
+    x0, y0, x1, y1 = x0 - margin, y0 - margin, x1 + margin, y1 + margin
     return [w for w in words
             if x0 <= (w[0] + w[2]) / 2 <= x1 and y0 <= (w[1] + w[3]) / 2 <= y1]
 
@@ -243,11 +261,12 @@ def price_in_words(price: float, words: list) -> bool:
     decimals = {m.replace(",", ".") for m in re.findall(r"\d+[.,]\d{2}(?!\d)", text)}
     if f"{euros}.{rest:02d}" in decimals:
         return True
-    # Cent-style prices ("129") and superscript cents ("1" + "29") are words of
-    # their own; digits cut out of other prices ("1,92", "2,29") do not count.
+    # Cent-style prices ("129", "099" for 0.99) and superscript cents ("1" + "29")
+    # are words of their own; digits cut out of other prices ("1,92") do not count.
     standalone = {text for w in words
                   if (text := str(w[4]).strip().strip("€").rstrip(".,-")).isdigit()}
-    return str(cents) in standalone or (str(euros) in standalone and f"{rest:02d}" in standalone)
+    return (str(cents) in standalone or f"{euros}{rest:02d}" in standalone
+            or (str(euros) in standalone and f"{rest:02d}" in standalone))
 
 
 def name_in_words(name: str, words: list) -> bool:
@@ -307,19 +326,30 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
         badge = _int(item.get("discountPercent"), 1, 99)
         count = _int(item.get("multiBuyCount"), 2, 24)
         bundle_total = _number(item.get("multiBuyTotal")) if count else None
-        if count:
-            price = round(bundle_total / count, 2) if bundle_total and bundle_total > 0 else None
+        if count and bundle_total:
+            # "N for X": X is the bundle total.
+            price = round(bundle_total / count, 2) if bundle_total > 0 else None
+        # "Buy N or more": the price is already per item and stays as it is.
         if price is not None and not MIN_PRICE <= price <= MAX_PRICE:
             price = None
+        if (item.get("requiresCard") is True and price is not None and regular is not None
+                and regular < price):
+            # A loyalty-card price is the lower one by definition: the two were swapped.
+            price, regular = regular, price
         if regular is not None and (price is None or regular <= price):
             regular = None
 
         box = card_box(item)
-        card_words = words_in_box(page.words, box) if has_text else []
-        name_ok = name_in_words(raw_name, card_words) if has_text else None
-        price_ok = None
-        if has_text and store.prices_in_text and price is not None:
-            price_ok = price_in_words(bundle_total if count else price, card_words)
+        name_ok = price_ok = None
+        if has_text:
+            # Model boxes are sometimes tight or shifted onto a neighbour: look a
+            # little around the box first, then wider before failing a check.
+            near = words_in_box(page.words, box)
+            around = words_in_box(page.words, box, WIDE_BOX_MARGIN)
+            name_ok = name_in_words(raw_name, near) or name_in_words(raw_name, around)
+            if store.prices_in_text and price is not None:
+                target = bundle_total if (count and bundle_total) else price
+                price_ok = price_in_words(target, near) or price_in_words(target, around)
 
         key = f"{fold(name)}|{price}"
         if key in seen:
@@ -386,9 +416,16 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
 class VisionCache:
     """Model answers per page, kept in ``data/vision-cache/<store>.json``."""
 
-    def __init__(self, store_id: str, directory: Path = CACHE_DIR, today: str | None = None):
+    def __init__(self, store_id: str, directory: Path = CACHE_DIR, today: str | None = None,
+                 prompt: str | None = None):
         self.path = Path(directory) / f"{store_id}.json"
         self.today = today or riga_today()
+        if prompt is None:
+            try:
+                prompt = prompt_id(by_id(store_id))
+            except KeyError:
+                prompt = f"v{PROMPT_VERSION}"
+        self.prompt = prompt
         try:
             payload = json.loads(self.path.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
@@ -397,9 +434,8 @@ class VisionCache:
         self.pages: dict[str, dict] = pages if isinstance(pages, dict) else {}
         self.changed = False
 
-    @staticmethod
-    def _key(page_key: str) -> str:
-        return f"{page_key}|v{PROMPT_VERSION}"
+    def _key(self, page_key: str) -> str:
+        return f"{page_key}|{self.prompt}"
 
     def get(self, page_key: str) -> dict | None:
         entry = self.pages.get(self._key(page_key))
@@ -471,11 +507,15 @@ class PageReader:
         if entry and not (self.client is not None and is_weak(entry)):
             return entry["result"], entry["model"]
         if self.client is not None:
-            result = self.client.generate(page.render(), page_prompt(self.store), mime_type=page.mime)
-            if is_result(result):
-                label = f"{self.client.model} (Gemini API)"
-                self.cache.put(page.key, result, label)
-                return result, label
+            # One retry: Gemini now and then returns JSON it cut short.
+            for _ in range(2):
+                result = self.client.generate(page.render(), page_prompt(self.store), mime_type=page.mime)
+                if is_result(result):
+                    label = f"{self.client.model} (Gemini API)"
+                    self.cache.put(page.key, result, label)
+                    return result, label
+                if getattr(self.client, "quota_exhausted", False):
+                    break
         if entry:
             return entry["result"], entry["model"]
         if self.pending_dir is not None:

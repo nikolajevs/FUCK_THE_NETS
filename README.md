@@ -170,15 +170,20 @@ discovers its booklets and hands the engine `Page`s — from a PDF
 model needs it) or from page images (`image_page`). Spar and Beta use it today.
 
 - **One prompt** for every chain asks for each priced card's name, brand, pack
-  size, price, crossed-out price, `-NN%` badge, "N for X" bundle, loyalty-card
-  condition, the card's box (`box_2d`, 0–1000) and a confidence. A chain's
-  quirks are one line in its registry entry (`vision_hint`), not code.
+  size, price, crossed-out price, `-NN%` badge, "N for X" bundle (a total) or
+  "buy N or more" condition (a per-item price), loyalty-card condition, the
+  card's box (`box_2d`, 0–1000) and a confidence; a card that prints only a
+  badge must get no price. A chain's quirks are one line in its registry entry
+  (`vision_hint`, e.g. Maxima's PALDIES badge), not code.
 - **Layout-free checks**: price range, crossed-out price above the price, badge
   agrees with the price pair (±5 points), bundle totals divided locally,
   alcohol dropped, the pack size appended to the name when missing. On pages
   with a text layer the card's name must appear in the words under its box,
   and — for chains whose prices are text (`prices_in_text`, the default) — so
-  must the price (`1,29`, `1.29`, `129` or `1` + `29`). A card confirmed by
+  must the price (`1,29`, `1.29`, `129`, `099` or `1` + `29`), looked for
+  around the box and then a little wider, since model boxes are sometimes
+  tight or shifted. A card price the model swapped with the regular price is
+  put back (a loyalty-card price is the lower one). A card confirmed by
   the text layer or by a price, crossed-out price and `-NN%` badge that agree
   is published from confidence 0.5, any other card from 0.8 (a missing
   confidence counts as 0.5). Everything else goes to `reviewOffers` with
@@ -186,9 +191,11 @@ model needs it) or from page images (`image_page`). Spar and Beta use it today.
   `price_mismatch`, `unit_price_suspected` (a "cenas no" or "€/kg" price was
   read), `price_not_in_text`, `name_not_in_text` or `low_confidence`.
 - **Cache per page** in `data/vision-cache/<store>.json`, keyed by the page
-  content (PDF sha256 + page number, or the image's sha256) and
-  `PROMPT_VERSION`; entries unused for 45 days are pruned. Unchanged booklets
-  cost no requests; bumping `PROMPT_VERSION` re-reads everything on purpose.
+  content (PDF sha256 + page number, or the image's sha256) and the chain's
+  `prompt_id` (`PROMPT_VERSION` plus a hash of the prompt with its hint);
+  entries unused for 45 days are pruned. Unchanged booklets cost no requests;
+  changing the prompt or a chain's hint re-reads its pages on purpose. A reply
+  Gemini cut short is asked for once more before the page is left for Qwen.
 - **Free Gemini quota first, local Qwen after.** Pages go to Gemini Flash-Lite
   while the shared daily budget lasts (`BOOKLET_VISION_MAX_REQUESTS`, default
   40 per scraper run). The rest are written to `BOOKLET_VISION_PENDING_DIR`;
@@ -199,6 +206,49 @@ model needs it) or from page images (`image_page`). Spar and Beta use it today.
   read with a median confidence below 0.6 is read again by Gemini on a later
   day with quota left. A new booklet may therefore take a few days to be
   complete; until then its unread pages are simply missing.
+
+## Measuring the vision engine
+
+`tests/golden/<store>/` keeps real booklet pages for every chain with a
+booklet (two each today): the page image, its text layer, what the chain's
+text parser published for it (`parser`), the priced offers actually printed
+on it (`expected`, checked against the image or where parser and vision
+agreed card for card) and the model's answer per `prompt_id` (`answers`).
+`scripts/eval_vision.py` works with them:
+
+```bash
+python scripts/eval_vision.py add --store lidl --name weekly-p3 --page 3 \
+    --pdf <booklet url or file> --feed data/lidl-offers.json   # capture a page
+python scripts/eval_vision.py read      # Gemini answers for unanswered pages
+python scripts/eval_vision.py score     # offline report: vision vs parser
+python scripts/eval_vision.py score --write-baseline
+```
+
+`score` matches offers by name and reports per chain how many printed offers
+each side found (recall), how many of its offers are real (precision), how
+many prices are right, pack-size coverage and the review queue. Scoring is
+free, so `tests/test_eval_vision.py` runs it on every change and fails when a
+chain's recall, precision or price accuracy drops more than two points below
+`tests/golden/baseline.json`, or when the prompt changed and the golden pages
+were not read again. The manual workflow *Measure the booklet vision engine*
+prints the report to the job summary and can read new pages with the
+repository's Gemini secret (the answers come back as an artifact to commit).
+
+On the first 14 pages (prompt v2):
+
+| Chain | Printed | Vision recall | Vision precision | Vision price ok | Parser recall | Parser precision |
+|---|---|---|---|---|---|---|
+| Beta | 55 | 98% | 98% | 100% | 100% | 78% |
+| Citro | 27 | 100% | 100% | 100% | 100% | 100% |
+| Lidl | 24 | 100% | 100% | 100% | 100% | 100% |
+| Maxima | 24 | 100% | 100% | 100% | 100% | 100% |
+| Mego | 32 | 100% | 100% | 100% | 100% | 100% |
+| Rimi | 20 | 100% | 100% | 100% | 100% | 100% |
+| Vesko | 31 | 100% | 100% | 100% | 87% | 100% |
+
+Beta's "parser" is its previous vision prompt, which published prices it took
+from neighbouring cards for badge-only cards; on Vesko the text parser missed
+four cards in layouts it does not know.
 
 ## Top! (etop.lv)
 
