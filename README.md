@@ -7,15 +7,15 @@ Currently supported:
 | Store   | Scraper                    | Data file               | Status                        |
 |---------|----------------------------|-------------------------|-------------------------------|
 | Maxima  | `scripts/scrape_maxima.py` | `data/offers.json`      | Production (daily GH Actions) |
-| Mego    | `scripts/scrape_mego.py`   | `data/mego-offers.json` | Production (PDF booklets)     |
-| Vesko   | `scripts/scrape_vesko.py`  | `data/vesko-offers.json`| Production (PDF booklet)      |
+| Mego    | `scripts/scrape_mego.py`   | `data/mego-offers.json` | Production (hybrid booklets)  |
+| Vesko   | `scripts/scrape_vesko.py`  | `data/vesko-offers.json`| Production (hybrid booklet)   |
 | Aibe    | `scripts/scrape_aibe.py`   | `data/aibe-offers.json` | Production (SSR cards)        |
-| Citro   | `scripts/scrape_citro.py`  | `data/citro-offers.json`| Production (PDF newspaper)    |
+| Citro   | `scripts/scrape_citro.py`  | `data/citro-offers.json`| Production (hybrid newspaper) |
 | Spar    | `scripts/scrape_spar.py`   | `data/spar-offers.json` | Production (booklet vision)   |
 | Beta    | `scripts/scrape_beta.py`   | `data/beta-offers.json` | Production (booklet vision)   |
 | Top!    | `scripts/scrape_top.py`    | `data/top-offers.json`  | Production (daily GH Actions) |
-| Lidl    | `scripts/scrape_lidl.py`   | `data/lidl-offers.json` | Initial (PDF booklets)        |
-| Rimi    | `scripts/scrape_rimi_booklets.py` | `data/rimi-offers.json` | Production (daily GH Actions) |
+| Lidl    | `scripts/scrape_lidl.py`   | `data/lidl-offers.json` | Production (hybrid booklets)  |
+| Rimi    | `scripts/scrape_rimi_booklets.py` | `data/rimi-offers.json` | Production (hybrid booklets)  |
 | Rimi e-veikals | `scripts/scrape_rimi.py` | `data/rimi-eveikals-offers.json` | Production (daily GH Actions) |
 | Elvi    | `scripts/scrape_elvi.py`   | `data/elvi-offers.json` | Production (daily GH Actions) |
 | LaTS    | `scripts/scrape_latts.py`  | `data/latts-offers.json`| Production (daily GH Actions) |
@@ -24,8 +24,10 @@ Currently supported:
 
 `scripts/stores.py` is the one list of stores. Each entry names the store id
 (the feed's `store` value), the label shown on the site, the scraper script,
-the feed file, the runner lane, whether a failure fails the daily job and the
-secrets the scraper may see. Everything else is derived from it:
+the feed file, the runner lane, whether a failure fails the daily job, the
+secrets the scraper may see and how its booklets are read (`extractor`:
+`parser`, `hybrid` or `vision`, see [Hybrid chains](#hybrid-chains)).
+Everything else is derived from it:
 
 - `scripts/run_scrapers.py` builds its parallel lanes from it;
 - `data/stores.json` — the manifest the site (`app.js`) and the admin panel
@@ -69,6 +71,8 @@ Collects:
 - All active brochures from https://www.maxima.lv/bukleti/ (PDF + store scope)
 
 PDF parsing uses PyMuPDF with word coordinates, column splitting, PALDIES price precedence, and a review queue for ambiguous cards. Product identity is conservative (normalized tokens + package size, no fuzzy merge).
+
+The brochure PDFs are [hybrid](#hybrid-chains): every page the vision engine has read replaces the parser's cards on it. Page metadata follows the parser's rules (campaign by heading — Well Done Premium, book festival — page dates, the weekly PDF's duplicate Black Friday pages skipped), and pages are matched by number because a combined PDF names other campaigns' PDFs as their source. Vision offers get Maxima's fields (`sourceId`, `requiresPaldies`/`paldiesPrice`/`priceWithoutPaldies`, store formats, city, `quality.priceStatus`) so PALDIES reconciliation and the fail-closed review partition treat them like parser offers, and their product photos are saved to `data/maxima-img/`. If the engine fails, the parser's cards are kept — Maxima stays the one required scraper.
 
 When a newly published brochure contains ambiguous product cards, the review load is split between two vision models:
 
@@ -167,7 +171,8 @@ the shared Gemini daily budget applies).
 `scripts/booklet_vision.py` reads booklet pages for any chain; a scraper only
 discovers its booklets and hands the engine `Page`s — from a PDF
 (`open_pdf_pages`: the rendered page plus its text layer, rendered only when a
-model needs it) or from page images (`image_page`). Spar and Beta use it today.
+model needs it) or from page images (`image_page`). Spar and Beta are read by
+it alone; Maxima, Lidl, Rimi, Mego, Vesko and Citro are [hybrid](#hybrid-chains).
 
 - **One prompt** for every chain asks for each priced card's name, brand, pack
   size, price, crossed-out price, `-NN%` badge, "N for X" bundle (a total) or
@@ -196,16 +201,36 @@ model needs it) or from page images (`image_page`). Spar and Beta use it today.
   entries unused for 45 days are pruned. Unchanged booklets cost no requests;
   changing the prompt or a chain's hint re-reads its pages on purpose. A reply
   Gemini cut short is asked for once more before the page is left for Qwen.
-- **Free Gemini quota first, local Qwen after.** Pages go to Gemini Flash-Lite
-  while the shared daily budget lasts (`BOOKLET_VISION_MAX_REQUESTS`, default
-  40 per scraper run). The rest are written to `BOOKLET_VISION_PENDING_DIR`;
-  the workflow's single Qwen step
+- **Free Gemini quota first, local Qwen after.** Each scraper reserves up to
+  `BOOKLET_VISION_MAX_REQUESTS` (default 40) requests from the shared daily
+  budget in `data/gemini-usage.json` under a file lock and gives back what it
+  did not use, so scrapers in parallel lanes never overspend it; requests
+  from all of them are also spaced 4.5 s apart (`GEMINI_MIN_INTERVAL`), the
+  free tier's per-minute limit. Pages Gemini could not read are written to
+  `BOOKLET_VISION_PENDING_DIR`; the workflow's single Qwen step
   (`python scripts/booklet_vision.py --qwen-pending DIR`) reads them with the
-  local Qwen3-VL build into the same cache and re-runs the affected scrapers
-  with `run_scrapers.py --only <ids>` from the cache (no Gemini). A page Qwen
-  read with a median confidence below 0.6 is read again by Gemini on a later
-  day with quota left. A new booklet may therefore take a few days to be
-  complete; until then its unread pages are simply missing.
+  local Qwen3-VL build into the same cache, taking turns between chains for
+  at most `BOOKLET_VISION_QWEN_MINUTES` (default 45; CPU Qwen needs minutes
+  per page), and re-runs the affected scrapers with
+  `run_scrapers.py --only <ids>` from the cache (no Gemini). A page Qwen read
+  with a median confidence below 0.6 is read again by Gemini on a later day
+  with quota left. A new booklet may therefore take a few days to be read.
+
+### Hybrid chains
+
+Chains whose PDF has a text layer and a working parser (Maxima, Lidl, Rimi,
+Mego, Vesko, Citro) are `hybrid`: the parser still runs, and `HybridReader` hands
+each booklet to the engine. Every page the engine has an answer for (cache,
+today's quota or the last Qwen run) replaces the parser's offers *and* review
+items on that page; pages not read yet keep the parser's. The site therefore
+never loses a booklet while the free quota reads it, and once a booklet is
+read the parser's layout quirks no longer matter — don't patch the parser
+for a new layout, the engine reads it. Vision offers get the product photo
+embedded inside their card box (`cardBox`) when the PDF has one. Catalogue
+entries record `pageCount`, `visionPages` and `visionComplete`; Lidl reuses
+an unchanged booklet from the previous feed only once vision has read all of
+it. Moving a chain to `vision` (and deleting its parser) is the next step,
+decided with [the golden pages](#measuring-the-vision-engine).
 
 ## Measuring the vision engine
 
@@ -568,9 +593,9 @@ Settings → Pages → source **GitHub Actions**.
 Workflow `.github/workflows/maxima.yml` refreshes every store feed listed in
 `scripts/stores.py` daily, commits `data/` and deploys.  
 The scrapers are started by `scripts/run_scrapers.py`, which runs independent
-ones in parallel lanes taken from the registry (Spar, Beta and the Rimi
-booklets share the `gemini` lane because they update the Gemini budget
-ledger), prints each scraper's log as a collapsible group and adds a duration
+ones in parallel lanes taken from the registry (the Gemini budget is
+reserved under a file lock, so Gemini users may run in any lane), prints
+each scraper's log as a collapsible group and adds a duration
 table to the job summary. A failing store only warns; a failing required store
 (Maxima) fails the job. Run it locally with `python scripts/run_scrapers.py`.  
 Trigger manually: Actions → Update Maxima offers and deploy → Run workflow.

@@ -52,6 +52,15 @@ except ModuleNotFoundError:
     from common import write_feed, is_alcohol_name
 
 try:
+    from scripts.booklet_vision import HybridReader, meta_for_booklet
+    from scripts.stores import by_id
+except ModuleNotFoundError:
+    from booklet_vision import HybridReader, meta_for_booklet
+    from stores import by_id
+
+STORE = by_id("vesko")
+
+try:
     from scripts.booklet_images import prune_images, save_product_photo
 except ModuleNotFoundError:
     from booklet_images import prune_images, save_product_photo
@@ -414,26 +423,30 @@ def main() -> None:
     print(f"Found {len(booklets)} booklet(s); using {len(chosen)}")
 
     all_offers, all_review, catalogues = [], [], []
-    for booklet in chosen:
-        print(f"Downloading {booklet['pdf']} [{booklet.get('validFrom')} – {booklet.get('validUntil')}]")
-        r = sess.get(booklet["pdf"], timeout=120)
-        r.raise_for_status()
-        pdf_path = Path("tmp/pdfs") / f"{booklet['id']}.pdf"
-        pdf_path.parent.mkdir(parents=True, exist_ok=True)
-        pdf_path.write_bytes(r.content)
-        try:
-            offers, review = extract_pdf(pdf_path, booklet, None)
-        finally:
-            pdf_path.unlink(missing_ok=True)
-        print(f"  -> {len(offers)} offers, {len(review)} review")
-        all_offers.extend(offers)
-        all_review.extend(review)
-        catalogues.append({
-            "id": booklet["id"], "name": booklet["name"], "source": booklet["pdf"],
-            "validFrom": booklet.get("validFrom"), "validUntil": booklet.get("validUntil"),
-            "verifiedOffers": len(offers), "reviewOffers": len(review),
-            "complete": len(offers) > 0,
-        })
+    with HybridReader(STORE, IMG_DIR) as hybrid:
+        for booklet in chosen:
+            print(f"Downloading {booklet['pdf']} [{booklet.get('validFrom')} – {booklet.get('validUntil')}]")
+            r = sess.get(booklet["pdf"], timeout=120)
+            r.raise_for_status()
+            pdf_path = Path("tmp/pdfs") / f"{booklet['id']}.pdf"
+            pdf_path.parent.mkdir(parents=True, exist_ok=True)
+            pdf_path.write_bytes(r.content)
+            try:
+                offers, review = extract_pdf(pdf_path, booklet, None)
+            finally:
+                pdf_path.unlink(missing_ok=True)
+            print(f"  -> {len(offers)} offers, {len(review)} review")
+            offers, review, vision = hybrid.merge(
+                r.content, meta_for_booklet(booklet, booklet["pdf"]), offers, review)
+            all_offers.extend(offers)
+            all_review.extend(review)
+            catalogues.append({
+                "id": booklet["id"], "name": booklet["name"], "source": booklet["pdf"],
+                "validFrom": booklet.get("validFrom"), "validUntil": booklet.get("validUntil"),
+                "verifiedOffers": len(offers), "reviewOffers": len(review),
+                "complete": len(offers) > 0,
+                **vision,
+            })
 
     unique = {o["offerId"]: o for o in all_offers}
     offers = sorted(unique.values(), key=lambda x: (x["name"].casefold(), x["price"]))

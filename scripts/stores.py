@@ -15,12 +15,17 @@ Fields:
 - ``script``: scraper file in ``scripts/``;
 - ``feed``: the feed it writes, relative to the repository root;
 - ``lane``: scrapers sharing a lane run one after another, lanes run in
-  parallel (see ``run_scrapers.py``). Scrapers that update the shared Gemini
-  budget ledger must share the ``gemini`` lane;
+  parallel (see ``run_scrapers.py``). The shared Gemini budget ledger is
+  reserved under a file lock, so Gemini users may sit in any lane;
 - ``required``: a failure fails the whole daily job;
 - ``secrets``: environment secrets passed to this scraper only;
 - ``campaign_label``: ``"slug"`` when campaign ids are URL slugs the site
   prettifies instead of using the printed campaign name.
+
+- ``extractor``: how booklet pages are read — ``"parser"`` (the chain's
+  own code only), ``"hybrid"`` (its parser, with every page the vision engine
+  has read replacing the parser's offers on that page) or ``"vision"`` (the
+  engine only). Hybrid and vision chains need the ``GEMINI_API_KEY`` secret.
 
 For chains read by the booklet vision engine (``booklet_vision.py``):
 
@@ -54,6 +59,7 @@ class Store:
     campaign_label: str = "name"
     vision_hint: str = ""
     prices_in_text: bool = True
+    extractor: str = "parser"
 
 
 GEMINI = ("GEMINI_API_KEY",)
@@ -61,26 +67,32 @@ GEMINI = ("GEMINI_API_KEY",)
 # Order is the order the site loads feeds in and the runner groups lanes in.
 STORES: tuple[Store, ...] = (
     Store("maxima", "Maxima", "scrape_maxima.py", "data/offers.json", "maxima", required=True,
+          extractor="hybrid", secrets=GEMINI,
           vision_hint="The small red price in the 'paldies' badge is the promotional price for "
                       "PALDIES card holders (requiresCard true, cardName PALDIES); the big price "
                       "under it is the regular price."),
     Store("mego", "Mego", "scrape_mego.py", "data/mego-offers.json", "small",
-          campaign_label="slug"),
+          campaign_label="slug", extractor="hybrid", secrets=GEMINI),
     Store("top", "Top!", "scrape_top.py", "data/top-offers.json", "small"),
-    Store("lidl", "Lidl", "scrape_lidl.py", "data/lidl-offers.json", "lidl"),
-    Store("rimi", "Rimi", "scrape_rimi_booklets.py", "data/rimi-offers.json", GEMINI_LANE),
+    Store("lidl", "Lidl", "scrape_lidl.py", "data/lidl-offers.json", "lidl",
+          extractor="hybrid", secrets=GEMINI),
+    Store("rimi", "Rimi", "scrape_rimi_booklets.py", "data/rimi-offers.json", GEMINI_LANE,
+          extractor="hybrid", secrets=GEMINI),
     Store("rimi-eveikals", "Rimi e-veikals", "scrape_rimi.py",
           "data/rimi-eveikals-offers.json", "rimi-eveikals"),
     Store("elvi", "Elvi", "scrape_elvi.py", "data/elvi-offers.json", "small"),
     Store("latts", "LaTS", "scrape_latts.py", "data/latts-offers.json", "small"),
-    Store("vesko", "Vesko", "scrape_vesko.py", "data/vesko-offers.json", "small"),
+    Store("vesko", "Vesko", "scrape_vesko.py", "data/vesko-offers.json", "small",
+          extractor="hybrid", secrets=GEMINI),
     Store("aibe", "Aibe", "scrape_aibe.py", "data/aibe-offers.json", "small"),
-    Store("citro", "Citro", "scrape_citro.py", "data/citro-offers.json", "small"),
+    Store("citro", "Citro", "scrape_citro.py", "data/citro-offers.json", "small",
+          extractor="hybrid", secrets=GEMINI),
     Store("spar", "Spar", "scrape_spar.py", "data/spar-offers.json", GEMINI_LANE, secrets=GEMINI,
-          prices_in_text=False,
+          prices_in_text=False, extractor="vision",
           vision_hint="SPAR prints prices as graphics; a badge like '2.00 PAR 2' means "
                       "2 items for 2.00 EUR in total."),
-    Store("beta", "Beta", "scrape_beta.py", "data/beta-offers.json", GEMINI_LANE, secrets=GEMINI),
+    Store("beta", "Beta", "scrape_beta.py", "data/beta-offers.json", GEMINI_LANE, secrets=GEMINI,
+          extractor="vision"),
 )
 
 

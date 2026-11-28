@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 from scripts.run_scrapers import LANES, SECRETS, lanes_from
-from scripts.stores import GEMINI_LANE, MANIFEST, ROOT, STORES, Store, by_id, manifest, \
+from scripts.stores import MANIFEST, ROOT, STORES, Store, by_id, manifest, \
     manifest_text, write_manifest
 
 SCRIPTS = ROOT / "scripts"
@@ -37,10 +37,11 @@ class RegistryTests(unittest.TestCase):
         for store in STORES:
             self.assertIn(store.campaign_label, ("name", "slug"), store.id)
 
-    def test_gemini_secret_only_for_gemini_lane(self):
+    def test_extractors_and_their_gemini_secret(self):
         for store in STORES:
-            if "GEMINI_API_KEY" in store.secrets:
-                self.assertEqual(store.lane, GEMINI_LANE, store.id)
+            self.assertIn(store.extractor, ("parser", "hybrid", "vision"), store.id)
+            if store.extractor != "parser":
+                self.assertIn("GEMINI_API_KEY", store.secrets, store.id)
 
     def test_by_id(self):
         self.assertEqual(by_id("lidl").feed, "data/lidl-offers.json")

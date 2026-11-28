@@ -40,15 +40,30 @@ except ModuleNotFoundError:
     from product_identity import build_product_groups
 
 try:
+    from scripts.booklet_images import prune_images
+except ModuleNotFoundError:
+    from booklet_images import prune_images
+
+try:
     from scripts.common import write_feed
 except ModuleNotFoundError:
     from common import write_feed
+
+try:
+    from scripts.booklet_vision import HybridReader, meta_for_booklet
+    from scripts.stores import by_id
+except ModuleNotFoundError:
+    from booklet_vision import HybridReader, meta_for_booklet
+    from stores import by_id
+
+STORE = by_id("rimi")
 
 BASE = "https://www.rimi.lv"
 BOOKLETS_PAGE = BASE + "/akcijas-un-bukleti"
 VIEWER_HOST = "bukleti.rimi.lv"
 IPAPER_HOST = "viewer.ipaper.io"
 OUT = Path("data/rimi-offers.json")
+RIMI_IMG_DIR = Path("data/rimi-img")
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                   "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
@@ -697,64 +712,68 @@ def main() -> None:
     campaigns: list[dict] = []
     failed: list[dict] = []
     refreshed_booklet_ids: set[str] = set()
-    for index, booklet in enumerate(booklets):
-        try:
-            pdf_bytes, meta = download_booklet(sess, booklet)
-            today = date.today()
-            if meta.get("validUntil") and date.fromisoformat(meta["validUntil"]) < today:
-                print(f"  Skipping expired booklet: {meta['name']}")
-                continue
-            if meta.get("validFrom") and date.fromisoformat(meta["validFrom"]) > today:
-                print(f"  Skipping future booklet: {meta['name']}")
-                continue
-            booklet_offers, booklet_reviews, page_count = extract_offers(pdf_bytes, meta)
-            refreshed_booklet_ids.add(booklet["id"])
-            for offer in booklet_reviews:
-                evidence = offer.get("reviewEvidence") or {}
-                old_evidence = previous_vision.get(str(offer.get("offerId", "")))
-                if (
-                    old_evidence
-                    and old_evidence.get("pdfSha256") == evidence.get("pdfSha256")
-                    and old_evidence.get("pdfCrop") == evidence.get("pdfCrop")
-                ):
-                    evidence["visionAssist"] = old_evidence["visionAssist"]
-                    if "visionPriceCrossCheck" in old_evidence:
-                        evidence["visionPriceCrossCheck"] = old_evidence["visionPriceCrossCheck"]
-                    offer["reviewEvidence"] = evidence
+    with HybridReader(STORE, RIMI_IMG_DIR) as hybrid:
+        for index, booklet in enumerate(booklets):
+            try:
+                pdf_bytes, meta = download_booklet(sess, booklet)
+                today = date.today()
+                if meta.get("validUntil") and date.fromisoformat(meta["validUntil"]) < today:
+                    print(f"  Skipping expired booklet: {meta['name']}")
+                    continue
+                if meta.get("validFrom") and date.fromisoformat(meta["validFrom"]) > today:
+                    print(f"  Skipping future booklet: {meta['name']}")
+                    continue
+                booklet_offers, booklet_reviews, page_count = extract_offers(pdf_bytes, meta)
+                refreshed_booklet_ids.add(booklet["id"])
+                for offer in booklet_reviews:
+                    evidence = offer.get("reviewEvidence") or {}
+                    old_evidence = previous_vision.get(str(offer.get("offerId", "")))
+                    if (
+                        old_evidence
+                        and old_evidence.get("pdfSha256") == evidence.get("pdfSha256")
+                        and old_evidence.get("pdfCrop") == evidence.get("pdfCrop")
+                    ):
+                        evidence["visionAssist"] = old_evidence["visionAssist"]
+                        if "visionPriceCrossCheck" in old_evidence:
+                            evidence["visionPriceCrossCheck"] = old_evidence["visionPriceCrossCheck"]
+                        offer["reviewEvidence"] = evidence
 
-            if args.vision_review and booklet_reviews:
-                reviewable = [
-                    offer for offer in booklet_reviews
-                    if offer.get("reviewReason") in {"weak_name", "no_discount"}
-                    and not _vision_resolved(offer)
-                ]
-                if gemini_client and reviewable:
-                    add_gemini_review_suggestions(pdf_bytes, reviewable, gemini_client)
-                if qwen_available:
-                    qwen_pending = [offer for offer in reviewable if not _vision_resolved(offer)]
-                    if qwen_pending:
-                        add_qwen_review_suggestions(pdf_bytes, qwen_pending)
+                if args.vision_review and booklet_reviews:
+                    reviewable = [
+                        offer for offer in booklet_reviews
+                        if offer.get("reviewReason") in {"weak_name", "no_discount"}
+                        and not _vision_resolved(offer)
+                    ]
+                    if gemini_client and reviewable:
+                        add_gemini_review_suggestions(pdf_bytes, reviewable, gemini_client)
+                    if qwen_available:
+                        qwen_pending = [offer for offer in reviewable if not _vision_resolved(offer)]
+                        if qwen_pending:
+                            add_qwen_review_suggestions(pdf_bytes, qwen_pending)
 
-            vision_promoted, booklet_reviews = _promote_vision_resolutions(booklet_reviews)
-            booklet_offers.extend(vision_promoted)
-            offers.extend(booklet_offers)
-            reviews.extend(booklet_reviews)
-            meta["pdfPages"] = page_count
-            meta["offerVariants"] = len(booklet_offers)
-            meta["reviewOffers"] = len(booklet_reviews)
-            meta["complete"] = bool(page_count)
-            catalogues.append({key: meta[key] for key in (
-                "id", "name", "source", "validFrom", "validUntil",
-                "offerVariants", "reviewOffers", "complete",
-            )})
-            campaigns.append({"id": meta["id"], "name": meta["name"]})
-            print(f"  {meta['name']}: {len(booklet_offers)} offers, "
-                  f"{len(booklet_reviews)} review, {page_count} pages")
-        except Exception as exc:
-            failed.append(booklet)
-            print(f"  ! {booklet['name']}: {exc}", file=sys.stderr)
-        if index + 1 < len(booklets):
-            time.sleep(0.7)
+                vision_promoted, booklet_reviews = _promote_vision_resolutions(booklet_reviews)
+                booklet_offers.extend(vision_promoted)
+                booklet_offers, booklet_reviews, vision = hybrid.merge(
+                    pdf_bytes, meta_for_booklet(meta, meta["source"]), booklet_offers, booklet_reviews)
+                offers.extend(booklet_offers)
+                reviews.extend(booklet_reviews)
+                meta["pdfPages"] = page_count
+                meta["offerVariants"] = len(booklet_offers)
+                meta["reviewOffers"] = len(booklet_reviews)
+                meta["complete"] = bool(page_count)
+                catalogues.append({key: meta[key] for key in (
+                    "id", "name", "source", "validFrom", "validUntil",
+                    "offerVariants", "reviewOffers", "complete",
+                )})
+                catalogues[-1].update(vision)
+                campaigns.append({"id": meta["id"], "name": meta["name"]})
+                print(f"  {meta['name']}: {len(booklet_offers)} offers, "
+                      f"{len(booklet_reviews)} review, {page_count} pages")
+            except Exception as exc:
+                failed.append(booklet)
+                print(f"  ! {booklet['name']}: {exc}", file=sys.stderr)
+            if index + 1 < len(booklets):
+                time.sleep(0.7)
 
     if failed and not refreshed_booklet_ids:
         raise RuntimeError("No Rimi booklet refreshed successfully; existing feed preserved")
@@ -791,6 +810,7 @@ def main() -> None:
     offers.sort(key=lambda item: (item["name"].casefold(), item["price"], item["campaign"]))
     reviews.sort(key=lambda item: (item["name"].casefold(), item["campaign"]))
     products = build_product_groups(offers) if offers else []
+    prune_images(RIMI_IMG_DIR, {o["image"] for o in offers if o.get("image")})
     payload = {
         "source": BOOKLETS_PAGE,
         "store": "rimi",

@@ -35,6 +35,15 @@ except ModuleNotFoundError:
     from common import write_feed
 
 try:
+    from scripts.booklet_images import prune_images
+    from scripts.booklet_vision import HybridReader
+    from scripts.stores import by_id
+except ModuleNotFoundError:  # Running the file directly from the scripts/ directory.
+    from booklet_images import prune_images
+    from booklet_vision import HybridReader
+    from stores import by_id
+
+try:
     from scripts.vision_price_check import annotate_vision_price_check
 except ModuleNotFoundError:  # Running the file directly from the scripts/ directory.
     from vision_price_check import annotate_vision_price_check
@@ -44,6 +53,8 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; LatviaOffersBot/1.0; +https://github.com/nikolajevs/FUCK_THE_NETS)"
 }
 OUT = Path("data/offers.json")
+STORE = by_id("maxima")
+PDF_IMG_DIR = Path("data/maxima-img")
 PALDIES_PAGE_URL = "https://www.maxima.lv/piedavajumi/"
 PALDIES_CATALOG_ID = "maxima-paldies-catalogue"
 PALDIES_CATALOG_NAME = "Piedāvājumi ar PALDIES karti"
@@ -2386,6 +2397,70 @@ def parse_catalogue_pdf(
     )
 
 
+def vision_page_meta(primary: dict, related: list[dict], today: date):
+    """Per-page campaign metadata for the vision engine, by the parser's own rules."""
+    def meta_for(page_number: int, page_text: str) -> dict | None:
+        # The weekly PDF repeats the standalone Black Friday campaign: skip it.
+        if primary["id"] == "maxima-weekly" and re.search(
+            r"black\s*friday|cenu\s+festivāls", page_text.casefold()
+        ):
+            return None
+        page_catalogue = _catalogue_for_pdf_page(page_text, related, primary)
+        page_dates = offer_dates(page_text, today=today)
+        if page_dates != (None, None):
+            valid_from, valid_until = page_dates
+        elif "piedāvājumu periods var būt atšķirīgs" in page_text.casefold():
+            valid_from, valid_until = None, None
+        else:
+            valid_from, valid_until = page_catalogue["validFrom"], page_catalogue["validUntil"]
+        return {
+            "campaign": page_catalogue["name"],
+            "campaignId": page_catalogue["id"],
+            "source": page_catalogue.get("pdfSources", [page_catalogue["source"]])[0],
+            "validFrom": valid_from,
+            "validUntil": valid_until,
+        }
+    return meta_for
+
+
+def adapt_vision_items(items: list[dict], catalogues: list[dict], observed_at: str,
+                       review: bool) -> None:
+    """Give vision offers the fields Maxima's feed, PALDIES reconciliation and site use."""
+    by_id_ = {catalogue["id"]: catalogue for catalogue in catalogues}
+    for item in items:
+        if item.get("priceSource") != "vision" or "sourceId" in item:
+            continue
+        catalogue = by_id_.get(item.get("campaignId"), {})
+        # Maxima's loyalty card is PALDIES; Well Done Premium prices all need it.
+        paldies = bool(item.get("requiresCard")) or catalogue.get("id") == "maxima-well-done-premium"
+        identity = product_identity(item["name"])
+        item.update({
+            "sourceId": catalogue.get("id", item.get("campaignId")),
+            "productId": product_id(item["name"]),
+            "canonicalProductId": identity["canonicalProductId"],
+            "identityKey": identity["identityKey"],
+            "packageSize": item.get("packageSize") or identity["packageSize"],
+            "requiresCard": paldies,
+            "requiresPaldies": paldies,
+            "paldis": paldies,
+            "paldiesPrice": item.get("price") if paldies else None,
+            "priceWithoutPaldies": item.get("regularPrice") if paldies else None,
+            "city": catalogue.get("city"),
+            "store": catalogue.get("storeDescription") or "Maxima",
+            "storeFormats": catalogue.get("storeFormats", []),
+            "storeScopeSource": catalogue.get("storeScopeSource"),
+            "campaignSource": catalogue.get("detailSource"),
+            "checkedAt": observed_at,
+            "quality": {
+                "priceStatus": "review" if review else "verified",
+                "issues": [item["reviewReason"]] if review and item.get("reviewReason") else [],
+                "source": "vision",
+            },
+        })
+        if paldies:
+            item["cardName"] = "PALDIES"
+
+
 def load_json(path: Path, default):
     if not path.exists():
         return default
@@ -2597,38 +2672,52 @@ def main():
                 failed_pdf_catalogues.add(catalogue["id"])
                 print(f"Warning: could not download brochure PDF {pdf_url}: {exc}", file=sys.stderr)
 
-    for digest, pdf_entry in downloaded_pdfs.items():
-        related_catalogues = [
-            catalogue for catalogue in active_catalogues
-            if catalogue["id"] in pdf_entry["catalogues"]
-        ]
-        if not related_catalogues:
-            continue
-        primary_catalogue = next(
-            (item for item in related_catalogues if item["id"] == "maxima-weekly"),
-            related_catalogues[0],
-        )
-        try:
-            pdf_offers, pdf_reviews, page_counts = parse_catalogue_pdf(
-                pdf_entry["content"],
-                primary_catalogue,
-                related_catalogues,
-                today=today,
+    with HybridReader(STORE, PDF_IMG_DIR) as hybrid:
+        for digest, pdf_entry in downloaded_pdfs.items():
+            related_catalogues = [
+                catalogue for catalogue in active_catalogues
+                if catalogue["id"] in pdf_entry["catalogues"]
+            ]
+            if not related_catalogues:
+                continue
+            primary_catalogue = next(
+                (item for item in related_catalogues if item["id"] == "maxima-weekly"),
+                related_catalogues[0],
             )
-        except Exception as exc:
-            failed_pdf_catalogues.update(item["id"] for item in related_catalogues)
-            print(
-                f"Warning: could not parse brochure PDF {pdf_entry['urls'][0]}: {exc}",
-                file=sys.stderr,
-            )
-            continue
+            try:
+                pdf_offers, pdf_reviews, page_counts = parse_catalogue_pdf(
+                    pdf_entry["content"],
+                    primary_catalogue,
+                    related_catalogues,
+                    today=today,
+                )
+            except Exception as exc:
+                failed_pdf_catalogues.update(item["id"] for item in related_catalogues)
+                print(
+                    f"Warning: could not parse brochure PDF {pdf_entry['urls'][0]}: {exc}",
+                    file=sys.stderr,
+                )
+                continue
 
-        catalogue_offers.extend(pdf_offers)
-        catalogue_reviews.extend(pdf_reviews)
-        for catalogue_id, page_count in page_counts.items():
-            catalogue_stats.setdefault(
-                catalogue_id, {"verifiedOffers": 0, "reviewOffers": 0, "pdfPages": 0}
-            )["pdfPages"] += page_count
+            # Pages the vision engine has read replace the parser's cards on them.
+            pdf_offers, pdf_reviews, vision = hybrid.merge(
+                pdf_entry["content"],
+                vision_page_meta(primary_catalogue, related_catalogues, today),
+                pdf_offers, pdf_reviews, match_source=False,
+            )
+            checked_at = datetime.now().astimezone().isoformat(timespec="seconds")
+            adapt_vision_items(pdf_offers, related_catalogues, checked_at, review=False)
+            adapt_vision_items(pdf_reviews, related_catalogues, checked_at, review=True)
+            catalogue_offers.extend(pdf_offers)
+            catalogue_reviews.extend(pdf_reviews)
+            for catalogue_id, page_count in page_counts.items():
+                catalogue_stats.setdefault(
+                    catalogue_id, {"verifiedOffers": 0, "reviewOffers": 0, "pdfPages": 0}
+                )["pdfPages"] += page_count
+            if vision:
+                catalogue_stats.setdefault(
+                    primary_catalogue["id"], {"verifiedOffers": 0, "reviewOffers": 0, "pdfPages": 0}
+                ).update(vision)
 
 
     reconciled_paldies = reconcile_paldies_prices(catalogue_offers, paldies_offers)
@@ -2747,6 +2836,9 @@ def main():
         key=lambda item: (item["name"].casefold(), item["campaign"]),
     )
 
+    prune_images(PDF_IMG_DIR, {
+        item["image"] for item in offers + review_offers if isinstance(item.get("image"), str)
+    })
     grouped_products = build_product_groups(offers)
     observed_at = datetime.now().astimezone()
 

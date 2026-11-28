@@ -74,6 +74,15 @@ except ModuleNotFoundError:
     from common import write_feed
 
 try:
+    from scripts.booklet_vision import HybridReader, meta_for_booklet
+    from scripts.stores import by_id
+except ModuleNotFoundError:
+    from booklet_vision import HybridReader, meta_for_booklet
+    from stores import by_id
+
+STORE = by_id("lidl")
+
+try:
     from scripts.booklet_images import prune_images, save_product_photo
 except ModuleNotFoundError:
     from booklet_images import prune_images, save_product_photo
@@ -760,51 +769,62 @@ def main() -> None:
     all_review: list[dict] = []
     catalogues = []
     skipped: list[dict] = []
-    for booklet in booklets:
-        # Skip booklets whose offer window has not started or already ended.
-        if booklet.get("validFrom") and booklet["validFrom"] > today:
-            continue
-        if booklet.get("validUntil") and booklet["validUntil"] < today:
-            continue
-        known = cached.get(booklet["pdf"])
-        if known and known.get("reason") == "alcohol":
-            print(f"Skipping {booklet['name']}: wine catalogue")
-            skipped.append(known)
-            continue
-        if known:
-            offers = carried(previous.get("offers", []), booklet)
-            review = carried(previous.get("reviewOffers", []), booklet)
-            print(f"Unchanged {booklet['name']}: reusing {len(offers)} offers, {len(review)} review")
+    with HybridReader(STORE, Path("data/lidl-img")) as hybrid:
+        for booklet in booklets:
+            # Skip booklets whose offer window has not started or already ended.
+            if booklet.get("validFrom") and booklet["validFrom"] > today:
+                continue
+            if booklet.get("validUntil") and booklet["validUntil"] < today:
+                continue
+            known = cached.get(booklet["pdf"])
+            # A hybrid booklet is downloaded again until vision has read every page.
+            if known and STORE.extractor == "hybrid" and not (
+                    known.get("reason") == "alcohol" or known.get("visionComplete")):
+                known = None
+            if known and known.get("reason") == "alcohol":
+                print(f"Skipping {booklet['name']}: wine catalogue")
+                skipped.append(known)
+                continue
+            if known:
+                offers = carried(previous.get("offers", []), booklet)
+                review = carried(previous.get("reviewOffers", []), booklet)
+                print(f"Unchanged {booklet['name']}: reusing {len(offers)} offers, {len(review)} review")
+                all_offers.extend(offers)
+                all_review.extend(review)
+                catalogues.append({
+                    **catalogue_entry(booklet, len(offers), len(review)),
+                    **{key: known[key] for key in ("pageCount", "visionPages", "visionComplete")
+                       if key in known},
+                })
+                continue
+            print(f"Downloading {booklet['pdf']} ...")
+            r = sess.get(booklet["pdf"], timeout=240)
+            r.raise_for_status()
+            pdf_path = Path("tmp/pdfs") / f"lidl_{booklet['id']}.pdf"
+            pdf_path.parent.mkdir(parents=True, exist_ok=True)
+            pdf_path.write_bytes(r.content)
+            alcohol = False
+            try:
+                offers, review = extract_offers_from_pdf(pdf_path, booklet, Path("data/lidl-img"))
+                if not offers and not review:
+                    alcohol = is_alcohol_catalogue(pdf_path)
+            finally:
+                try:
+                    pdf_path.unlink(missing_ok=True)
+                except OSError:
+                    pass
+            print(f"  -> {len(offers)} offers, {len(review)} need review")
+            if alcohol:
+                # The project leaves alcohol out, so the wine catalogue is not listed.
+                skipped.append({"id": booklet["id"], "pdf": booklet["pdf"], "reason": "alcohol",
+                                "parserVersion": PARSER_VERSION})
+                print("  wine catalogue: not listed")
+                continue
+            offers, review, vision = hybrid.merge(
+                r.content, meta_for_booklet(booklet, booklet["pdf"]), offers, review)
             all_offers.extend(offers)
             all_review.extend(review)
-            catalogues.append(catalogue_entry(booklet, len(offers), len(review)))
-            continue
-        print(f"Downloading {booklet['pdf']} ...")
-        r = sess.get(booklet["pdf"], timeout=240)
-        r.raise_for_status()
-        pdf_path = Path("tmp/pdfs") / f"lidl_{booklet['id']}.pdf"
-        pdf_path.parent.mkdir(parents=True, exist_ok=True)
-        pdf_path.write_bytes(r.content)
-        alcohol = False
-        try:
-            offers, review = extract_offers_from_pdf(pdf_path, booklet, Path("data/lidl-img"))
-            if not offers and not review:
-                alcohol = is_alcohol_catalogue(pdf_path)
-        finally:
-            try:
-                pdf_path.unlink(missing_ok=True)
-            except OSError:
-                pass
-        print(f"  -> {len(offers)} offers, {len(review)} need review")
-        if alcohol:
-            # The project leaves alcohol out, so the wine catalogue is not listed.
-            skipped.append({"id": booklet["id"], "pdf": booklet["pdf"], "reason": "alcohol",
-                            "parserVersion": PARSER_VERSION})
-            print("  wine catalogue: not listed")
-            continue
-        all_offers.extend(offers)
-        all_review.extend(review)
-        catalogues.append(catalogue_entry(booklet, len(offers), len(review)))
+            catalogues.append({**catalogue_entry(booklet, len(offers), len(review)), **vision})
 
     unique = {o["offerId"]: o for o in all_offers}
     offers = sorted(unique.values(), key=lambda x: (x["name"].casefold(), x["price"]))

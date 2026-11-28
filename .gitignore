@@ -6,3 +6,5 @@ __pycache__/
 .worktrees/
 gemini.token
 gemini.token.txt
+data/*.lock
+data/*.pace
