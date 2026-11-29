@@ -1,5 +1,2329 @@
 {
  "pages": {
+  "pdf:2f8a13912884e83ebe8b32bb1ffe2773451e07bd30a6ca224c60171c9cd7f833:p1|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       268,
+       32,
+       398,
+       185
+      ],
+      "brand": "NORDIC",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,55",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Olas NORDIC, A/LM, Nr.2",
+      "packageSize": "10 gab.",
+      "price": 1.55,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       229,
+       792,
+       339,
+       967
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkas kakla karbonāde bez kaula un ādas, fasēta",
+      "packageSize": "1 kg",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       414,
+       32,
+       569,
+       205
+      ],
+      "brand": "GUSTOLU",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 55,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Olīvu izspaidu eļļa GUSTOLU",
+      "packageSize": "3 l",
+      "price": 9.99,
+      "regularPrice": 21.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       400,
+       793,
+       550,
+       968
+      ],
+      "brand": "COCA-COLA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 52,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Gāzēts dzēriens COCA-COLA",
+      "packageSize": "2 x 1,5 l",
+      "price": 2.49,
+      "regularPrice": 5.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       583,
+       32,
+       715,
+       205
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvieli RIMI",
+      "packageSize": "2 slāņi, 600 sloksnes, 1 rullis",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       583,
+       792,
+       738,
+       968
+      ],
+      "brand": "FAIRY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 67,
+      "evidence": "16,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Trauku mazgāšanas kapsulas FAIRY PLATINUM",
+      "packageSize": "125 gab.",
+      "price": 16.59,
+      "regularPrice": 49.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       32,
+       916,
+       196
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 38,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Nogatavināti avokado RIMI",
+      "packageSize": "4 gab., 1 iepak.",
+      "price": 2.49,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       233,
+       916,
+       399
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pomelo",
+      "packageSize": "1 kg",
+      "price": 0.99,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       435,
+       916,
+       602
+      ],
+      "brand": "PRIMASOL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 36,
+      "evidence": "1,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mandarini PRIMASOL",
+      "packageSize": "1 kg",
+      "price": 1.59,
+      "regularPrice": 2.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       638,
+       916,
+       766
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Brokoļi RIMI",
+      "packageSize": "1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       841,
+       916,
+       966
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 36,
+      "evidence": "1,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kartupeļi RIMI LA VIE",
+      "packageSize": "900 g",
+      "price": 1.59,
+      "regularPrice": 2.49,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:2f8a13912884e83ebe8b32bb1ffe2773451e07bd30a6ca224c60171c9cd7f833:p2|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       333,
+       240
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2,79 3,32",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cālis RIMI, 1 kg",
+      "packageSize": "1 kg",
+      "price": 2.79,
+      "regularPrice": 3.32,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       0,
+       666,
+       240
+      ],
+      "brand": "RIMI SMART",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 38,
+      "evidence": "0,99 1,59 -38%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgalas kotlēšu masa RIMI SMART, 350 g",
+      "packageSize": "350 g",
+      "price": 0.99,
+      "regularPrice": 1.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       0,
+       1000,
+       240
+      ],
+      "brand": "ZIGMAS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 22,
+      "evidence": "2,49 3,19 -22%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ikrus smērīnš ZIGMAS, 160 g",
+      "packageSize": "160 g",
+      "price": 2.49,
+      "regularPrice": 3.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       240,
+       333,
+       400
+      ],
+      "brand": "VIČ CLASSIC",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "CENA PAR 2 GAB. 2,19 4,38 1+1",
+      "multiBuyCount": 1,
+      "multiBuyTotal": 1,
+      "name": "Surimi nūjīņas VIČ CLASSIC, 2 x 150 g",
+      "packageSize": "2 x 150 g",
+      "price": 2.19,
+      "regularPrice": 4.38,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       240,
+       666,
+       400
+      ],
+      "brand": "Baltmaize",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 29,
+      "evidence": "0,89 1,25 -29%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Baltmaize ZEMNIEKU, Latvijas Maiznieks, 500 g",
+      "packageSize": "500 g",
+      "price": 0.89,
+      "regularPrice": 1.25,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       240,
+       1000,
+       400
+      ],
+      "brand": "RĪGAS MIESNIEKS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 25,
+      "evidence": "2,99 3,99 -25%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepatas vistas galas kotlētītes RĪGAS MIESNIEKS XL, 700 g",
+      "packageSize": "700 g",
+      "price": 2.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       400,
+       333,
+       560
+      ],
+      "brand": "RAKVERES",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 29,
+      "evidence": "1,99 2,79 -29%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cisini RAKVERES, Rīgas Miesnieks, 300 g",
+      "packageSize": "300 g",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       400,
+       666,
+       560
+      ],
+      "brand": "GALDA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 41,
+      "evidence": "1,99 3,39 -41%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Puskūpināta desa GALDA, Forevers, 400 g",
+      "packageSize": "400 g",
+      "price": 1.99,
+      "regularPrice": 3.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       400,
+       1000,
+       560
+      ],
+      "brand": "VALMIERA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 38,
+      "evidence": "1,49 2,39 -38%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Skābais krējums VALMIERA, 20%, 450 g",
+      "packageSize": "450 g",
+      "price": 1.49,
+      "regularPrice": 2.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       560,
+       333,
+       720
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 46,
+      "evidence": "1,19 2,19 -46%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sviests RIMI, 200 g",
+      "packageSize": "200 g",
+      "price": 1.19,
+      "regularPrice": 2.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       560,
+       666,
+       720
+      ],
+      "brand": "BALTAIS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 21,
+      "evidence": "1,25 1,59 -21%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Saldā krējuma jogurts BALTAIS, Tukuma piens, 3 veidi, 400 g",
+      "packageSize": "400 g",
+      "price": 1.25,
+      "regularPrice": 1.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       560,
+       1000,
+       720
+      ],
+      "brand": "ANNELE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 20,
+      "evidence": "1,99 2,49 -20%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kūpināts kausētāis siers šķēlēs ANNELE, 150 g",
+      "packageSize": "150 g",
+      "price": 1.99,
+      "regularPrice": 2.49,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p10|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       21,
+       258,
+       133,
+       413
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "12,49 24,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 24.99,
+      "name": "Dekors - rūķis ar dāvanu maisu COZY HOME, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       377,
+       48,
+       489,
+       208
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "-40% 5,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kājslaukis",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       197,
+       791,
+       310,
+       951
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,49 2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 2.99,
+      "name": "Piekarināms zvaniņš COZY HOME, 3 veidi",
+      "packageSize": "2 gab., 1 iepak.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       376,
+       790,
+       493,
+       949
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,49 2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 2.99,
+      "name": "Dekoratīvs ogu zars",
+      "packageSize": "1 gab.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       580,
+       50,
+       695,
+       207
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,49 4,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 4.99,
+      "name": "Eglīšu rotājumu komplekts COZY HOME, dažādi veidi",
+      "packageSize": "12 gab., 1 iepak.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       629,
+       411,
+       731,
+       570
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 7,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 7.99,
+      "name": "Eglīšu rotājumu komplekts COZY HOME, dažādi veidi",
+      "packageSize": "12 gab., 1 iepak.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       759,
+       50,
+       875,
+       209
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,99 3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 3.99,
+      "name": "Dekoratīvs zars ar ogām",
+      "packageSize": "2 veidi, 130 cm, 1 gab.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       802,
+       408,
+       916,
+       566
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,49 6,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 6.99,
+      "name": "Dekoratīvs Ziemassvētku zars COZY HOME",
+      "packageSize": "84 cm, 1 gab.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       761,
+       792,
+       878,
+       952
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,99 3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 3.99,
+      "name": "Puansetijas zieds",
+      "packageSize": "18 cm, 2 gab., 1 iepak.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p11|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       35,
+       52,
+       197,
+       210
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināma bumba COZY HOME",
+      "packageSize": "2 veidi, 20 cm, 2 gab., 1 iepak.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       35,
+       254,
+       197,
+       413
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināms zvaniņš COZY HOME",
+      "packageSize": "3 veidi, 25 cm, 2 gab., 1 iepak.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       167,
+       789,
+       329,
+       949
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Priedes čiekuru vainags",
+      "packageSize": "34 cm, 2 veidi, 1 gab.",
+      "price": 7.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       337,
+       789,
+       500,
+       949
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināma bumba COZY HOME",
+      "packageSize": "2 veidi, 15 cm, 1 gab.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       769,
+       353,
+       930,
+       513
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Laterna ar LED sveci",
+      "packageSize": "30 cm, 1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       769,
+       544,
+       930,
+       703
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "17,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Laterna ar LED sveci",
+      "packageSize": "60 cm, 1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p12|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       94,
+       37,
+       240,
+       210
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,87 4,79",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Adventes sveces COZY HOME",
+      "packageSize": "4 gab., 1 iepak.",
+      "price": 2.87,
+      "regularPrice": 4.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       256,
+       37,
+       405,
+       210
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,49 14,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - ziemeļbriedis, zelta krāsā",
+      "packageSize": "20 x 31 cm, 1 gab.",
+      "price": 7.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       503,
+       37,
+       611,
+       210
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49 2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs šķīvis zelta krāsā",
+      "packageSize": "33 cm, 3 veidi, 1 gab.",
+      "price": 1.49,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       244,
+       889,
+       405
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "-40% 5,39 8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda celiņš",
+      "packageSize": "33 x 240 cm, 1 gab.",
+      "price": 5.39,
+      "regularPrice": 8.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       770,
+       436,
+       887,
+       596
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "-40% 9,59 15,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts",
+      "packageSize": "140 x 240 cm, 1 gab.",
+      "price": 9.59,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       782,
+       789,
+       902,
+       950
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "-40% 2,99 4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Salvete COZY HOME",
+      "packageSize": "dažādi veidi, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       611,
+       790,
+       713,
+       950
+      ],
+      "brand": "PASABAHCE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "-40% 5,39 8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šampanieša glāzes PASABAHCE",
+      "packageSize": "2 gab., 1 iepak.",
+      "price": 5.39,
+      "regularPrice": 8.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       434,
+       789,
+       537,
+       950
+      ],
+      "brand": "PASABAHCE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "-40% 5,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vīna glāzes PASABAHCE",
+      "packageSize": "490 ml, 2 gab., 1 iepak.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       131,
+       789,
+       242,
+       950
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,19 6,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svečturis COZY HOME",
+      "packageSize": "11 x 15 cm, 1 gab.",
+      "price": 4.19,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p13|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        458,
+        41,
+        629,
+        245
+       ],
+       [
+        460,
+        41,
+        629,
+        245
+       ]
+      ],
+      "brand": "EXCELLENT HOUSEWARE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "6,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Servēšanas komplekts ar 2 bļodiņām EXCELLENT HOUSEWARE",
+      "packageSize": "1 gab.",
+      "price": 6.29,
+      "regularPrice": 10.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        457,
+        396,
+        629,
+        574
+       ],
+       [
+        459,
+        396,
+        629,
+        574
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,09",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 2.09,
+      "regularPrice": 3.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        458,
+        591,
+        629,
+        768
+       ],
+       [
+        460,
+        591,
+        629,
+        768
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - melns ziemeļbriedis",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        457,
+        783,
+        629,
+        960
+       ],
+       [
+        460,
+        783,
+        629,
+        960
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - melns ziemeļbriedis",
+      "packageSize": "1 gab.",
+      "price": 6.49,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        650,
+        41,
+        929,
+        375
+       ],
+       [
+        651,
+        41,
+        929,
+        375
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Metāla kārba",
+      "packageSize": "1 gab.",
+      "price": 1.79,
+      "regularPrice": 3.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        651,
+        381,
+        929,
+        715
+       ],
+       [
+        651,
+        381,
+        929,
+        715
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,29",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "LED svece COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 3.29,
+      "regularPrice": 5.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        650,
+        784,
+        930,
+        960
+       ],
+       [
+        650,
+        784,
+        930,
+        960
+       ]
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla krūze ALTOM DESIGN",
+      "packageSize": "1 gab.",
+      "price": 0.85,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p14|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       92,
+       476,
+       250,
+       633
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "3,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sarkana krūze ALTOM DESIGN",
+      "packageSize": "500 ml, 1 gab.",
+      "price": 3.59,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       92,
+       792,
+       253,
+       949
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ALTOM DESIGN",
+      "packageSize": "350 ml, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       281,
+       48,
+       438,
+       205
+      ],
+      "brand": "EXCELLENT HOUSEWARE",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "6,24",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Servēšanas komplekts EXCELLENT HOUSEWARE",
+      "packageSize": "1 gab.",
+      "price": 6.24,
+      "regularPrice": 12.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       388,
+       791,
+       541,
+       948
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Paliktnis COZY HOME",
+      "packageSize": "dažādi veidi, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       618,
+       790,
+       761,
+       947
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Salvete COZY HOME",
+      "packageSize": "dažādi veidi, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       767,
+       54,
+       918,
+       210
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "3,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sarkana bļoda ALTOM DESIGN",
+      "packageSize": "15,5 cm, 700 ml, 1 gab.",
+      "price": 3.89,
+      "regularPrice": 6.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       767,
+       256,
+       918,
+       414
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "5,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sarkans pusdienu šķīvis ALTOM DESIGN",
+      "packageSize": "26,5 cm, 1 gab.",
+      "price": 5.39,
+      "regularPrice": 8.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       767,
+       593,
+       918,
+       751
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "3,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Deserta šķīvis ALTOM DESIGN",
+      "packageSize": "20,5 cm, 1 gab.",
+      "price": 3.89,
+      "regularPrice": 6.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       786,
+       791,
+       918,
+       948
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts COZY HOME",
+      "packageSize": "250 x 140 cm, 1 gab.",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p15|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        37,
+        [
+         38,
+         227,
+         210
+        ]
+       ]
+      ],
+      "brand": "EXCELLENT HOUSEWARE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Servēšanas komplekts ar 2 bodiņām EXCELLENT HOUSEWARE TREE",
+      "packageSize": "1 gab.",
+      "price": 5.49,
+      "regularPrice": 10.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        286,
+        [
+         36,
+         403,
+         209
+        ]
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Adventes sveces COZY HOME",
+      "packageSize": "4 gab., 1 iepak.",
+      "price": 1.79,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        359,
+        [
+         327,
+         465,
+         484
+        ]
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,34",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Metāla kārba",
+      "packageSize": "9,5 x 9,5 x 5,5 cm, 1 gab.",
+      "price": 1.34,
+      "regularPrice": 2.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        239,
+        [
+         790,
+         344,
+         951
+        ]
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "LED svece COZY HOME",
+      "packageSize": "3 veidi, 10 cm, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        579,
+        [
+         48,
+         684,
+         208
+        ]
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svece - eglīte COZY HOME",
+      "packageSize": "13,25 cm, 1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        532,
+        [
+         374,
+         642,
+         532
+        ]
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,59",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svece - čiekurs COZY HOME",
+      "packageSize": "2 veidi, 1 gab.",
+      "price": 3.59,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        563,
+        [
+         791,
+         668,
+         950
+        ]
+       ]
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla burka ALTOM DESIGN",
+      "packageSize": "700 ml, 1 gab.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        780,
+        [
+         48,
+         895,
+         208
+        ]
+       ]
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,39",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svece - eglīte COZY HOME",
+      "packageSize": "11,5 cm, 1 gab.",
+      "price": 2.39,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        703,
+        [
+         302,
+         917,
+         461
+        ]
+       ]
+      ],
+      "brand": "HOLLY JOLLY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,44",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas krūžu komplekts HOLLY JOLLY",
+      "packageSize": "300 ml, 4 gab., 1 iepak.",
+      "price": 3.44,
+      "regularPrice": 6.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        781,
+        [
+         792,
+         918,
+         951
+        ]
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Metāla kārba",
+      "packageSize": "12,5 x 12,5 x 15,5 cm, 1 gab.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p16|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       203,
+       51,
+       369,
+       209
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Porcelāna šķīvis, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       429,
+       150,
+       585
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla burka ALTOM DESIGN",
+      "packageSize": "650 ml, 1 gab.",
+      "price": 2.29,
+      "regularPrice": 4.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       794,
+       150,
+       950
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,64",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla burka ALTOM DESIGN",
+      "packageSize": "900 ml, 1 gab.",
+      "price": 2.64,
+      "regularPrice": 5.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       214,
+       792,
+       314,
+       949
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,94",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla burka ALTOM DESIGN",
+      "packageSize": "1250 ml, 1 gab.",
+      "price": 2.94,
+      "regularPrice": 5.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       542,
+       49,
+       646,
+       205
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze",
+      "packageSize": "340 ml, dažādi veidi, 1 gab.",
+      "price": 2.09,
+      "regularPrice": 4.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       542,
+       397,
+       646,
+       553
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ALTOM DESIGN",
+      "packageSize": "480 ml, 1 gab.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       570,
+       791,
+       673,
+       948
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,34",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dzērienu burciņa ar rokturi un salmiņu, dažādi veidi",
+      "packageSize": "450 ml, 1 gab.",
+      "price": 1.34,
+      "regularPrice": 2.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       819,
+       49,
+       923,
+       198
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ALTOM DESIGN GINGERBREAD",
+      "packageSize": "340 ml, 1 gab.",
+      "price": 3.79,
+      "regularPrice": 7.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       820,
+       368,
+       923,
+       514
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ALTOM DESIGN",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       792,
+       809,
+       896,
+       949
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ALTOM DESIGN",
+      "packageSize": "450 ml, 1 gab.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p17|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       56,
+       52,
+       171,
+       210
+      ],
+      "brand": "COZY HOME",
+      "cardName": "PĒRKOT VISMAZ",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Adventes sveces COZY HOME",
+      "packageSize": "4 gab., 1 iepak.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       514,
+       49,
+       620,
+       207
+      ],
+      "brand": "ALTOM DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla krūze ALTOM DESIGN",
+      "packageSize": "330 ml, 1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       514,
+       225,
+       620,
+       383
+      ],
+      "brand": null,
+      "cardName": "PĒRKOT VISMAZ",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Adventes vainags",
+      "packageSize": "41 cm, 1 gab.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       554,
+       508,
+       660,
+       666
+      ],
+      "brand": null,
+      "cardName": "PĒRKOT VISMAZ",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvā lente",
+      "packageSize": "270 x 28 cm, 1 gab.",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       554,
+       792,
+       658,
+       949
+      ],
+      "brand": "COZY HOME",
+      "cardName": "PĒRKOT VISMAZ",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,09",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece COZY HOME",
+      "packageSize": "2 veidi, 1 gab.",
+      "price": 2.09,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       50,
+       792,
+       152,
+       949
+      ],
+      "brand": "COZY HOME",
+      "cardName": "PĒRKOT VISMAZ",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,19",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Aromāta difuzors ar kociņiem COZY HOME",
+      "packageSize": "2 veidi, 1 gab.",
+      "price": 4.19,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       815,
+       48,
+       922,
+       205
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Porcelāna bļoda",
+      "packageSize": "1 gab.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       493,
+       922,
+       651
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,14",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Porcelāna salātu šķīvis",
+      "packageSize": "1 gab.",
+      "price": 3.14,
+      "regularPrice": 6.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       792,
+       922,
+       949
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Porcelāna pusdienu šķīvis",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p18|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       233,
+       45,
+       342,
+       209
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepumu forminu komplekts",
+      "packageSize": "8 gab., 1 iepak.",
+      "price": 2.99,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       186,
+       788,
+       297,
+       950
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "6,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepšanas piederumu komplekts",
+      "packageSize": "1 gab.",
+      "price": 6.49,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       521,
+       46,
+       632,
+       209
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves cimda un katla paliktņa komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       790,
+       617,
+       951
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "2,64",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepšanas piederumu komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.64,
+      "regularPrice": 5.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       763,
+       47,
+       867,
+       209
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepumu formiņu komplekts",
+      "packageSize": "13 gab., 1 kompl.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       764,
+       789,
+       868,
+       952
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepšanas piederumu komplekts",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p19|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       50,
+       38,
+       344,
+       425
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,64",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepumu formīņu komplekts",
+      "packageSize": "10 gab., 1 iepak.",
+      "price": 2.64,
+      "regularPrice": 5.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       68,
+       350,
+       377,
+       763
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Servēšanas paplāšu komplekts",
+      "packageSize": "34 x 24 cm, 2 gab., 1 iepak.",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       55,
+       797,
+       493,
+       945
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Silikona cepšanas formiņas - sniegpārslas",
+      "packageSize": "1 gab.",
+      "price": 1.49,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       359,
+       48,
+       655,
+       328
+      ],
+      "brand": "La CUČINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,24",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepšanas piederumu komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.24,
+      "regularPrice": 4.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       411,
+       350,
+       657,
+       657
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku mini kūku un cepumu cepšanas komplekts",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       673,
+       921,
+       950
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvielis",
+      "packageSize": "3 veidi, 1 gab.",
+      "price": 2.39,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       48,
+       915,
+       318
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,74",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Silikona cepšanas forma - sniegpārsla",
+      "packageSize": "1 gab.",
+      "price": 2.74,
+      "regularPrice": 5.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       681,
+       318,
+       917,
+       693
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,74",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepšanas piederumu komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.74,
+      "regularPrice": 5.49,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p1|v2-72182680": {
    "at": "2026-11-28",
    "model": "gemini-3.5-flash-lite (Gemini API)",
@@ -87,7 +2411,1441 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p20|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       182,
+       48,
+       318,
+       210
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "14,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku pidžāma MYWEAR",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       720,
+       48,
+       827,
+       210
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu pidžamas MYWEAR",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       784,
+       549,
+       882,
+       713
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "10,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sieviešu pidžamas bikses MYWEAR",
+      "packageSize": "1 gab.",
+      "price": 10.19,
+      "regularPrice": 16.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       783,
+       785,
+       882,
+       950
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sieviešu pidžamas krekls MYWEAR",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p21|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       25,
+       786,
+       197,
+       949
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "4,19 6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zekes MYWEAR SANTA, 25-45 izm., 1 pāris",
+      "packageSize": "1 pāris",
+      "price": 4.19,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       458,
+       284,
+       588,
+       443
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "2,99 4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zekes MYWEAR HEDGEHOG, 36-41 izm., 2 pāri, 1 iepak.",
+      "packageSize": "2 pāri, 1 iepak.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       576,
+       49,
+       684,
+       205
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "3,59 5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziamassvētku cepure MYWEAR, 2 veidi, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 3.59,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       494,
+       790,
+       602,
+       949
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99 1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pieaugušo Ziamassvētku zeķes MYWEAR LUREX, dažādi veidi, 28-36 izm., 1 pāris",
+      "packageSize": "1 pāris",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       700,
+       207,
+       818,
+       367
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "6,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sarkanas čības MYWEAR, 36-41 izm., 1 pāris",
+      "packageSize": "1 pāris",
+      "price": 6.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       709,
+       514,
+       820,
+       673
+      ],
+      "brand": "MYWEAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "6,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vīriešu čības MYWEAR, 40-46 izm., 1 pāris",
+      "packageSize": "1 pāris",
+      "price": 6.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       708,
+       791,
+       816,
+       949
+      ],
+      "brand": "COMFORT FOR YOU",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "5,59 7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Čības COMFORT FOR YOU, 28-33 izm., 1 pāris",
+      "packageSize": "1 pāris",
+      "price": 5.59,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p22|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       57,
+       49,
+       330,
+       356
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "19,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts IDC INSTITUTE GOLD, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 19.59,
+      "regularPrice": 27.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       68,
+       372,
+       329,
+       542
+      ],
+      "brand": "SENCE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kosmētikas komplekts somiņā SENCE TIMELESS TOUCH, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       78,
+       613,
+       330,
+       949
+      ],
+      "brand": "SENCE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "9,09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts SENCE BLUSHING ROSE, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 9.09,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       344,
+       50,
+       547,
+       207
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "10,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts IDC INSTITUTE BRONZE SHOWER DUO, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 10.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       369,
+       790,
+       529,
+       948
+      ],
+      "brand": "SENCE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "11,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts groziņā SENCE THE GLOW REBEL, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 11.19,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       559,
+       790,
+       708,
+       949
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "9,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts IDC INSTITUTE BRONZE, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 9.79,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       744,
+       50,
+       920,
+       208
+      ],
+      "brand": "MARTINELIA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "8,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem somiņā MARTINELIA LITTLE UNICORN, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 8.39,
+      "regularPrice": 11.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       715,
+       268,
+       920,
+       591
+      ],
+      "brand": "MARTINELIA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "10,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Smaržu komplekts MARTINELIA LITTLE UNICORN, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 10.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       790,
+       920,
+       949
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "9,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas komplekts kārbā IDC INSTITUTE PETITS DÉLICES SPA, 1 gab.",
+      "packageSize": "1 gab.",
+      "price": 9.79,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p23|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        37,
+        43,
+        269,
+        210
+       ],
+       [
+        37,
+        43,
+        269,
+        210
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "7,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem MARTINELIA FAIRY THINGS",
+      "packageSize": "1 gab.",
+      "price": 7.69,
+      "regularPrice": 10.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        271,
+        44,
+        442,
+        209
+       ],
+       [
+        271,
+        44,
+        442,
+        209
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "16,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Manikīra komplekts bērniem MARTINELIA LET'S BE MERMAIDS",
+      "packageSize": "1 gab.",
+      "price": 16.79,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        493,
+        44,
+        655,
+        208
+       ],
+       [
+        493,
+        44,
+        655,
+        208
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "11,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Matu kopšanas un piederumu komplekts MARTINELIA LET'S BE MERMAIDS",
+      "packageSize": "1 gab.",
+      "price": 11.89,
+      "regularPrice": 16.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        812,
+        44,
+        920,
+        209
+       ],
+       [
+        812,
+        44,
+        920,
+        209
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "15,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem koferīti MARTINELIA",
+      "packageSize": "1 gab.",
+      "price": 15.39,
+      "regularPrice": 21.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        182,
+        788,
+        301,
+        951
+       ],
+       [
+        182,
+        788,
+        301,
+        951
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "10,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem MARTINELIA LET'S BE MERMAIDS",
+      "packageSize": "1 gab.",
+      "price": 10.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        415,
+        788,
+        523,
+        951
+       ],
+       [
+        415,
+        788,
+        523,
+        951
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "7,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem MARTINELIA LITTLE UNICORN",
+      "packageSize": "1 gab.",
+      "price": 7.69,
+      "regularPrice": 10.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        613,
+        788,
+        722,
+        951
+       ],
+       [
+        613,
+        788,
+        722,
+        951
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "10,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem MARTINELIA LITTLE UNICORN",
+      "packageSize": "1 gab.",
+      "price": 10.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        812,
+        788,
+        920,
+        951
+       ],
+       [
+        812,
+        788,
+        920,
+        951
+       ]
+      ],
+      "brand": "Martinelia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "13,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvās kosmētikas komplekts bērniem MARTINELIA PUPPIES",
+      "packageSize": "1 gab.",
+      "price": 13.29,
+      "regularPrice": 18.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p24|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       78,
+       49,
+       229,
+       209
+      ],
+      "brand": "SPIRE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu, koka saldējuma komplekts SPIRE",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       790,
+       185,
+       954
+      ],
+      "brand": "BO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "10,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīvs kalmārs BO",
+      "packageSize": "1 gab.",
+      "price": 10.79,
+      "regularPrice": 17.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       254,
+       788,
+       418,
+       953
+      ],
+      "brand": "PAW PATROL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Figūriņa PAW PATROL DINO, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       431,
+       49,
+       584,
+       209
+      ],
+      "brand": "MILL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mīksts mūzikas projektors-pūce MILL",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       630,
+       791,
+       797,
+       953
+      ],
+      "brand": "EDUBEBO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "53,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Koka leļļu māja EDUBEBO",
+      "packageSize": "1 gab.",
+      "price": 53.99,
+      "regularPrice": 89.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       781,
+       48,
+       918,
+       209
+      ],
+      "brand": "BABY BORN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "39,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle BABY BORN EMMA",
+      "packageSize": "43 cm, 1 gab.",
+      "price": 39.59,
+      "regularPrice": 65.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p25|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       55,
+       43,
+       342,
+       217
+      ],
+      "brand": "SPIRE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu, koka brokastu komplekts SPIRE",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       323,
+       40,
+       500,
+       217
+      ],
+      "brand": "PLAY-DOH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plastilīna komplekts - virtuļu maiznīca PLAY-DOH",
+      "packageSize": "1 gab.",
+      "price": 19.19,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       363,
+       786,
+       484,
+       954
+      ],
+      "brand": "PAW PATROL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "43,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Transportlīdzeklis ar dinozauru PAW PATROL",
+      "packageSize": "1 gab.",
+      "price": 43.79,
+      "regularPrice": 72.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       504,
+       788,
+       656,
+       954
+      ],
+      "brand": "PLAY-DOH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "16,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plastilīna komplekts PLAY-DOH",
+      "packageSize": "1 gab.",
+      "price": 16.79,
+      "regularPrice": 27.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       780,
+       788,
+       924,
+       954
+      ],
+      "brand": "DISNEY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "23,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu braucamrīks DISNEY",
+      "packageSize": "1 gab.",
+      "price": 23.99,
+      "regularPrice": 39.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p26|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       53,
+       49,
+       215,
+       210
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,79 32,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle BARBIE FASHIONISTA, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 19.79,
+      "regularPrice": 32.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       53,
+       244,
+       207,
+       404
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "26,39 43,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle BARBIE DREAM BESTIES, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 26.39,
+      "regularPrice": 43.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       617,
+       49,
+       768,
+       210
+      ],
+      "brand": "HARRY POTTER",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,19 31,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle HARRY POTTER, 3 veidi",
+      "packageSize": "1 gab.",
+      "price": 19.19,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       783,
+       49,
+       924,
+       210
+      ],
+      "brand": "MONSTER HIGH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "34,79 57,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle MONSTER HIGH MAGIC",
+      "packageSize": "1 gab.",
+      "price": 34.79,
+      "regularPrice": 57.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       551,
+       790,
+       654,
+       950
+      ],
+      "brand": "DISNEY FROZEN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "34,79 57,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle DISNEY FROZEN ELSA, ar mūziku un izgaismotu kleitu",
+      "packageSize": "1 gab.",
+      "price": 34.79,
+      "regularPrice": 57.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       790,
+       897,
+       950
+      ],
+      "brand": "MONSTER HIGH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "22,79 37,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle MONSTER HIGH SECRETS",
+      "packageSize": "1 gab.",
+      "price": 22.79,
+      "regularPrice": 37.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p27|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       36,
+       790,
+       185,
+       948
+      ],
+      "brand": "MY MINI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "17,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle ar mazuli MY MINI",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       286,
+       50,
+       452,
+       207
+      ],
+      "brand": "TOTUM",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "4,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Radošais komplekts - dimantu mozaīka STITCH TOTUM",
+      "packageSize": "1 gab.",
+      "price": 4.79,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       231,
+       790,
+       411,
+       948
+      ],
+      "brand": "CRYSTAL DREAM",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "10,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu skaistumkopšanas komplekts CRYSTAL DREAM",
+      "packageSize": "1 gab.",
+      "price": 10.79,
+      "regularPrice": 17.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       493,
+       50,
+       664,
+       208
+      ],
+      "brand": "BSCOOL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Uzlīmju grāmata - ģērbšanās spēle BSCOOL",
+      "packageSize": "2 veidi, 1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       518,
+       790,
+       664,
+       948
+      ],
+      "brand": "BEAR KAWAII CRUSH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "9,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Radošais komplekts BEAR KAWAII CRUSH",
+      "packageSize": "1 gab.",
+      "price": 9.59,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       50,
+       915,
+       207
+      ],
+      "brand": "MAKE IT REAL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Radošais pildspalvu komplekts MAKE IT REAL JUICY COUTURE FLOATY PENS",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       768,
+       790,
+       915,
+       948
+      ],
+      "brand": "K-POP DIVA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle K-POP DIVA",
+      "packageSize": "29 cm, 1 gab.",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p28|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       55,
+       48,
+       253,
+       208
+      ],
+      "brand": "PEEKIMO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīvs mājdzīvnieks PEEKIMO",
+      "packageSize": "1 gab.",
+      "price": 19.79,
+      "regularPrice": 32.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       60,
+       790,
+       235,
+       950
+      ],
+      "brand": "RAINBOCORNS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pārsteiguma rotaļlieta RAINBOCORNS MAGICORN",
+      "packageSize": "1 gab.",
+      "price": 29.99,
+      "regularPrice": 49.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       438,
+       48,
+       600,
+       208
+      ],
+      "brand": "SCRUFF-A-LUVS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "21,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu mājdzīvnieks SCRUFF-A-LUVS UNICORN",
+      "packageSize": "1 gab.",
+      "price": 21.59,
+      "regularPrice": 35.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       457,
+       790,
+       566,
+       950
+      ],
+      "brand": "JOTOYS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "9,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pārsteiguma plīša rotaļlieta Q.KID JOTOYS",
+      "packageSize": "1 gab.",
+      "price": 9.59,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       783,
+       48,
+       917,
+       208
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "4,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plīša zaķis",
+      "packageSize": "1 gab.",
+      "price": 4.19,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       759,
+       790,
+       917,
+       950
+      ],
+      "brand": "FUGGLER",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "8,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plīša briesmonis FUGGLER FUGG LIFE",
+      "packageSize": "1 gab.",
+      "price": 8.39,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p29|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       138,
+       48,
+       308,
+       210
+      ],
+      "brand": "NAUGHTY ELF",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "4,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu elfs ar garām kājām, NAUGHTY ELF, 30 cm",
+      "packageSize": "1 gab.",
+      "price": 4.79,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       193,
+       788,
+       353,
+       950
+      ],
+      "brand": "ELVES BEHAVIN' BADLY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Džemperis elfam ELVES BEHAVIN' BADLY, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       565,
+       49,
+       683,
+       210
+      ],
+      "brand": "FURBY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "32,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīva plīša rotaļlieta FURBY VIBES",
+      "packageSize": "1 gab.",
+      "price": 32.99,
+      "regularPrice": 54.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       552,
+       789,
+       669,
+       950
+      ],
+      "brand": "HAPPY YAPPERS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plīša rotaļlieta HAPPY YAPPERS",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       744,
+       48,
+       930,
+       210
+      ],
+      "brand": "MINI BRANDS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mini figūriņu komplekts MINI BRANDS VINYLS",
+      "packageSize": "1 gab.",
+      "price": 20.99,
+      "regularPrice": 34.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       813,
+       789,
+       931,
+       950
+      ],
+      "brand": "CAR MANIA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "17,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Radiovadāms auto CAR MANIA BEETLE BIGFOOT",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p2|v2-72182680": {
    "at": "2026-11-28",
@@ -336,7 +4094,1701 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p30|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       26,
+       34,
+       224,
+       205
+      ],
+      "brand": "HOT WHEELS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "32,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu trase HOT WHEELS CITY SHARK",
+      "packageSize": "1 gab.",
+      "price": 32.39,
+      "regularPrice": 53.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       450,
+       699,
+       622,
+       857
+      ],
+      "brand": "MATCHBOX",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "22,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu komplekts MBX MOVIE SMALLEY'S GARAGE CRUSHER",
+      "packageSize": "1 gab.",
+      "price": 22.79,
+      "regularPrice": 37.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       802,
+       48,
+       919,
+       206
+      ],
+      "brand": "NERF",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Blasteris NERF ELITE REBEL OPS DEADEYE",
+      "packageSize": "1 gab.",
+      "price": 20.99,
+      "regularPrice": 34.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       802,
+       357,
+       923,
+       515
+      ],
+      "brand": "NERF",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "8,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Blasteris NERF ELITE REBEL OPS AMMOHAWK",
+      "packageSize": "1 gab.",
+      "price": 8.39,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       801,
+       791,
+       919,
+       949
+      ],
+      "brand": "NERF",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "33,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Blasteris NERF ELITE REBEL OPS DOOM CANNON",
+      "packageSize": "1 gab.",
+      "price": 33.59,
+      "regularPrice": 55.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p31|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       160,
+       50,
+       308,
+       207
+      ],
+      "brand": "CLIPTOYS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "7,19 11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Burvju cepure CLIPTOYS MAGIC",
+      "packageSize": "1 gab.",
+      "price": 7.19,
+      "regularPrice": 11.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       181,
+       790,
+       328,
+       949
+      ],
+      "brand": "METRO CITY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "16,19 26,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vilciens METRO CITY, ar gaismu un skaņu",
+      "packageSize": "1 gab.",
+      "price": 16.19,
+      "regularPrice": 26.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       415,
+       50,
+       547,
+       208
+      ],
+      "brand": "SPIRE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "16,19 26,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krājkase SPIRE",
+      "packageSize": "1 gab.",
+      "price": 16.19,
+      "regularPrice": 26.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       357,
+       791,
+       503,
+       949
+      ],
+      "brand": "RASTAR",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "14,99 24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Radiovadāma automašīna BMW CSL RASTAR",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       604,
+       50,
+       747,
+       207
+      ],
+      "brand": "ACTION ZONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "10,19 16,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Digitālais mērķis ACTION ZONE",
+      "packageSize": "1 gab.",
+      "price": 10.19,
+      "regularPrice": 16.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       529,
+       792,
+       675,
+       949
+      ],
+      "brand": "METRO CITY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "12,59 20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svētku furgons METRO CITY, ar gaismu un skaņu",
+      "packageSize": "30 cm, 1 gab.",
+      "price": 12.59,
+      "regularPrice": 20.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       50,
+       916,
+       207
+      ],
+      "brand": "HKTEC TOYS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "7,79 12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Policijas lidmašīna ar automašīnu HKTEC TOYS",
+      "packageSize": "1 gab.",
+      "price": 7.79,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       791,
+       916,
+       949
+      ],
+      "brand": "ACTION ZONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "35,99 59,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pirātu kuģa rotaļu komplekts ACTION ZONE DELUXE",
+      "packageSize": "1 gab.",
+      "price": 35.99,
+      "regularPrice": 59.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p32|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       166,
+       50,
+       299,
+       208,
+       0.9,
+       "22,19"
+      ],
+      "brand": "STAR WARS",
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pliša rotaļlieta STAR WARS GROGU",
+      "packageSize": "1 gab.",
+      "price": 22.19,
+      "regularPrice": 36.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       68,
+       791,
+       205,
+       949,
+       0.9,
+       "5,99"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "3D papīra puzle KOALA",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       326,
+       52,
+       459,
+       208,
+       0.9,
+       "32,99"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DJ pults rotaļu komplekts",
+      "packageSize": "1 gab.",
+      "price": 32.99,
+      "regularPrice": 54.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       317,
+       791,
+       489,
+       949,
+       0.9,
+       "14,39"
+      ],
+      "brand": "FURBLETS",
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīva plīša rotaļlieta FURBLETS K-POP DEMON HUNTERS DERPY",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       52,
+       663,
+       208,
+       0.9,
+       "14,39"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "3D koka puzle KAFEJNĪCA",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       517,
+       791,
+       664,
+       949,
+       0.9,
+       "14,39"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "3D koka puzle GRĀMATNĪCA",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       786,
+       49,
+       920,
+       206,
+       0.9,
+       "10,19"
+      ],
+      "brand": "ZURU Ballers",
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Miniatūru komplekts NBA ballers",
+      "packageSize": "1 gab.",
+      "price": 10.19,
+      "regularPrice": 16.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       803,
+       789,
+       922,
+       947,
+       0.9,
+       "14,39"
+      ],
+      "brand": "FURBLETS",
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīva plīša rotaļlieta FURBLETS MINIONS",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p33|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       210,
+       34,
+       361,
+       215
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "9,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zīmēšanas robots",
+      "packageSize": "1 gab.",
+      "price": 9.59,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       392,
+       41,
+       551,
+       212
+      ],
+      "brand": "CONSTRUCTOR KIDS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konstruktors CONSTRUCTOR KIDS",
+      "packageSize": "1 gab.",
+      "price": 20.99,
+      "regularPrice": 34.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       577,
+       43,
+       741,
+       215
+      ],
+      "brand": "AVENGERS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "10,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Figūriņa AVENGERS DOOMSDAY TITAN SERIES",
+      "packageSize": "30 cm, 1 gab.",
+      "price": 10.79,
+      "regularPrice": 17.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       786,
+       43,
+       930,
+       212
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "15,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektroniskās klavieres ar mikrofonu",
+      "packageSize": "1 gab.",
+      "price": 15.59,
+      "regularPrice": 25.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       170,
+       778,
+       363,
+       961
+      ],
+      "brand": "CONSTRUCTOR KIDS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "23,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Magnētiskais konstruktors CONSTRUCTOR KIDS",
+      "packageSize": "105 detaļas, 1 gab.",
+      "price": 23.99,
+      "regularPrice": 39.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       380,
+       778,
+       539,
+       962
+      ],
+      "brand": "ROBO ALIVE",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "44,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīva rotaļlieta SMADZENES",
+      "packageSize": "1 gab.",
+      "price": 44.99,
+      "regularPrice": 74.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       588,
+       780,
+       761,
+       958
+      ],
+      "brand": "HKTEC TOYS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "14,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu instrumentu - mugursomas komplekts HKTEC TOYS",
+      "packageSize": "1 gab.",
+      "price": 14.39,
+      "regularPrice": 23.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p34|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       438,
+       786,
+       606,
+       954
+      ],
+      "brand": "Scrabble",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "25,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda spēle SCRABBLE",
+      "packageSize": "1 gab.",
+      "price": 25.79,
+      "regularPrice": 42.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       47,
+       921,
+       349
+      ],
+      "brand": "Monopoly",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "25,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda spēle MONOPOLY",
+      "packageSize": "1 gab.",
+      "price": 25.19,
+      "regularPrice": 41.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       663,
+       354,
+       921,
+       657
+      ],
+      "brand": "Hitster",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "22,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ballīšu spēle HITSTER MŪZIKAS BINGO",
+      "packageSize": "1 gab.",
+      "price": 22.79,
+      "regularPrice": 37.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       663,
+       684,
+       921,
+       954
+      ],
+      "brand": "Flow",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "17,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda spēle FLOW",
+      "packageSize": "1 gab.",
+      "price": 17.85,
+      "regularPrice": 29.79,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p35|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        31,
+        51,
+        303,
+        351
+       ],
+       [
+        31,
+        48,
+        305,
+        350
+       ]
+      ],
+      "brand": "KOSMOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Izglītojošais komplekts VENERAS MUŠĶĒRĀJS",
+      "packageSize": "1 gab.",
+      "price": 19.79,
+      "regularPrice": 32.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        83,
+        344,
+        305,
+        638
+       ],
+       [
+        83,
+        343,
+        305,
+        639
+       ]
+      ],
+      "brand": "KOSMOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "16,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Izglītojošais komplekts KRISTĀLU AUDZĒŠANA",
+      "packageSize": "1 gab.",
+      "price": 16.19,
+      "regularPrice": 26.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        44,
+        654,
+        305,
+        949
+       ],
+       [
+        44,
+        653,
+        305,
+        951
+       ]
+      ],
+      "brand": "KOSMOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "13,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Izglītojošais komplekts MAGNĒTU BURVĪBA",
+      "packageSize": "1 gab.",
+      "price": 13.19,
+      "regularPrice": 21.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        332,
+        51,
+        617,
+        341
+       ],
+       [
+        332,
+        50,
+        617,
+        343
+       ]
+      ],
+      "brand": "KOSMOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "19,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Izglītojošais komplekts SAULES ROBOTI",
+      "packageSize": "1 gab.",
+      "price": 19.19,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        332,
+        353,
+        622,
+        683
+       ],
+       [
+        332,
+        353,
+        622,
+        684
+       ]
+      ],
+      "brand": "SMART GAMES",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "11,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Loģikas spēle ROBOTU FABRIKA",
+      "packageSize": "1 gab.",
+      "price": 11.39,
+      "regularPrice": 18.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        332,
+        694,
+        622,
+        949
+       ],
+       [
+        332,
+        693,
+        622,
+        951
+       ]
+      ],
+      "brand": "KOSMOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "17,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Staigājošs balons KOSMOS",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        633,
+        49,
+        930,
+        209
+       ],
+       [
+        633,
+        49,
+        930,
+        209
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "8,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kāršu spēle MINERO",
+      "packageSize": "1 gab.",
+      "price": 8.39,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        664,
+        273,
+        930,
+        713
+       ],
+       [
+        664,
+        271,
+        930,
+        715
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "17,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda spēle CALCADA",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        656,
+        792,
+        929,
+        950
+       ],
+       [
+        656,
+        792,
+        929,
+        950
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda spēle ELIXIRUS",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p36|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       316,
+       43,
+       527,
+       333
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® DUPLO® Radoši krāsainā kārba",
+      "packageSize": "10479",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       316,
+       356,
+       527,
+       646
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® DUPLO® Ciparu vilciens – mācies skaitīt",
+      "packageSize": "10954",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       246,
+       664,
+       527,
+       954
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "61,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® DUPLO® “Trīs vienā” Moderna ģimenes māja ar figūrām",
+      "packageSize": "10470",
+      "price": 61.59,
+      "regularPrice": 87.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       542,
+       356,
+       753,
+       646
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "22,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Creator Piemīlīgie dzīvnieki: Rotaļīgais kucēns",
+      "packageSize": "31382",
+      "price": 22.39,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       542,
+       664,
+       753,
+       954
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "18,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Creator Rotaļīgais kaķis",
+      "packageSize": "31163",
+      "price": 18.89,
+      "regularPrice": 26.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       43,
+       969,
+       333
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "30,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Disney™ Aristokaķi: Burvīgā Marija",
+      "packageSize": "43286",
+      "price": 30.79,
+      "regularPrice": 43.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       356,
+       969,
+       646
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "22,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Botanicals Ziedošs kaktuss",
+      "packageSize": "11509",
+      "price": 22.39,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p37|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       97,
+       452,
+       307,
+       731
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "38,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO Friends Radošā leļļu māja – čemodāns",
+      "packageSize": null,
+      "price": 38.49,
+      "regularPrice": 54.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       307,
+       41,
+       517,
+       327
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "30,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO Friends Vienradža sapņu kafejnīca",
+      "packageSize": null,
+      "price": 30.79,
+      "regularPrice": 43.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       308,
+       353,
+       518,
+       642
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO Friends Hārtleikas pilsētas veikaliņš",
+      "packageSize": null,
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       269,
+       654,
+       518,
+       943
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "38,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO Friends Pludmales māja ar roņiem",
+      "packageSize": null,
+      "price": 38.49,
+      "regularPrice": 54.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       535,
+       797,
+       707,
+       959
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "46,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO City Policijas iecirknis",
+      "packageSize": null,
+      "price": 46.19,
+      "regularPrice": 65.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       713,
+       41,
+       975,
+       353
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "30,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO NINJAGO Nindzju tēlu 15. gadadienas apskates modelis",
+      "packageSize": null,
+      "price": 30.79,
+      "regularPrice": 43.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       713,
+       348,
+       973,
+       636
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "22,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO NINJAGO Cole Misiju robots un Pūķis Zane",
+      "packageSize": null,
+      "price": 22.39,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       714,
+       653,
+       973,
+       942
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "80,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO NINJAGO Dzīvības pūķis",
+      "packageSize": null,
+      "price": 80.49,
+      "regularPrice": 114.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p38|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       97,
+       348,
+       329,
+       632
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Minecraft® Vistu ferma",
+      "packageSize": "Vecums: 7+",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       98,
+       664,
+       328,
+       939
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "33,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Minecraft® Lapsa",
+      "packageSize": "Vecums: 10+",
+      "price": 33.59,
+      "regularPrice": 47.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       326,
+       769,
+       531,
+       927
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "54,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® City Lidostas ugunsdzēsēju auto",
+      "packageSize": "Vecums: 7+",
+      "price": 54.59,
+      "regularPrice": 77.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       548,
+       43,
+       755,
+       333
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® City Fri kartupeļu pārtikas kravas auto",
+      "packageSize": "Vecums: 5+",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       548,
+       346,
+       756,
+       632
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® City LEGO® busiņš",
+      "packageSize": "Vecums: 6+",
+      "price": 20.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       548,
+       650,
+       756,
+       939
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "18,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® City Sniega arkls",
+      "packageSize": "Vecums: 6+",
+      "price": 18.19,
+      "regularPrice": 25.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       762,
+       43,
+       973,
+       333
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "22,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® City Pakaļdzīšanās ar policijas laivu",
+      "packageSize": "Vecums: 6+",
+      "price": 22.39,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       761,
+       346,
+       971,
+       648
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Speed Champions Bugatti Vision GT sporta hiperauto",
+      "packageSize": "Vecums: 9+",
+      "price": 20.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p39|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        98,
+        42,
+        328,
+        336
+       ],
+       [
+        98,
+        42,
+        328,
+        336
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Speed Champions Ferrari 499P",
+      "packageSize": null,
+      "price": 20.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        79,
+        407,
+        328,
+        696
+       ],
+       [
+        79,
+        407,
+        328,
+        696
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "20,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Speed Champions Laika mašīna no Atpakaļ nākotnē",
+      "packageSize": null,
+      "price": 20.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        335,
+        42,
+        542,
+        336
+       ],
+       [
+        335,
+        42,
+        542,
+        336
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "48,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Technic Fast and Furious Mitsubishi Eclipse auto",
+      "packageSize": null,
+      "price": 48.99,
+      "regularPrice": 69.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        334,
+        353,
+        542,
+        642
+       ],
+       [
+        334,
+        353,
+        542,
+        642
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "48,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Technic BMW M4 GT3 EVO sacīkšu auto",
+      "packageSize": null,
+      "price": 48.99,
+      "regularPrice": 69.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        307,
+        663,
+        542,
+        957
+       ],
+       [
+        307,
+        663,
+        542,
+        957
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "22,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Technic Monster Jam™ Grave Digger™ Uguns un Ledus",
+      "packageSize": null,
+      "price": 22.39,
+      "regularPrice": 31.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        543,
+        388,
+        739,
+        965
+       ],
+       [
+        543,
+        388,
+        739,
+        965
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "58,09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Technic 1966 Ford GT40 MKII sacīkšu auto",
+      "packageSize": null,
+      "price": 58.09,
+      "regularPrice": 82.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        765,
+        42,
+        967,
+        336
+       ],
+       [
+        765,
+        42,
+        967,
+        336
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "69,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Icons Ferrari F2004 un Michael Schumacher",
+      "packageSize": null,
+      "price": 69.99,
+      "regularPrice": 99.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        765,
+        372,
+        967,
+        660
+       ],
+       [
+        765,
+        372,
+        967,
+        660
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "45,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Botanicals Saulespuķu pušķis",
+      "packageSize": null,
+      "price": 45.49,
+      "regularPrice": 64.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        716,
+        703,
+        967,
+        957
+       ],
+       [
+        716,
+        703,
+        967,
+        957
+       ]
+      ],
+      "brand": "LEGO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "46,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEGO® Botanicals Orhideja",
+      "packageSize": null,
+      "price": 46.19,
+      "regularPrice": 65.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p3|v2-72182680": {
    "at": "2026-11-28",
@@ -527,7 +5979,36 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p40|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       203,
+       122,
+       245,
+       395
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "18,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu kaste TRIFEĻU KVARTETS",
+      "packageSize": "0,855 kg",
+      "price": 18.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p41|v2-72182680": {
    "at": "2026-11-28",
@@ -556,7 +6037,15 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p42|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-11-29"
   },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p4|v2-72182680": {
    "at": "2026-11-28",
@@ -564,7 +6053,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p5|v2-72182680": {
    "at": "2026-11-28",
@@ -813,7 +6302,812 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p6|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       290,
+       45,
+       457,
+       205
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvu bantīšu virtene COZY HOME, zelta krāsā",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       553,
+       47,
+       711,
+       205
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināma bumba COZY HOME",
+      "packageSize": "15 cm, 2 gab., 1 iepak.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       758,
+       341,
+       919,
+       500
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums - zelta bumba",
+      "packageSize": "8 cm, 1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       37,
+       563,
+       198,
+       727
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināma bumba COZY HOME",
+      "packageSize": "20 cm, 1 gab.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       215,
+       563,
+       387,
+       724
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglīšu rotājumu komplekts COZY HOME",
+      "packageSize": "12 gab., 1 iepak.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       414,
+       563,
+       593,
+       728
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglīšu rotājumu komplekts COZY HOME",
+      "packageSize": "12 gab., 1 iepak.",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       591,
+       563,
+       762,
+       722
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums",
+      "packageSize": "1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       767,
+       563,
+       927,
+       721
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Lāsteku rotājumu komplekts eglītei",
+      "packageSize": "4 gab., 1 iepak.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p7|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       54,
+       50,
+       213,
+       208
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,49 12,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs rūķis COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 6.49,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       93,
+       792,
+       243,
+       949
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49 2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināms zvaniņš COZY HOME",
+      "packageSize": "2 gab., 1 iepak.",
+      "price": 1.49,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       400,
+       50,
+       502,
+       207
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,49 14,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Stāvošs, dekoratīvs rūķis COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 7.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       284,
+       385,
+       431,
+       542
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 19,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināms zvaniņš COZY HOME",
+      "packageSize": "2 gab., 1 iepak.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       288,
+       560,
+       389,
+       718
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49 2,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīva puķe COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 1.49,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       616,
+       50,
+       719,
+       207
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99 7,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Zelta bante COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       782,
+       392,
+       930,
+       551
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,49 6,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Zaļa samta bante COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       773,
+       790,
+       921,
+       948
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99 9,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Piekarināms zvaniņš COZY HOME",
+      "packageSize": "2 gab., 1 iepak.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       815,
+       51,
+       915,
+       207
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,39 3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svece - eglīte COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 2.39,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p8|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       146,
+       45,
+       308,
+       210
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,49 24,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - sēdoša meitene ar sirdi COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 12.49,
+      "regularPrice": 24.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       700,
+       152,
+       864
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,49 16,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - rūķis ar cepuri COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 8.49,
+      "regularPrice": 16.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       411,
+       268,
+       526,
+       433
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,49 8,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - ziemeļbriedis",
+      "packageSize": "1 gab.",
+      "price": 4.49,
+      "regularPrice": 8.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       583,
+       315,
+       696,
+       480
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99 3,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Putni ar saspraudi",
+      "packageSize": "1 iepak.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       755,
+       369,
+       878,
+       534
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49 4,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs zars ar spīdumiem",
+      "packageSize": "1 gab.",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       755,
+       579,
+       878,
+       744
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 5,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - ziemeļbriedis COZY HOME",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       755,
+       789,
+       878,
+       953
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,49 14,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Priedes čiekuru vainags",
+      "packageSize": "1 gab.",
+      "price": 7.49,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p9|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       68,
+       48,
+       192,
+       209
+      ],
+      "brand": "COZY HOME",
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "9,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - rūķis ar cepuri COZY HOME",
+      "packageSize": "36 cm, 1 gab.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       29,
+       248,
+       185,
+       405
+      ],
+      "brand": "COZY HOME",
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglīšu rotājumu komplekts COZY HOME",
+      "packageSize": "12 gab., 1 iepak.",
+      "price": 2.49,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       188,
+       248,
+       301,
+       406
+      ],
+      "brand": "COZY HOME",
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "14,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekors - rūķis ar cepuri COZY HOME",
+      "packageSize": "80 cm, 1 gab.",
+      "price": 14.99,
+      "regularPrice": 29.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       261,
+       47,
+       367,
+       207
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sega COZY HOME",
+      "packageSize": "2 veidi, 140 x 200 cm, 1 gab.",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       436,
+       47,
+       539,
+       206
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pleds COZY HOME",
+      "packageSize": "3 veidi, 140 x 200 cm, 1 gab.",
+      "price": 8.99,
+      "regularPrice": 17.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       169,
+       790,
+       284,
+       950
+      ],
+      "brand": "COZY HOME",
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "4,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Spilvens COZY HOME",
+      "packageSize": "3 veidi, 45 x 45 cm, 1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       773,
+       52,
+       882,
+       210
+      ],
+      "brand": "COZY HOME",
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,49",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīva puķe COZY HOME",
+      "packageSize": "24 cm, 1 gab.",
+      "price": 1.49,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       773,
+       297,
+       882,
+       455
+      ],
+      "brand": null,
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums - zila bumba",
+      "packageSize": "10 cm, 1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       773,
+       544,
+       882,
+       705
+      ],
+      "brand": null,
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "0,75",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs zars zelta krāsā",
+      "packageSize": "3 veidi, 1 gab.",
+      "price": 0.75,
+      "regularPrice": 1.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       773,
+       790,
+       882,
+       950
+      ],
+      "brand": null,
+      "cardName": "Pērc Rimi",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs zars ar ogām",
+      "packageSize": "2 veidi, 130 cm, 1 gab.",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:633a806e35b68627694ac672973236391fe07498bc8d55601171514fd9044373:p1|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       50,
+       420,
+       350,
+       580
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "0,99\n1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pomelo, 1 kg",
+      "packageSize": "1 kg",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       420,
+       850,
+       580
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 49,
+      "evidence": "3,59\n6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkas kakla karbonāde bez kaula un ādas, fasēta, 1 kg",
+      "packageSize": "1 kg",
+      "price": 3.59,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       50,
+       680,
+       450,
+       840
+      ],
+      "brand": "NORDIC",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 42,
+      "evidence": "1,49\n2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Olas NORDIC, A/LM, Nr.2, 10 gab.",
+      "packageSize": "10 gab.",
+      "price": 1.49,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       680,
+       850,
+       840
+      ],
+      "brand": "LAIMA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "1,29\n2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zefirs LAIMA, 2 veidi, 200 g",
+      "packageSize": "2 veidi, 200 g",
+      "price": 1.29,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p10|v2-72182680": {
    "at": "2026-11-28",
@@ -1002,7 +7296,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p11|v2-72182680": {
    "at": "2026-11-28",
@@ -1317,7 +7611,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p12|v2-72182680": {
    "at": "2026-11-28",
@@ -1386,7 +7680,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p13|v2-72182680": {
    "at": "2026-11-28",
@@ -1445,7 +7739,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p14|v2-72182680": {
    "at": "2026-11-28",
@@ -1534,7 +7828,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p15|v2-72182680": {
    "at": "2026-11-28",
@@ -1663,7 +7957,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p16|v2-72182680": {
    "at": "2026-11-28",
@@ -1872,7 +8166,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p17|v2-72182680": {
    "at": "2026-11-28",
@@ -2101,7 +8395,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p18|v2-72182680": {
    "at": "2026-11-28",
@@ -2330,7 +8624,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p19|v2-72182680": {
    "at": "2026-11-28",
@@ -2519,7 +8813,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p1|v2-72182680": {
    "at": "2026-11-28",
@@ -2768,7 +9062,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p20|v2-72182680": {
    "at": "2026-11-28",
@@ -3085,7 +9379,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p21|v2-72182680": {
    "at": "2026-11-28",
@@ -3358,7 +9652,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p22|v2-72182680": {
    "at": "2026-11-28",
@@ -3587,7 +9881,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p23|v2-72182680": {
    "at": "2026-11-28",
@@ -3796,7 +10090,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p24|v2-72182680": {
    "at": "2026-11-28",
@@ -4025,7 +10319,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p25|v2-72182680": {
    "at": "2026-11-28",
@@ -4254,7 +10548,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p26|v2-72182680": {
    "at": "2026-11-28",
@@ -4463,7 +10757,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p27|v2-72182680": {
    "at": "2026-11-28",
@@ -4696,7 +10990,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p28|v2-72182680": {
    "at": "2026-11-28",
@@ -4704,7 +10998,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p29|v2-72182680": {
    "at": "2026-11-28",
@@ -4712,7 +11006,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p2|v2-72182680": {
    "at": "2026-11-28",
@@ -4941,7 +11235,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p30|v2-72182680": {
    "at": "2026-11-28",
@@ -5010,7 +11304,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p31|v2-72182680": {
    "at": "2026-11-28",
@@ -5039,7 +11333,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p32|v2-72182680": {
    "at": "2026-11-28",
@@ -5128,7 +11422,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p33|v2-72182680": {
    "at": "2026-11-28",
@@ -5136,7 +11430,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p34|v2-72182680": {
    "at": "2026-11-28",
@@ -5144,7 +11438,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p3|v2-72182680": {
    "at": "2026-11-28",
@@ -5393,7 +11687,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p4|v2-72182680": {
    "at": "2026-11-28",
@@ -5642,7 +11936,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p5|v2-72182680": {
    "at": "2026-11-28",
@@ -5891,7 +12185,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p6|v2-72182680": {
    "at": "2026-11-28",
@@ -6152,7 +12446,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p7|v2-72182680": {
    "at": "2026-11-28",
@@ -6361,7 +12655,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p8|v2-72182680": {
    "at": "2026-11-28",
@@ -6530,7 +12824,7 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
   },
   "pdf:81066f85bdc8518e4cd00c919bde1063cfdd9448f7ec5af68789f3c8efc4a378:p9|v2-72182680": {
    "at": "2026-11-28",
@@ -6779,7 +13073,176 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:f0487fea00a92e64895b229ab99a847556222fced6016075acdcb0c808302a2e:p2|v2-72182680": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       200,
+       150
+      ],
+      "brand": "VALDO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "0,99\n1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rīsi VALDO, 4 x 125 g",
+      "packageSize": "4 x 125 g",
+      "price": 0.99,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       200,
+       200,
+       350
+      ],
+      "brand": "RIMI",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 40,
+      "evidence": "0,99\n0,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cukurs RIMI, 1 kg",
+      "packageSize": "1 kg",
+      "price": 0.99,
+      "regularPrice": 0.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       700,
+       0,
+       900,
+       150
+      ],
+      "brand": "GOC CIA D'ORA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 49,
+      "evidence": "7,99\n15,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Olīveļa GOC CIA D'ORA EXTRA VIRGIN, 1 l",
+      "packageSize": "1 l",
+      "price": 7.99,
+      "regularPrice": 15.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       700,
+       200,
+       900,
+       350
+      ],
+      "brand": "Rigas Miesnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 54,
+      "evidence": "2,29\n4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pelmēni PILSĒTAS Rigas Miesnieks, 1 kg",
+      "packageSize": "1 kg",
+      "price": 2.29,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       400,
+       200,
+       550
+      ],
+      "brand": "SNICKERS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 43,
+      "evidence": "4,59\n7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šokolādes batoniņi SNICKERS vai TWIX, 10 x 50 g",
+      "packageSize": "10 x 50 g",
+      "price": 4.59,
+      "regularPrice": 7.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       700,
+       400,
+       900,
+       550
+      ],
+      "brand": "JACOBS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "7,19\n14,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķistošā kafija JACOBS KRONUNG, 200 g",
+      "packageSize": "200 g",
+      "price": 7.19,
+      "regularPrice": 14.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       600,
+       200,
+       750
+      ],
+      "brand": "FELIX",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 54,
+      "evidence": "1,19\n2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konservi kakiem FELIX dažādi veidi, 4 x 85 g",
+      "packageSize": "4 x 85 g",
+      "price": 1.19,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       700,
+       600,
+       900,
+       750
+      ],
+      "brand": "COLGATE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 55,
+      "evidence": "1,59\n3,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zobu pasta COLGATE ADVANCE, 75 ml",
+      "packageSize": "75 ml",
+      "price": 1.59,
+      "regularPrice": 3.29,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   }
  },
  "promptVersion": "2"

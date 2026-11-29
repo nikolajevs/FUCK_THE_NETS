@@ -1,5 +1,4713 @@
 {
  "pages": {
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p10|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       873,
+       424,
+       920,
+       603
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "Eglītes stikla rotājums 1 gab. 2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       928,
+       424,
+       954,
+       603
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "Eglītes stikla rotājums 1 gab., 9,2 cm 2,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 9,2 cm",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       873,
+       680,
+       899,
+       820
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "Eglītes rotājums 1 gab. 5,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       904,
+       680,
+       930,
+       858
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "Eglītes stikla rotājums 1 gab., 15 cm 2,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 15 cm",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p11|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       28,
+       329,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., Ø8 cm, divi veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       349,
+       330,
+       655
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 8,1 cm",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       671,
+       330,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 6,8 cm",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       28,
+       648,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums",
+      "packageSize": "1 gab., 10 cm, divi veidi",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       349,
+       648,
+       655
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 12 cm, četri veidi",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       671,
+       648,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 10 cm, četri veidi",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       28,
+       950,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 6,5 cm",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       349,
+       950,
+       655
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., 11,4 cm, četri veidi",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       671,
+       950,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 6,5 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p12|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        906,
+        73,
+        959,
+        314
+       ],
+       [
+        906,
+        73,
+        959,
+        314
+       ]
+      ],
+      "brand": "MARIA CONFETERIA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99 €; 21,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepumi muzikālā kārbā MARIA CONFETERIA",
+      "packageSize": "300 g",
+      "price": 14.99,
+      "regularPrice": 21.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        851,
+        384,
+        876,
+        597
+       ],
+       [
+        851,
+        384,
+        876,
+        597
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā iekštelpu virtene",
+      "packageSize": "1 gab., 20 LED, 2,2 m",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        883,
+        384,
+        919,
+        608
+       ],
+       [
+        883,
+        384,
+        919,
+        608
+       ]
+      ],
+      "brand": null,
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99 €; 6,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas izlase",
+      "packageSize": "30x2,5 g",
+      "price": 4.99,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        926,
+        384,
+        971,
+        577
+       ],
+       [
+        926,
+        384,
+        971,
+        577
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "32,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā āra un iekštelpu virtene",
+      "packageSize": "1 gab., 1000 LED, 8 m + 5 m vads",
+      "price": 32.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        851,
+        635,
+        876,
+        942
+       ],
+       [
+        851,
+        635,
+        876,
+        942
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā āra un iekštelpu virtene",
+      "packageSize": "1 gab., 180 LED, 13,42 m + 3 m vads",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        881,
+        635,
+        907,
+        938
+       ],
+       [
+        881,
+        635,
+        907,
+        938
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā āra un iekštelpu virtene",
+      "packageSize": "1 gab., 960 LED, 12,4 m + 3 m vads",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        913,
+        635,
+        938,
+        925
+       ],
+       [
+        913,
+        635,
+        938,
+        925
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā āra un iekštelpu virtene",
+      "packageSize": "1 gab., 80 LED, 6,32 m + 5 m vads",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p13|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       45,
+       30,
+       337,
+       335
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99\n6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 16,8 cm",
+      "price": 6.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       45,
+       349,
+       342,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "399",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 19 cm",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       45,
+       669,
+       342,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 11,6 cm",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       352,
+       30,
+       648,
+       335
+      ],
+      "brand": "HENSKE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "499\n999",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zvaigznes formas lampa HENSKE",
+      "packageSize": "1 gab., 67 cm",
+      "price": 9.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       352,
+       349,
+       648,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 40 cm",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       352,
+       669,
+       648,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1399",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 48 cm",
+      "price": 13.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       30,
+       950,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 41 cm",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       349,
+       950,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3299",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 150 cm",
+      "price": 32.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       669,
+       950,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED Ziemassvētku dekors",
+      "packageSize": "1 gab., 49 cm",
+      "price": 44.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p14|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       867,
+       140,
+       902,
+       275
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svece",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       903,
+       140,
+       957,
+       275
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svečturis",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       868,
+       317,
+       920,
+       452
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svečturis",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       921,
+       317,
+       955,
+       549
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sveču komplekts",
+      "packageSize": "4 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       867,
+       581,
+       903,
+       854
+      ],
+      "brand": null,
+      "cardName": "Paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99 €; 14,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svečturis",
+      "packageSize": "30 cm",
+      "price": 7.99,
+      "regularPrice": 14.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       903,
+       581,
+       938,
+       829
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece stikla traukā",
+      "packageSize": "12x10 cm",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p15|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       30,
+       342,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cilindrsvece ar velūru",
+      "packageSize": "1 gab.",
+      "price": 2.89,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       350,
+       342,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svece ar velūru",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       670,
+       342,
+       974
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svece",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       30,
+       644,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stearina figūrsvece",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       350,
+       644,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sveču komplekts",
+      "packageSize": "1 iepak.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       670,
+       644,
+       974
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svece glāzē vai sveču komplekts",
+      "packageSize": "1 gab.",
+      "price": 4.19,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       654,
+       30,
+       950,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece",
+      "packageSize": "1 gab.",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       654,
+       350,
+       950,
+       654
+      ],
+      "brand": null,
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 99 8 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromāta difuzors",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       654,
+       670,
+       950,
+       974
+      ],
+      "brand": "ODORO",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "17 99 34 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mājas aromātu dāvanu komplekts ODORO MOOD CHAMPAGNE HOUSE",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 34.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p16|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        862,
+        404,
+        893,
+        638
+       ],
+       [
+        862,
+        412,
+        893,
+        638
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas papīrs",
+      "packageSize": "1 rullis, 0,70x2 m",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        893,
+        404,
+        924,
+        638
+       ],
+       [
+        893,
+        412,
+        924,
+        638
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas lente",
+      "packageSize": "1 rullis/4 m., trīs veidi",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        924,
+        404,
+        955,
+        638
+       ],
+       [
+        924,
+        412,
+        955,
+        638
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,69 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas papīrs",
+      "packageSize": "1 rullis., 0,70x2 m",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        862,
+        676,
+        893,
+        915
+       ],
+       [
+        862,
+        684,
+        893,
+        915
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dāvanu maisiņš",
+      "packageSize": "1 gab., 30x42x12 cm",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        893,
+        676,
+        924,
+        915
+       ],
+       [
+        893,
+        684,
+        924,
+        946
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas papīrs",
+      "packageSize": "1 rullis, 0,7x2 m",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p17|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       28,
+       329,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas lente",
+      "packageSize": "1 gab., 10 m, dažādi veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       44,
+       349,
+       332,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dāvanu etiķetes",
+      "packageSize": "1 iepak./20 gab., divi veidi",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       44,
+       669,
+       333,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu lentīšu un bantīšu komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       28,
+       638,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dāvanu maisiņš",
+      "packageSize": "1 gab., 17,8x22,9x9,8 cm, četri veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       349,
+       638,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas papīrs",
+      "packageSize": "1 rullis, 0,7x2 m, dažādi veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       669,
+       637,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu iesaiņošanas papīrs",
+      "packageSize": "1 rullis, 0,7x2 m, dažādi veidi",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       28,
+       946,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "0 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dāvanu maisiņš",
+      "packageSize": "1 gab., 18x23x10 cm, četri veidi",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       349,
+       946,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dāvanu maisiņš",
+      "packageSize": "1 gab., 28x28x12 cm, četri veidi",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       669,
+       946,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvā kastīte",
+      "packageSize": "1 gab., trīs veidi 37,5x27,5x12,5 cm",
+      "price": 4.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p18|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        843,
+        50,
+        915,
+        233
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99 €; 13,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvais spilvens",
+      "packageSize": "1 gab., 30x40 cm",
+      "price": 7.99,
+      "regularPrice": 13.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        906,
+        50,
+        977,
+        236
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "10,99 €; 19,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvais spilvens",
+      "packageSize": "1 gab., 50x50 cm",
+      "price": 10.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        843,
+        275,
+        893,
+        614
+       ]
+      ],
+      "brand": "SELGA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49 €; 3,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Piparkūku bumbiņas baltajā šokolādē SELGA",
+      "packageSize": "150 g",
+      "price": 2.49,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        890,
+        275,
+        940,
+        597
+       ]
+      ],
+      "brand": "SELGA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49 €; 3,89 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mīkstās piparkūkas šokolādes glazūrā ar zemeņu un ābolu pildījumu SELGA",
+      "packageSize": "250 g",
+      "price": 2.49,
+      "regularPrice": 3.89,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        942,
+        275,
+        987,
+        593
+       ]
+      ],
+      "brand": "SELGA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49 €; 3,79 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mīkstās piparkūkas SELGA ZVAIGZNĪTES",
+      "packageSize": "250 g",
+      "price": 2.49,
+      "regularPrice": 3.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        843,
+        632,
+        903,
+        915
+       ]
+      ],
+      "brand": "LATVIJAS MAIZNIEKS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,69 €; 3,79 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plānās piparkūku sirsniņas LATVIJAS MAIZNIEKS DRAUGU",
+      "packageSize": "350 g, divi veidi",
+      "price": 2.69,
+      "regularPrice": 3.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        903,
+        632,
+        951,
+        940
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99 €; 39,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pleds",
+      "packageSize": "1 gab., 130x180 cm",
+      "price": 24.99,
+      "regularPrice": 39.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        951,
+        632,
+        983,
+        893
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99 €; 8,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvais spilvens",
+      "packageSize": "1 gab., 40 cm",
+      "price": 4.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p19|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       28,
+       333,
+       335
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99 6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvieļu komplekts",
+      "packageSize": "1 iepak./2 gab.",
+      "price": 6.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       350,
+       333,
+       657
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,49 7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvieļu komplekts",
+      "packageSize": "1 iepak./3 gab.",
+      "price": 7.99,
+      "regularPrice": 4.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       673,
+       333,
+       975
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvieļu komplekts",
+      "packageSize": "1 iepak./4 gab.",
+      "price": 9.99,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       28,
+       640,
+       335
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,49 7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": 4.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       350,
+       640,
+       657
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99 12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       673,
+       640,
+       975
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99 14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pleds",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       657,
+       28,
+       952,
+       335
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99 9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs spilvens",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       657,
+       350,
+       952,
+       657
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99 13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs spilvens",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       657,
+       673,
+       952,
+       975
+      ],
+      "brand": null,
+      "cardName": "paldiers",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "10,99 19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvs spilvens",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": 10.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p1|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p20|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        854,
+        185,
+        911,
+        480
+       ],
+       [
+        854,
+        185,
+        911,
+        480
+       ]
+      ],
+      "brand": "ILAJA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,29 €; 7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ILAJA GINGER MAN",
+      "packageSize": "1 gab., 450 ml",
+      "price": 4.29,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        913,
+        190,
+        946,
+        479
+       ],
+       [
+        913,
+        190,
+        946,
+        479
+       ]
+      ],
+      "brand": "AURORA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99 €; 12,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze AURORA ROYAL WINTER",
+      "packageSize": "1 gab., 350 ml",
+      "price": 6.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        854,
+        520,
+        916,
+        831
+       ],
+       [
+        854,
+        520,
+        916,
+        831
+       ]
+      ],
+      "brand": "LOYD",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99 €; 9,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Augļu tēju dāvanu komplekts ar glāzi LOYD",
+      "packageSize": "1 iepak./2 gab., Meža oga, Avene-Citrons",
+      "price": 6.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        913,
+        522,
+        959,
+        786
+       ],
+       [
+        913,
+        522,
+        959,
+        786
+       ]
+      ],
+      "brand": "ĀDAŽI",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,59 €; 2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa gaļas nageti Svētku ĀDAŽI",
+      "packageSize": "300 g",
+      "price": 1.59,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p21|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       45,
+       28,
+       344,
+       335
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku glāze ar salmiņu AURORA",
+      "packageSize": "1 gab., 450 ml",
+      "price": 5.99,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       44,
+       348,
+       343,
+       656
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stikla krūze AURORA SUNS",
+      "packageSize": "1 gab., 550 ml",
+      "price": 9.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       45,
+       669,
+       344,
+       975
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku glāze AURORA INSIDE",
+      "packageSize": "1 gab., 350 ml, trīs veidi",
+      "price": 7.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       28,
+       648,
+       335
+      ],
+      "brand": "ILAJA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ILAJA GINGER",
+      "packageSize": "1 gab., 330 ml, trīs veidi",
+      "price": 6.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       348,
+       648,
+       656
+      ],
+      "brand": "ILAJA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ILAJA GINGER MAN",
+      "packageSize": "1 gab., 350 ml",
+      "price": 8.99,
+      "regularPrice": 4.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       350,
+       669,
+       648,
+       975
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze AURORA MERRY SEASON",
+      "packageSize": "1 gab., 375 ml",
+      "price": 9.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       28,
+       952,
+       335
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze AURORA XMAS",
+      "packageSize": "1 gab., 400 ml, trīs veidi",
+      "price": 7.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       348,
+       952,
+       656
+      ],
+      "brand": "AURORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ar apakštasi AURORA ROYAL GREEN",
+      "packageSize": "1 gab., 200 ml",
+      "price": 16.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       669,
+       952,
+       975
+      ],
+      "brand": "ILAJA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ar rotaļlietu ILAJA SYMBOL 2027",
+      "packageSize": "1 gab., 340 ml, divi veidi",
+      "price": 16.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p22|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        854,
+        191,
+        915,
+        477
+       ]
+      ],
+      "brand": "AURORA",
+      "cardName": "palbies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "6,99 €; 12,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA PETIT WHITE",
+      "packageSize": "1 gab., Ø30 cm",
+      "price": 6.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        912,
+        191,
+        970,
+        477
+       ]
+      ],
+      "brand": "AURORA",
+      "cardName": "palbies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "6,99 €; 11,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dziļš šķīvis AURORA PETIT WHITE",
+      "packageSize": "1 gab., Ø24 cm",
+      "price": 6.99,
+      "regularPrice": 11.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        854,
+        503,
+        915,
+        799
+       ]
+      ],
+      "brand": "AURORA",
+      "cardName": "palbies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 €; 7,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bļoda AURORA ETNO ZIEMASSVĒTKI",
+      "packageSize": "1 gab., Ø16 cm",
+      "price": 3.99,
+      "regularPrice": 7.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        912,
+        503,
+        970,
+        799
+       ]
+      ],
+      "brand": "AURORA",
+      "cardName": "palbies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 €; 7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA ETNO ZIEMASSVĒTKI",
+      "packageSize": "1 gab., Ø20 cm",
+      "price": 3.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p23|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       29,
+       139,
+       335
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 49 5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bļoda AURORA ROYAL WHITE",
+      "packageSize": "1 gab.",
+      "price": 3.49,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       349,
+       139,
+       655
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99 8 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bļoda AURORA ELEGANT PEARL",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       668,
+       139,
+       975
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 99 9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA ELEGANT PEARL",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       29,
+       646,
+       336
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 99 8 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA MERRY SEASON",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       349,
+       647,
+       655
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99 9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA MERRY SEASON",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       669,
+       647,
+       975
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7 99 14 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA MERRY SEASON",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": 14.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       29,
+       953,
+       335
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 49 6 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķīvis AURORA ROYAL BLUE",
+      "packageSize": "1 gab.",
+      "price": 3.49,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       349,
+       953,
+       655
+      ],
+      "brand": "AURORA",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 99 9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bļoda AURORA ROYAL GOLD",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       668,
+       953,
+       975
+      ],
+      "brand": "UNIWELL",
+      "cardName": "paladies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99 10 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Deserta karotītes vai dakšiņas UNIWELL ROYAL",
+      "packageSize": "1 iepak./6 gab.",
+      "price": 5.99,
+      "regularPrice": 10.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p24|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        865,
+        110,
+        896,
+        321
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 €; 5,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu ausu sildītāji",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        903,
+        110,
+        955,
+        277
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 €; 6,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu čības-pēdiņas",
+      "packageSize": "1 pāris",
+      "price": 3.99,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        865,
+        377,
+        908,
+        594
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "13,99 €; 24,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Džemperis",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        918,
+        377,
+        957,
+        617
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "9,99 €; 17,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu džemperis",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": 17.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        865,
+        665,
+        908,
+        878
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "13,99 €; 24,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Džemperis",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p25|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       41,
+       29,
+       145,
+       336
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99\n5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepure SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       41,
+       350,
+       145,
+       656
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99\n8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepure SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       41,
+       669,
+       145,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99\n5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu ausu sildītāji SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       346,
+       29,
+       646,
+       335
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "10,99\n18,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu pidžama SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 10.99,
+      "regularPrice": 18.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       347,
+       349,
+       645,
+       656
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "15,99\n26,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sieviešu pidžama SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 15.99,
+      "regularPrice": 26.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       347,
+       668,
+       645,
+       976
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "17,99\n29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sieviešu pidžama SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 29.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       650,
+       29,
+       951,
+       334
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "13,99\n24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Džemperis SEVEN LEMON",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       650,
+       349,
+       951,
+       655
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99\n8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sieviešu čības SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 4.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       650,
+       668,
+       951,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99\n9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vīriešu čības SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p26|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        860,
+        226,
+        911,
+        483
+       ],
+       [
+        860,
+        225,
+        911,
+        483
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €; 4,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes",
+      "packageSize": "1 pāris, trīs veidi",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        912,
+        226,
+        963,
+        483
+       ],
+       [
+        912,
+        225,
+        963,
+        483
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99 €; 7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes",
+      "packageSize": "1 iepak./3 pāri, trīs veidi",
+      "price": 4.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        860,
+        510,
+        911,
+        765
+       ],
+       [
+        860,
+        510,
+        911,
+        765
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99 €; 3,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes",
+      "packageSize": "1 iepak./2 pāri, četri veidi",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        912,
+        510,
+        955,
+        730
+       ],
+       [
+        912,
+        510,
+        955,
+        730
+       ]
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €; 4,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu cimdi",
+      "packageSize": "1 pāris",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p27|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       46,
+       29,
+       265,
+       495
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99\n4 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu cimdi SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 4.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       46,
+       509,
+       265,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4 99\n7 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu dūraiņi SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 7.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       275,
+       29,
+       494,
+       495
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99\n4 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu cimdi SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 4.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       275,
+       509,
+       494,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99\n4 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 4.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       505,
+       29,
+       723,
+       495
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99\n5 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes SEVEN LEMON",
+      "packageSize": "1 iepak./3 pāri",
+      "price": 5.49,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       505,
+       509,
+       723,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99\n5 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes SEVEN LEMON",
+      "packageSize": "1 iepak./3 pāri",
+      "price": 5.49,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       734,
+       29,
+       953,
+       495
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99\n5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes SEVEN LEMON",
+      "packageSize": "1 iepak./2 pāri",
+      "price": 5.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       734,
+       509,
+       953,
+       975
+      ],
+      "brand": "SEVEN LEMON",
+      "cardName": "paldiess",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99\n5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķes SEVEN LEMON",
+      "packageSize": "1 pāris",
+      "price": 5.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p28|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       853,
+       64,
+       910,
+       383
+      ],
+      "brand": "MOKATE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99 €; 2,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šokolādes dzēriens MOKATE, 120 g, ar pistāciju vai apelsīnu un krustnagliņu garšu",
+      "packageSize": "120 g",
+      "price": 1.99,
+      "regularPrice": 2.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       910,
+       64,
+       954,
+       383
+      ],
+      "brand": "LOVARE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 €; 14,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas komplekts LOVARE GREAT PARTEA, 1 iepak./18x5 paciņas, 155 g",
+      "packageSize": "155 g",
+      "price": 9.99,
+      "regularPrice": 14.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       854,
+       416,
+       901,
+       700
+      ],
+      "brand": "GUTTA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99 €; 3,49 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karstais dzēriens GUTTA, 1 l, upeņu vai upeņu un sarkano vīnogu",
+      "packageSize": "1 l",
+      "price": 1.99,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       901,
+       416,
+       954,
+       700
+      ],
+      "brand": "LATVIJAS MAIZNIEKS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,29 €; no 2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Piparkūkas LATVIJAS MAIZNIEKS, 250 g, divi veidi",
+      "packageSize": "250 g",
+      "price": 2.29,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       854,
+       718,
+       921,
+       935
+      ],
+      "brand": "MONIN",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 €; 12,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sīrupu komplekts kafijai vai kokteiļiem MONIN, 1 iepak./5x 50 ml",
+      "packageSize": "5x 50 ml",
+      "price": 9.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       922,
+       718,
+       965,
+       935
+      ],
+      "brand": "FLORA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99 €; 12,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Medus piparkūkas FLORA, 700 g",
+      "packageSize": "700 g",
+      "price": 8.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p29|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       34,
+       343,
+       342
+      ],
+      "brand": "LATVIJAS MAIZNIEKS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 29 2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plānās piparkūku sirsiņas LATVIJAS MAIZNIEKS ZIEMAS PASAKA",
+      "packageSize": "1 gab., 200 g",
+      "price": 2.99,
+      "regularPrice": 2.29,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       352,
+       343,
+       658
+      ],
+      "brand": "LAMBERTZ",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99 4 29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Piparkūku izlase šokolādē LAMBERTZ",
+      "packageSize": "1 gab., 250 g",
+      "price": 4.29,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       667,
+       343,
+       975
+      ],
+      "brand": "CHRISTOLLEN",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 49 4 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kēkss CHRISTOLLEN",
+      "packageSize": "500 g",
+      "price": 4.99,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       34,
+       646,
+       342
+      ],
+      "brand": "ALIS CO",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 49 6 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Riekstu vai augļu-riekstu izlase ALIS CO",
+      "packageSize": "250 g, trīs veidi",
+      "price": 6.99,
+      "regularPrice": 5.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       352,
+       646,
+       658
+      ],
+      "brand": "SHERLOCK SECRETS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8 99 11 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas izlase SHERLOCK SECRETS",
+      "packageSize": "80 g, HAPPY HOLIDAYS vai NEW YEAR CLOCK",
+      "price": 11.99,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       667,
+       646,
+       975
+      ],
+      "brand": "SHERLOCK SECRETS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9 99 13 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas komplekts WISHES SHERLOCK SECRETS",
+      "packageSize": "107 g, divi veidi",
+      "price": 13.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       654,
+       34,
+       953,
+       342
+      ],
+      "brand": "KINDER SURPRISE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7 69 10 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šokolādes ola KINDER SURPRISE MAXI",
+      "packageSize": "100 g",
+      "price": 10.99,
+      "regularPrice": 7.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       654,
+       352,
+       953,
+       658
+      ],
+      "brand": "LAIMA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12 99 18 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šokolādes konfektes LAIMA",
+      "packageSize": "1 kg, MASKA vai ZIEMASSVĒTKU",
+      "price": 18.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       654,
+       667,
+       953,
+       975
+      ],
+      "brand": "FERRERO ROCHER",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "20 99 29 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konfekšu kārba FERRERO ROCHER",
+      "packageSize": "350 g",
+      "price": 29.99,
+      "regularPrice": 20.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p2|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       899,
+       78,
+       924,
+       322
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 €; 21,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cepšanas komplekts",
+      "packageSize": "1 iepak./3 gab.",
+      "price": 9.99,
+      "regularPrice": 21.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       928,
+       78,
+       950,
+       361
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99 €; 24,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts",
+      "packageSize": "1 gab., 148x250 cm",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       899,
+       418,
+       924,
+       708
+      ],
+      "brand": "GINGER",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,49 €; 7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Uzglabāšanas trauks GINGER",
+      "packageSize": "1 gab., divi veidi, 550 ml",
+      "price": 4.49,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       952,
+       418,
+       975,
+       711
+      ],
+      "brand": "GINGER",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 €; 19,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dubultsienu krūzes GINGER",
+      "packageSize": "1 iepak./2 gab., 450 ml",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       899,
+       768,
+       938,
+       949
+      ],
+      "brand": null,
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99 €; 9,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtuves dvieļu komplekts",
+      "packageSize": "1 iepak./4 gab., 40x70 cm",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       952,
+       769,
+       965,
+       868
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p30|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       44,
+       30,
+       143,
+       335
+      ],
+      "brand": "STITCH",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu komplekts STITCH",
+      "packageSize": "1 gab.",
+      "price": 21.69,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       44,
+       348,
+       143,
+       653
+      ],
+      "brand": "SPIDERMAN",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu komplekts SPIDERMAN",
+      "packageSize": "1 gab.",
+      "price": 21.69,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       44,
+       665,
+       338,
+       970
+      ],
+      "brand": "Oral-B",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "49 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Elektriskā zobu birste ORAL-B VITALITY PRO KIDS + ceļojumu futrālis",
+      "packageSize": "1 gab.",
+      "price": 49.99,
+      "regularPrice": 29.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       30,
+       634,
+       332
+      ],
+      "brand": "THE FRUIT",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vannas bumbu dāvanu komplekts THE FRUIT",
+      "packageSize": "1 iepak./5x 20 g",
+      "price": 6.69,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       348,
+       634,
+       653
+      ],
+      "brand": "DZINTARS",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts DZINTARS KOLKA",
+      "packageSize": "1 iepak./3 produkti",
+      "price": 19.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       348,
+       665,
+       634,
+       970
+      ],
+      "brand": "BELLA NATURA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts BELLA NATURA NO.081",
+      "packageSize": "1 iepak./6 produkti",
+      "price": 24.99,
+      "regularPrice": 14.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       30,
+       955,
+       332
+      ],
+      "brand": "ORGANIC SHOP",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa skrubis ORGANIC SHOP",
+      "packageSize": "250 ml",
+      "price": 5.99,
+      "regularPrice": 3.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       348,
+       955,
+       653
+      ],
+      "brand": "BIO2YOU",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "15 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts BIO2YOU TRUE BEAUTY IN THE BOX",
+      "packageSize": "1 gab.",
+      "price": 15.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       665,
+       955,
+       970
+      ],
+      "brand": "BIO2YOU",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts BIO2YOU SWEET RADIANCE IN THE BOX",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p31|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       29,
+       342,
+       336
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts IDC INSTITUTE SCENTED BATH zelta vannā",
+      "packageSize": "1 iepak./4 gab.",
+      "price": 9.99,
+      "regularPrice": 16.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       349,
+       342,
+       656
+      ],
+      "brand": "LORENAY",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts LORENAY",
+      "packageSize": "1 iepak./4 produkti",
+      "price": 14.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       43,
+       669,
+       342,
+       975
+      ],
+      "brand": "IDC INSTITUTE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts IDC INSTITUTE SCENTED BATH rozā kurpītē",
+      "packageSize": "1 iepak./5 gab.",
+      "price": 16.99,
+      "regularPrice": 28.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       349,
+       29,
+       642,
+       336
+      ],
+      "brand": "NATURE SIBERICA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Matu kopšanas līdzekļu komplekts NATURE SIBERICA OBLEPIKHA",
+      "packageSize": "1 iepak./ 400 ml + 200 ml",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       349,
+       349,
+       642,
+       656
+      ],
+      "brand": "DOVE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts DOVE",
+      "packageSize": "1 gab., AWAKEN vai RESTORE",
+      "price": 12.99,
+      "regularPrice": 21.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       349,
+       669,
+       642,
+       975
+      ],
+      "brand": "NIVEA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts NIVEA SOFT MOMENTS",
+      "packageSize": "1 iepak./3 produkti",
+      "price": 11.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       29,
+       953,
+       336
+      ],
+      "brand": "NIVEA",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts NIVEA TIME TO FOCUS",
+      "packageSize": "1 iepak./3 produkti",
+      "price": 6.99,
+      "regularPrice": 11.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       349,
+       953,
+       656
+      ],
+      "brand": "OLD SPICE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķermeņa kopšanas līdzekļu komplekts OLD SPICE WOLFTHORN",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": 13.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       655,
+       669,
+       953,
+       975
+      ],
+      "brand": "GILLETTE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "18.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Skūšanās piederumu komplekts GILLETTE M3",
+      "packageSize": "1 iepak./skuveklis + skūšanās želeja",
+      "price": 18.99,
+      "regularPrice": 31.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p32|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        857,
+        191,
+        916,
+        411
+       ],
+       [
+        857,
+        191,
+        916,
+        411
+       ]
+      ],
+      "brand": null,
+      "cardName": "paladies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,99 €; 4,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mājdzīvnieka cepures un tauriņa komplekts",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        918,
+        191,
+        970,
+        485
+       ],
+       [
+        918,
+        191,
+        970,
+        485
+       ]
+      ],
+      "brand": null,
+      "cardName": "paladies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99 €; 6,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Suņu rotaļlieta",
+      "packageSize": "1 gab., 32x19,5 cm",
+      "price": 3.99,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        857,
+        529,
+        919,
+        747
+       ],
+       [
+        857,
+        529,
+        919,
+        747
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "paladies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,29 €; 3,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lateksa rotaļlieta sunim HAPPY TAILS",
+      "packageSize": "1 gab.",
+      "price": 2.29,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        919,
+        529,
+        970,
+        804
+       ],
+       [
+        919,
+        529,
+        970,
+        804
+       ]
+      ],
+      "brand": null,
+      "cardName": "paladies",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,99 €; 4,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lateksa rotaļlieta sunim",
+      "packageSize": "1 gab., 13x9 cm",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p33|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        43,
+        33,
+        336,
+        334
+       ],
+       [
+        43,
+        33,
+        336,
+        334
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Suņu rotaļlieta HAPPY TAILS",
+      "packageSize": "1 gab., 24,5x11,5 cm",
+      "price": 4.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        43,
+        360,
+        336,
+        655
+       ],
+       [
+        43,
+        360,
+        336,
+        655
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virves rotaļlieta suņiem HAPPY TAILS",
+      "packageSize": "1 gab., 18x35 cm",
+      "price": 6.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        43,
+        678,
+        336,
+        975
+       ],
+       [
+        43,
+        678,
+        336,
+        975
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lateksa rotaļlieta sunim HAPPY TAILS",
+      "packageSize": "1 gab., 37x10 cm",
+      "price": 6.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        33,
+        648,
+        334
+       ],
+       [
+        348,
+        33,
+        648,
+        334
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Suņu rotaļlieta HAPPY TAILS",
+      "packageSize": "1 gab., 9x7x25 cm",
+      "price": 6.99,
+      "regularPrice": 3.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        360,
+        648,
+        655
+       ],
+       [
+        348,
+        360,
+        648,
+        655
+       ]
+      ],
+      "brand": "HAPPY TAILS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Suņu džemperis HAPPY TAILS",
+      "packageSize": "1 gab., 40 cm",
+      "price": 7.99,
+      "regularPrice": 4.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        678,
+        648,
+        975
+       ],
+       [
+        348,
+        678,
+        648,
+        975
+       ]
+      ],
+      "brand": "LOVETT",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kaķu nagu skrāpis LOVETT",
+      "packageSize": "1 gab., 40x20x18 cm",
+      "price": 8.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        656,
+        33,
+        951,
+        494
+       ],
+       [
+        656,
+        33,
+        951,
+        494
+       ]
+      ],
+      "brand": null,
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu komplekts kaķiem ar rotaļlietām",
+      "packageSize": "1 iepak./12 priekšmeti",
+      "price": 12.99,
+      "regularPrice": 7.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        656,
+        514,
+        951,
+        975
+       ],
+       [
+        656,
+        514,
+        951,
+        975
+       ]
+      ],
+      "brand": null,
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dāvanu komplekts suņiem ar rotaļlietām",
+      "packageSize": "1 iepak./4 priekšmeti",
+      "price": 12.99,
+      "regularPrice": 7.49,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p34|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       897,
+       64,
+       968,
+       322
+      ],
+      "brand": "HOT WHEELS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "94,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu trase HOT WHEELS",
+      "packageSize": "1 gab., 91 cm, Haizivs automazgātava",
+      "price": 94.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       847,
+       392,
+       890,
+       638
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "34,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle BARBIE DELUXE",
+      "packageSize": "1 gab.",
+      "price": 34.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       896,
+       392,
+       970,
+       643
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pliša rotaļlieta putns TUKĀNS",
+      "packageSize": "1 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       847,
+       684,
+       878,
+       930
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "59,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle K-POP",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       882,
+       684,
+       978,
+       944
+      ],
+      "brand": "SPINMASTER",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "104,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu transportlīdzeklis SPINMASTER PAW PATROL",
+      "packageSize": "1 gab.",
+      "price": 104.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p35|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       29,
+       342,
+       494
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "54 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle BARRIE, balerīna Clara",
+      "packageSize": "1 gab.",
+      "price": 54.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       509,
+       342,
+       975
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "71 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle māja BARBIE",
+      "packageSize": "1 gab.",
+      "price": 71.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       29,
+       648,
+       494
+      ],
+      "brand": "BARBIE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "86 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu ceļojuma kemperis BARBIE",
+      "packageSize": "1 gab.",
+      "price": 86.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       509,
+       648,
+       975
+      ],
+      "brand": "GABBY'S DOLLHOUSE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "99 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Leļļu namiņš GABBY'S DOLLHOUSE",
+      "packageSize": "1 gab.",
+      "price": 99.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       655,
+       29,
+       953,
+       494
+      ],
+      "brand": "IMC TOYS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle K-POP IMC TOYS",
+      "packageSize": "1 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       655,
+       509,
+       953,
+       975
+      ],
+      "brand": "MONSTER HIGH",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "59 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle MONSTER HIGH MĒNESS BURVESTĪBA",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p36|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        44,
+        [
+         24,
+         339,
+         329
+        ]
+       ],
+       [
+        0.98,
+        0.07,
+        0.33,
+        0.33
+       ]
+      ],
+      "brand": "L.O.L. SURPRISE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle L.O.L. SURPRISE 1 gab., Bubbly Surprise",
+      "packageSize": "1 gab.",
+      "price": 21.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        44,
+        [
+         349,
+         342,
+         972
+        ]
+       ],
+       [
+        0.98,
+        0.35,
+        0.33,
+        0.97
+       ]
+      ],
+      "brand": "L.O.L. SURPRISE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle L.O.L. SURPRISE 1 gab., Music Festival",
+      "packageSize": "1 gab.",
+      "price": 21.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        350,
+        [
+         24,
+         649,
+         650
+        ]
+       ],
+       [
+        0.98,
+        0.02,
+        0.64,
+        0.65
+       ]
+      ],
+      "brand": "L.O.L. SURPRISE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "32 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle L.O.L. SURPRISE 1 gab., Plush Surprise",
+      "packageSize": "1 gab.",
+      "price": 32.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        351,
+        [
+         663,
+         649,
+         972
+        ]
+       ],
+       [
+        0.98,
+        0.66,
+        0.64,
+        0.97
+       ]
+      ],
+      "brand": "DISNEY PRINCESS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "59 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle DISNEY PRINCESS 1 gab., Elsa • Dzied dziesmu • Spīd gaisma",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        655,
+        [
+         24,
+         946,
+         330
+        ]
+       ],
+       [
+        0.98,
+        0.02,
+        0.95,
+        0.33
+       ]
+      ],
+      "brand": "DISNEY PRINCESS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "59 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle DISNEY PRINCESS 1 gab., Rapunzel • Spīd gaisma",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        655,
+        [
+         342,
+         946,
+         972
+        ]
+       ],
+       [
+        0.98,
+        0.34,
+        0.95,
+        0.97
+       ]
+      ],
+      "brand": "DISNEY PRINCESS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "59 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lelle DISNEY PRINCESS 1 gab., Ariel • Nāriņu var pārveidot par princesi",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p3|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       896,
+       185,
+       950,
+       400
+      ],
+      "brand": "ILAJA GINGER",
+      "cardName": "palīdz",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "9,99 €; 18,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bļodas un krūzes komplekts ILAJA GINGER",
+      "packageSize": "2 gab.",
+      "price": 9.99,
+      "regularPrice": 18.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       896,
+       464,
+       925,
+       742
+      ],
+      "brand": "ROYAL GREEN",
+      "cardName": "palīdz",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "8,99 €; 16,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krūze ar apakštasīti ROYAL GREEN",
+      "packageSize": "1 gab., 200 ml",
+      "price": 8.99,
+      "regularPrice": 16.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       932,
+       500,
+       968,
+       816
+      ],
+      "brand": null,
+      "cardName": "palīdz",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99 €; 7,99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķu komplekts",
+      "packageSize": "3 pāri, izmēri 35-42",
+      "price": 4.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p44|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       38,
+       38,
+       470,
+       330
+      ],
+      "brand": "FISHER PRICE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Izglītojoša rotālieta FISHER PRICE",
+      "packageSize": "1 gab.",
+      "price": 54.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       470,
+       38,
+       600,
+       330
+      ],
+      "brand": "FISHER PRICE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2999",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu portativais dators FISHER PRICE",
+      "packageSize": "1 gab.",
+      "price": 29.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       330,
+       470,
+       630
+      ],
+      "brand": "BO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīva rotāļu TV tālvadības pults BO",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       470,
+       330,
+       600,
+       630
+      ],
+      "brand": "BO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1399",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīvs rotāļu vietdālrūnis BO",
+      "packageSize": "1 gab.",
+      "price": 13.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       630,
+       470,
+       930
+      ],
+      "brand": "BO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1999",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Interaktīvs rotāļu auto BO",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       470,
+       630,
+       600,
+       930
+      ],
+      "brand": "MEGA BLOKS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "3899",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļu klučiši MEGA BLOKS",
+      "packageSize": "1 kompl.",
+      "price": 38.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
   "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p48|v2-a1b81d56": {
    "at": "2026-11-28",
    "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
@@ -167,7 +4875,1447 @@
      }
     ]
    },
-   "usedAt": "2026-11-28"
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p4|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        43,
+        345,
+        342,
+        650
+       ],
+       [
+        43,
+        664,
+        342,
+        969
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepure",
+      "packageSize": "1 gab., 28x38 cm, trīs veidi",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        43,
+        664,
+        342,
+        969
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku cepure",
+      "packageSize": "1 gab., 30x45 cm",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        25,
+        647,
+        330
+       ],
+       [
+        348,
+        345,
+        647,
+        650
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku stipiņa",
+      "packageSize": "1 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        345,
+        647,
+        650
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku zeķe",
+      "packageSize": "1 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        348,
+        664,
+        647,
+        969
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku zeķe",
+      "packageSize": "1 gab., 48x30 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        653,
+        25,
+        952,
+        330
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku zeķe",
+      "packageSize": "1 gab., divi veidi",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        653,
+        345,
+        952,
+        650
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku zeķe",
+      "packageSize": "1 gab., 27x52 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        653,
+        664,
+        952,
+        969
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "9.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku zeķe ar LED",
+      "packageSize": "1 gab., 26 cm, divi veidi",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p5|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       43,
+       29,
+       342,
+       334
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 40 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       349,
+       342,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 21 cm",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       670,
+       342,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "17 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 45 cm",
+      "price": 17.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       29,
+       648,
+       334
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 63 cm, divi veidi",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       349,
+       648,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 43-58 cm, divi veidi",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       670,
+       648,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 44-65 cm",
+      "price": 21.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       29,
+       949,
+       334
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "21 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 65-90 cm, divi veidi",
+      "price": 21.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       349,
+       949,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "28 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 59 cm",
+      "price": 28.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       670,
+       949,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "30 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 48 cm",
+      "price": 30.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p6|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       40,
+       344,
+       339,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites samta rotājumi",
+      "packageSize": "1 iepak./2 gab.",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       40,
+       665,
+       339,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       24,
+       646,
+       331
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab.",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       344,
+       646,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       350,
+       665,
+       646,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       656,
+       24,
+       952,
+       331
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       656,
+       344,
+       952,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "17 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       656,
+       665,
+       952,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "19 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mākslīgo skuju Ziemassvētku vainags",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p7|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       45,
+       28,
+       342,
+       494
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "149",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites stikla rotājums",
+      "packageSize": "1 gab., 8 cm, divi veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       45,
+       508,
+       342,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "599",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites stikla rotājums",
+      "packageSize": "1 gab., 8 cm, divi veidi",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       28,
+       648,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājumi",
+      "packageSize": "1 iepak./6 gab., Ø6 cm, divi veidi",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       350,
+       648,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "349",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājumi",
+      "packageSize": "1 iepak./6 gab., Ø6 cm, divi veidi",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       669,
+       648,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "699",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājumi",
+      "packageSize": "1 iepak./12 gab., Ø8 cm",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       28,
+       952,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "699",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites stikla rotājumi",
+      "packageSize": "1 iepak./6 gab., Ø8 cm",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       350,
+       952,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1999",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājumi",
+      "packageSize": "1 iepak./30 gab., Ø8 cm, divi veidi",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       669,
+       952,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2299",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājumi",
+      "packageSize": "1 iepak./50 gab., Ø5 cm, Ø6 cm un Ø8 cm, divi veidi",
+      "price": 22.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p8|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       37,
+       344,
+       330,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes rotājums",
+      "packageSize": "1 gab., Ø15 cm",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       37,
+       665,
+       330,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglītes stikla rotājums",
+      "packageSize": "1 gab., Ø8 cm, divi veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       349,
+       25,
+       642,
+       330
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab., 25 cm",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       349,
+       344,
+       642,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab., 27 cm",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       349,
+       665,
+       642,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab., 14 cm, trīs veidi",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       654,
+       25,
+       950,
+       330
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab., 30 cm",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       654,
+       344,
+       950,
+       649
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 80 cm",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       654,
+       665,
+       950,
+       969
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekors – mākslīgais zieds",
+      "packageSize": "1 gab., 25 cm",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:77797bf0317f8314374a1b95b8b238cf10fee5ecb75c8a0b33bd722df26d5ed0:p9|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       38,
+       30,
+       342,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites stikla rotājums",
+      "packageSize": "1 gab., 12,3 cm",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       348,
+       342,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab., Ø8 cm, divi veidi",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       38,
+       667,
+       342,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "249",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites stikla rotājums",
+      "packageSize": "1 gab., 15 cm, divi veidi",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       30,
+       648,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "199",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekors",
+      "packageSize": "1 gab., 8 cm",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       348,
+       648,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "249",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab., 25 cm",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       667,
+       648,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "299",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab., 10 cm",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       30,
+       951,
+       335
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "599",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab., Ø11 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       348,
+       951,
+       654
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "699",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eglites rotājums",
+      "packageSize": "1 gab., 11 cm",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       667,
+       951,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "499",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtene",
+      "packageSize": "1 gab., 8 mm x 10 m",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:bdadffb0ba7611a951db09c1023b18d453da7ff3e9cbb095a5a22fd491d5f345:p32|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       499,
+       310
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.0,
+      "discountPercent": 30,
+      "evidence": "Bērnu mitrajām salvētēm",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bērnu mitrajām salvētēm",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       0,
+       999,
+       310
+      ],
+      "brand": "Milupa",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "Putra MILUPA",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Putra MILUPA",
+      "packageSize": "250 g, tris veidi, 8+ vai 10+ (13,16 €/kg; 17,56 €/kg)",
+      "price": 3.29,
+      "regularPrice": 4.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       311,
+       499,
+       630
+      ],
+      "brand": "Moony",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "Autīnbiksites MOONY",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Autīnbiksites MOONY",
+      "packageSize": "1 iepak./38-52 gab. (no 0,33 €/gab.; no 0,38 €/gab.)",
+      "price": 16.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       311,
+       999,
+       630
+      ],
+      "brand": "Seni",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "Paladzīni SENI SOFT SUPER",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Paladzīni SENI SOFT SUPER",
+      "packageSize": "1 iepak./30 gab., 60x90 cm (0,43 €/gab.; 0,59 €/gab.)",
+      "price": 12.99,
+      "regularPrice": 17.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       631,
+       999,
+       950
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.0,
+      "discountPercent": 50,
+      "evidence": "Rotaļlietām (izņemot konstruktōriem LEGO)",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rotaļlietām (izņemot konstruktōriem LEGO)",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
+  },
+  "pdf:bdadffb0ba7611a951db09c1023b18d453da7ff3e9cbb095a5a22fd491d5f345:p5|v2-a1b81d56": {
+   "at": "2026-11-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       333,
+       249
+      ],
+      "brand": "AURORA GINGER",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "9.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dubultstikla krūzes AURORA GINGER",
+      "packageSize": "1 iepak./2 gab., 450 ml, divi dizaini",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       0,
+       666,
+       249
+      ],
+      "brand": "ILAJA GINGER",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 50,
+      "evidence": "9.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bjodas un krūzes komplekts ILAJA GINGER",
+      "packageSize": "1 iepak./2 gab.",
+      "price": 9.99,
+      "regularPrice": 18.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       0,
+       1000,
+       249
+      ],
+      "brand": "UNIWELL ROYAL",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 58,
+      "evidence": "16.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galda piederumu komplekts UNIWELL ROYAL",
+      "packageSize": "1 iepak./18 gab.",
+      "price": 16.99,
+      "regularPrice": 39.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       250,
+       333,
+       499
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 57,
+      "evidence": "5.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sniega bumba ELEMENTS SENSE",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": 13.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       250,
+       666,
+       499
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 57,
+      "evidence": "2.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromātiskā svece ELEMENTS SENSE",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       250,
+       1000,
+       499
+      ],
+      "brand": "ODORO MOOD CHRISTMAS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 51,
+      "evidence": "17.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mājas aromātu dāvanu komplekts ODORO MOOD CHRISTMAS",
+      "packageSize": "1 gab.",
+      "price": 17.99,
+      "regularPrice": 34.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       500,
+       333,
+       749
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 54,
+      "evidence": "5.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu LED dekors ELEMENTS SENSE",
+      "packageSize": "1 gab.",
+      "price": 5.49,
+      "regularPrice": 11.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       500,
+       666,
+       749
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 57,
+      "evidence": "12.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu LED dekors ELEMENTS SENSE",
+      "packageSize": "1 gab., 40 LED",
+      "price": 12.99,
+      "regularPrice": 29.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       500,
+       1000,
+       749
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 64,
+      "evidence": "17.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu LED dekors ELEMENTS SENSE",
+      "packageSize": "1 gab., 75 LED",
+      "price": 17.99,
+      "regularPrice": 44.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       750,
+       333,
+       999
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 60,
+      "evidence": "11.59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu dekors ELEMENTS SENSE",
+      "packageSize": "1 gab., divi veidi",
+      "price": 11.59,
+      "regularPrice": 28.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       750,
+       666,
+       999
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 59,
+      "evidence": "12.69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu dekors ELEMENTS SENSE",
+      "packageSize": "1 gab.",
+      "price": 12.69,
+      "regularPrice": 30.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       750,
+       1000,
+       999
+      ],
+      "brand": "ELEMENTS SENSE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 60,
+      "evidence": "21.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētķu dekors ELEMENTS SENSE",
+      "packageSize": "1 gab.",
+      "price": 21.99,
+      "regularPrice": 54.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-11-29"
   }
  },
  "promptVersion": "2"

@@ -1,7 +1,7 @@
 {
   "source": "https://mego.lv/akcijas-un-piedavajumi/",
   "store": "mego",
-  "updatedAt": "2026-11-28T20:00:27+00:00",
+  "updatedAt": "2026-11-29T13:25:51+00:00",
   "catalogues": [
     {
       "id": "kas-labs-sonedel-buklets-nr-49",
@@ -24,12 +24,12 @@
       "validFrom": "2026-11-23",
       "validUntil": "2026-11-29",
       "periodText": "23.11. &#8211; 29.11.",
-      "verifiedOffers": 168,
-      "reviewOffers": 23,
+      "verifiedOffers": 183,
+      "reviewOffers": 22,
       "complete": true,
       "pageCount": 16,
-      "visionPages": 15,
-      "visionComplete": false
+      "visionPages": 16,
+      "visionComplete": true
     },
     {
       "id": "tikai-3-dienas",
@@ -38,12 +38,12 @@
       "validFrom": "2026-12-01",
       "validUntil": "2026-12-03",
       "periodText": "01.12. &#8211; 03.12.",
-      "verifiedOffers": 0,
+      "verifiedOffers": 9,
       "reviewOffers": 0,
-      "complete": false,
+      "complete": true,
       "pageCount": 1,
-      "visionPages": 0,
-      "visionComplete": false
+      "visionPages": 1,
+      "visionComplete": true
     },
     {
       "id": "brivdienas-jasvin",
@@ -324,6 +324,41 @@
       "identityKey": "bekons rakvere|mass:150g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-a7ed2cfa",
+      "name": "BIEPIENS ŽEMAITIJOS vājpiena 1 kg",
+      "brand": "ŽEMAITIJOS",
+      "packageSize": "1 kg",
+      "price": 3.99,
+      "regularPrice": 6.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.399,
+        0.257,
+        0.582
+      ],
+      "discountPercent": 36,
+      "priceEvidence": "399",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-a7ed2cfa.jpg",
+      "canonicalProductId": "biepiens-vajpiena-zemaitijos-mass-1000g-3a4597c4bd77",
+      "identityKey": "biepiens vajpiena zemaitijos|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p2-6e04f34c",
       "name": "BIEPIENS ŽEMAITIJOS vājpiena, 0,5% 1 kg",
       "brand": "ŽEMAITIJOS",
@@ -530,6 +565,34 @@
       "identityKey": "biezpiens tukums|mass:400g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-69b7c08d",
+      "name": "BIEZPIENS ŽEMAITIJOS 9% 1 kg",
+      "brand": "ŽEMAITIJOS",
+      "packageSize": "1 kg",
+      "price": 4.49,
+      "regularPrice": 6.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 35,
+      "priceEvidence": "449",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "9-biezpiens-zemaitijos-mass-1000g-a9d2b74d092f",
+      "identityKey": "9 biezpiens zemaitijos|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p15-6e2ef746",
       "name": "BLĀŠKU KOMPLEKTS 200 ml 4 gab.",
       "brand": null,
@@ -663,6 +726,34 @@
       "identityKey": "cepamas desinas mednieku|mass:400g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-19d76f51",
+      "name": "CEPAMĀS DESIŅAS MEDNIEKU ar sieru 400 g",
+      "brand": "MEDNIEKU",
+      "packageSize": "400 g",
+      "price": 2.19,
+      "regularPrice": 3.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 37,
+      "priceEvidence": "2 19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-cepamas-desinas-mednieku-sieru-mass-400g-df8e2c923afd",
+      "identityKey": "ar cepamas desinas mednieku sieru|mass:400g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p8-3e404d91",
       "name": "CEPETIS RĪGAS MIESNIEKS maltās gaļas itāļu gaumē 500 g",
       "brand": "Rīgas Miesnieks",
@@ -683,6 +774,34 @@
       "visionConfidence": 0.95,
       "discountPercent": 25,
       "priceEvidence": "3 19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "cepetis-galas-gaume-italu-maltas-miesnieks-rigas-mass-500g-ab03d10e8535",
+      "identityKey": "cepetis galas gaume italu maltas miesnieks rigas|mass:500g"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-25174888",
+      "name": "CEPETIS RĪGAS MIESNIEKS maltās gaļas, itāļu gaumē 500 g",
+      "brand": "RĪGAS MIESNIEKS",
+      "packageSize": "500 g",
+      "price": 2.99,
+      "regularPrice": 4.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 30,
+      "priceEvidence": "299",
       "textCheck": {
         "name": true,
         "price": true
@@ -876,6 +995,40 @@
       "identityKey": "bts cepumi oreo|mass:157g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-39a340ad",
+      "name": "CEPUMI OREO BTS 157 g",
+      "brand": "OREO",
+      "packageSize": "157 g",
+      "price": 1.59,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.741,
+        0.583,
+        0.984,
+        0.762
+      ],
+      "priceEvidence": "159",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-39a340ad.jpg",
+      "canonicalProductId": "bts-cepumi-oreo-mass-157g-18288111ebfa",
+      "identityKey": "bts cepumi oreo|mass:157g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p3-3822f276",
       "name": "CEPUMI PIPARKŪKU SIRSNINAS plānās Adugs 500 g",
       "brand": "Adugs",
@@ -973,6 +1126,34 @@
       "image": "data/mego-img/mego-brivdienas-jasvin-p1-800ef82c.jpg",
       "canonicalProductId": "cepumi-svetlana-mass-1000g-d15a0933b975",
       "identityKey": "cepumi svetlana|mass:1000g"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-1efdd701",
+      "name": "CEPUMI SVETLANA ar iebiezināta piena pildījumu 1 kg",
+      "brand": "SVETLANA",
+      "packageSize": "1 kg",
+      "price": 5.99,
+      "regularPrice": 8.09,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 25,
+      "priceEvidence": "599",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-cepumi-iebiezinata-piena-pildijumu-svetlana-mass-1000g-ff65bc3e4376",
+      "identityKey": "ar cepumi iebiezinata piena pildijumu svetlana|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p1-d5d28241",
@@ -1110,6 +1291,41 @@
         "price": true
       },
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-49-p2-71d481be.jpg",
+      "canonicalProductId": "ar-cala-desa-kekava-olu-mass-700g-a1375fd1e1f8",
+      "identityKey": "ar cala desa kekava olu|mass:700g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-71d481be",
+      "name": "CĀĻA DESA ĶEKAVA ar olu 700 g",
+      "brand": "ĶEKAVA",
+      "packageSize": "700 g",
+      "price": 2.29,
+      "regularPrice": 3.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.032,
+        0.582,
+        0.259,
+        0.759
+      ],
+      "discountPercent": 34,
+      "priceEvidence": "229",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-71d481be.jpg",
       "canonicalProductId": "ar-cala-desa-kekava-olu-mass-700g-a1375fd1e1f8",
       "identityKey": "ar cala desa kekava olu|mass:700g"
     },
@@ -1489,6 +1705,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-48-p8-9481445c.jpg",
       "canonicalProductId": "cukas-miesnieks-rigas-skinkis-mass-1000g-b95a553d8974",
       "identityKey": "cukas miesnieks rigas skinkis|mass:1000g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-fe938acd",
+      "name": "CŪKGALAS ŠĶINĶIS SŪLĪGAIS ar ādu 1 kg",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "1 kg",
+      "price": 3.69,
+      "regularPrice": 6.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.763,
+        0.258,
+        0.946
+      ],
+      "discountPercent": 47,
+      "priceEvidence": "369",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-fe938acd.jpg",
+      "canonicalProductId": "adu-ar-cukgalas-skinkis-suligais-mass-1000g-c51058368fc5",
+      "identityKey": "adu ar cukgalas skinkis suligais|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p2-fe938acd",
@@ -3178,6 +3429,33 @@
       "identityKey": "hurma|mass:1000g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-f3313fa1",
+      "name": "HURMA 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "2 49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "hurma-mass-1000g-a9e937986842",
+      "identityKey": "hurma|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p10-32f6c557",
       "name": "IEVĀRĪJUMS SEMU smiltsērkšķu 320 g",
       "brand": "Semu",
@@ -3467,6 +3745,34 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-49-p14-4b9ee98a.jpg",
       "canonicalProductId": "kabatlakatini-softis-zewa-count-10-3952def66052",
       "identityKey": "kabatlakatini softis zewa|count:10"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-6e556544",
+      "name": "KAFIJA DALLMAYR Prodomo maltā 500 g",
+      "brand": "DALLMAYR",
+      "packageSize": "500 g",
+      "price": 9.49,
+      "regularPrice": 12.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardName": "MEGO KARTI",
+      "priceEvidence": "949",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dallmayr-kafija-malta-prodomo-mass-500g-648f96a25be4",
+      "identityKey": "dallmayr kafija malta prodomo|mass:500g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p11-d38e2a22",
@@ -4616,6 +4922,41 @@
       "identityKey": "20 jaunpils krejums skabais zelta|mass:400g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-c7f405d9",
+      "name": "KRĒJUMS JAUNPILS ZELTA skābais, 20% 400 g",
+      "brand": "JAUNPILS",
+      "packageSize": "400 g",
+      "price": 1.49,
+      "regularPrice": 2.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.022,
+        0.116,
+        0.281,
+        0.381
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "149",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-c7f405d9.jpg",
+      "canonicalProductId": "20-jaunpils-krejums-skabais-zelta-mass-400g-7f114a1070a1",
+      "identityKey": "20 jaunpils krejums skabais zelta|mass:400g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p2-a2b53700",
       "name": "KRĒJUMS SMILTENE skābāis, 20% 400 g",
       "brand": "SMILTENE",
@@ -4766,6 +5107,33 @@
       },
       "canonicalProductId": "kvass-ulmanlaiku-volume-2000ml-dfa09b03d926",
       "identityKey": "kvass ulmanlaiku|volume:2000ml"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-5dbdb219",
+      "name": "KĀPOSTI 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 0.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "049",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "kaposti-mass-1000g-59fbe8442b6e",
+      "identityKey": "kaposti|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p1-838fb32d",
@@ -5877,6 +6245,41 @@
       "identityKey": "cukgalas forevers galas liellopu malta masa un|mass:500g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-12778ae8",
+      "name": "MALTĀ MASA FOREVERS cūkgaļas un liellopu gaļas 500 g",
+      "brand": "FOREVERS",
+      "packageSize": "500 g",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.67,
+        0.113,
+        0.987,
+        0.375
+      ],
+      "discountPercent": 28,
+      "priceEvidence": "199",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-12778ae8.jpg",
+      "canonicalProductId": "cukgalas-forevers-galas-liellopu-malta-masa-un-mass-500g-3acdd173fb73",
+      "identityKey": "cukgalas forevers galas liellopu malta masa un|mass:500g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p1-3ac15a79",
       "name": "MANDARĪNI 1 kg",
       "brand": null,
@@ -5907,6 +6310,33 @@
         "price": true
       },
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-49-p1-3ac15a79.jpg",
+      "canonicalProductId": "mandarini-mass-1000g-1ab6393fb131",
+      "identityKey": "mandarini|mass:1000g"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-3ac15a79",
+      "name": "MANDARĪNI 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 1.59,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "159",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "mandarini-mass-1000g-1ab6393fb131",
       "identityKey": "mandarini|mass:1000g"
     },
@@ -6530,6 +6960,34 @@
       "identityKey": "1 balticovo iepak izmera l m olas|count:10"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-e099dd93",
+      "name": "OLAS BALTICOVO L/M/S izmērs 1 iepak. = 18 gab.",
+      "brand": "BALTICOVO",
+      "packageSize": "18 gab.",
+      "price": 3.39,
+      "regularPrice": 5.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 38,
+      "priceEvidence": "339",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-balticovo-iepak-izmers-l-m-olas-s-count-18-b98b077155ad",
+      "identityKey": "1 balticovo iepak izmers l m olas s|count:18"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p6-ca63adbb",
       "name": "OLAS ZEMNIEKU 10 gab.",
       "brand": "Zemnieku",
@@ -6699,6 +7157,69 @@
       "identityKey": "ella espanola izspaidu la olivu|volume:1000ml"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-a2674e50",
+      "name": "OLĪVU IZSPAIDU EĻĻA DONNA SOFIA 1 l",
+      "brand": "DONNA SOFIA",
+      "packageSize": "1 l",
+      "price": 3.99,
+      "regularPrice": 8.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.273,
+        0.769,
+        0.73,
+        0.946
+      ],
+      "discountPercent": 55,
+      "priceEvidence": "399",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-a2674e50.jpg",
+      "canonicalProductId": "donna-ella-izspaidu-olivu-sofia-volume-1000ml-077154fb92b1",
+      "identityKey": "donna ella izspaidu olivu sofia|volume:1000ml"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-d1b88dd2",
+      "name": "Olīvu izspaidu eļļa GOCCIA D'ORO 1 l",
+      "brand": "GOCCIA D'ORO",
+      "packageSize": "1 l",
+      "price": 4.99,
+      "regularPrice": 8.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 44,
+      "priceEvidence": "499",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "d-ella-goccia-izspaidu-olivu-oro-volume-1000ml-fa1425662c8e",
+      "identityKey": "d ella goccia izspaidu olivu oro|volume:1000ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p15-412e8d21",
       "name": "PAKAIŠI KITTY CLEAN 5 l",
       "brand": "Kitty Clean",
@@ -6804,6 +7325,33 @@
       "pdfPage": 16,
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "299",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "paprika-sarkana-mass-1000g-34780aeec5c7",
+      "identityKey": "paprika sarkana|mass:1000g"
+    },
+    {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-e3b94868",
+      "name": "PAPRIKA sarkanā 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
       "store": "mego",
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
@@ -8135,6 +8683,34 @@
       "identityKey": "apvalka bernu bez sardeles|mass:450g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-0069ebd4",
+      "name": "SARDĪNES LATFISH tomātu mērcē 240/144 g",
+      "brand": "LATFISH",
+      "packageSize": "144 g",
+      "price": 0.89,
+      "regularPrice": 1.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 50,
+      "priceEvidence": "089",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "240-latfish-merce-sardines-tomatu-mass-144g-dd14cb14a2cf",
+      "identityKey": "240 latfish merce sardines tomatu|mass:144g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p12-995f8f97",
       "name": "SAULESPUĶU SĒKLAS BC lobitas, ceptas dažādi veidi 80 g",
       "brand": "BC",
@@ -8624,6 +9200,34 @@
       "identityKey": "45 siers tilsit|mass:1000g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-4130a7d8",
+      "name": "SIERS TILSIT 45% 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 5.99,
+      "regularPrice": 7.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 25,
+      "priceEvidence": "599",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "45-siers-tilsit-mass-1000g-9647c94133ab",
+      "identityKey": "45 siers tilsit|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p3-ba8e3bbb",
       "name": "Siļķu fileja DĒSĒ 220/170 g",
       "brand": "DĒSĒ",
@@ -9096,6 +9700,34 @@
       "identityKey": "skudrupuznis torte|mass:950g"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-730ec316",
+      "name": "TORTE ZEMENU-BIEZPIENA Latvijas Maiznieks 730 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "730 g",
+      "price": 8.99,
+      "regularPrice": 11.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 21,
+      "priceEvidence": "899",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "biezpiena-latvijas-maiznieks-torte-zemenu-mass-730g-73ef7261bd0a",
+      "identityKey": "biezpiena latvijas maiznieks torte zemenu|mass:730g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p7-d4ebaf96",
       "name": "TOSTERMAIZE DRUVA 500 g",
       "brand": "Druva",
@@ -9227,6 +9859,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-49-p14-1206f176.jpg",
       "canonicalProductId": "8-family-grite-papirs-rulli-tualetes-a54b67050db2",
       "identityKey": "8 family grite papirs rulli tualetes|"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-0832cb04",
+      "name": "TUALETES PAPĪRS WELOUR 3 kārtas, 8 rullī",
+      "brand": "WELOUR",
+      "packageSize": "",
+      "price": 2.49,
+      "regularPrice": 4.09,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.742,
+        0.769,
+        0.989,
+        0.947
+      ],
+      "cardName": "MEGO KARTI",
+      "priceEvidence": "249",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-0832cb04.jpg",
+      "canonicalProductId": "3-8-kartas-papirs-rulli-tualetes-welour-93a87d4561bc",
+      "identityKey": "3 8 kartas papirs rulli tualetes welour|"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p2-0832cb04",
@@ -10170,6 +10837,34 @@
       "identityKey": "1 angoras paris sieviesu vai viriesu zekes|"
     },
     {
+      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p16-de7effbe",
+      "name": "Zekes AṄGORAS sieviešu vai vīriešu dažādi veidi un izmēri 1 pāris",
+      "brand": "AṄGORAS",
+      "packageSize": "",
+      "price": 0.79,
+      "regularPrice": 1.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "kas-labs-sonedel-buklets-nr-48",
+      "campaignId": "kas-labs-sonedel-buklets-nr-48",
+      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-23",
+      "validUntil": "2026-11-29",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 57,
+      "priceEvidence": "079",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-angoras-dazadi-izmeri-paris-sieviesu-un-vai-veidi-vi-61ade31fc2ec",
+      "identityKey": "1 angoras dazadi izmeri paris sieviesu un vai veidi viriesu zekes|"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p5-7c7ebba6",
       "name": "ZEMEŅU DESERTS 1 kg",
       "brand": null,
@@ -10904,6 +11599,41 @@
       },
       "canonicalProductId": "3-konfektes-pure-sokolades-trifeles-veidi-mass-1000g-717cc6d5e177",
       "identityKey": "3 konfektes pure sokolades trifeles veidi|mass:1000g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-c2b3f1bd",
+      "name": "ŠPROTES OLD RIGA ellā 160/112 g",
+      "brand": "OLD RIGA",
+      "packageSize": "112 g",
+      "price": 2.29,
+      "regularPrice": 3.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W49.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-01",
+      "validUntil": "2026-12-03",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.744,
+        0.399,
+        0.977,
+        0.577
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "229",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-c2b3f1bd.jpg",
+      "canonicalProductId": "160-ella-old-riga-sprotes-mass-112g-923c759db71f",
+      "identityKey": "160 ella old riga sprotes|mass:112g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-49-p2-c2b3f1bd",
@@ -11983,22 +12713,6 @@
         "price": null
       },
       "reviewReason": "percent_only"
-    },
-    {
-      "offerId": "mego-kas-labs-sonedel-buklets-nr-48-p15-f62fbf4f",
-      "name": "maltā",
-      "price": 9.49,
-      "regularPrice": 12.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "kas-labs-sonedel-buklets-nr-48",
-      "campaignId": "kas-labs-sonedel-buklets-nr-48",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W48.pdf",
-      "pdfPage": 16,
-      "validFrom": "2026-11-23",
-      "validUntil": "2026-11-29",
-      "store": "mego",
-      "reviewReason": "weak_name"
     },
     {
       "offerId": "mego-brivdienas-jasvin-p1-3ac15a79",
@@ -13254,9 +13968,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 358,
-    "uniqueProducts": 350,
-    "reviewOffers": 71,
+    "offerVariants": 382,
+    "uniqueProducts": 361,
+    "reviewOffers": 70,
     "catalogues": 4
   }
 }
