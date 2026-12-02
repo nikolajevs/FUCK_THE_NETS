@@ -47,6 +47,11 @@ try:
 except ModuleNotFoundError:
     from vision_price_check import annotate_vision_price_check
 
+try:
+    from scripts import usage_history
+except ModuleNotFoundError:
+    import usage_history
+
 API_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 DEFAULT_MODEL = "gemini-3.5-flash-lite"
 # Daily free-tier budgets change; keep a persistent ledger so repeated runs
@@ -209,6 +214,8 @@ def _save_ledger(ledger: dict) -> None:
         path.write_text(json.dumps(ledger, indent=2) + "\n", encoding="utf-8")
     except OSError as exc:
         print(f"Warning: cannot write Gemini usage ledger: {exc}")
+    # Keep the per-day history for the admin charts in sync with the ledger.
+    usage_history.record_gemini(str(ledger.get("date") or ""), ledger.get("requests", 0))
 
 
 LOCK_TIMEOUT_SECONDS = 120

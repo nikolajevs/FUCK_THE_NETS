@@ -573,6 +573,15 @@ the counter uses UTC dates). Qwen runs locally and has no API request quota, so
 the panel reports suggestions saved in the feeds and the remaining Maxima/Spar
 review queue instead.
 
+The overview also charts per-day model usage for the last 1 / 3 / 7 / 30 days
+from `data/usage-history.json`: Gemini API requests mirror the daily ledger on
+every save (`scripts/usage_history.py`), while the local Qwen steps record card
+suggestions (`qwen_pdf_review.py`) and booklet pages (`booklet_vision.py`).
+Days older than 45 are pruned. The file was bootstrapped from the git history of
+`data/gemini-usage.json` and the Qwen answers in `data/vision-cache/`; rebuild or
+repair it with `python scripts/build_usage_history.py`. Qwen card counts start
+on 2026-12-02 (suggestions in the feeds carry no timestamps).
+
 The site is static, so edits are stored in the browser's local IndexedDB draft
 store. Use **Download changes** to export one edited feed as JSON or several as a
 ZIP, then replace the matching files in `data/` and commit them. Imported feeds
