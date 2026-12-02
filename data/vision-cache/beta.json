@@ -647,7 +647,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:0f8e5c475885c2303cb59a9a93b548695d3a8076241b087878d5ca36d6935466|v2-6cb6e819": {
    "at": "2026-12-02",
@@ -1336,7 +1336,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:19e9bd99026de3f612731a83aa16a5298e9ab4e2a24a48267f96caaf4fd2941a|v2-6cb6e819": {
    "at": "2026-11-29",
@@ -2462,7 +2462,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:61c65a2f4849f4fb1c5f4c763c1e6ac027fc36ef5dac1c05b8f5b2f7d86c75b5|v2-6cb6e819": {
    "at": "2026-11-29",
@@ -3565,6 +3565,635 @@
    },
    "usedAt": "2026-11-30"
   },
+  "img:64a85091d65c39198635de5ad428a7a97e705f0ad95756d047d260504283cc68|v2-6cb6e819": {
+   "at": "2026-12-03",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       21,
+       15,
+       191,
+       119
+      ],
+      "brand": "Bella",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 39,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bella for Teens",
+      "packageSize": null,
+      "price": 1.49,
+      "regularPrice": 2.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       23,
+       123,
+       192,
+       256
+      ],
+      "brand": "Bella",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 31,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bella Panty",
+      "packageSize": null,
+      "price": 1.49,
+      "regularPrice": 2.15,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       22,
+       261,
+       192,
+       405
+      ],
+      "brand": "OB",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 26,
+      "evidence": "2,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Hig. tamponi OB",
+      "packageSize": "4 veidi",
+      "price": 2.19,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       22,
+       410,
+       191,
+       553
+      ],
+      "brand": "Always",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 15,
+      "evidence": "1,75",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Hig. paketes Always",
+      "packageSize": "3 veidi",
+      "price": 1.75,
+      "regularPrice": 2.05,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       21,
+       557,
+       192,
+       700
+      ],
+      "brand": "Grite",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 49,
+      "evidence": "0,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Produkcija Grite",
+      "packageSize": "dažādi veidi",
+      "price": 0.89,
+      "regularPrice": 1.75,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       21,
+       703,
+       191,
+       833
+      ],
+      "brand": "Papia",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 41,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Papīra dvieļi Papia",
+      "packageSize": "1,99 €/rullis",
+      "price": 1.99,
+      "regularPrice": 3.35,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       22,
+       836,
+       192,
+       987
+      ],
+      "brand": "Serla",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 23,
+      "evidence": "3,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes papīrs Serla",
+      "packageSize": "8 rullji",
+      "price": 3.79,
+      "regularPrice": 4.95,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       18,
+       383,
+       211
+      ],
+      "brand": "Huggies",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 28,
+      "evidence": "7,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Produkcija Huggies",
+      "packageSize": "dažādi veidi",
+      "price": 7.49,
+      "regularPrice": 10.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       213,
+       383,
+       396
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 45,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pleds",
+      "packageSize": "160*200cm",
+      "price": 8.99,
+      "regularPrice": 16.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       400,
+       383,
+       551
+      ],
+      "brand": "Dr.Sante",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 66,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sejas kopš. līdz. Dr.Sante",
+      "packageSize": "dažādi veidi",
+      "price": 2.49,
+      "regularPrice": 7.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       553,
+       383,
+       705
+      ],
+      "brand": "Eci Barber",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 35,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Matu laka vai vasks Eci Barber",
+      "packageSize": "4 veidi",
+      "price": 2.99,
+      "regularPrice": 4.65,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       709,
+       383,
+       838
+      ],
+      "brand": "Pure Line",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 44,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Produkcija Pure Line",
+      "packageSize": "dažādi veidi",
+      "price": 1.49,
+      "regularPrice": 2.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       202,
+       841,
+       383,
+       987
+      ],
+      "brand": "Innamore",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 33,
+      "evidence": "5,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zeķbikses Innamore",
+      "packageSize": "5,29 €/gab",
+      "price": 5.29,
+      "regularPrice": 7.9,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       392,
+       14,
+       572,
+       142
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 15,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vējstiklu mazg. līdzeklis -20C",
+      "packageSize": "4l, 1,25 €/l",
+      "price": 4.99,
+      "regularPrice": 5.9,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       144,
+       572,
+       307
+      ],
+      "brand": "Eveline",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 32,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kréms Eveline",
+      "packageSize": "3 veidi, 50ml, 25,80 €/l",
+      "price": 1.29,
+      "regularPrice": 1.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       310,
+       572,
+       441
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 55,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siev. legingi vai zeķbikses",
+      "packageSize": "3,99 €/gab",
+      "price": 3.99,
+      "regularPrice": 8.9,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       444,
+       572,
+       557
+      ],
+      "brand": "Taft",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 27,
+      "evidence": "4,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Matu laka vai putas Taft",
+      "packageSize": "4 veidi, 250ml, 200ml, cenas no 17,16 €/l",
+      "price": 4.29,
+      "regularPrice": 5.85,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       560,
+       572,
+       701
+      ],
+      "brand": "Elitan",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 39,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Matu krēmkrāsa Elitan",
+      "packageSize": "dažādi veidi, 2,39 €/gab",
+      "price": 2.39,
+      "regularPrice": 3.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       705,
+       572,
+       850
+      ],
+      "brand": "Palmolive",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 39,
+      "evidence": "4,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dušas želeja Palmolive",
+      "packageSize": "2 veidi 500ml, 8,58 €/l",
+      "price": 4.29,
+      "regularPrice": 6.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       393,
+       853,
+       572,
+       987
+      ],
+      "brand": "Oshy",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 30,
+      "evidence": "2,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dušas želeja Oshy",
+      "packageSize": "3 veidi, 400ml, 6,98 €/l",
+      "price": 2.79,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       581,
+       14,
+       761,
+       158
+      ],
+      "brand": "Mayeri",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 29,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cauruļu tír. lídz. Mayeri",
+      "packageSize": "1l, 1,49 €/l",
+      "price": 1.49,
+      "regularPrice": 2.09,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       581,
+       161,
+       761,
+       322
+      ],
+      "brand": "Domestos",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 42,
+      "evidence": "2,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes tīrīšanas lídz. Domestos",
+      "packageSize": "2 veidi, 750ml, 3,72 €/l",
+      "price": 2.79,
+      "regularPrice": 4.85,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       581,
+       325,
+       761,
+       495
+      ],
+      "brand": "Bingo",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 30,
+      "evidence": "1,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Trauku mazg. lídz. Bingo",
+      "packageSize": "2 veidi, 400ml, 2,98 €/l",
+      "price": 1.19,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       581,
+       499,
+       761,
+       664
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 28,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tējas svece",
+      "packageSize": "dažādi veidi 1,29 €/gab",
+      "price": 1.29,
+      "regularPrice": 1.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       581,
+       668,
+       761,
+       987
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "-40%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Plastmasas izstrādājumi",
+      "packageSize": "dažādi veidi",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       14,
+       951,
+       152
+      ],
+      "brand": "Bref",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 38,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes bloks Bref",
+      "packageSize": "4 veidi 50g",
+      "price": 1.49,
+      "regularPrice": 2.09,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       155,
+       951,
+       299
+      ],
+      "brand": "ACE",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 33,
+      "evidence": "1,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Produkcija ACE",
+      "packageSize": "5 veidi",
+      "price": 1.89,
+      "regularPrice": 2.85,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       303,
+       951,
+       452
+      ],
+      "brand": "Sano",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 43,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Produkcija Sano",
+      "packageSize": "dažādi veidi",
+      "price": 2.49,
+      "regularPrice": 4.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       456,
+       951,
+       630
+      ],
+      "brand": "Astonish",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "3,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tīrīšanas lídz. Astonish",
+      "packageSize": "dažādi veidi 750ml, 4,39 €/l",
+      "price": 3.29,
+      "regularPrice": 5.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       634,
+       951,
+       806
+      ],
+      "brand": "Energizer",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Baterijas Energizer",
+      "packageSize": "2 veidi, AA, AAA, 8gab./iep., 0,62 €/gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       809,
+       951,
+       987
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 38,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vannas bumba",
+      "packageSize": "3 veidi, 75g, 13,20 €/kg",
+      "price": 0.99,
+      "regularPrice": 1.59,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-03"
+  },
   "img:6c7aaffd868c1a71d3e9dbdb079be71b2638bb88d8ccaf416f0ff293f68b212e|v2-6cb6e819": {
    "at": "2026-12-02",
    "model": "gemini-3.5-flash-lite (Gemini API)",
@@ -4272,7 +4901,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:7a0e2f669e48996c5c8e2841d031b406196458fc6df84f3a41c251f0747dd382|v2-6cb6e819": {
    "at": "2026-11-29",
@@ -5459,7 +6088,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:b10f7e0f49f4420fc8344225e99d694ae16947cdb12ef4d0d5384d8135a61ddf|v2-6cb6e819": {
    "at": "2026-12-02",
@@ -6208,7 +6837,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:b1a1134461347c1c896906f4d09f86cdcb6ff3b302d26fdd1894351855ae0359|v2-6cb6e819": {
    "at": "2026-11-29",
@@ -8928,7 +9557,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-02"
+   "usedAt": "2026-12-03"
   },
   "img:f8986fe371e5d678ea70e1d29db0e1d6f96c0ee811e11d3c55b8d01fc92ee04d|v2-6cb6e819": {
    "at": "2026-11-29",
