@@ -354,3 +354,50 @@ h1, h2, h3, p { overflow-wrap: anywhere; }
   .editor-action-right .action-button { flex: 1; }
   .admin-footer { flex-direction: column; gap: 4px; }
 }
+
+/* Scraper journal (logs.html) */
+.log-shell { min-height: 100vh; }
+.log-topbar { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 16px; padding: 0 36px; background: var(--sidebar); }
+.log-brand { margin: 0; }
+.log-nav { display: flex; gap: 18px; }
+.log-nav a { color: #b7d8c2; font-size: 11px; font-weight: 700; text-decoration: none; }
+.log-nav a:hover { color: #fff; }
+.log-main { max-width: 1060px; margin: 0 auto; padding: 0 36px; }
+.log-toolbar { display: flex; align-items: center; gap: 9px; margin-bottom: 16px; }
+.log-search { flex: 1; }
+.log-count { color: #8e9991; font-size: 10px; white-space: nowrap; }
+.log-runs { display: grid; gap: 10px; padding-bottom: 8px; }
+.log-run { border: 1px solid #e8ece8; border-radius: 12px; background: #fff; box-shadow: 0 2px 9px #182a1d06; overflow: hidden; }
+.log-run-head { display: flex; width: 100%; align-items: center; gap: 10px; padding: 13px 16px; border: 0; background: transparent; text-align: left; }
+.log-run-head:hover { background: #f7faf7; }
+.log-run-caret { color: #9aa89f; font-size: 12px; transition: transform .15s; }
+.log-run.is-open .log-run-caret { transform: rotate(90deg); }
+.log-run-time { color: #29382e; font: 800 13px/1.2 Manrope, sans-serif; letter-spacing: -.2px; white-space: nowrap; }
+.log-run-chips { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; margin-left: auto; color: #8e9991; font-size: 9px; }
+.log-chip-sep { color: #ccd4cd; }
+.log-chip-ok { color: #398050; font-weight: 700; }
+.log-chip-problem { color: #bf8c42; font-weight: 700; }
+.log-chip-muted { color: #9aa39d; }
+.log-run-body { border-top: 1px solid #eef1ee; padding: 6px 16px 12px; }
+.log-store { padding: 8px 0; border-bottom: 1px solid #f2f5f2; }
+.log-store:last-child { border-bottom: 0; }
+.log-store-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.log-store-row .table-status { min-width: 132px; font-size: 9px; }
+.log-store-name { color: #29382e; font-size: 11px; font-weight: 700; }
+.log-store-facts { color: #8e9991; font-size: 9px; }
+.log-toggle { margin-left: auto; padding: 4px 9px; border: 1px solid #e2e8e3; border-radius: 7px; background: #fff; color: #5d6b61; font-size: 9px; font-weight: 700; }
+.log-toggle:hover { border-color: #b7cbbd; background: #f8faf8; }
+.log-nolog { margin-left: auto; color: #b3bcb5; font-size: 8px; }
+.log-notes { margin: 5px 0 0 142px; color: #a5762f; font-size: 9px; line-height: 1.5; }
+.log-pre { max-height: 340px; margin: 8px 0 2px; padding: 10px 12px; overflow: auto; border-radius: 8px; background: #17231d; color: #c9d6cc; font: 10px/1.6 ui-monospace, SFMono-Regular, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.log-pre mark { background: #e5b76b; color: #201a0e; border-radius: 2px; }
+.log-footer { margin-top: 18px; }
+@media (max-width: 860px) {
+  .log-topbar { padding: 0 16px; }
+  .log-main { padding: 0 16px; }
+  .log-toolbar { flex-wrap: wrap; }
+  .log-search { flex-basis: 100%; }
+  .log-notes { margin-left: 0; }
+  .log-run-chips { margin-left: 0; flex-basis: 100%; }
+  .log-run-head { flex-wrap: wrap; }
+}

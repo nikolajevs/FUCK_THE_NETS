@@ -590,6 +590,16 @@ card moves it from `reviewOffers` to `offers`; rejecting it archives it under
 `rejectedOffers` in the exported feed. After publishing exported data, use
 **Reset** to clear the browser's cached drafts and load the updated feed files.
 
+## Scraper journal
+
+`logs.html` (linked from the admin sidebar) lists every workflow run: per-store
+health status, offer counts, notes and the scraper's own output. Full logs come
+from `data/scraper-log.json`, which `run_scrapers.py` appends to via
+`scripts/scraper_log.py` (last 30 runs; per store the first 5 and last 115 output
+lines, 400 chars each, file capped at ~3 MB). Runs from before the journal
+existed are reconstructed on the page from the per-store history in
+`data/health.json` — with statuses and metrics but without output lines.
+
 ## Tests
 
 ```bash

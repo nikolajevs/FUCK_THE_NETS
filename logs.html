@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f5f2">
+  <meta name="description" content="Журнал запусков скраперов Atlaides Latvijā: статусы, здоровье фидов и логи.">
+  <title>Журнал скраперов — Atlaides Latvijā</title>
+  <link rel="stylesheet" href="admin.css">
+  <script src="logs.js" defer></script>
+</head>
+<body>
+  <div class="log-shell">
+    <header class="log-topbar">
+      <a class="admin-brand log-brand" href="./admin.html" aria-label="К панели управления">
+        <span class="brand-mark">%</span>
+        <span>Atlaides<span class="brand-sub">ЖУРНАЛ СКРАПЕРОВ</span></span>
+      </a>
+      <nav class="log-nav" aria-label="Навигация">
+        <a href="./admin.html">← Панель управления</a>
+        <a href="./">Витрина ↗</a>
+      </nav>
+    </header>
+
+    <main class="log-main">
+      <div class="page-heading">
+        <div>
+          <p class="eyebrow">АВТОМАТИЧЕСКИЕ ЗАПУСКИ</p>
+          <h1>Журнал скраперов</h1>
+          <p class="heading-subtitle">Каждый запуск workflow: статусы магазинов, здоровье фидов и вывод скраперов.</p>
+        </div>
+        <div class="date-chip"><span class="calendar-icon">▦</span><span id="logUpdated">Загрузка…</span></div>
+      </div>
+
+      <div class="log-toolbar">
+        <label class="queue-search log-search"><span aria-hidden="true">⌕</span><input type="search" id="logSearch" placeholder="Поиск по магазину, заметкам и строкам лога…"></label>
+        <label class="select-wrap"><span class="sr-only">Магазин</span><select id="logStore"><option value="all">Все магазины</option></select></label>
+        <label class="select-wrap"><span class="sr-only">Статус</span><select id="logStatus">
+          <option value="all">Любой статус</option>
+          <option value="problem">Только проблемы</option>
+          <option value="ok">В норме</option>
+          <option value="degraded">Есть отклонения</option>
+          <option value="failed">Ошибка скрапера</option>
+          <option value="restored">Возвращён прошлый фид</option>
+        </select></label>
+        <span class="log-count" id="logCount">—</span>
+      </div>
+
+      <div class="log-runs" id="logRuns"><div class="queue-empty">Загружаем журнал…</div></div>
+
+      <footer class="admin-footer log-footer"><span>data/scraper-log.json · data/health.json</span><span>Запуски без логов восстановлены из истории здоровья фидов</span></footer>
+    </main>
+  </div>
+</body>
+</html>

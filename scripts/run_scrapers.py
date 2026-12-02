@@ -21,7 +21,8 @@ Before scraping, the runner rewrites the ``data/stores.json`` manifest the site
 and the admin panel load their feeds from and keeps every feed's bytes. After
 scraping, ``feed_health.check_feeds`` compares each new feed with the one it
 replaced, restores feeds that broke, appends the run to ``data/health.json`` and
-adds a health table to the job summary.
+adds a health table to the job summary. ``scraper_log.record_run`` keeps the
+run's output lines in ``data/scraper-log.json`` for the site's log page.
 
 Output is collected per scraper and printed as one collapsible log group as
 soon as that scraper finishes, each line prefixed with its elapsed time; a
@@ -40,10 +41,11 @@ from datetime import datetime
 from pathlib import Path
 
 try:
-    from scripts import feed_health
+    from scripts import feed_health, scraper_log
     from scripts.stores import STORES, Store, write_manifest
 except ModuleNotFoundError:
     import feed_health
+    import scraper_log
     from stores import STORES, Store, write_manifest
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -199,12 +201,16 @@ def main(argv: list[str] | None = None) -> int:
     snapshot = feed_health.snapshot_feeds(stores)
     start = time.monotonic()
     results = run_lanes(lanes_from(stores))
-    table = summary_table(results, time.monotonic() - start)
+    wall_seconds = time.monotonic() - start
+    table = summary_table(results, wall_seconds)
     print(table)
 
     # Compare every new feed with the one it replaced; restore broken ones.
     reports = feed_health.check_feeds(snapshot, scraper_status(results, stores), stores)
-    feed_health.update_history(reports, datetime.now().astimezone().isoformat(timespec="seconds"))
+    now = datetime.now().astimezone().isoformat(timespec="seconds")
+    feed_health.update_history(reports, now)
+    # The same timestamp keys the run in data/health.json and the journal.
+    scraper_log.record_run(results, reports, now, wall_seconds, stores)
     health_table = feed_health.summary_table(reports)
     print(health_table)
 
