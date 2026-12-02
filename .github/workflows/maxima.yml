@@ -40,7 +40,7 @@ jobs:
                 run_scrapers=false
                 while IFS= read -r path; do
                   case "$path" in
-                    index.html|admin.html|styles.css|admin.css|app.js|admin.js|README.md|.github/workflows/maxima.yml) ;;
+                    index.html|admin.html|logs.html|styles.css|admin.css|app.js|admin.js|logs.js|README.md|.github/workflows/maxima.yml) ;;
                     *) run_scrapers=true; break ;;
                   esac
                 done <<< "$changed_files"
@@ -54,6 +54,7 @@ jobs:
         run: |
           node --check app.js
           node --check admin.js
+          node --check logs.js
 
   update-data:
     needs: detect-changes
