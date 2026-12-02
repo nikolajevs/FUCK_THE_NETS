@@ -14,6 +14,9 @@ async function loadFeedSources() {
 const state = {
   feeds: new Map(),
   ledger: null,
+  // data/usage-history.json: per-day model usage for the overview chart.
+  usageHistory: null,
+  usageRange: 7,
   // data/health.json: each store's feed health from the last scraper runs.
   health: null,
   selectedKey: "",
@@ -261,6 +264,65 @@ function updateAiStats() {
   document.querySelector("#aiUpdated").textContent = state.ledger?.date
     ? `Счётчик запросов: ${formatDate(state.ledger.date)} · результаты из загруженных фидов`
     : "Результаты из загруженных файлов проекта";
+  renderUsageChart();
+}
+
+function usageDays(range) {
+  const days = [];
+  const today = new Date().toISOString().slice(0, 10);
+  for (let offset = range - 1; offset >= 0; offset--) {
+    const date = new Date(Date.now() - offset * 86400000).toISOString().slice(0, 10);
+    const entry = state.usageHistory?.days?.[date];
+    let gemini = Math.max(0, Number(entry?.gemini) || 0);
+    const liveLedger = date === today && state.ledger?.date === today && Number.isFinite(Number(state.ledger.requests));
+    if (liveLedger) gemini = Math.max(gemini, Math.max(0, Number(state.ledger.requests)));
+    const qwenCards = Math.max(0, Number(entry?.qwenCards) || 0);
+    const qwenPages = Math.max(0, Number(entry?.qwenPages) || 0);
+    days.push({ date, gemini, qwenCards, qwenPages, qwen: qwenCards + qwenPages, hasData: Boolean(entry) || liveLedger });
+  }
+  return days;
+}
+
+function niceCeil(value) {
+  if (value <= 10) return 10;
+  const power = 10 ** Math.floor(Math.log10(value));
+  for (const step of [1, 2, 5, 10]) {
+    if (value <= step * power) return step * power;
+  }
+  return 10 * power;
+}
+
+function renderUsageChart() {
+  const chart = document.querySelector("#usageChart");
+  const totals = document.querySelector("#usageTotals");
+  if (!chart || !totals) return;
+  const range = state.usageRange;
+  const days = usageDays(range);
+  const geminiTotal = days.reduce((sum, day) => sum + day.gemini, 0);
+  const qwenTotal = days.reduce((sum, day) => sum + day.qwen, 0);
+  const peak = days.reduce((best, day) => (day.gemini + day.qwen > best.gemini + best.qwen ? day : best), days[0]);
+  const shortDate = value => `${value.slice(8, 10)}.${value.slice(5, 7)}`;
+  const periodLabel = range === 1 ? "сегодня" : `за ${range} ${range === 3 ? "дня" : "дней"}`;
+  totals.innerHTML = `
+    <div class="usage-total"><span><i class="legend-dot legend-gemini"></i>Gemini · ${periodLabel}</span><strong>${formatCount(geminiTotal)}</strong><em>запросов к API</em></div>
+    <div class="usage-total"><span><i class="legend-dot legend-qwen"></i>Qwen · ${periodLabel}</span><strong>${formatCount(qwenTotal)}</strong><em>локальных прогонов</em></div>
+    <div class="usage-total"><span>Пиковый день</span><strong>${formatCount(peak.gemini + peak.qwen)}</strong><em>${shortDate(peak.date)} · сумма за день</em></div>`;
+  const max = niceCeil(Math.max(1, ...days.map(day => Math.max(day.gemini, day.qwen))));
+  const height = value => Math.max(0, Math.min(100, value / max * 100));
+  const cols = days.map((day, index) => {
+    const label = range <= 7 || index % 5 === 0 || index === days.length - 1 ? shortDate(day.date) : "";
+    const title = day.hasData
+      ? `${formatDate(day.date)} — Gemini: ${day.gemini} запросов; Qwen: ${day.qwen} (карточки ${day.qwenCards}, страницы ${day.qwenPages})`
+      : `${formatDate(day.date)} — нет данных`;
+    return `<div class="usage-col${day.hasData ? "" : " is-empty"}" title="${escapeHtml(title)}"><div class="usage-bars"><i class="usage-bar bar-gemini" style="height:${height(day.gemini)}%"></i><i class="usage-bar bar-qwen" style="height:${height(day.qwen)}%"></i></div><span class="usage-xlabel">${label}</span></div>`;
+  }).join("");
+  chart.innerHTML = `<div class="usage-plot" data-days="${range}"><div class="usage-yaxis"><span>${formatCount(max)}</span><span>${formatCount(Math.round(max / 2))}</span><span>0</span></div><div class="usage-cols">${cols}</div></div>`;
+  const note = document.querySelector("#usageNote");
+  if (note) {
+    note.textContent = state.usageHistory?.updatedAt
+      ? `История обновлена ${formatDate(state.usageHistory.updatedAt)} · data/usage-history.json`
+      : "Файл истории недоступен — показан сегодняшний счётчик";
+  }
 }
 
 function updateFeedSelectors() {
@@ -755,6 +817,12 @@ async function loadFeeds() {
   } catch (error) {
     console.warn("Could not load Gemini request ledger", error);
   }
+  try {
+    const response = await fetch("data/usage-history.json", { cache: "no-store" });
+    if (response.ok) state.usageHistory = await response.json();
+  } catch (error) {
+    console.warn("Could not load model usage history", error);
+  }
   document.querySelector("#todayLabel").textContent = new Intl.DateTimeFormat("ru-RU", { day: "numeric", month: "long", year: "numeric" }).format(new Date());
   updateAll();
   const loaded = [...state.feeds.values()].filter(feed => !feed.error).length;
@@ -829,6 +897,17 @@ document.querySelector("#fileInput").addEventListener("change", event => {
   event.target.value = "";
 });
 document.querySelector("#refreshButton").addEventListener("click", () => window.location.reload());
+document.querySelector("#usageRange").addEventListener("click", event => {
+  const button = event.target.closest("[data-days]");
+  if (!button) return;
+  state.usageRange = Number(button.dataset.days) || 7;
+  document.querySelectorAll("#usageRange button").forEach(item => {
+    const active = item === button;
+    item.classList.toggle("is-active", active);
+    item.setAttribute("aria-pressed", String(active));
+  });
+  renderUsageChart();
+});
 document.querySelector("#sourceRows").addEventListener("click", event => {
   const row = event.target.closest("[data-select-feed]");
   if (!row) return;

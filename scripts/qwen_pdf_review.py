@@ -27,6 +27,11 @@ try:
 except ModuleNotFoundError:  # Running the file directly from the scripts/ directory.
     from vision_price_check import annotate_vision_price_check
 
+try:
+    from scripts import usage_history
+except ModuleNotFoundError:
+    import usage_history
+
 
 MODEL_LABEL = "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)"
 ANSI_ESCAPE_RE = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
@@ -229,6 +234,8 @@ def add_qwen_review_suggestions(
     finally:
         document.close()
 
+    if attached:
+        usage_history.record_qwen(cards=attached)
     return attached
 
 

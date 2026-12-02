@@ -75,6 +75,21 @@
               <div class="ai-foot"><span>Считаются подсказки, сохранённые в фидах</span><span>Дневная квота API: <strong>не применяется</strong></span></div>
             </article>
           </div>
+
+          <article class="ai-card usage-card">
+            <div class="usage-head">
+              <div><h3>Использование по дням</h3><p>Запросы Gemini к API и локальные прогоны Qwen3-VL</p></div>
+              <div class="usage-range" id="usageRange" role="group" aria-label="Период графика">
+                <button type="button" data-days="1" aria-pressed="false">1 день</button>
+                <button type="button" data-days="3" aria-pressed="false">3 дня</button>
+                <button type="button" data-days="7" class="is-active" aria-pressed="true">7 дней</button>
+                <button type="button" data-days="30" aria-pressed="false">30 дней</button>
+              </div>
+            </div>
+            <div class="usage-totals" id="usageTotals"></div>
+            <div class="usage-chart" id="usageChart"><div class="usage-empty">Загружаем историю использования…</div></div>
+            <div class="ai-foot usage-foot"><span id="usageNote">История: data/usage-history.json</span><span>Даты в UTC · карточки Qwen учитываются с 02.12.2026</span></div>
+          </article>
         </section>
 
         <section class="sources-section" aria-labelledby="sourcesHeading">

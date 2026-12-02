@@ -63,6 +63,7 @@ try:
         wait_turn,
     )
     from scripts.stores import ROOT, Store, by_id
+    from scripts import usage_history
 except ModuleNotFoundError:
     from common import fold, is_alcohol_name, riga_today
     from gemini_pdf_review import (
@@ -70,6 +71,7 @@ except ModuleNotFoundError:
         wait_turn,
     )
     from stores import ROOT, Store, by_id
+    import usage_history
 
 PROMPT_VERSION = "2"
 CACHE_DIR = ROOT / "data" / "vision-cache"
@@ -756,6 +758,7 @@ def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR,
     (``BOOKLET_VISION_QWEN_MINUTES``, default 45); the rest waits for the
     next day's Gemini quota.
     """
+    record_usage = run is None  # tests pass a fake runner; only real runs count
     run = run or qwen_runner()
     if run is None:
         print("Warning: llama.cpp or Qwen model files unavailable; pages stay pending")
@@ -765,6 +768,7 @@ def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR,
     deadline = clock() + minutes * 60
     caches: dict[str, VisionCache] = {}
     updated: set[str] = set()
+    pages_read = 0
     queue = pending_queue(pending_dir)
     for done, (store, sidecar) in enumerate(queue):
         if clock() >= deadline:
@@ -784,11 +788,14 @@ def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR,
         cache = caches.setdefault(store.id, VisionCache(store.id, cache_dir))
         cache.put(meta["key"], result, QWEN_LABEL)
         updated.add(store.id)
+        pages_read += 1
         sidecar.unlink(missing_ok=True)
         image.unlink(missing_ok=True)
         print(f"  {store.label} page {meta.get('number')}: {len(result['results'])} cards (Qwen)")
     for cache in caches.values():
         cache.save()
+    if record_usage and pages_read:
+        usage_history.record_qwen(pages=pages_read)
     return updated
 
 
