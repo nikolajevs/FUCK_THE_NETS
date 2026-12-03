@@ -19690,6 +19690,411 @@
     ]
    },
    "usedAt": "2026-11-30"
+  },
+  "pdf:def57cfa9a0888f99cbde3ff0b851f4242c8ca6f220b0e63e6f1b59562af8c56:p1|v2-a1b81d56": {
+   "at": "2026-12-03",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       323,
+       48,
+       521,
+       491
+      ],
+      "brand": "BEN&JERRY'S",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 49 9 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Saldējums BEN&JERRY'S",
+      "packageSize": "360-406 g",
+      "price": 9.99,
+      "regularPrice": 2.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       323,
+       508,
+       521,
+       952
+      ],
+      "brand": "LAVAZZA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 32,
+      "evidence": "4 99 7,29 -32%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Maltā kafija LAVAZZA",
+      "packageSize": "250 g",
+      "price": 4.99,
+      "regularPrice": 7.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       533,
+       48,
+       732,
+       491
+      ],
+      "brand": "WELL DONE",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9 99 15 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Garneles WELL DONE PREMIUM",
+      "packageSize": "800 g",
+      "price": 15.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       533,
+       508,
+       732,
+       952
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 52,
+      "evidence": "10 99 22,99 -52%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Atlantijas laša fileja",
+      "packageSize": "1 kg",
+      "price": 10.99,
+      "regularPrice": 22.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-03"
+  },
+  "pdf:def57cfa9a0888f99cbde3ff0b851f4242c8ca6f220b0e63e6f1b59562af8c56:p2|v2-a1b81d56": {
+   "at": "2026-12-03",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        32,
+        47,
+        324,
+        491
+       ],
+       [
+        32,
+        508,
+        324,
+        952
+       ]
+      ],
+      "brand": "MEISTARA MARKA",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 20,
+      "evidence": "-20%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kulinārijas un konditorejas izstrādājumiem MEISTARA MARKA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        335,
+        47,
+        627,
+        491
+       ],
+       [
+        335,
+        508,
+        627,
+        952
+       ]
+      ],
+      "brand": "PERSIMON",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 55,
+      "evidence": "1.79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Hurma PERSIMON",
+      "packageSize": "1 kg",
+      "price": 1.79,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        335,
+        508,
+        627,
+        952
+       ]
+      ],
+      "brand": "MĀRUPE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 23,
+      "evidence": "1.69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Gurķi MiDi MĀRUPE",
+      "packageSize": "400 g",
+      "price": 1.69,
+      "regularPrice": 2.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        638,
+        47,
+        930,
+        491
+       ]
+      ],
+      "brand": "ARIMEX",
+      "cardName": "paldies",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pistācijas JUMBO ARIMEX",
+      "packageSize": "500 g",
+      "price": 6.49,
+      "regularPrice": 8.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        638,
+        508,
+        930,
+        952
+       ]
+      ],
+      "brand": "LEMBERG",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "7.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Melnie stores ikri LEMBERG",
+      "packageSize": "10 g",
+      "price": 7.99,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-03"
+  },
+  "pdf:def57cfa9a0888f99cbde3ff0b851f4242c8ca6f220b0e63e6f1b59562af8c56:p3|v2-a1b81d56": {
+   "at": "2026-12-03",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-03"
+  },
+  "pdf:def57cfa9a0888f99cbde3ff0b851f4242c8ca6f220b0e63e6f1b59562af8c56:p4|v2-a1b81d56": {
+   "at": "2026-12-03",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        34,
+        48,
+        314,
+        490
+       ],
+       [
+        34,
+        342,
+        85,
+        490
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Rotaļlietām (izņemot konstruktoriem LEGO)",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        34,
+        508,
+        314,
+        952
+       ],
+       [
+        34,
+        803,
+        85,
+        951
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Tekstila izstrādājumiem",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        324,
+        48,
+        607,
+        490
+       ],
+       [
+        324,
+        342,
+        376,
+        490
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Sadzīves ķīmijai",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        324,
+        508,
+        607,
+        952
+       ],
+       [
+        324,
+        803,
+        376,
+        951
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Mājsaimniecības precēm",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        618,
+        48,
+        901,
+        490
+       ],
+       [
+        618,
+        342,
+        670,
+        490
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Kosmētikai un personīgās higiēnas līdzekļiem (izņemot bērnu un zīdaiņu kosmētikai)",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        618,
+        508,
+        901,
+        952
+       ],
+       [
+        618,
+        803,
+        670,
+        951
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.85,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Tualetes papīram, papīra dvieļiem un salvetēm",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-03"
   }
  },
  "promptVersion": "2"
