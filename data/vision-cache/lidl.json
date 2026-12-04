@@ -16084,7 +16084,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p11|v2-040281a9": {
    "at": "2026-12-03",
@@ -16133,7 +16133,36 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p12|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       738,
+       645,
+       994,
+       910,
+       0.95,
+       "40 €"
+      ],
+      "brand": "LUPILU",
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Rotaļu virtuve vai darbagalds",
+      "packageSize": null,
+      "price": 40.0,
+      "regularPrice": 49.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p13|v2-040281a9": {
    "at": "2026-12-03",
@@ -16202,7 +16231,76 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p14|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       26,
+       18,
+       632,
+       494
+      ],
+      "brand": "LUPIILU",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPIILU Rotaļu kases aparāts vai kafejnīcas piederumi",
+      "packageSize": null,
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       43,
+       521,
+       632,
+       992
+      ],
+      "brand": "LUPIILU",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPIILU Pārtikas produktu komplekts",
+      "packageSize": null,
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       634,
+       0,
+       983,
+       1000
+      ],
+      "brand": "VILEDA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "VILEDA Uzkopšanas piederumi bērniem",
+      "packageSize": null,
+      "price": 19.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p15|v2-040281a9": {
    "at": "2026-12-03",
@@ -16251,7 +16349,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p16|v2-040281a9": {
    "at": "2026-12-02",
@@ -16280,7 +16378,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p17|v2-040281a9": {
    "at": "2026-12-02",
@@ -16349,7 +16447,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p18|v2-040281a9": {
    "at": "2026-12-02",
@@ -16398,7 +16496,247 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p19|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p1|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       674,
+       78,
+       965,
+       485,
+       0.95,
+       "29 €"
+      ],
+      "brand": "LEXIBOOK",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEXIBOOK Bilingvāls valodu apguves portatīvais dators",
+      "packageSize": "1 gab.",
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       714,
+       499,
+       965,
+       994,
+       0.95,
+       "30 €"
+      ],
+      "brand": "CRELANDO",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "packageSize": "Komplekts",
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p20|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        518,
+        381,
+        882,
+        597
+       ],
+       [
+        518,
+        381,
+        882,
+        597
+       ]
+      ],
+      "brand": "BAYER DESIGN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BAYER DESIGN Lelle",
+      "packageSize": "Augstums: 38 cm",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        518,
+        600,
+        977,
+        980
+       ],
+       [
+        518,
+        600,
+        977,
+        980
+       ]
+      ],
+      "brand": "RAINBOW HIGH",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RAINBOW HIGH „Radi pats” lelle",
+      "packageSize": null,
+      "price": 29.99,
+      "regularPrice": 39.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p21|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       23,
+       50,
+       531,
+       999
+      ],
+      "brand": "JAMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "44,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JAMARA Radiovadāms pašizgāzējs vai ekskavators",
+      "packageSize": null,
+      "price": 44.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       532,
+       0,
+       981,
+       599
+      ],
+      "brand": "HOT WHEELS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "HOT WHEELS Rotaļu automašīnu trase",
+      "packageSize": null,
+      "price": 29.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       533,
+       600,
+       981,
+       999
+      ],
+      "brand": "HOT WHEELS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "HOT WHEELS Rotaļu automašīna",
+      "packageSize": "1 gab.",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p22|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       266,
+       629,
+       463,
+       939
+      ],
+      "brand": "JAMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "34,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JAMARA Rotaļu automašīna",
+      "packageSize": null,
+      "price": 34.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       735,
+       783,
+       957,
+       960
+      ],
+      "brand": "DC",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DC Rotaļu automašīna Batman",
+      "packageSize": null,
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p23|v2-040281a9": {
    "at": "2026-12-02",
@@ -16427,7 +16765,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p24|v2-040281a9": {
    "at": "2026-12-03",
@@ -16476,7 +16814,145 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p25|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       503,
+       13,
+       966,
+       991
+      ],
+      "brand": "LUPIWU",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "49,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPIWU Rotaļu koka izbraukuma kafejnīca",
+      "packageSize": null,
+      "price": 49.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p26|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       641,
+       31,
+       731,
+       322
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Piena šokolādes figūriņa",
+      "packageSize": "150 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       485,
+       838,
+       654,
+       969
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Šokolādes figūriņas",
+      "packageSize": "125 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       797,
+       185,
+       946,
+       329
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Piena šokolādes figūriņa",
+      "packageSize": "60 g",
+      "price": 0.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       780,
+       553,
+       939,
+       684
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Piena šokolādes figūriņa",
+      "packageSize": "75 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       854,
+       837,
+       949,
+       975
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Piena šokolādes figūriņa",
+      "packageSize": "125 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p27|v2-040281a9": {
    "at": "2026-12-03",
@@ -16605,15 +17081,242 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p28|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       215,
+       536,
+       374,
+       987
+      ],
+      "brand": "FAVORINA",
+      "cardName": "Su Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Piparkūku figūriņu veidošanas komplekts",
+      "packageSize": "900 g vai 1035 g",
+      "price": 7.99,
+      "regularPrice": 9.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       629,
+       233,
+       741,
+       424
+      ],
+      "brand": "Favorina",
+      "cardName": "Su Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "4,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Favorina Želejas konfekšu asorti",
+      "packageSize": "1 kg",
+      "price": 4.79,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       588,
+       673,
+       700,
+       973
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Muzikāla mikstā rotaļlieta ar konfektēm",
+      "packageSize": "82 g",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       847,
+       622,
+       957,
+       957
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Šokolādes konfektes uz kociņa",
+      "packageSize": "10 x 15 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p29|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       28,
+       573,
+       318,
+       994
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Zefiriņi dažādi veidi",
+      "packageSize": "250 g",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       521,
+       21,
+       966,
+       213
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karamelļu spieķītis",
+      "packageSize": "28 g",
+      "price": 0.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       610,
+       238,
+       966,
+       561
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zefīrs uz kociņa dažādi veidi",
+      "packageSize": "35 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       329,
+       544,
+       667,
+       994
+      ],
+      "brand": "WINDEL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "WINDEL Adventes kalendārs dažādi veidi",
+      "packageSize": "75 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       677,
+       573,
+       955,
+       994
+      ],
+      "brand": "FAVORINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAVORINA Adventes kalendārs dažādi veidi",
+      "packageSize": "75 g",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p2|v2-040281a9": {
-   "at": "2026-12-02",
-   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p30|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       642,
+       155,
+       961,
+       480
+      ],
+      "brand": "FUNKO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "10 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FUNKO POP Figūriņa",
+      "packageSize": "1 gab.",
+      "price": 10.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p31|v2-040281a9": {
    "at": "2026-12-03",
@@ -16662,7 +17365,176 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p32|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        518,
+        59,
+        634,
+        408
+       ],
+       [
+        518,
+        59,
+        634,
+        408
+       ]
+      ],
+      "brand": "SQUISHMALLOWS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SQUISHMALLOWS Mīkstā rotaļlieta",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        714,
+        760,
+        864,
+        932
+       ],
+       [
+        714,
+        760,
+        864,
+        932
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Atslēgu piekariņš",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p33|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        57,
+        526,
+        362,
+        977
+       ]
+      ],
+      "brand": "MATCHBOX",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MATCHBOX Rotaļu automašīnu komplekts",
+      "packageSize": "5 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        373,
+        502,
+        970,
+        992
+       ]
+      ],
+      "brand": "JADA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JADA Mini figūriņa",
+      "packageSize": "1 gab.",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        534,
+        15,
+        980,
+        482
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kolekcionējamas figūriņas komplekts K-pop Demon Hunters",
+      "packageSize": null,
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p34|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       210,
+       138,
+       970,
+       965
+      ],
+      "brand": "CLEMENTONI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CLEMENTONI Mini eksperimentu komplekts bērniem Dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 6.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p35|v2-040281a9": {
    "at": "2026-12-03",
@@ -16731,7 +17603,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p36|v2-040281a9": {
    "at": "2026-12-03",
@@ -16760,7 +17632,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p37|v2-040281a9": {
    "at": "2026-12-03",
@@ -16829,7 +17701,36 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p38|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       632,
+       122,
+       960,
+       658,
+       0.95,
+       "29 €"
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Tālskatis 20–60 x 60",
+      "packageSize": null,
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p39|v2-040281a9": {
    "at": "2026-12-03",
@@ -16918,15 +17819,133 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p3|v2-040281a9": {
-   "at": "2026-12-02",
-   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p41|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       500,
+       0,
+       999,
+       500
+      ],
+      "brand": "KIDS MEDIA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KIDS MEDIA Sintezators",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       500,
+       499,
+       999
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Magnétiska tāfele zimēšanai",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       500,
+       999,
+       999
+      ],
+      "brand": "CRELANDO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRELANDO Miniatūrs rokdarbu komplekts",
+      "packageSize": null,
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p42|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       1000,
+       650
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Mini spēļu galds",
+      "packageSize": null,
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       650,
+       1000,
+       999
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Rotaļu transportlīdzekļi",
+      "packageSize": "5 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p43|v2-040281a9": {
    "at": "2026-12-02",
@@ -16975,7 +17994,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p44|v2-040281a9": {
    "at": "2026-12-02",
@@ -17044,7 +18063,46 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p45|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "confidence": 0.0,
+    "evidence": "",
+    "results": []
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p4|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       620,
+       695,
+       965,
+       985
+      ],
+      "brand": "CRELANDO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "30 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "packageSize": null,
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p5|v2-040281a9": {
    "at": "2026-12-03",
@@ -17133,7 +18191,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p6|v2-040281a9": {
    "at": "2026-12-03",
@@ -17202,15 +18260,15 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p7|v2-040281a9": {
-   "at": "2026-12-03",
-   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p8|v2-040281a9": {
    "at": "2026-12-02",
@@ -17239,7 +18297,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p9|v2-040281a9": {
    "at": "2026-12-03",
@@ -17288,7 +18346,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:b0284cb96e7a6d654754fca8742d6315128cba9bfaaac0ed2f3ba962f9f08916:p11|v2-040281a9": {
    "at": "2026-11-29",
@@ -22698,6 +23756,232 @@
    },
    "usedAt": "2026-12-03"
   },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p10|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        324,
+        185,
+        420,
+        529
+       ],
+       [
+        324,
+        185,
+        420,
+        529
+       ]
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO LED rūķa figūra",
+      "packageSize": "1 gab.",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        270,
+        563,
+        381,
+        971
+       ],
+       [
+        270,
+        563,
+        381,
+        971
+       ]
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Aromatizēta svece",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        464,
+        290,
+        663,
+        493
+       ],
+       [
+        464,
+        290,
+        663,
+        493
+       ]
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Aromātiska svece",
+      "packageSize": "1 gab.",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        419,
+        560,
+        663,
+        973
+       ],
+       [
+        419,
+        560,
+        663,
+        973
+       ]
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Aromātiska svece Ziemassvētku eglītes rotājuma stikla formā",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        677,
+        269,
+        930,
+        461
+       ],
+       [
+        677,
+        269,
+        930,
+        461
+       ]
+      ],
+      "brand": "TRONIC",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TRONIC Digitālais taimeris",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        677,
+        514,
+        930,
+        969
+       ],
+       [
+        677,
+        514,
+        930,
+        969
+       ]
+      ],
+      "brand": "PHILIPS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PHILIPS Baterijas Alkaline",
+      "packageSize": "20 gab.",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p11|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       500,
+       146,
+       715,
+       430
+      ],
+      "brand": "LEXIBOOK",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "29 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LEXIBOOK Bilingvāls valodu apguves portatīvais dators",
+      "packageSize": "1 gab.",
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       539,
+       452,
+       723,
+       762
+      ],
+      "brand": "CRELANDO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "30 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "packageSize": "Komplekts",
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p12|v2-040281a9": {
    "at": "2026-12-03",
    "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
@@ -22725,7 +24009,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p13|v2-040281a9": {
    "at": "2026-12-03",
@@ -22814,7 +24098,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p14|v2-040281a9": {
    "at": "2026-12-02",
@@ -22883,7 +24167,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p15|v2-040281a9": {
    "at": "2026-12-02",
@@ -22992,7 +24276,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p16|v2-040281a9": {
    "at": "2026-12-03",
@@ -23021,7 +24305,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p17|v2-040281a9": {
    "at": "2026-12-03",
@@ -23070,7 +24354,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p18|v2-040281a9": {
    "at": "2026-12-03",
@@ -23119,7 +24403,56 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p19|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       363,
+       28,
+       479,
+       946,
+       0.95,
+       "4,99"
+      ],
+      "brand": "TREFL",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TREFL 9-in-1 puzļu komplekts Dažādi veidi",
+      "packageSize": null,
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       576,
+       26,
+       786,
+       975,
+       0.95,
+       "4,99"
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Puzle Dažādi veidi",
+      "packageSize": "1000 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p1|v2-040281a9": {
    "at": "2026-11-30",
@@ -23228,7 +24561,36 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p20|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       731,
+       107,
+       930,
+       994
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "50 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Koka rotaļu virtuve",
+      "packageSize": null,
+      "price": 50.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p21|v2-040281a9": {
    "at": "2026-12-02",
@@ -23317,7 +24679,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p22|v2-040281a9": {
    "at": "2026-12-02",
@@ -23426,7 +24788,225 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p23|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       74,
+       741,
+       289,
+       960
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Trauks servēšanai",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       463,
+       34,
+       693,
+       484
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Digitāli virtuves svari",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       308,
+       506,
+       655,
+       966
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Silikona cepamforma",
+      "packageSize": "1 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       714,
+       34,
+       939,
+       424
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Digitāli svari-karote",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       657,
+       456,
+       939,
+       970
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Silikona cepšanas forma ar Ziemassvētku motīviem",
+      "packageSize": "1 gab.",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p24|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       60,
+       38,
+       339,
+       229
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Virtuves tekstils Dažādi veidi",
+      "packageSize": "1 gab./kompl.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       372,
+       33,
+       691,
+       485
+      ],
+      "brand": "PYREX",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PYREX Stikla trauki A: mērtrauks, 1 l; B: jaukšanas bļoda, 2 l; C: kūkas veidne, 1,4 l; D: ķeksa veidne, 1,5 l",
+      "packageSize": "1 gab./kompl.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       375,
+       747,
+       677,
+       943
+      ],
+      "brand": "ZENKER",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ZENKER Virtuves piederumi Dažādi veidi",
+      "packageSize": "1 gab./kompl.",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       693,
+       322,
+       939,
+       486
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Konditorejas piederumi Dažādi veidi",
+      "packageSize": "1 gab./kompl.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       679,
+       518,
+       939,
+       949
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Trauku dvieļi 2 gab. 100% kokvilna Izmērs: 50 x 70 cm",
+      "packageSize": "2 gab.",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p25|v2-040281a9": {
    "at": "2026-12-03",
@@ -23455,7 +25035,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p26|v2-040281a9": {
    "at": "2026-12-03",
@@ -23564,7 +25144,245 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p27|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       68,
+       379,
+       229,
+       551
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Jaka sievietēm",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       304,
+       513,
+       440,
+       981
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "22,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Mini masāžas ierīce",
+      "packageSize": "1 komplekts",
+      "price": 22.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       538,
+       310,
+       705,
+       485
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Biksės sievietēm",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       457,
+       735,
+       654,
+       975
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Premium kvalitātes sporta krekls sievietēm",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       834,
+       34,
+       944,
+       479
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Zeķes jogai",
+      "packageSize": "1 pāris",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       513,
+       944,
+       677
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Sporta krūšturis",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p28|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       20,
+       588,
+       282,
+       990
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Vingrošanas paklājiņš",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       290,
+       528,
+       584,
+       990
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Vingrošanas piederumi",
+      "packageSize": "1 gab./kompl.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       591,
+       456,
+       747,
+       987
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Treniņu piederumi",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       805,
+       946,
+       990
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Jogas piederumi",
+      "packageSize": "1 gab./kompl.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       755,
+       258,
+       946,
+       421
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Pudele, 2,1 l",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p29|v2-040281a9": {
    "at": "2026-12-03",
@@ -23633,7 +25451,76 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p2|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       485,
+       33,
+       927,
+       322
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "39 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ar akumulatoru darbināma urbjmašīna-skrūvgriezis 20 V PABS 20-Li I9",
+      "packageSize": null,
+      "price": 39.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       485,
+       363,
+       927,
+       646
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "33 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SILVERCREST Vakuuma iepakošanas ierīce",
+      "packageSize": null,
+      "price": 33.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       485,
+       685,
+       927,
+       970
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Galatslēgu komplekts ar grozāmas galvas sprūdrata mehānismu",
+      "packageSize": null,
+      "price": 16.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p30|v2-040281a9": {
    "at": "2026-12-02",
@@ -23722,7 +25609,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p31|v2-040281a9": {
    "at": "2026-12-02",
@@ -23811,7 +25698,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p32|v2-040281a9": {
    "at": "2026-12-02",
@@ -23900,15 +25787,15 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p33|v2-040281a9": {
-   "at": "2026-12-02",
-   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
   },
   "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p3|v2-040281a9": {
    "at": "2026-12-03",
@@ -24017,7 +25904,641 @@
      }
     ]
    },
-   "usedAt": "2026-12-03"
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p4|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       28,
+       715,
+       240,
+       965
+      ],
+      "brand": "ULTIMATE SPEED",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ULTIMATE SPEED Automašīnas termiskais vējstikla pārklājs",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       247,
+       617,
+       448,
+       965
+      ],
+      "brand": "TRONIC",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "16,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TRONIC Ārējais akumulators",
+      "packageSize": "Komplekts",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       503,
+       280,
+       946,
+       539
+      ],
+      "brand": "CIEN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CIEN Augstākās kvalitātes rotējošais skuveklis",
+      "packageSize": "Komplekts",
+      "price": 29.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       503,
+       580,
+       946,
+       967
+      ],
+      "brand": "SANITAS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SANITAS Asinsspiediena mērītājs",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p5|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        71,
+        597,
+        368,
+        959
+       ],
+       [
+        71,
+        31,
+        349,
+        552
+       ]
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "79,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ierīce polsterētu virsmu un paklāju tīrīšanai SPR 800 A1",
+      "packageSize": "1 gab.",
+      "price": 79.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        371,
+        26,
+        658,
+        499
+       ],
+       [
+        371,
+        198,
+        658,
+        499
+       ]
+      ],
+      "brand": "SILVERCREST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Premium kvalitātes daudzfunkcionāls smalcinātājs",
+      "packageSize": "1 gab.",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        406,
+        508,
+        655,
+        966
+       ],
+       [
+        406,
+        792,
+        655,
+        966
+       ]
+      ],
+      "brand": "GOURMETmaxx",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Nerūsējošā tērauda elektriskā tējkanna",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        695,
+        4,
+        930,
+        481
+       ],
+       [
+        695,
+        298,
+        930,
+        481
+       ]
+      ],
+      "brand": "W5",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Gludināšanas dēlis",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        695,
+        506,
+        935,
+        966
+       ],
+       [
+        695,
+        762,
+        935,
+        966
+       ]
+      ],
+      "brand": "TEFAL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Manuāls smalcinātājs",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p6|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       36,
+       438,
+       342,
+       998
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO LED koks",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       50,
+       759,
+       430
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "34,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Ziemassvētku eglīte ar 848 LED gaismām",
+      "packageSize": "1 gab.",
+      "price": 34.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       363,
+       449,
+       561,
+       996
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Ziemassvētku eglīte ar 370 LED gaismām",
+      "packageSize": "1 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       570,
+       453,
+       778,
+       998
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 3D gaismas figūras",
+      "packageSize": "Komplekts",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       786,
+       438,
+       940,
+       995
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 300 LED gaismu aizkars",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p7|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       198,
+       36,
+       345,
+       965
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 1000 LED lampiņu virtene",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       542,
+       18,
+       660,
+       438
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Egles virtenes dekors ar 80 LED gaismiņām",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       817,
+       48,
+       939,
+       425
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 200 LED gaismas virtene",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       499,
+       576,
+       937
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 580 LED gaismas virtene Galaktika",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       832,
+       518,
+       941,
+       959
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Lampiņu virtene lāsteku formā",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p8|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       213,
+       49,
+       344,
+       484
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO LED gaismas dekorācija",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       484,
+       583,
+       1000
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Ar akumulatoru darbināma LED galda lampa",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       351,
+       48,
+       932,
+       484
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO LED Ziemassvētku rotājums",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       583,
+       499,
+       932,
+       1000
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 3D uzlīmju komplekts",
+      "packageSize": "Komplekts",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
+  },
+  "pdf:da13e0b81ce332fed159e2c795678e6bd4a89b69d9d912f3c0bfe9e7053684a1:p9|v2-040281a9": {
+   "at": "2026-12-04",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       161,
+       28,
+       328,
+       463
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 200 LED gaismas dekors",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       363,
+       29,
+       574,
+       485
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Ziemassvētku eglītes rotājumi",
+      "packageSize": "Komplekts",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       580,
+       29,
+       944,
+       485
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 100 LED gaismas virtene",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       499,
+       944,
+       981
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO 40 LED lampiņu virtene",
+      "packageSize": "1 gab.",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-04"
   },
   "pdf:ebb8ca89cd0733a6ce25f0a08f0d49d3bf316060989f0f1b8288b9bda825f601:p10|v2-040281a9": {
    "at": "2026-11-30",

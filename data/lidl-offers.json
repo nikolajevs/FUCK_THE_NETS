@@ -1,7 +1,7 @@
 {
   "source": "https://www.lidl.lv/c/lv-LV/akciju-bukleti/s10024390",
   "store": "lidl",
-  "updatedAt": "2026-12-03T04:48:02+00:00",
+  "updatedAt": "2026-12-04T05:35:48+00:00",
   "catalogues": [
     {
       "id": "aktualais-akciju-buklets-piedavajumi-no-30-11",
@@ -60,12 +60,12 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "verifiedOffers": 70,
-      "reviewOffers": 43,
+      "reviewOffers": 50,
       "complete": true,
       "parserVersion": "7421bd664f69",
       "pageCount": 33,
-      "visionPages": 18,
-      "visionComplete": false
+      "visionPages": 33,
+      "visionComplete": true
     },
     {
       "id": "rotallietas-2026",
@@ -75,12 +75,12 @@
       "preview": "https://imgproxy.leaflets.schwarz/ZsebPyUSjn96JpqJ90gBJ5W1gDXq4401GHISlM2TMYU/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMThkMzEtNzlhMC03MzZmLWI4ZmQtYzUyZWIwNTFhZGM1L3BhZ2UtMDFfNmYyM2FkZmI4OWRkYzZmOWUyMTlmZTdkMjVhYWM0MGIucG5n.jpg",
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
-      "verifiedOffers": 53,
-      "reviewOffers": 35,
+      "verifiedOffers": 47,
+      "reviewOffers": 48,
       "complete": true,
       "parserVersion": "7421bd664f69",
       "pageCount": 45,
-      "visionPages": 24,
+      "visionPages": 44,
       "visionComplete": false
     }
   ],
@@ -512,12 +512,12 @@
       "identityKey": "atkauloti calu skinki|mass:500g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p31-7091d87a",
-      "name": "Atslēgu piekariņš",
+      "offerId": "lidl-rotallietas-2026-p32-af0db038",
+      "name": "Atslēgu piekariņš 1 gab.",
       "brand": null,
+      "packageSize": "1 gab.",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -527,9 +527,16 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "atslegu-piekarins-db8bb06adec7",
-      "identityKey": "atslegu piekarins|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "atslegu-piekarins-count-1-637267c515c7",
+      "identityKey": "atslegu piekarins|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p36-5ad69eac",
@@ -594,12 +601,12 @@
       "identityKey": "bauska cala desa galas|mass:1000g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p19-1b410a06",
-      "name": "BAYER DESIGN Lelle",
+      "offerId": "lidl-rotallietas-2026-p20-921438dc",
+      "name": "BAYER DESIGN Lelle Augstums: 38 cm",
       "brand": "BAYER DESIGN",
+      "packageSize": "",
       "price": 16.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -609,10 +616,16 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p19-1b410a06.jpg",
-      "canonicalProductId": "bayer-design-lelle-50e3a7436daf",
-      "identityKey": "bayer design lelle|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "16,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "38-augstums-bayer-cm-design-lelle-e02e69ddaa9e",
+      "identityKey": "38 augstums bayer cm design lelle|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p15-0fc81749",
@@ -1537,12 +1550,12 @@
       "identityKey": "atri calu chef sasaldeti select stilbini xxl|mass:1000g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p3-99da3bff",
-      "name": "CIEN Augstākās kvalitātes rotējošais skuveklis",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-702e014f",
+      "name": "CIEN Augstākās kvalitātes rotējošais skuveklis Komplekts",
       "brand": "CIEN",
+      "packageSize": "",
       "price": 29.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -1552,10 +1565,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p3-99da3bff.jpg",
-      "canonicalProductId": "augstakas-cien-kvalitates-rotejosais-skuveklis-b4f06c14bc31",
-      "identityKey": "augstakas cien kvalitates rotejosais skuveklis|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.28,
+        0.503,
+        0.539,
+        0.946
+      ],
+      "priceEvidence": "29,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-702e014f.jpg",
+      "canonicalProductId": "augstakas-cien-komplekts-kvalitates-rotejosais-skuvekl-328f06292443",
+      "identityKey": "augstakas cien komplekts kvalitates rotejosais skuveklis|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p3-5d41c112",
@@ -2016,12 +2042,12 @@
       "identityKey": "crelando davanu iesainosanai komplekts lentu|"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p40-ec18baaa",
+      "offerId": "lidl-rotallietas-2026-p41-e22c3a1a",
       "name": "CRELANDO Miniatūrs rokdarbu komplekts",
       "brand": "CRELANDO",
+      "packageSize": "",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -2031,9 +2057,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.5,
+        0.5,
+        0.999,
+        0.999
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p41-e22c3a1a.jpg",
       "canonicalProductId": "crelando-komplekts-miniaturs-rokdarbu-c790c7566ba9",
-      "identityKey": "crelando komplekts miniaturs rokdarbu|",
-      "packageSize": ""
+      "identityKey": "crelando komplekts miniaturs rokdarbu|"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p29-37035d61",
@@ -2090,12 +2130,12 @@
       "identityKey": "5 crelando davanu iesainosanai m papirs|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-dcd101e9",
-      "name": "CRIVIT Bikses sievietēm",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-54d15304",
+      "name": "CRIVIT Biksės sievietēm 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2105,10 +2145,22 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-dcd101e9.jpg",
-      "canonicalProductId": "bikses-crivit-sievietem-82623143f7a9",
-      "identityKey": "bikses crivit sievietem|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.31,
+        0.538,
+        0.485,
+        0.705
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "bikses-crivit-sievietem-count-1-aa72da255502",
+      "identityKey": "bikses crivit sievietem|count:1"
     },
     {
       "offerId": "lidl-rotallietas-2026-p39-d6ab7ba6",
@@ -2145,12 +2197,12 @@
       "identityKey": "10x42 binoklis crivit|"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-77d3a62f",
-      "name": "CRIVIT Jaka sievietēm",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-af0e3d60",
+      "name": "CRIVIT Jaka sievietēm 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2160,17 +2212,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-jaka-sievietem-989f40ed235e",
-      "identityKey": "crivit jaka sievietem|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.068,
+        0.551,
+        0.229
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "crivit-jaka-sievietem-count-1-e7dd1e4a2aaf",
+      "identityKey": "crivit jaka sievietem|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-8761a87c",
-      "name": "CRIVIT Jogas piederumi",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-1663c3bb",
+      "name": "CRIVIT Jogas piederumi 1 gab./kompl.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2180,18 +2245,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-8761a87c.jpg",
-      "canonicalProductId": "crivit-jogas-piederumi-5294ce043b65",
-      "identityKey": "crivit jogas piederumi|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.805,
+        0.756,
+        0.99,
+        0.946
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "crivit-jogas-kompl-piederumi-count-1-c59083bbe3a4",
+      "identityKey": "crivit jogas kompl piederumi|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-06049321",
-      "name": "CRIVIT Mini masāžas ierīce",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-38ba26a5",
+      "name": "CRIVIT Mini masāžas ierīce 1 komplekts",
       "brand": "CRIVIT",
+      "packageSize": "",
       "price": 22.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2201,9 +2278,22 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-ierice-masazas-mini-9c53e633b2f4",
-      "identityKey": "crivit ierice masazas mini|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.513,
+        0.304,
+        0.981,
+        0.44
+      ],
+      "priceEvidence": "22,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-crivit-ierice-komplekts-masazas-mini-a38859f8b97a",
+      "identityKey": "1 crivit ierice komplekts masazas mini|"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-2f812e2d",
@@ -2239,12 +2329,12 @@
       "identityKey": "bikses crivit kvalitates premium sporta viriesiem|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-8ddab5b4",
-      "name": "CRIVIT Premium kvalitātes sporta krekls sievietēm",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-491343dd",
+      "name": "CRIVIT Premium kvalitātes sporta krekls sievietēm 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2254,17 +2344,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-krekls-kvalitates-premium-sievietem-sporta-814e2efd2d3e",
-      "identityKey": "crivit krekls kvalitates premium sievietem sporta|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.735,
+        0.457,
+        0.975,
+        0.654
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "crivit-krekls-kvalitates-premium-sievietem-sporta-count-1-3bd5a0614b97",
+      "identityKey": "crivit krekls kvalitates premium sievietem sporta|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-7128bc21",
-      "name": "CRIVIT Pudele, l",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-05748425",
+      "name": "CRIVIT Pudele, 2,1 l 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab., 2,1 l",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2274,18 +2377,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-7128bc21.jpg",
-      "canonicalProductId": "crivit-l-pudele-68569c898db8",
-      "identityKey": "crivit l pudele|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.258,
+        0.755,
+        0.421,
+        0.946
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "crivit-pudele-count-1-volume-2100ml-f8935cc94647",
+      "identityKey": "crivit pudele|count:1 volume:2100ml"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-a412a185",
-      "name": "CRIVIT Sporta krūšturis",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-a62069d4",
+      "name": "CRIVIT Sporta krūšturis 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2295,17 +2410,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-krusturis-sporta-8480c22fccf0",
-      "identityKey": "crivit krusturis sporta|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.513,
+        0.771,
+        0.677,
+        0.944
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "crivit-krusturis-sporta-count-1-2e1514369049",
+      "identityKey": "crivit krusturis sporta|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-f17cd3ad",
-      "name": "CRIVIT Treniņu piederumi",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-3d28bf64",
+      "name": "CRIVIT Treniņu piederumi 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2315,18 +2443,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-f17cd3ad.jpg",
-      "canonicalProductId": "crivit-piederumi-treninu-e8ffcd5bb26e",
-      "identityKey": "crivit piederumi treninu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.456,
+        0.591,
+        0.987,
+        0.747
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-3d28bf64.png",
+      "canonicalProductId": "crivit-piederumi-treninu-count-1-c6a84b34d27e",
+      "identityKey": "crivit piederumi treninu|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-1ba2c626",
-      "name": "CRIVIT Vingrošanas paklājiņš",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-391305ee",
+      "name": "CRIVIT Vingrošanas paklājiņš 1 gab.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 8.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2336,18 +2477,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-1ba2c626.jpg",
-      "canonicalProductId": "crivit-paklajins-vingrosanas-36624e686ce0",
-      "identityKey": "crivit paklajins vingrosanas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.588,
+        0.02,
+        0.99,
+        0.282
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-391305ee.jpg",
+      "canonicalProductId": "crivit-paklajins-vingrosanas-count-1-0d9c43604471",
+      "identityKey": "crivit paklajins vingrosanas|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-d2114cbd",
-      "name": "CRIVIT Vingrošanas piederumi",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-32944be9",
+      "name": "CRIVIT Vingrošanas piederumi 1 gab./kompl.",
       "brand": "CRIVIT",
+      "packageSize": "1 gab.",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2357,17 +2511,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-piederumi-vingrosanas-8cd87d4e4213",
-      "identityKey": "crivit piederumi vingrosanas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.528,
+        0.29,
+        0.99,
+        0.584
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p28-32944be9.jpg",
+      "canonicalProductId": "crivit-kompl-piederumi-vingrosanas-count-1-368e51d23f59",
+      "identityKey": "crivit kompl piederumi vingrosanas|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p26-9c2309de",
-      "name": "CRIVIT Zeķes jogai",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p27-7dfca4bb",
+      "name": "CRIVIT Zeķes jogai 1 pāris",
       "brand": "CRIVIT",
+      "packageSize": "",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -2377,9 +2545,22 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "crivit-jogai-zekes-e1afbb29aefb",
-      "identityKey": "crivit jogai zekes|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.834,
+        0.479,
+        0.944
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-crivit-jogai-paris-zekes-15413556a5b6",
+      "identityKey": "1 crivit jogai paris zekes|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p40-f0af475c",
@@ -2648,12 +2829,12 @@
       "identityKey": "bez cukgalas kaula pavedere|mass:700g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p21-814d3dd9",
+      "offerId": "lidl-rotallietas-2026-p22-89c86672",
       "name": "DC Rotaļu automašīna Batman",
       "brand": "DC",
+      "packageSize": "",
       "price": 19.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -2663,9 +2844,22 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.783,
+        0.735,
+        0.96,
+        0.957
+      ],
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "automasina-batman-dc-rotalu-42e067c9a072",
-      "identityKey": "automasina batman dc rotalu|",
-      "packageSize": ""
+      "identityKey": "automasina batman dc rotalu|"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-d6c4eeb3",
@@ -5468,26 +5662,6 @@
       "identityKey": "faseti iepakojums mandarini|mass:1000g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p28-10d5cd71",
-      "name": "FAVORINA Adventes kalendārs",
-      "brand": "FAVORINA",
-      "price": 1.89,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 29,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "adventes-favorina-kalendars-7035dc753531",
-      "identityKey": "adventes favorina kalendars|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-c2ef64e6",
       "name": "FAVORINA Adventes kalendārs 75 g",
       "brand": "FAVORINA",
@@ -5520,6 +5694,40 @@
       "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p37-c2ef64e6.jpg",
       "canonicalProductId": "adventes-favorina-kalendars-mass-75g-608a5404274a",
       "identityKey": "adventes favorina kalendars|mass:75g"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p29-a1853ba4",
+      "name": "FAVORINA Adventes kalendārs dažādi veidi 75 g",
+      "brand": "FAVORINA",
+      "packageSize": "75 g",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 29,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.573,
+        0.677,
+        0.994,
+        0.955
+      ],
+      "priceEvidence": "1,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p29-a1853ba4.jpg",
+      "canonicalProductId": "adventes-dazadi-favorina-kalendars-veidi-mass-75g-c9750183247f",
+      "identityKey": "adventes dazadi favorina kalendars veidi|mass:75g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-a42f42d5",
@@ -5877,12 +6085,12 @@
       "identityKey": "favorina kekss mini pandoro|mass:80g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p27-4617bfa0",
-      "name": "FAVORINA Muzikāla mīkstā rotaļlieta ar konfektēm 82 g",
+      "offerId": "lidl-rotallietas-2026-p28-1df05b67",
+      "name": "FAVORINA Muzikāla mikstā rotaļlieta ar konfektēm 82 g",
       "brand": "FAVORINA",
+      "packageSize": "82 g",
       "price": 14.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -5892,10 +6100,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p27-4617bfa0.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.673,
+        0.588,
+        0.973,
+        0.7
+      ],
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p28-1df05b67.png",
       "canonicalProductId": "ar-favorina-konfektem-miksta-muzikala-rotallieta-mass-82g-a9d06a7ab3c2",
-      "identityKey": "ar favorina konfektem miksta muzikala rotallieta|mass:82g",
-      "packageSize": "82 g"
+      "identityKey": "ar favorina konfektem miksta muzikala rotallieta|mass:82g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-c4f0e5f9",
@@ -6124,26 +6345,6 @@
       "identityKey": "favorina figurina piena sokolades|mass:125g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-37e6c834",
-      "name": "FAVORINA Piena šokolādes figūriņa 125 g",
-      "brand": "FAVORINA",
-      "price": 2.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 26,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-125g-cf74de8495c7",
-      "identityKey": "favorina figurina piena sokolades|mass:125g",
-      "packageSize": "125 g"
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-1a65e945",
       "name": "FAVORINA Piena šokolādes figūriņa 150 g",
       "brand": "FAVORINA",
@@ -6178,12 +6379,12 @@
       "identityKey": "favorina figurina piena sokolades|mass:150g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-8a99bb47",
+      "offerId": "lidl-rotallietas-2026-p26-1a65e945",
       "name": "FAVORINA Piena šokolādes figūriņa 150 g",
       "brand": "FAVORINA",
+      "packageSize": "150 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6193,10 +6394,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p25-8a99bb47.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.641,
+        0.322,
+        0.731
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p26-1a65e945.png",
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-150g-178ee98db5d7",
-      "identityKey": "favorina figurina piena sokolades|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "favorina figurina piena sokolades|mass:150g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-d9026d93",
@@ -6232,12 +6446,12 @@
       "identityKey": "favorina figurina piena sokolades|mass:60g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-6ba7757b",
+      "offerId": "lidl-rotallietas-2026-p26-d9026d93",
       "name": "FAVORINA Piena šokolādes figūriņa 60 g",
       "brand": "FAVORINA",
+      "packageSize": "60 g",
       "price": 0.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6247,10 +6461,22 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p25-6ba7757b.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.185,
+        0.797,
+        0.329,
+        0.946
+      ],
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-60g-4c3ae49c714b",
-      "identityKey": "favorina figurina piena sokolades|mass:60g",
-      "packageSize": "60 g"
+      "identityKey": "favorina figurina piena sokolades|mass:60g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-86624182",
@@ -6286,12 +6512,12 @@
       "identityKey": "favorina figurina piena sokolades|mass:75g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-aa6b1db0",
+      "offerId": "lidl-rotallietas-2026-p26-86624182",
       "name": "FAVORINA Piena šokolādes figūriņa 75 g",
       "brand": "FAVORINA",
+      "packageSize": "75 g",
       "price": 1.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6301,9 +6527,22 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.553,
+        0.78,
+        0.684,
+        0.939
+      ],
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-75g-fec9f1baa12a",
-      "identityKey": "favorina figurina piena sokolades|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "favorina figurina piena sokolades|mass:75g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-e7b5d969",
@@ -6369,12 +6608,12 @@
       "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p27-22bb5a8d",
+      "offerId": "lidl-rotallietas-2026-p28-79eaae7f",
       "name": "FAVORINA Piparkūku figūriņu veidošanas komplekts 900 g vai 1035 g",
       "brand": "FAVORINA",
+      "packageSize": "1035 g, 900 g",
       "price": 7.99,
       "regularPrice": 9.99,
-      "discountPercent": 20,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6384,10 +6623,24 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "cardName": "Lidl Plus",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.536,
+        0.215,
+        0.987,
+        0.374
+      ],
+      "cardName": "Su Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-figurinu-komplekts-piparkuku-vai-veidosanas-mass-1035g-mass-900g-06e260fa4f40",
-      "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g",
-      "packageSize": "1035 g, 900 g"
+      "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p27-ec653427",
@@ -6587,12 +6840,12 @@
       "identityKey": "favorina zefirini|mass:250g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p28-74c5288a",
-      "name": "FAVORINA Zefīri",
+      "offerId": "lidl-rotallietas-2026-p29-b105ffe4",
+      "name": "FAVORINA Zefiriņi dažādi veidi 250 g",
       "brand": "FAVORINA",
+      "packageSize": "250 g",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6602,10 +6855,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p28-74c5288a.jpg",
-      "canonicalProductId": "favorina-zefiri-8c4f3e428f66",
-      "identityKey": "favorina zefiri|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.573,
+        0.028,
+        0.994,
+        0.318
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p29-b105ffe4.jpg",
+      "canonicalProductId": "dazadi-favorina-veidi-zefirini-mass-250g-af45eb58c3b1",
+      "identityKey": "dazadi favorina veidi zefirini|mass:250g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p27-5c304835",
@@ -6703,12 +6969,12 @@
       "identityKey": "favorina figurinas sokolades|mass:125g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-1b807b70",
+      "offerId": "lidl-rotallietas-2026-p26-d4111e39",
       "name": "FAVORINA Šokolādes figūriņas 125 g",
       "brand": "FAVORINA",
+      "packageSize": "125 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6718,9 +6984,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.838,
+        0.485,
+        0.969,
+        0.654
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p26-d4111e39.png",
       "canonicalProductId": "favorina-figurinas-sokolades-mass-125g-66ea434e9b0b",
-      "identityKey": "favorina figurinas sokolades|mass:125g",
-      "packageSize": "125 g"
+      "identityKey": "favorina figurinas sokolades|mass:125g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-74f88efb",
@@ -6783,12 +7063,12 @@
       "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p27-3c00e4f5",
+      "offerId": "lidl-rotallietas-2026-p28-5ab6162f",
       "name": "FAVORINA Šokolādes konfektes uz kociņa 10 x 15 g",
       "brand": "FAVORINA",
+      "packageSize": "15 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -6798,9 +7078,22 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.622,
+        0.847,
+        0.957,
+        0.957
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "10-favorina-kocina-konfektes-sokolades-uz-x-mass-15g-ceed4a14bcdf",
-      "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g",
-      "packageSize": "15 g"
+      "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-5ab6162f",
@@ -6933,27 +7226,6 @@
       },
       "canonicalProductId": "asorti-favorina-konfeksu-zelejas-mass-1000g-07f1e90662af",
       "identityKey": "asorti favorina konfeksu zelejas|mass:1000g"
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p27-bdd63989",
-      "name": "Favorina Želejas konfekšu asorti 1 kg",
-      "brand": null,
-      "price": 4.79,
-      "regularPrice": 5.99,
-      "discountPercent": 20,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 28,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "canonicalProductId": "asorti-favorina-konfeksu-zelejas-mass-1000g-07f1e90662af",
-      "identityKey": "asorti favorina konfeksu zelejas|mass:1000g",
-      "packageSize": "1 kg"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-f65d97bc",
@@ -7550,6 +7822,33 @@
       "identityKey": "biezpiena glazets sierins|mass:40g"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-633f1b97",
+      "name": "Gludināšanas dēlis 1 gab.",
+      "brand": "W5",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "delis-gludinasanas-count-1-3d424239e596",
+      "identityKey": "delis gludinasanas|count:1"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p40-71f0ab2e",
       "name": "GO ON Proteīna batoniņš ar cepumiem un karameli 50 g",
       "brand": "Go On",
@@ -7617,26 +7916,6 @@
       "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p35-a8fe14fd.jpg",
       "canonicalProductId": "bio-golden-graudaugi-sun-vai-xxl-mass-1200g-mass-1500g-ma-1a2e15034643",
       "identityKey": "bio golden graudaugi sun vai xxl|mass:1200g mass:1500g mass:800g"
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-e1ff1cc3",
-      "name": "GOURMETMAXX Nerūsējošā tērauda elektriskā tējkanna",
-      "brand": "GOURMETMAXX",
-      "price": 8.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "elektriska-gourmetmaxx-nerusejosa-tejkanna-terauda-a99424326b82",
-      "identityKey": "elektriska gourmetmaxx nerusejosa tejkanna terauda|",
-      "packageSize": ""
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p7-6eecc5a1",
@@ -7815,12 +8094,12 @@
       "identityKey": "harvest kartupelu panejuma spirales xxl|mass:1000g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p20-a7178e54",
-      "name": "HOT WHEELS Rotaļu automašīna",
+      "offerId": "lidl-rotallietas-2026-p21-753b3773",
+      "name": "HOT WHEELS Rotaļu automašīna 1 gab.",
       "brand": "HOT WHEELS",
+      "packageSize": "1 gab.",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7830,17 +8109,31 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "automasina-hot-rotalu-wheels-a840100b72e2",
-      "identityKey": "automasina hot rotalu wheels|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.6,
+        0.533,
+        0.999,
+        0.981
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p21-753b3773.jpg",
+      "canonicalProductId": "automasina-hot-rotalu-wheels-count-1-9e71e7b7e6e6",
+      "identityKey": "automasina hot rotalu wheels|count:1"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p20-095efcff",
+      "offerId": "lidl-rotallietas-2026-p21-3f0e7560",
       "name": "HOT WHEELS Rotaļu automašīnu trase",
       "brand": "HOT WHEELS",
+      "packageSize": "",
       "price": 29.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7850,10 +8143,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p20-095efcff.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.532,
+        0.599,
+        0.981
+      ],
+      "priceEvidence": "29,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p21-3f0e7560.jpg",
       "canonicalProductId": "automasinu-hot-rotalu-trase-wheels-91b130afe94e",
-      "identityKey": "automasinu hot rotalu trase wheels|",
-      "packageSize": ""
+      "identityKey": "automasinu hot rotalu trase wheels|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p1-6a56da12",
@@ -7884,6 +8190,33 @@
       },
       "canonicalProductId": "hurma-count-1-f03cd51fb349",
       "identityKey": "hurma|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-b1feeba9",
+      "name": "Ierīce polsterētu virsmu un paklāju tīrīšanai SPR 800 A1 1 gab.",
+      "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
+      "price": 79.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "79,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "800-a1-ierice-paklaju-polsteretu-spr-tirisanai-un-virs-count-1-8e063ffd109c",
+      "identityKey": "800 a1 ierice paklaju polsteretu spr tirisanai un virsmu|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p6-c29151b7",
@@ -7940,12 +8273,12 @@
       "identityKey": "d gross j konfektes sokolades|mass:130g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p32-b8e70426",
-      "name": "JADA Mini figūriņa",
+      "offerId": "lidl-rotallietas-2026-p33-81475975",
+      "name": "JADA Mini figūriņa 1 gab.",
       "brand": "JADA",
+      "packageSize": "1 gab.",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7955,17 +8288,24 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "figurina-jada-mini-f42165722af3",
-      "identityKey": "figurina jada mini|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "figurina-jada-mini-count-1-9020ce697a78",
+      "identityKey": "figurina jada mini|count:1"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p20-65d3b2bb",
+      "offerId": "lidl-rotallietas-2026-p21-d4367d88",
       "name": "JAMARA Radiovadāms pašizgāzējs vai ekskavators",
       "brand": "JAMARA",
+      "packageSize": "",
       "price": 44.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7975,17 +8315,31 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.05,
+        0.023,
+        0.999,
+        0.531
+      ],
+      "priceEvidence": "44,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p21-d4367d88.jpg",
       "canonicalProductId": "ekskavators-jamara-pasizgazejs-radiovadams-vai-611e312e5c0c",
-      "identityKey": "ekskavators jamara pasizgazejs radiovadams vai|",
-      "packageSize": ""
+      "identityKey": "ekskavators jamara pasizgazejs radiovadams vai|"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p21-f4ee5a69",
+      "offerId": "lidl-rotallietas-2026-p22-c103f874",
       "name": "JAMARA Rotaļu automašīna",
       "brand": "JAMARA",
+      "packageSize": "",
       "price": 34.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7995,9 +8349,22 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.629,
+        0.266,
+        0.939,
+        0.463
+      ],
+      "priceEvidence": "34,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "automasina-jamara-rotalu-06aa5f2892ab",
-      "identityKey": "automasina jamara rotalu|",
-      "packageSize": ""
+      "identityKey": "automasina jamara rotalu|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p11-1eab168f",
@@ -8193,12 +8560,12 @@
       "identityKey": "iebiezinats karamelizets piens|mass:397g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p28-bed4acde",
-      "name": "Karameļu spieķītis",
+      "offerId": "lidl-rotallietas-2026-p29-4c1b9529",
+      "name": "Karamelļu spieķītis 28 g",
       "brand": null,
+      "packageSize": "28 g",
       "price": 0.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -8208,29 +8575,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "karamelu-spiekitis-8342c477fa82",
-      "identityKey": "karamelu spiekitis|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p40-77862daa",
-      "name": "KIDS MEDIA Sintezators",
-      "brand": "KIDS MEDIA",
-      "price": 12.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 41,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "kids-media-sintezators-6439b2b512f0",
-      "identityKey": "kids media sintezators|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.021,
+        0.521,
+        0.213,
+        0.966
+      ],
+      "priceEvidence": "0,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p29-4c1b9529.jpg",
+      "canonicalProductId": "karamellu-spiekitis-mass-28g-af8e5e7eaa48",
+      "identityKey": "karamellu spiekitis|mass:28g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p17-9e4f2699",
@@ -8293,12 +8654,12 @@
       "identityKey": "ar ar cuku kok kupinajumu pelekie taukiem vai zirni|mass:500g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p32-66d8cbe5",
+      "offerId": "lidl-rotallietas-2026-p33-ed9eff80",
       "name": "Kolekcionējamas figūriņas komplekts K-pop Demon Hunters",
       "brand": null,
+      "packageSize": "",
       "price": 14.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -8308,9 +8669,16 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "demon-figurinas-hunters-k-kolekcionejamas-komplekts-po-43636eb1cf58",
-      "identityKey": "demon figurinas hunters k kolekcionejamas komplekts pop|",
-      "packageSize": ""
+      "identityKey": "demon figurinas hunters k kolekcionejamas komplekts pop|"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-91e4dd37",
@@ -8631,237 +8999,12 @@
       "identityKey": "apelsini lielie|mass:1000g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-4a1793ca",
-      "name": "LIVARNO 3D gaismas figūras",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-9a5ff12a",
+      "name": "LIVARNO 100 LED gaismas virtene 1 gab.",
       "brand": "LIVARNO",
-      "price": 24.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 6,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "3d-figuras-gaismas-livarno-011c7eef2a4f",
-      "identityKey": "3d figuras gaismas livarno|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-c9e102a1",
-      "name": "LIVARNO 3D uzlīmju komplekts",
-      "brand": "LIVARNO",
-      "price": 0.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 8,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "3d-komplekts-livarno-uzlimju-804c4765a758",
-      "identityKey": "3d komplekts livarno uzlimju|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-11ee94f2",
-      "name": "LIVARNO Ar akumulatoru darbināma LED galda lampa",
-      "brand": "LIVARNO",
-      "price": 8.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 8,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-11ee94f2.jpg",
-      "canonicalProductId": "akumulatoru-ar-darbinama-galda-lampa-led-livarno-ae3cb4261cf6",
-      "identityKey": "akumulatoru ar darbinama galda lampa led livarno|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-7e2383d4",
-      "name": "LIVARNO Aromatizēta svece",
-      "brand": "LIVARNO",
-      "price": 2.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 10,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "aromatizeta-livarno-svece-920b1a460f2f",
-      "identityKey": "aromatizeta livarno svece|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-ec6d0d25",
-      "name": "LIVARNO Aromātiska svece",
-      "brand": "LIVARNO",
-      "price": 1.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 10,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-ec6d0d25.jpg",
-      "canonicalProductId": "aromatiska-livarno-svece-f6795f6125b6",
-      "identityKey": "aromatiska livarno svece|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-e3e62b68",
-      "name": "LIVARNO Aromātiska svece Ziemassvētku eglītes rotājuma stikla formā",
-      "brand": "LIVARNO",
-      "price": 3.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 10,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-e3e62b68.jpg",
-      "canonicalProductId": "aromatiska-eglites-forma-livarno-rotajuma-stikla-svece-173c3667e3c6",
-      "identityKey": "aromatiska eglites forma livarno rotajuma stikla svece ziemassvetku|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-6bf854f8",
-      "name": "LIVARNO Egles virtenes dekors ar LED gaismiņām",
-      "brand": "LIVARNO",
-      "price": 12.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 7,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-6bf854f8.jpg",
-      "canonicalProductId": "ar-dekors-egles-gaisminam-led-livarno-virtenes-ca59c98d4e30",
-      "identityKey": "ar dekors egles gaisminam led livarno virtenes|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-d5c3499c",
-      "name": "LIVARNO Lampiņu virtene lāsteku formā",
-      "brand": "LIVARNO",
-      "price": 14.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 7,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "forma-lampinu-lasteku-livarno-virtene-adcfc72cfa7f",
-      "identityKey": "forma lampinu lasteku livarno virtene|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-a792b2a7",
-      "name": "LIVARNO LED gaismas dekors",
-      "brand": "LIVARNO LED",
-      "price": 11.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 9,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "dekors-gaismas-led-livarno-f087dfaca63f",
-      "identityKey": "dekors gaismas led livarno|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-ad9323ba",
-      "name": "LIVARNO LED gaismas dekorācija",
-      "brand": "LIVARNO LED",
-      "price": 12.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 8,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "dekoracija-gaismas-led-livarno-87ebf4596323",
-      "identityKey": "dekoracija gaismas led livarno|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-d687d407",
-      "name": "LIVARNO LED gaismas Galaktika virtene",
-      "brand": "LIVARNO LED",
-      "price": 14.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 7,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-d687d407.jpg",
-      "canonicalProductId": "gaismas-galaktika-led-livarno-virtene-fb438bd41a76",
-      "identityKey": "gaismas galaktika led livarno virtene|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-d131a794",
-      "name": "LIVARNO LED gaismas virtene",
-      "brand": "LIVARNO LED",
+      "packageSize": "1 gab.",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -8871,17 +9014,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "gaismas-led-livarno-virtene-9c653c6daf38",
-      "identityKey": "gaismas led livarno virtene|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.029,
+        0.58,
+        0.485,
+        0.944
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-9a5ff12a.jpg",
+      "canonicalProductId": "100-gaismas-led-livarno-virtene-count-1-1e5c5a63f53d",
+      "identityKey": "100 gaismas led livarno virtene|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-7fcadd6f",
-      "name": "LIVARNO LED gaismas virtene",
-      "brand": "LIVARNO LED",
-      "price": 7.99,
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-310d01c5",
+      "name": "LIVARNO 1000 LED lampiņu virtene 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 19.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -8891,37 +9048,97 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "gaismas-led-livarno-virtene-9c653c6daf38",
-      "identityKey": "gaismas led livarno virtene|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.036,
+        0.198,
+        0.965,
+        0.345
+      ],
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-310d01c5.jpg",
+      "canonicalProductId": "1000-lampinu-led-livarno-virtene-count-1-d74de434a52a",
+      "identityKey": "1000 lampinu led livarno virtene|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-304d0d49",
-      "name": "LIVARNO LED gaismu aizkars",
-      "brand": "LIVARNO LED",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-c6e2dcab",
+      "name": "LIVARNO 200 LED gaismas dekors 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 9,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.028,
+        0.161,
+        0.463,
+        0.328
+      ],
+      "priceEvidence": "11,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "200-dekors-gaismas-led-livarno-count-1-b67a0783c539",
+      "identityKey": "200 dekors gaismas led livarno|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-4a40657c",
+      "name": "LIVARNO 200 LED gaismas virtene 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
       "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
       "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 6,
+      "pdfPage": 7,
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "aizkars-gaismu-led-livarno-5028628a3932",
-      "identityKey": "aizkars gaismu led livarno|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.048,
+        0.817,
+        0.425,
+        0.939
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "200-gaismas-led-livarno-virtene-count-1-fade6f498df0",
+      "identityKey": "200 gaismas led livarno virtene|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-61cbaeda",
-      "name": "LIVARNO LED koks",
-      "brand": "LIVARNO LED",
-      "price": 19.99,
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-a727235f",
+      "name": "LIVARNO 300 LED gaismu aizkars 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -8931,78 +9148,65 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "koks-led-livarno-610bd99d4460",
-      "identityKey": "koks led livarno|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.438,
+        0.786,
+        0.995,
+        0.94
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-a727235f.jpg",
+      "canonicalProductId": "300-aizkars-gaismu-led-livarno-count-1-051f5a8a4a7b",
+      "identityKey": "300 aizkars gaismu led livarno|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-5324c482",
-      "name": "LIVARNO LED lampiņu virtene",
-      "brand": "LIVARNO LED",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-b1afa785",
+      "name": "LIVARNO 3D gaismas figūras Komplekts",
+      "brand": "LIVARNO",
+      "packageSize": "",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 6,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.453,
+        0.57,
+        0.998,
+        0.778
+      ],
+      "priceEvidence": "24,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-b1afa785.jpg",
+      "canonicalProductId": "3d-figuras-gaismas-komplekts-livarno-50b356f1eeae",
+      "identityKey": "3d figuras gaismas komplekts livarno|"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-5a50bab5",
+      "name": "LIVARNO 3D uzlīmju komplekts",
+      "brand": "LIVARNO",
+      "packageSize": "",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 9,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "lampinu-led-livarno-virtene-4f5a58c140ec",
-      "identityKey": "lampinu led livarno virtene|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-216b9a15",
-      "name": "LIVARNO LED lampiņu virtene",
-      "brand": "LIVARNO LED",
-      "price": 19.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 7,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "lampinu-led-livarno-virtene-4f5a58c140ec",
-      "identityKey": "lampinu led livarno virtene|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-83251362",
-      "name": "LIVARNO LED rūķa figūra",
-      "brand": "LIVARNO LED",
-      "price": 6.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 10,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-83251362.jpg",
-      "canonicalProductId": "figura-led-livarno-ruka-60030eefd276",
-      "identityKey": "figura led livarno ruka|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-5330c05c",
-      "name": "LIVARNO LED Ziemassvētku rotājums",
-      "brand": "LIVARNO LED",
-      "price": 7.99,
-      "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9012,18 +9216,407 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-5330c05c.jpg",
-      "canonicalProductId": "led-livarno-rotajums-ziemassvetku-6db40ea759e2",
-      "identityKey": "led livarno rotajums ziemassvetku|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.499,
+        0.583,
+        1.0,
+        0.932
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-5a50bab5.jpg",
+      "canonicalProductId": "3d-komplekts-livarno-uzlimju-804c4765a758",
+      "identityKey": "3d komplekts livarno uzlimju|"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-4ba85045",
-      "name": "LIVARNO Trauku dvieļi 2 gab.",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-af9e4795",
+      "name": "LIVARNO 40 LED lampiņu virtene 1 gab.",
       "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 9,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.499,
+        0.353,
+        0.981,
+        0.944
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-af9e4795.jpg",
+      "canonicalProductId": "40-lampinu-led-livarno-virtene-count-1-739aaca86396",
+      "identityKey": "40 lampinu led livarno virtene|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-d6252194",
+      "name": "LIVARNO 580 LED gaismas virtene Galaktika 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 7,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.499,
+        0.351,
+        0.937,
+        0.576
+      ],
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-d6252194.jpg",
+      "canonicalProductId": "580-gaismas-galaktika-led-livarno-virtene-count-1-96a46da082cd",
+      "identityKey": "580 gaismas galaktika led livarno virtene|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-c055fa46",
+      "name": "LIVARNO Ar akumulatoru darbināma LED galda lampa 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 8,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.484,
+        0.351,
+        1.0,
+        0.583
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-c055fa46.png",
+      "canonicalProductId": "akumulatoru-ar-darbinama-galda-lampa-led-livarno-count-1-9f3d3d1e8378",
+      "identityKey": "akumulatoru ar darbinama galda lampa led livarno|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-e9b6a810",
+      "name": "LIVARNO Aromatizēta svece 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 10,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "aromatizeta-livarno-svece-count-1-58b2237f731e",
+      "identityKey": "aromatizeta livarno svece|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-90c71551",
+      "name": "LIVARNO Aromātiska svece 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 10,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "aromatiska-livarno-svece-count-1-013053650f19",
+      "identityKey": "aromatiska livarno svece|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-ddde39f8",
+      "name": "LIVARNO Aromātiska svece Ziemassvētku eglītes rotājuma stikla formā 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 10,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "aromatiska-eglites-forma-livarno-rotajuma-stikla-svece-count-1-d8147cbcfbb3",
+      "identityKey": "aromatiska eglites forma livarno rotajuma stikla svece ziemassvetku|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-a061d113",
+      "name": "LIVARNO Egles virtenes dekors ar 80 LED gaismiņām 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 7,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.542,
+        0.438,
+        0.66
+      ],
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "80-ar-dekors-egles-gaisminam-led-livarno-virtenes-count-1-7f52f1fc4344",
+      "identityKey": "80 ar dekors egles gaisminam led livarno virtenes|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p7-1110d8a7",
+      "name": "LIVARNO Lampiņu virtene lāsteku formā 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 7,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.518,
+        0.832,
+        0.959,
+        0.941
+      ],
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "forma-lampinu-lasteku-livarno-virtene-count-1-637e2a574710",
+      "identityKey": "forma lampinu lasteku livarno virtene|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-1031738f",
+      "name": "LIVARNO LED gaismas dekorācija 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 8,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.049,
+        0.213,
+        0.484,
+        0.344
+      ],
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dekoracija-gaismas-led-livarno-count-1-69c92d88cecc",
+      "identityKey": "dekoracija gaismas led livarno|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-35f50392",
+      "name": "LIVARNO LED koks 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 6,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.438,
+        0.036,
+        0.998,
+        0.342
+      ],
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "koks-led-livarno-count-1-c7e59bd5a25c",
+      "identityKey": "koks led livarno|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-e3ca7fb4",
+      "name": "LIVARNO LED rūķa figūra 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 10,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "figura-led-livarno-ruka-count-1-21b63e760f4d",
+      "identityKey": "figura led livarno ruka|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-200a0691",
+      "name": "LIVARNO LED Ziemassvētku rotājums 1 gab.",
+      "brand": "LIVARNO",
+      "packageSize": "1 gab.",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 8,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.048,
+        0.351,
+        0.484,
+        0.932
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-200a0691.jpg",
+      "canonicalProductId": "led-livarno-rotajums-ziemassvetku-count-1-2c97a4f2b14a",
+      "identityKey": "led livarno rotajums ziemassvetku|count:1"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-13b53762",
+      "name": "LIVARNO Trauku dvieļi 2 gab. 100% kokvilna Izmērs: 50 x 70 cm",
+      "brand": "LIVARNO",
+      "packageSize": "2 gab.",
+      "price": 1.49,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9033,9 +9626,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "dvieli-livarno-trauku-count-2-e428daf4144c",
-      "identityKey": "dvieli livarno trauku|count:2",
-      "packageSize": "2 gab."
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.518,
+        0.679,
+        0.949,
+        0.939
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-13b53762.jpg",
+      "canonicalProductId": "100-50-70-cm-dvieli-izmers-kokvilna-livarno-trauku-x-count-2-e811580d47f4",
+      "identityKey": "100 50 70 cm dvieli izmers kokvilna livarno trauku x|count:2"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-7dba958f",
@@ -9072,12 +9679,12 @@
       "identityKey": "izlietnei jaucejkrans livarno viensviras virtuves|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-fde387ef",
-      "name": "LIVARNO Virtuves tekstils",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-19f0b67f",
+      "name": "LIVARNO Virtuves tekstils Dažādi veidi 1 gab./kompl.",
       "brand": "LIVARNO",
+      "packageSize": "1 gab.",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9087,17 +9694,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "livarno-tekstils-virtuves-308fb8a56b4e",
-      "identityKey": "livarno tekstils virtuves|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.038,
+        0.06,
+        0.229,
+        0.339
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dazadi-kompl-livarno-tekstils-veidi-virtuves-count-1-6a528f624cc3",
+      "identityKey": "dazadi kompl livarno tekstils veidi virtuves|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-8080a742",
-      "name": "LIVARNO Ziemassvētku eglīte ar LED gaismām",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-37bd71e1",
+      "name": "LIVARNO Ziemassvētku eglīte ar 370 LED gaismām 1 gab.",
       "brand": "LIVARNO",
+      "packageSize": "1 gab.",
       "price": 24.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9107,17 +9727,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "ar-eglite-gaismam-led-livarno-ziemassvetku-c1adc33befb8",
-      "identityKey": "ar eglite gaismam led livarno ziemassvetku|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.449,
+        0.363,
+        0.996,
+        0.561
+      ],
+      "priceEvidence": "24,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-37bd71e1.jpg",
+      "canonicalProductId": "370-ar-eglite-gaismam-led-livarno-ziemassvetku-count-1-66e756aec5ca",
+      "identityKey": "370 ar eglite gaismam led livarno ziemassvetku|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-bdb83d3f",
-      "name": "LIVARNO Ziemassvētku eglīte ar LED gaismām",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-7112efb8",
+      "name": "LIVARNO Ziemassvētku eglīte ar 848 LED gaismām 1 gab.",
       "brand": "LIVARNO",
+      "packageSize": "1 gab.",
       "price": 34.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9127,18 +9761,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-bdb83d3f.jpg",
-      "canonicalProductId": "ar-eglite-gaismam-led-livarno-ziemassvetku-c1adc33befb8",
-      "identityKey": "ar eglite gaismam led livarno ziemassvetku|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.05,
+        0.353,
+        0.43,
+        0.759
+      ],
+      "priceEvidence": "34,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p6-7112efb8.jpg",
+      "canonicalProductId": "848-ar-eglite-gaismam-led-livarno-ziemassvetku-count-1-740222eeae9e",
+      "identityKey": "848 ar eglite gaismam led livarno ziemassvetku|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p8-03e7ef2b",
-      "name": "LIVARNO Ziemassvētku eglītes rotājumi",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-cb4fb9e5",
+      "name": "LIVARNO Ziemassvētku eglītes rotājumi Komplekts",
       "brand": "LIVARNO",
+      "packageSize": "",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9148,9 +9795,91 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "eglites-livarno-rotajumi-ziemassvetku-c042878e7859",
-      "identityKey": "eglites livarno rotajumi ziemassvetku|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.029,
+        0.363,
+        0.485,
+        0.574
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-cb4fb9e5.jpg",
+      "canonicalProductId": "eglites-komplekts-livarno-rotajumi-ziemassvetku-9c82a7f2561b",
+      "identityKey": "eglites komplekts livarno rotajumi ziemassvetku|"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p14-8a49f589",
+      "name": "LUPIILU Pārtikas produktu komplekts",
+      "brand": "LUPIILU",
+      "packageSize": "",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 14,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.521,
+        0.043,
+        0.992,
+        0.632
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p14-8a49f589.jpg",
+      "canonicalProductId": "komplekts-lupiilu-partikas-produktu-49bb03fda287",
+      "identityKey": "komplekts lupiilu partikas produktu|"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p14-4fbfa0b4",
+      "name": "LUPIILU Rotaļu kases aparāts vai kafejnīcas piederumi",
+      "brand": "LUPIILU",
+      "packageSize": "",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 14,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.026,
+        0.494,
+        0.632
+      ],
+      "priceEvidence": "16,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p14-4fbfa0b4.jpg",
+      "canonicalProductId": "aparats-kafejnicas-kases-lupiilu-piederumi-rotalu-vai-4b3b62c811e5",
+      "identityKey": "aparats kafejnicas kases lupiilu piederumi rotalu vai|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p3-e2e46678",
@@ -9189,26 +9918,6 @@
       "identityKey": "lidzekli lupilu mazgasanas mazuliem|volume:500ml"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p41-4574ff94",
-      "name": "LUPILU Mini spēļu galds",
-      "brand": "LUPILU",
-      "price": 14.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 42,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "galds-lupilu-mini-spelu-5f4c8157df75",
-      "identityKey": "galds lupilu mini spelu|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p3-15443329",
       "name": "LUPILU Mitrās salvetes bērniem 72 gab.",
       "brand": "LUPILU",
@@ -9245,12 +9954,12 @@
       "identityKey": "berniem lupilu mitras salvetes|count:72"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p18-999b37bb",
-      "name": "LUPILU Puzle",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p19-67dfd469",
+      "name": "LUPILU Puzle Dažādi veidi 1000 gab.",
       "brand": "LUPILU",
+      "packageSize": "1000 gab.",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -9260,29 +9969,15 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "lupilu-puzle-d038cd0a8744",
-      "identityKey": "lupilu puzle|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p13-b1e00ede",
-      "name": "LUPILU Pārtikas produktu komplekts",
-      "brand": "LUPILU",
-      "price": 4.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 14,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "komplekts-lupilu-partikas-produktu-ef105c9737c2",
-      "identityKey": "komplekts lupilu partikas produktu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dazadi-lupilu-puzle-veidi-count-1000-aae1588f5097",
+      "identityKey": "dazadi lupilu puzle veidi|count:1000"
     },
     {
       "offerId": "lidl-rotallietas-2026-p13-2c995d37",
@@ -9319,46 +10014,6 @@
       "identityKey": "komplekts lupilu rotallietu|"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p13-97bf8a66",
-      "name": "LUPILU Rotaļu kases aparāts vai kafejnīcas piederumi",
-      "brand": "LUPILU",
-      "price": 16.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 14,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "aparats-kafejnicas-kases-lupilu-piederumi-rotalu-vai-ac3de0ae278c",
-      "identityKey": "aparats kafejnicas kases lupilu piederumi rotalu vai|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p24-1f814955",
-      "name": "LUPILU Rotaļu koka izbraukuma kafejnīca",
-      "brand": "LUPILU",
-      "price": 49.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 25,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "izbraukuma-kafejnica-koka-lupilu-rotalu-bafded67fa6e",
-      "identityKey": "izbraukuma kafejnica koka lupilu rotalu|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p21-e84e7ef1",
       "name": "LUPILU Rotaļu kosmētikas galdinš 50 x 33 x 92,5 cm; krēsls: 29,5 x 29,5 x",
       "brand": "LUPILU",
@@ -9391,26 +10046,6 @@
       "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p21-e84e7ef1.jpg",
       "canonicalProductId": "29-29-33-5-5-5-50-92-cm-galdins-kosmetikas-kresls-lupi-2c6793f2fb03",
       "identityKey": "29 29 33 5 5 5 50 92 cm galdins kosmetikas kresls lupilu rotalu x x x x|"
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p41-cd3df5fc",
-      "name": "LUPILU Rotaļu transportlīdzekļi",
-      "brand": "LUPILU",
-      "price": 3.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 42,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "lupilu-rotalu-transportlidzekli-58c4bb6e4cc2",
-      "identityKey": "lupilu rotalu transportlidzekli|",
-      "packageSize": ""
     },
     {
       "offerId": "lidl-rotallietas-2026-p17-84b793a8",
@@ -9519,6 +10154,40 @@
       "identityKey": "berniem kermena krems lupilu|volume:100ml"
     },
     {
+      "offerId": "lidl-rotallietas-2026-p25-74b9a466",
+      "name": "LUPIWU Rotaļu koka izbraukuma kafejnīca",
+      "brand": "LUPIWU",
+      "packageSize": "",
+      "price": 49.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 25,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.013,
+        0.503,
+        0.991,
+        0.966
+      ],
+      "priceEvidence": "49,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p25-74b9a466.jpg",
+      "canonicalProductId": "izbraukuma-kafejnica-koka-lupiwu-rotalu-b875d87bdaa8",
+      "identityKey": "izbraukuma kafejnica koka lupiwu rotalu|"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p22-c2dda2c1",
       "name": "LÖFBERGS Kafijas pupiņas Espresso 1 kg",
       "brand": "LÖFBERGS",
@@ -9578,26 +10247,6 @@
       },
       "canonicalProductId": "dazadi-magnetrans-proenzi-salutil-sinulan-veidi-walmar-1221918dd570",
       "identityKey": "dazadi magnetrans proenzi salutil sinulan veidi walmark|"
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p40-60e1f50a",
-      "name": "Magnētiska tāfele zīmēšanai",
-      "brand": null,
-      "price": 9.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 41,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "magnetiska-tafele-zimesanai-3aeedf7f85e4",
-      "identityKey": "magnetiska tafele zimesanai|",
-      "packageSize": ""
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p37-60b9a596",
@@ -9790,6 +10439,33 @@
       "identityKey": "mango|count:1"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-90a991ca",
+      "name": "Manuāls smalcinātājs 1 gab.",
+      "brand": "TEFAL",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "manuals-smalcinatajs-count-1-e930a04afb65",
+      "identityKey": "manuals smalcinatajs|count:1"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p35-e4b573e7",
       "name": "MARIBEL Bio agaves sīrups 250 g",
       "brand": "MARIBEL",
@@ -9893,12 +10569,12 @@
       "identityKey": "kraukskigs kremigs maribel sviests vai zemesriekstu|mass:1000g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p32-7aeae9b8",
-      "name": "MATCHBOX Rotaļu automašīnu komplekts",
+      "offerId": "lidl-rotallietas-2026-p33-6820212b",
+      "name": "MATCHBOX Rotaļu automašīnu komplekts 5 gab.",
       "brand": "MATCHBOX",
+      "packageSize": "5 gab.",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -9908,9 +10584,16 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "automasinu-komplekts-matchbox-rotalu-00b64e93ad8b",
-      "identityKey": "automasinu komplekts matchbox rotalu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "automasinu-komplekts-matchbox-rotalu-count-5-748dcaa02833",
+      "identityKey": "automasinu komplekts matchbox rotalu|count:5"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p29-e26570e1",
@@ -10687,6 +11370,33 @@
       "identityKey": "mineraludens negazets neptunas|volume:1500ml"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-e56b1f05",
+      "name": "Nerūsējošā tērauda elektriskā tējkanna 1 gab.",
+      "brand": "GOURMETmaxx",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "elektriska-nerusejosa-tejkanna-terauda-count-1-5896d25f0af8",
+      "identityKey": "elektriska nerusejosa tejkanna terauda|count:1"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p22-11387e18",
       "name": "NESCAFÉ Kafijas kapsulas Cappuchino 186,4 g",
       "brand": "NESCAFÉ",
@@ -10872,12 +11582,12 @@
       "identityKey": "blossom color lidzeklis mazgasanai perwoll vai velas|volume:3750ml"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-025f6c52",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-cff0aa8b",
       "name": "PHILIPS Baterijas Alkaline 20 gab.",
       "brand": "PHILIPS",
+      "packageSize": "20 gab.",
       "price": 6.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -10887,9 +11597,16 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "alkaline-baterijas-philips-count-20-6d09386e6dbe",
-      "identityKey": "alkaline baterijas philips|count:20",
-      "packageSize": "20 gab."
+      "identityKey": "alkaline baterijas philips|count:20"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p38-03689b1e",
@@ -11498,6 +12215,33 @@
       "identityKey": "pilos rival siers zilais|mass:120g"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p5-42b4d8b7",
+      "name": "Premium kvalitātes daudzfunkcionāls smalcinātājs 1 gab.",
+      "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
+      "price": 16.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "16,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "daudzfunkcionals-kvalitates-premium-smalcinatajs-count-1-e4f8359cf0cf",
+      "identityKey": "daudzfunkcionals kvalitates premium smalcinatajs|count:1"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p8-21881e01",
       "name": "PREMIUM Maize ar koriandru 590 g",
       "brand": "PREMIUM",
@@ -11566,12 +12310,12 @@
       "identityKey": "graudu maize premium seklu un|mass:400g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-537887b7",
-      "name": "PYREX Stikla trauki",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-2302b734",
+      "name": "PYREX Stikla trauki A: mērtrauks, 1 l; B: jaukšanas bļoda, 2 l; C: kūkas veidne, 1,4 l; D: ķeksa veidne, 1,5 l 1 gab./kompl.",
       "brand": "PYREX",
+      "packageSize": "1 gab., 1 l, 1,4 l, 1,5 l, 2 l",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -11581,9 +12325,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "pyrex-stikla-trauki-6f6ae4a6b56a",
-      "identityKey": "pyrex stikla trauki|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.033,
+        0.372,
+        0.485,
+        0.691
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-2302b734.jpg",
+      "canonicalProductId": "a-b-bloda-c-d-jauksanas-keksa-kompl-kukas-mertrauks-py-count-1-volume-1000ml-vo-11afe465c55e",
+      "identityKey": "a b bloda c d jauksanas keksa kompl kukas mertrauks pyrex stikla trauki veidne veidne|count:1 volume:1000ml volume:1400ml volume:1500ml volume:2000ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p45-5f270a36",
@@ -11620,12 +12378,12 @@
       "identityKey": "ar bekona kartupelu pildijumu pile un|mass:2200g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p19-07fbacac",
+      "offerId": "lidl-rotallietas-2026-p20-4cef4427",
       "name": "RAINBOW HIGH „Radi pats” lelle",
       "brand": "RAINBOW HIGH",
+      "packageSize": "",
       "price": 29.99,
       "regularPrice": 39.99,
-      "discountPercent": 25,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -11635,10 +12393,18 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
       "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "priceEvidence": "29,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "high-lelle-pats-radi-rainbow-b9248f34c851",
-      "identityKey": "high lelle pats radi rainbow|",
-      "packageSize": ""
+      "identityKey": "high lelle pats radi rainbow|"
     },
     {
       "offerId": "lidl-rotallietas-2026-p37-07686266",
@@ -11799,12 +12565,12 @@
       "identityKey": "celestino gazets mineraludens san|volume:1000ml"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p3-54134a1c",
-      "name": "SANITAS Asinsspiediena mērītājs",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-c3dcc176",
+      "name": "SANITAS Asinsspiediena mērītājs 1 gab.",
       "brand": "SANITAS",
+      "packageSize": "1 gab.",
       "price": 19.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -11814,9 +12580,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "asinsspiediena-meritajs-sanitas-5132ae34d0b0",
-      "identityKey": "asinsspiediena meritajs sanitas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.58,
+        0.503,
+        0.967,
+        0.946
+      ],
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-c3dcc176.jpg",
+      "canonicalProductId": "asinsspiediena-meritajs-sanitas-count-1-a1e462144d95",
+      "identityKey": "asinsspiediena meritajs sanitas|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p7-795692b2",
@@ -11878,12 +12658,12 @@
       "identityKey": "dazadi piparkukas selga veidi|mass:150g mass:160g mass:450g mass:500g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-9764f384",
-      "name": "SILVERCREST Digitāli svari-karote",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-4cfcc1a3",
+      "name": "SILVERCREST Digitāli svari-karote 1 gab.",
       "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -11893,18 +12673,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-9764f384.jpg",
-      "canonicalProductId": "digitali-karote-silvercrest-svari-46f6bc18e148",
-      "identityKey": "digitali karote silvercrest svari|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.714,
+        0.424,
+        0.939
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-4cfcc1a3.jpg",
+      "canonicalProductId": "digitali-karote-silvercrest-svari-count-1-56892cbd2f5f",
+      "identityKey": "digitali karote silvercrest svari|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-da2ccce4",
-      "name": "SILVERCREST Digitāli virtuves svari",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-195e9623",
+      "name": "SILVERCREST Digitāli virtuves svari 1 gab.",
       "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -11914,10 +12707,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-da2ccce4.jpg",
-      "canonicalProductId": "digitali-silvercrest-svari-virtuves-38d2a8efd22a",
-      "identityKey": "digitali silvercrest svari virtuves|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.463,
+        0.484,
+        0.693
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-195e9623.jpg",
+      "canonicalProductId": "digitali-silvercrest-svari-virtuves-count-1-e07e2ddb29b9",
+      "identityKey": "digitali silvercrest svari virtuves|count:1"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-c766bb6c",
@@ -11954,32 +12760,12 @@
       "identityKey": "dubulta panna silvercrest vafelu|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-49096492",
-      "name": "SILVERCREST Ierīce polsterētu virsmu un paklāju tīrīšanai SPR A1",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-74a06a7a",
+      "name": "SILVERCREST Konditorejas piederumi Dažādi veidi 1 gab./kompl.",
       "brand": "SILVERCREST",
-      "price": 79.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "canonicalProductId": "a1-ierice-paklaju-polsteretu-silvercrest-spr-tirisanai-ec1031a16dce",
-      "identityKey": "a1 ierice paklaju polsteretu silvercrest spr tirisanai un virsmu|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-b0cd331c",
-      "name": "SILVERCREST Konditorejas piederumi",
-      "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -11989,38 +12775,30 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "konditorejas-piederumi-silvercrest-873043a2b004",
-      "identityKey": "konditorejas piederumi silvercrest|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.322,
+        0.693,
+        0.486,
+        0.939
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dazadi-kompl-konditorejas-piederumi-silvercrest-veidi-count-1-b28002bd955b",
+      "identityKey": "dazadi kompl konditorejas piederumi silvercrest veidi|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-19abee38",
-      "name": "SILVERCREST Premium kvalitātes daudzfunkcionāls smalcinātājs",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-c0f1adb1",
+      "name": "SILVERCREST Silikona cepamforma 1 gab.",
       "brand": "SILVERCREST",
-      "price": 16.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-19abee38.jpg",
-      "canonicalProductId": "daudzfunkcionals-kvalitates-premium-silvercrest-smalci-3d00b1d92baf",
-      "identityKey": "daudzfunkcionals kvalitates premium silvercrest smalcinatajs|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-14525dd5",
-      "name": "SILVERCREST Silikona cepamforma",
-      "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12030,18 +12808,31 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-14525dd5.jpg",
-      "canonicalProductId": "cepamforma-silikona-silvercrest-98b77ba53ad7",
-      "identityKey": "cepamforma silikona silvercrest|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.506,
+        0.308,
+        0.966,
+        0.655
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-c0f1adb1.jpg",
+      "canonicalProductId": "cepamforma-silikona-silvercrest-count-1-1710cbc23b90",
+      "identityKey": "cepamforma silikona silvercrest|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-8ebe7672",
-      "name": "SILVERCREST Silikona cepšanas forma ar Ziemassvētku motīviem",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-c6bb41c6",
+      "name": "SILVERCREST Silikona cepšanas forma ar Ziemassvētku motīviem 1 gab.",
       "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12051,10 +12842,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-8ebe7672.jpg",
-      "canonicalProductId": "ar-cepsanas-forma-motiviem-silikona-silvercrest-ziemas-cd5d705178e7",
-      "identityKey": "ar cepsanas forma motiviem silikona silvercrest ziemassvetku|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.456,
+        0.657,
+        0.97,
+        0.939
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-c6bb41c6.jpg",
+      "canonicalProductId": "ar-cepsanas-forma-motiviem-silikona-silvercrest-ziemas-count-1-ef2242ce107d",
+      "identityKey": "ar cepsanas forma motiviem silikona silvercrest ziemassvetku|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p27-120094fb",
@@ -12563,27 +13367,6 @@
       "identityKey": "baltmaize skeles tastino|mass:300g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-6652890f",
-      "name": "TEFAL Manuāls smalcinātājs",
-      "brand": "TEFAL",
-      "price": 9.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-6652890f.jpg",
-      "canonicalProductId": "manuals-smalcinatajs-tefal-20000a36bf3b",
-      "identityKey": "manuals smalcinatajs tefal|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p22-6c1ea933",
       "name": "TEFAL Pankūku panna, 25 cm 1 gab.",
       "brand": "TEFAL",
@@ -12740,12 +13523,12 @@
       "identityKey": "alfredo dazadi pica pinsa selection trattoria vai veidi|mass:342g mass:399g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p18-20e67ac4",
-      "name": "TREFL 9-in-1 puzļu komplekts",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p19-994e0756",
+      "name": "TREFL 9-in-1 puzļu komplekts Dažādi veidi",
       "brand": "TREFL",
+      "packageSize": "",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12755,10 +13538,15 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p18-20e67ac4.png",
-      "canonicalProductId": "1-9-in-komplekts-puzlu-trefl-ddf69127ab57",
-      "identityKey": "1 9 in komplekts puzlu trefl|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-9-dazadi-in-komplekts-puzlu-trefl-veidi-bb68b501f24d",
+      "identityKey": "1 9 dazadi in komplekts puzlu trefl veidi|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p17-d452eab8",
@@ -12787,12 +13575,12 @@
       "identityKey": "trolli zelejkonfektes|"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-59f45ce9",
-      "name": "TRONIC Digitālais taimeris",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p10-6119c332",
+      "name": "TRONIC Digitālais taimeris 1 gab.",
       "brand": "TRONIC",
+      "packageSize": "1 gab.",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12802,18 +13590,24 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p9-59f45ce9.jpg",
-      "canonicalProductId": "digitalais-taimeris-tronic-4cd79c76ffe3",
-      "identityKey": "digitalais taimeris tronic|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "digitalais-taimeris-tronic-count-1-a4a7bfd78061",
+      "identityKey": "digitalais taimeris tronic|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p3-aaccdb08",
-      "name": "TRONIC Ārējais akumulators",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-51462640",
+      "name": "TRONIC Ārējais akumulators Komplekts",
       "brand": "TRONIC",
+      "packageSize": "",
       "price": 16.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12823,9 +13617,22 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "akumulators-arejais-tronic-a978bdbf829f",
-      "identityKey": "akumulators arejais tronic|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.617,
+        0.247,
+        0.965,
+        0.448
+      ],
+      "priceEvidence": "16,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "akumulators-arejais-komplekts-tronic-28dda4969ff9",
+      "identityKey": "akumulators arejais komplekts tronic|"
     },
     {
       "offerId": "lidl-rotallietas-2026-p39-21f94917",
@@ -12961,12 +13768,12 @@
       "identityKey": "automasinas piederumi speed ultimate|count:1"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p3-eedbd1ae",
-      "name": "ULTIMATE SPEED Automašīnas termiskais vējstikla pārklājs",
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-36ef90db",
+      "name": "ULTIMATE SPEED Automašīnas termiskais vējstikla pārklājs 1 gab.",
       "brand": "ULTIMATE SPEED",
+      "packageSize": "1 gab.",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -12976,9 +13783,22 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "automasinas-parklajs-speed-termiskais-ultimate-vejstik-382eee6bb040",
-      "identityKey": "automasinas parklajs speed termiskais ultimate vejstikla|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.715,
+        0.028,
+        0.965,
+        0.24
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "automasinas-parklajs-speed-termiskais-ultimate-vejstik-count-1-64f0c6d120b7",
+      "identityKey": "automasinas parklajs speed termiskais ultimate vejstikla|count:1"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p31-f4d25aa1",
@@ -13143,12 +13963,12 @@
       "identityKey": "picas uzkoda vici|mass:300g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p13-98463677",
+      "offerId": "lidl-rotallietas-2026-p14-ed094ad4",
       "name": "VILEDA Uzkopšanas piederumi bērniem",
       "brand": "VILEDA",
+      "packageSize": "",
       "price": 19.99,
       "regularPrice": 24.99,
-      "discountPercent": 20,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -13158,10 +13978,25 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.634,
+        1.0,
+        0.983
+      ],
       "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p14-ed094ad4.jpg",
       "canonicalProductId": "berniem-piederumi-uzkopsanas-vileda-55e9d765792f",
-      "identityKey": "berniem piederumi uzkopsanas vileda|",
-      "packageSize": ""
+      "identityKey": "berniem piederumi uzkopsanas vileda|"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p21-58ffe643",
@@ -13252,48 +14087,6 @@
       "identityKey": "baltkaju garneles varitas|mass:350g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-01f97e8a",
-      "name": "W5 Gludināšanas dēlis 110 x 30 cm",
-      "brand": null,
-      "price": 19.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Nepārtikas preču piedāvājums",
-      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-06",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p4-01f97e8a.jpg",
-      "canonicalProductId": "110-30-cm-delis-gludinasanas-w5-x-7afe34e8b268",
-      "identityKey": "110 30 cm delis gludinasanas w5 x|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p28-8bdbb4fb",
-      "name": "WINDEL Adventes kalendārs",
-      "brand": "WINDEL",
-      "price": 2.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 29,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p28-8bdbb4fb.jpg",
-      "canonicalProductId": "adventes-kalendars-windel-06918874e125",
-      "identityKey": "adventes kalendars windel|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-2f829e24",
       "name": "WINDEL Adventes kalendārs 75 g",
       "brand": "WINDEL",
@@ -13326,6 +14119,40 @@
       "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p37-2f829e24.jpg",
       "canonicalProductId": "adventes-kalendars-windel-mass-75g-3567b9f23be7",
       "identityKey": "adventes kalendars windel|mass:75g"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p29-6f227be4",
+      "name": "WINDEL Adventes kalendārs dažādi veidi 75 g",
+      "brand": "WINDEL",
+      "packageSize": "75 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 29,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.544,
+        0.329,
+        0.994,
+        0.667
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p29-6f227be4.jpg",
+      "canonicalProductId": "adventes-dazadi-kalendars-veidi-windel-mass-75g-9a5215375993",
+      "identityKey": "adventes dazadi kalendars veidi windel|mass:75g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p4-a44f2400",
@@ -13365,26 +14192,6 @@
       "identityKey": "avokado zalie|count:1"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p28-b2fcd36a",
-      "name": "Zefīrs uz kociņa",
-      "brand": null,
-      "price": 0.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 29,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "kocina-uz-zefirs-6bebd04d2895",
-      "identityKey": "kocina uz zefirs|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-c2cb2fb4",
       "name": "Zefīrs uz kociņa 35 g",
       "brand": null,
@@ -13419,12 +14226,46 @@
       "identityKey": "kocina uz zefirs|mass:35g"
     },
     {
-      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-226730bb",
-      "name": "ZENKER Virtuves piederumi",
+      "offerId": "lidl-rotallietas-2026-p29-1ebfd298",
+      "name": "Zefīrs uz kociņa dažādi veidi 35 g",
+      "brand": null,
+      "packageSize": "35 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 29,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.238,
+        0.61,
+        0.561,
+        0.966
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p29-1ebfd298.jpg",
+      "canonicalProductId": "dazadi-kocina-uz-veidi-zefirs-mass-35g-9cce095d79f1",
+      "identityKey": "dazadi kocina uz veidi zefirs|mass:35g"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-73583a8e",
+      "name": "ZENKER Virtuves piederumi Dažādi veidi 1 gab./kompl.",
       "brand": "ZENKER",
+      "packageSize": "1 gab.",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Nepārtikas preču piedāvājums",
@@ -13434,9 +14275,23 @@
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-06",
       "store": "lidl",
-      "canonicalProductId": "piederumi-virtuves-zenker-96fb50941cae",
-      "identityKey": "piederumi virtuves zenker|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.747,
+        0.375,
+        0.943,
+        0.677
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p24-73583a8e.jpg",
+      "canonicalProductId": "dazadi-kompl-piederumi-veidi-virtuves-zenker-count-1-b547468c53dd",
+      "identityKey": "dazadi kompl piederumi veidi virtuves zenker|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p16-cfc2366e",
@@ -14114,6 +14969,38 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "lidl-rotallietas-2026-p34-437af92c",
+      "name": "CLEMENTONI Mini eksperimentu komplekts bērniem Dažādi veidi 1 gab.",
+      "brand": "CLEMENTONI",
+      "packageSize": "1 gab.",
+      "price": 6.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 34,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.138,
+        0.21,
+        0.965,
+        0.97
+      ],
+      "priceEvidence": "6 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p13-32771622",
       "name": "CRELANDO Audekls 1 gab./kompl.",
       "brand": "CRELANDO",
@@ -14435,6 +15322,95 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p11-59965542",
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "brand": "CRELANDO",
+      "packageSize": "Komplekts",
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 11,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.452,
+        0.539,
+        0.762,
+        0.723
+      ],
+      "priceEvidence": "30 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p1-59965542",
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "brand": "CRELANDO",
+      "packageSize": "Komplekts",
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p4-59965542",
+      "name": "CRELANDO Mākslas piederumu komplekts",
+      "brand": "CRELANDO",
+      "packageSize": null,
+      "price": 30.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 4,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.695,
+        0.62,
+        0.985,
+        0.965
+      ],
+      "priceEvidence": "30 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p12-2575d6cf",
       "name": "CRELANDO Mākslas piederumu komplekts 174 piederumi",
       "brand": "CRELANDO",
@@ -14716,6 +15692,31 @@
         1.0
       ],
       "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p38-a4aaa97f",
+      "name": "CRIVIT Tālskatis 20–60 x 60",
+      "brand": "CRIVIT",
+      "packageSize": null,
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 38,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
       "textCheck": {
         "name": true,
         "price": false
@@ -15929,6 +16930,38 @@
       "reviewReason": "name_not_in_text"
     },
     {
+      "offerId": "lidl-rotallietas-2026-p26-a215273b",
+      "name": "FAVORINA Piena šokolādes figūriņa 125 g",
+      "brand": "FAVORINA",
+      "packageSize": "125 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 26,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.837,
+        0.854,
+        0.975,
+        0.949
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": false,
+        "price": true
+      },
+      "reviewReason": "name_not_in_text"
+    },
+    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-c39d7612",
       "name": "FAVORINA Piparkūku figūrinu veidošanas komplekts 900 g vai 1035 g",
       "brand": "FAVORINA",
@@ -15988,6 +17021,40 @@
         1.0
       ],
       "priceEvidence": "2,49",
+      "textCheck": {
+        "name": false,
+        "price": true
+      },
+      "reviewReason": "name_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p28-96090cc8",
+      "name": "Favorina Želejas konfekšu asorti 1 kg",
+      "brand": "Favorina",
+      "packageSize": "1 kg",
+      "price": 4.79,
+      "regularPrice": 5.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 28,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.233,
+        0.629,
+        0.424,
+        0.741
+      ],
+      "cardName": "Su Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "4,79",
       "textCheck": {
         "name": false,
         "price": true
@@ -16121,6 +17188,38 @@
         1.0
       ],
       "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p30-34312802",
+      "name": "FUNKO POP Figūriņa 1 gab.",
+      "brand": "FUNKO",
+      "packageSize": "1 gab.",
+      "price": 10.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 30,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.155,
+        0.642,
+        0.48,
+        0.961
+      ],
+      "priceEvidence": "10 €",
       "textCheck": {
         "name": true,
         "price": false
@@ -16315,6 +17414,38 @@
         1.0
       ],
       "priceEvidence": "Super cena 12,99",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p41-305a066a",
+      "name": "KIDS MEDIA Sintezators 1 gab.",
+      "brand": "KIDS MEDIA",
+      "packageSize": "1 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 41,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.5,
+        0.5,
+        0.999
+      ],
+      "priceEvidence": "12,99",
       "textCheck": {
         "name": false,
         "price": false
@@ -16533,6 +17664,63 @@
       "priceEvidence": "LEXIBOOK Bilingvāls valodu apguves portatīvais dators 524275 Super cena 29€",
       "textCheck": {
         "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p11-cf2c006a",
+      "name": "LEXIBOOK Bilingvāls valodu apguves portatīvais dators 1 gab.",
+      "brand": "LEXIBOOK",
+      "packageSize": "1 gab.",
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 11,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.146,
+        0.5,
+        0.43,
+        0.715
+      ],
+      "priceEvidence": "29 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p1-cf2c006a",
+      "name": "LEXIBOOK Bilingvāls valodu apguves portatīvais dators 1 gab.",
+      "brand": "LEXIBOOK",
+      "packageSize": "1 gab.",
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
         "price": false
       },
       "reviewReason": "price_not_in_text"
@@ -16886,6 +18074,38 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p20-3818434f",
+      "name": "LUPILU Koka rotaļu virtuve",
+      "brand": "LUPILU",
+      "packageSize": null,
+      "price": 50.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 20,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.107,
+        0.731,
+        0.994,
+        0.93
+      ],
+      "priceEvidence": "50 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p21-a138112a",
       "name": "LUPILU Leļļu māja 64 x 31 x 80 cm",
       "brand": "LUPILU",
@@ -16911,6 +18131,38 @@
         1.0
       ],
       "priceEvidence": "49,99",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p42-47a8efba",
+      "name": "LUPILU Mini spēļu galds",
+      "brand": "LUPILU",
+      "packageSize": null,
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 42,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.0,
+        0.65,
+        1.0
+      ],
+      "priceEvidence": "14,99",
       "textCheck": {
         "name": false,
         "price": false
@@ -17014,6 +18266,65 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-rotallietas-2026-p42-800c6c82",
+      "name": "LUPILU Rotaļu transportlīdzekļi 5 gab.",
+      "brand": "LUPILU",
+      "packageSize": "5 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 42,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.65,
+        0.0,
+        0.999,
+        1.0
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p12-83c84c13",
+      "name": "LUPILU Rotaļu virtuve vai darbagalds",
+      "brand": "LUPILU",
+      "packageSize": null,
+      "price": 40.0,
+      "regularPrice": 49.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 12,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p21-ab0ac1fb",
       "name": "LUPILU Rotaļu ēdienu komplekts",
       "brand": "LUPILU",
@@ -17098,6 +18409,38 @@
       "visionConfidence": 0.98,
       "cardBox": [
         0.75,
+        0.0,
+        0.999,
+        0.499
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p41-804cfa28",
+      "name": "Magnétiska tāfele zimēšanai 1 gab.",
+      "brand": null,
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 41,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.5,
         0.0,
         0.999,
         0.499
@@ -17437,6 +18780,38 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p2-01685a58",
+      "name": "PARKSIDE Ar akumulatoru darbināma urbjmašīna-skrūvgriezis 20 V PABS 20-Li I9",
+      "brand": "PARKSIDE",
+      "packageSize": null,
+      "price": 39.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 2,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.485,
+        0.322,
+        0.927
+      ],
+      "priceEvidence": "39 €",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p1-93bdd56c",
       "name": "PARKSIDE Ar akumulatoru darbināma urbjmašīna-skrūvgriezis 20 V PABS 20-Li I9 1 komplekts",
       "brand": "PARKSIDE",
@@ -17554,6 +18929,38 @@
       "cardName": "Lidl Plus",
       "discountPercent": 10,
       "priceEvidence": "Ar Lidl Plus -10€ 59,99",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p2-f3049aa5",
+      "name": "PARKSIDE Galatslēgu komplekts ar grozāmas galvas sprūdrata mehānismu",
+      "brand": "PARKSIDE",
+      "packageSize": null,
+      "price": 16.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 2,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.685,
+        0.485,
+        0.97,
+        0.927
+      ],
+      "priceEvidence": "16 €",
       "textCheck": {
         "name": true,
         "price": false
@@ -18175,6 +19582,70 @@
       "priceEvidence": "4,99",
       "textCheck": {
         "name": false,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p23-22d81a04",
+      "name": "SILVERCREST Trauks servēšanai 1 gab.",
+      "brand": "SILVERCREST",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 23,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.741,
+        0.074,
+        0.96,
+        0.289
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": false
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-30-11-p2-55f10343",
+      "name": "SILVERCREST Vakuuma iepakošanas ierīce",
+      "brand": "SILVERCREST",
+      "packageSize": null,
+      "price": 33.0,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Nepārtikas preču piedāvājums",
+      "campaignId": "nepartikas-precu-piedavajums-piedavajumi-no-30-11",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a22b3d-2d20-764d-8eaa-d9392ebb53f6/Nepartikas-precu-piedavajums-Piedavajumi-no-30-11-00.pdf",
+      "pdfPage": 2,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-06",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.363,
+        0.485,
+        0.646,
+        0.927
+      ],
+      "priceEvidence": "33 €",
+      "textCheck": {
+        "name": true,
         "price": false
       },
       "reviewReason": "price_not_in_text"
@@ -18965,9 +20436,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 456,
-    "uniqueProducts": 426,
-    "reviewOffers": 166,
+    "offerVariants": 450,
+    "uniqueProducts": 425,
+    "reviewOffers": 186,
     "catalogues": 5
   }
 }
