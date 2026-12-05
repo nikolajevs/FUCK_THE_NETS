@@ -26,7 +26,8 @@ page images. Everything else is the same for every chain:
    cost nothing on later runs, and changing the prompt deliberately re-reads
    — page by page as the quota allows, the old answer standing in meanwhile.
 4. **Free Gemini quota first, local Qwen after**: pages go to Gemini while the
-   shared daily budget (``data/gemini-usage.json``) lasts. The rest are left
+   shared daily budget (``data/gemini-usage.json``) lasts — each scraper
+   starts with its share and then takes what the others left. The rest are left
    in ``BOOKLET_VISION_PENDING_DIR``; the workflow's single Qwen step
    (``python scripts/booklet_vision.py --qwen-pending DIR``) reads them into
    the same cache and re-runs the affected scrapers from the cache. A page
@@ -92,6 +93,8 @@ MIN_PRICE, MAX_PRICE = 0.05, 999.0
 QWEN_LABEL = "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)"
 PENDING_ENV = "BOOKLET_VISION_PENDING_DIR"
 NO_GEMINI_ENV = "BOOKLET_VISION_NO_GEMINI"
+TOP_UP_REQUESTS = 10         # requests a scraper takes at a time past its share
+_STARTED = time.monotonic()  # about when the scraper process started
 
 Word = tuple  # (x0, y0, x1, y1, text) with coordinates as fractions of the page
 
@@ -733,21 +736,36 @@ def gemini_client(store: Store, max_requests: int | None = None):
     # Reserve this run's share up front under the ledger lock, so scrapers in
     # parallel lanes never overspend the shared daily budget; unused requests
     # are given back at the end.
-    wanted = max_requests or int(os.environ.get("BOOKLET_VISION_MAX_REQUESTS", "40"))
-    cap = reserve_requests(wanted, today)
+    share = max_requests or int(os.environ.get("BOOKLET_VISION_MAX_REQUESTS", "40"))
+    cap = reserve_requests(share, today)
     if cap <= 0:
         print(f"Gemini daily budget used up; {store.label} pages are left for local Qwen")
         yield None
         return
+    top_up_until = _STARTED + 60 * float(os.environ.get("BOOKLET_VISION_TOP_UP_MINUTES", "8"))
+
+    def top_up() -> int:
+        # A chain with more new pages than its share takes what the other
+        # scrapers left of today's budget, a few requests at a time, so Qwen
+        # only reads what Gemini truly has no quota for. One share stays for
+        # scrapers that start later, and top-ups stop early enough in the run
+        # for the scraper to finish inside run_scrapers' job timeout.
+        if time.monotonic() > top_up_until:
+            return 0
+        return reserve_requests(TOP_UP_REQUESTS, today, keep=share)
+
     interval = float(os.environ.get("GEMINI_MIN_INTERVAL", "4.5"))
     client = GeminiClient(api_key, max_requests=cap,
                           model=os.environ.get("GEMINI_REVIEW_MODEL", DEFAULT_MODEL),
-                          pace=lambda: wait_turn(interval))
+                          pace=lambda: wait_turn(interval), top_up=top_up)
     try:
         yield client
     finally:
-        used = release_requests(cap - client.requests_used, today)
-        print(f"Gemini usage today: {used}/{_daily_budget()} ({client.requests_used} by {store.label})")
+        used = release_requests(client.max_requests - client.requests_used, today)
+        extra = client.max_requests - cap
+        topped = f", {extra} taken from the unused budget" if extra > 0 else ""
+        print(f"Gemini usage today: {used}/{_daily_budget()} "
+              f"({client.requests_used} by {store.label}{topped})")
 
 
 def pending_dir_from_env() -> Path | None:

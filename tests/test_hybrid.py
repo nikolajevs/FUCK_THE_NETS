@@ -47,6 +47,34 @@ class LedgerTests(unittest.TestCase):
         self.assertEqual(ledger.reserve_requests(5, "2026-11-29"), 5)   # a new day
         self.assertFalse(self.path.with_suffix(".lock").exists())
 
+    def test_a_top_up_leaves_room_for_scrapers_that_start_later(self):
+        self.assertEqual(ledger.reserve_requests(6, "2026-11-28"), 6)
+        self.assertEqual(ledger.reserve_requests(10, "2026-11-28", keep=3), 1)
+        self.assertEqual(ledger.reserve_requests(10, "2026-11-28", keep=3), 0)
+        self.assertEqual(ledger.reserve_requests(3, "2026-11-28"), 3)  # the kept share
+
+    def test_a_scraper_past_its_share_takes_the_unused_budget(self):
+        from scripts import booklet_vision
+        answer = {"candidates": [{"content": {"parts": [{"text": json.dumps({"results": []})}]}}]}
+        env = {"BOOKLET_VISION_MAX_REQUESTS": "4", "GEMINI_DAILY_BUDGET": "30",
+               "GEMINI_MIN_INTERVAL": "0"}
+        with mock.patch.dict(os.environ, env),                 mock.patch.object(booklet_vision, "load_api_key", return_value="k"),                 mock.patch.object(ledger.GeminiClient, "_post", return_value=(200, answer, "")):
+            os.environ.pop(booklet_vision.NO_GEMINI_ENV, None)
+            ledger.reserve_requests(5, "x")  # another day's entry is ignored
+            with booklet_vision.gemini_client(HYBRID) as client:
+                answers = [client.generate(b"png", "p") for _ in range(40)]
+            # 4 of its own share, then 10 + 10 + 2: 4 stay for the next scraper.
+            self.assertEqual(sum(answer is not None for answer in answers), 26)
+            self.assertTrue(client.quota_exhausted)
+            today = time.strftime("%Y-%m-%d", time.gmtime())
+            self.assertEqual(ledger.reserve_requests(10, today), 4)
+
+            # Late in the run the scraper keeps to its share.
+            with mock.patch.object(booklet_vision, "_STARTED", time.monotonic() - 3600),                     mock.patch.dict(os.environ, {"GEMINI_DAILY_BUDGET": "100"}):
+                with booklet_vision.gemini_client(HYBRID) as client:
+                    late = [client.generate(b"png", "p") for _ in range(10)]
+            self.assertEqual(sum(answer is not None for answer in late), 4)
+
     def test_requests_are_spaced_across_processes(self):
         now = [1000.0]
         slept = []

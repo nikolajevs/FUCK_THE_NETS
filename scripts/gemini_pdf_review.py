@@ -96,11 +96,15 @@ class GeminiClient:
         timeout: int = 90,
         sleep=time.sleep,
         pace=None,
+        top_up=None,
     ):
         self.api_key = api_key
         # ``pace()`` replaces the per-client spacing when several processes share
         # one API key (see ``wait_turn``).
         self.pace = pace
+        # ``top_up()`` returns how many more requests the client may send once
+        # ``max_requests`` is used up (0: none); see ``booklet_vision.gemini_client``.
+        self.top_up = top_up
         self.model = model
         self.max_requests = max_requests
         self.min_interval = min_interval
@@ -128,13 +132,21 @@ class GeminiClient:
         except (urllib.error.URLError, TimeoutError, OSError) as exc:
             return -1, None, str(exc)
 
+    def _has_budget(self) -> bool:
+        """Whether one more request fits the run budget, topping it up if allowed."""
+        if not self.max_requests or self.requests_used < self.max_requests:
+            return True
+        extra = self.top_up() if self.top_up is not None else 0
+        if extra > 0:
+            self.max_requests += extra
+            return True
+        print("Gemini run budget reached; remaining cards go to local Qwen")
+        self.quota_exhausted = True
+        return False
+
     def generate(self, image_bytes: bytes, prompt: str, mime_type: str = "image/png") -> dict | None:
         """Return parsed JSON content, or None on any failure (caller falls back)."""
-        if self.quota_exhausted:
-            return None
-        if self.max_requests and self.requests_used >= self.max_requests:
-            print("Gemini run budget reached; remaining cards go to local Qwen")
-            self.quota_exhausted = True
+        if self.quota_exhausted or not self._has_budget():
             return None
 
         body = {
@@ -148,9 +160,7 @@ class GeminiClient:
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"},
         }
         for attempt in range(3):
-            if self.max_requests and self.requests_used >= self.max_requests:
-                print("Gemini run budget reached; remaining cards go to local Qwen")
-                self.quota_exhausted = True
+            if not self._has_budget():
                 return None
             if self.pace is not None:
                 self.pace()
@@ -264,14 +274,17 @@ def wait_turn(min_interval: float = 4.5, sleep=time.sleep, clock=time.time) -> N
         stamp.write_text(f"{clock():.3f}", encoding="utf-8")
 
 
-def reserve_requests(wanted: int, today: str) -> int:
-    """Take up to ``wanted`` requests from today's budget; returns how many."""
+def reserve_requests(wanted: int, today: str, keep: int = 0) -> int:
+    """Take up to ``wanted`` requests from today's budget; returns how many.
+
+    ``keep`` requests of the budget are left untouched for other callers.
+    """
     if wanted <= 0:
         return 0
     with _ledger_lock():
         ledger = _load_ledger(today)
         used = int(ledger.get("requests", 0))
-        granted = max(0, min(wanted, _daily_budget() - used))
+        granted = max(0, min(wanted, _daily_budget() - used - keep))
         if granted:
             ledger["requests"] = used + granted
             _save_ledger(ledger)
