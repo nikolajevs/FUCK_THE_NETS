@@ -1,6 +1,7 @@
 import json
 import tempfile
 import unittest
+from unittest import mock
 from io import BytesIO
 from pathlib import Path
 
@@ -352,6 +353,12 @@ class ReaderTests(unittest.TestCase):
         self.assertEqual(client.calls, 1)
         self.assertEqual(self.cache.get("test:1")["result"], result)
 
+    def test_gemini_answer_is_on_disk_before_the_scraper_ends(self):
+        PageReader(IMAGE_STORE, self.cache, FakeClient()).read(page())
+        on_disk = VisionCache("demo", self.root / "cache", today="2026-11-28")
+        self.assertIsNotNone(on_disk.get("test:1"))
+        self.assertEqual([p.name for p in (self.root / "cache").iterdir()], ["demo.json"])
+
     def test_unread_pages_are_left_for_qwen(self):
         from PIL import Image
         buffer = BytesIO()
@@ -414,7 +421,15 @@ class QwenStepTests(unittest.TestCase):
                 key = json.loads(image.with_suffix(".json").read_text(encoding="utf-8"))["key"]
                 return {"results": [card()]} if key == "img:abc" else None
 
-            updated = process_pending(root / "pending", run=run, cache_dir=root / "cache")
+            saved = []
+            original_save = VisionCache.save
+            def save(cache):
+                saved.append(sorted(cache.pages))
+                original_save(cache)
+            with mock.patch.object(VisionCache, "save", save):
+                updated = process_pending(root / "pending", run=run, cache_dir=root / "cache")
+            # Saved right after the answered page, not only at the end of the step.
+            self.assertEqual(saved[0], [key for key in saved[0] if key.startswith("img:abc|")])
             self.assertEqual(updated, {"beta"})
             cached = VisionCache(beta.id, root / "cache")
             self.assertEqual(cached.get("img:abc")["model"], QWEN_LABEL)

@@ -193,7 +193,9 @@ and Vesko are read by it alone (`vision`); Lidl, Rimi and Citro are
 - **Cache per page** in `data/vision-cache/<store>.json`, keyed by the page
   content (PDF sha256 + page number, or the image's sha256) and the chain's
   `prompt_id` (`PROMPT_VERSION` plus a hash of the prompt with its hint);
-  entries unused for 45 days are pruned. Unchanged booklets cost no requests;
+  entries unused for 45 days are pruned. Each new answer is saved at once
+  (written aside, then swapped in), so a scraper the runner kills on its
+  timeout keeps what it paid quota for. Unchanged booklets cost no requests;
   changing the prompt or a chain's hint re-reads its pages on purpose, page by
   page as the quota allows — until a page is read again, its answer to the
   previous prompt stands in, so a prompt change never empties a booklet. A reply
