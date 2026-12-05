@@ -1,7 +1,7 @@
 {
   "source": "https://www.e-latts.lv/products.sale.ppl",
   "store": "latts",
-  "updatedAt": "2026-12-05T13:22:15+00:00",
+  "updatedAt": "2026-12-05T15:32:32+00:00",
   "campaigns": [
     {
       "id": "akcijas",
@@ -968,7 +968,7 @@
       "name": "Barība kaķiem sausā Junior ar vistas gaļu 300g, Whiskas",
       "brand": "Whiskas",
       "price": 1.65,
-      "regularPrice": null,
+      "regularPrice": 2.09,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -1614,7 +1614,7 @@
       "name": "Biezpiena sieriņš Šokolādes 38g, Baltais",
       "brand": "Baltais",
       "price": 0.35,
-      "regularPrice": null,
+      "regularPrice": 0.49,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -5490,7 +5490,7 @@
       "name": "Kukurūzas kraukšķi piena šokolādē 100g, Smash!",
       "brand": "Smash!",
       "price": 1.95,
-      "regularPrice": null,
+      "regularPrice": 2.29,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -5863,25 +5863,6 @@
       "image": "https://www.e-latts.lv/i/maize-rudzu-rudens-600g-latvijas-maiznieks.spm.189888-m1f.jpeg",
       "canonicalProductId": "latvijas-maize-maiznieks-rudens-rudzu-mass-600g-7d582fa39218",
       "identityKey": "latvijas maize maiznieks rudens rudzu|mass:600g",
-      "packageSize": "600 g"
-    },
-    {
-      "offerId": "latts-55663",
-      "name": "Maize Rupjā maluma Lielmaize 600g, Latvijas Maiznieks",
-      "brand": "Latvijas Maiznieks",
-      "price": 1.39,
-      "regularPrice": 1.89,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Akcijas",
-      "campaignId": "akcijas",
-      "source": "https://www.e-latts.lv/maize-rupja-maluma-lielmaize-600g-latvijas-maiznieks.55663.p",
-      "validFrom": null,
-      "validUntil": null,
-      "store": "latts",
-      "image": "https://www.e-latts.lv/i/maize-rupja-maluma-lielmaize-600g-latvijas-maiznieks.spm.301773-m1U.jpeg",
-      "canonicalProductId": "latvijas-lielmaize-maize-maiznieks-maluma-rupja-mass-600g-2ede1222a700",
-      "identityKey": "latvijas lielmaize maize maiznieks maluma rupja|mass:600g",
       "packageSize": "600 g"
     },
     {
@@ -6820,7 +6801,7 @@
       "name": "Pelmeņi Pusdienu K and K 1kg, Ariols",
       "brand": "K and K",
       "price": 3.29,
-      "regularPrice": null,
+      "regularPrice": 3.99,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -12803,8 +12784,8 @@
   ],
   "reviewOffers": [],
   "summary": {
-    "offerVariants": 672,
-    "uniqueProducts": 672,
+    "offerVariants": 671,
+    "uniqueProducts": 671,
     "reviewOffers": 0,
     "catalogues": 3
   }
