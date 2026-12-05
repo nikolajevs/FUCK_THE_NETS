@@ -625,8 +625,12 @@ class VisionCache:
         self.path.parent.mkdir(parents=True, exist_ok=True)
         text = json.dumps({"promptVersion": PROMPT_VERSION, "pages": kept},
                           ensure_ascii=False, indent=1, sort_keys=True)
-        with open(self.path, "w", encoding="utf-8", newline="\n") as handle:
+        # Written aside and swapped in, so a scraper killed mid-write never
+        # leaves a broken cache behind.
+        temporary = self.path.with_name(self.path.name + ".tmp")
+        with open(temporary, "w", encoding="utf-8", newline="\n") as handle:
             handle.write(text + "\n")
+        os.replace(temporary, self.path)
         self.changed = False
 
 
@@ -676,6 +680,9 @@ class PageReader:
                 if is_result(result):
                     label = f"{self.client.model} (Gemini API)"
                     self.cache.put(page.key, result, label)
+                    # Saved at once: a scraper killed by the runner's timeout
+                    # keeps the answers it already spent quota on.
+                    self.cache.save()
                     return result, label
                 if getattr(self.client, "quota_exhausted", False):
                     break
@@ -984,6 +991,7 @@ def process_pending(pending_dir: Path, run=None, cache_dir: Path = CACHE_DIR,
             continue
         cache = caches.setdefault(store.id, VisionCache(store.id, cache_dir))
         cache.put(meta["key"], result, QWEN_LABEL)
+        cache.save()  # before the page leaves the queue, so a killed step loses nothing
         updated.add(store.id)
         pages_read += 1
         sidecar.unlink(missing_ok=True)
