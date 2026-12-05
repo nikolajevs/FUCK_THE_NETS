@@ -198,11 +198,15 @@ and Vesko are read by it alone (`vision`); Lidl, Rimi and Citro are
   page as the quota allows — until a page is read again, its answer to the
   previous prompt stands in, so a prompt change never empties a booklet. A reply
   Gemini cut short is asked for once more before the page is left for Qwen.
-- **Free Gemini quota first, local Qwen after.** Each scraper reserves up to
-  `BOOKLET_VISION_MAX_REQUESTS` (default 40) requests from the shared daily
-  budget in `data/gemini-usage.json` under a file lock and gives back what it
-  did not use, so scrapers in parallel lanes never overspend it; requests
-  from all of them are also spaced 4.5 s apart (`GEMINI_MIN_INTERVAL`), the
+- **Free Gemini quota first, local Qwen after.** Each scraper reserves a
+  share of `BOOKLET_VISION_MAX_REQUESTS` (default 40) requests from the shared
+  daily budget in `data/gemini-usage.json` under a file lock and gives back
+  what it did not use, so scrapers in parallel lanes never overspend it. A
+  chain with more new pages than its share then takes what the others left,
+  10 requests at a time, always leaving one share for scrapers that start
+  later and only during the first `BOOKLET_VISION_TOP_UP_MINUTES` (default 8)
+  of its run, so it still ends inside `run_scrapers.py`'s 20-minute job
+  timeout. Requests from all of them are also spaced 4.5 s apart (`GEMINI_MIN_INTERVAL`), the
   free tier's per-minute limit. Pages Gemini could not read are written to
   `BOOKLET_VISION_PENDING_DIR`; the workflow's single Qwen step
   (`python scripts/booklet_vision.py --qwen-pending DIR`) reads them with the

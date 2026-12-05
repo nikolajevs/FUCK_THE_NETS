@@ -118,6 +118,16 @@ class GeminiClientTests(unittest.TestCase):
         self.assertIsNone(client.generate(b"png", "p"))
         self.assertTrue(client.quota_exhausted)
 
+    def test_run_budget_is_topped_up_while_allowed(self):
+        client = FakeClient([gemini_payload()] * 4)
+        client.max_requests = 1
+        grants = [2, 0]
+        client.top_up = lambda: grants.pop(0)
+        self.assertEqual([client.generate(b"png", "p") is not None for _ in range(4)],
+                         [True, True, True, False])
+        self.assertEqual((client.max_requests, client.requests_used), (3, 3))
+        self.assertTrue(client.quota_exhausted)
+
     def test_server_error_retries_then_gives_up(self):
         client = FakeClient([(503, None, "unavailable")] * 3)
         self.assertIsNone(client.generate(b"png", "p"))
