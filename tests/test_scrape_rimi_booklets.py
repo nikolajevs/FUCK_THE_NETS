@@ -1,7 +1,26 @@
 import unittest
 from datetime import date
 
-from scripts.scrape_rimi_booklets import _carry_forward_booklet, _offer_is_current
+from scripts.scrape_rimi_booklets import _carry_forward_booklet, _offer_is_current, parse_validity
+
+
+class TitleValidityTests(unittest.TestCase):
+    def test_year_day_month_title(self):
+        self.assertEqual(
+            parse_validity("Rimi Akciju Buklets 2026.24.11.-2026.30.11. (Nr23.2)"),
+            ("2026-11-24", "2026-11-30"))
+
+    def test_year_month_day_title(self):
+        # From week 24 Rimi switched to year.month.day; read as day.month it
+        # gave 12 January - 12 July and the weekly booklet was skipped as ended.
+        self.assertEqual(
+            parse_validity("Rimi Akciju Buklets 2026.12.01. - 2026.12.07. (Nr.24.1)"),
+            ("2026-12-01", "2026-12-07"))
+
+    def test_day_month_year_title(self):
+        self.assertEqual(
+            parse_validity("Rimi Latgales piedāvājumi 24.11.-30.11.2026."),
+            ("2026-11-24", "2026-11-30"))
 
 
 class CarryForwardValidityTests(unittest.TestCase):
