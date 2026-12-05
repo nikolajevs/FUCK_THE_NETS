@@ -1,7 +1,7 @@
 {
   "source": "https://www.lidl.lv/c/lv-LV/akciju-bukleti/s10024390",
   "store": "lidl",
-  "updatedAt": "2026-12-04T05:35:48+00:00",
+  "updatedAt": "2026-12-05T13:22:23+00:00",
   "catalogues": [
     {
       "id": "aktualais-akciju-buklets-piedavajumi-no-30-11",
@@ -80,8 +80,8 @@
       "complete": true,
       "parserVersion": "7421bd664f69",
       "pageCount": 45,
-      "visionPages": 44,
-      "visionComplete": false
+      "visionPages": 45,
+      "visionComplete": true
     }
   ],
   "offers": [
@@ -7448,12 +7448,12 @@
       "identityKey": "dzidrinats food from ghee love sviests|volume:350ml"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p39-6047bfa7",
-      "name": "Fotoaparāts bērniem",
-      "brand": null,
+      "offerId": "lidl-rotallietas-2026-p40-68f47154",
+      "name": "Fotoaparāts bērniem 1 gab.",
+      "brand": "Paw Patrol",
+      "packageSize": "1 gab.",
       "price": 19.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -7463,9 +7463,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "berniem-fotoaparats-136b833c2161",
-      "identityKey": "berniem fotoaparats|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.038,
+        0.308,
+        0.998,
+        0.597
+      ],
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p40-68f47154.jpg",
+      "canonicalProductId": "berniem-fotoaparats-count-1-293b3419088e",
+      "identityKey": "berniem fotoaparats|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p11-941e7726",
@@ -8844,12 +8858,12 @@
       "identityKey": "cipsi dazadi lay s veidi|mass:250g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p39-74659352",
-      "name": "LED digitālā tāfele zīmēšanai",
+      "offerId": "lidl-rotallietas-2026-p40-4773977e",
+      "name": "LED digitālā tāfele zīmēšanai 1 gab.",
       "brand": null,
+      "packageSize": "1 gab.",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -8859,9 +8873,23 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "digitala-led-tafele-zimesanai-57e1a6f8a728",
-      "identityKey": "digitala led tafele zimesanai|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.041,
+        0.642,
+        0.963,
+        0.966
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-rotallietas-2026-p40-4773977e.jpg",
+      "canonicalProductId": "digitala-led-tafele-zimesanai-count-1-c7dae9ba0a19",
+      "identityKey": "digitala led tafele zimesanai|count:1"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p4-bffbe0e7",
