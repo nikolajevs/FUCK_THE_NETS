@@ -1,7 +1,7 @@
 {
   "source": "https://citro.lv/akcijas/",
   "store": "citro",
-  "updatedAt": "2026-12-05T15:35:25+00:00",
+  "updatedAt": "2026-12-05T16:33:51+00:00",
   "catalogues": [
     {
       "id": "citro-avize",
@@ -9,8 +9,8 @@
       "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
       "validFrom": "2026-12-03",
       "validUntil": "2026-12-16",
-      "verifiedOffers": 213,
-      "reviewOffers": 8,
+      "verifiedOffers": 215,
+      "reviewOffers": 6,
       "complete": true,
       "pageCount": 11,
       "visionPages": 11,
@@ -173,12 +173,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.856,
+        0.033,
+        0.988,
+        0.256
+      ],
       "multiBuy": "3",
       "priceEvidence": "0,39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-b9f819b7.jpg",
       "canonicalProductId": "auzu-herkuless-parslu-putra-mass-35g-afd911f356c4",
       "identityKey": "auzu herkuless parslu putra|mass:35g"
     },
@@ -438,12 +445,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.843,
+        0.257,
+        0.988,
+        0.484
+      ],
       "multiBuy": "3",
       "priceEvidence": "0,35",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-590a74f8.jpg",
       "canonicalProductId": "batonins-nestle-mass-22g-db65466992fb",
       "identityKey": "batonins nestle|mass:22g"
     },
@@ -705,12 +719,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.186,
+        0.034,
+        0.314,
+        0.254
+      ],
       "multiBuy": "3",
       "priceEvidence": "0,64",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-4793b409.jpg",
       "canonicalProductId": "blanca-buljons-gallina-mass-85g-3168734a0f0f",
       "identityKey": "blanca buljons gallina|mass:85g"
     },
@@ -1333,6 +1354,34 @@
       "identityKey": "berniem cisini ekspress forevers|mass:1000g"
     },
     {
+      "offerId": "citro-citro-avize-p1-5228afdd",
+      "name": "CĪSIŅŠ MĪKLĀ 1 gab.",
+      "brand": null,
+      "packageSize": "1 gab.",
+      "price": 0.65,
+      "regularPrice": 0.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-16",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "0,65 €",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "cisins-mikla-count-1-ad28cedce1bf",
+      "identityKey": "cisins mikla|count:1"
+    },
+    {
       "offerId": "citro-citro-avize-p4-23fa8ae2",
       "name": "CŪKGAĻAS KRŪTĪNA BEZ KAULA ŠĶĒLĒS RGK 440 g",
       "brand": "RGK",
@@ -1726,11 +1775,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.335,
+        0.035,
+        0.465,
+        0.256
+      ],
       "priceEvidence": "4,99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-7e86806b.jpg",
       "canonicalProductId": "ella-floriol-volume-2000ml-2754d45cc58a",
       "identityKey": "ella floriol|volume:2000ml"
     },
@@ -1857,11 +1913,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.536,
+        0.714,
+        0.687,
+        0.937
+      ],
       "priceEvidence": "1,39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-411c1136.jpg",
       "canonicalProductId": "grauzdeti-yes-zemesrieksti-mass-150g-5f082b520d25",
       "identityKey": "grauzdeti yes zemesrieksti|mass:150g"
     },
@@ -2362,12 +2425,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.321,
+        0.711,
+        0.465,
+        0.938
+      ],
       "multiBuy": "2",
       "priceEvidence": "0,99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-8a1148c5.jpg",
       "canonicalProductId": "biezputra-dobele-kartupelu-mass-200g-7fc8d7136ad2",
       "identityKey": "biezputra dobele kartupelu|mass:200g"
     },
@@ -2424,12 +2494,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.258,
+        0.164,
+        0.482
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,05",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-4aba0f03.jpg",
       "canonicalProductId": "baltmaize-fazer-kefira-vertiga-mass-350g-9aafce3e9f0d",
       "identityKey": "baltmaize fazer kefira vertiga|mass:350g"
     },
@@ -3236,12 +3313,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.172,
+        0.258,
+        0.314,
+        0.482
+      ],
       "multiBuy": "2",
       "priceEvidence": "0,89",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-3d5354d0.jpg",
       "canonicalProductId": "graudu-latvijas-maize-mass-300g-bbb7393765f3",
       "identityKey": "graudu latvijas maize|mass:300g"
     },
@@ -3264,12 +3348,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.321,
+        0.258,
+        0.465,
+        0.483
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,15",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-06f4da44.jpg",
       "canonicalProductId": "klasiska-latvijas-maize-tost-mass-500g-ebf00c7e0288",
       "identityKey": "klasiska latvijas maize tost|mass:500g"
     },
@@ -3664,11 +3755,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.694,
+        0.032,
+        0.831,
+        0.256
+      ],
       "priceEvidence": "0,75",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-8b303cc9.jpg",
       "canonicalProductId": "dobele-makaroni-mass-500g-e5e4e6c24157",
       "identityKey": "dobele makaroni|mass:500g"
     },
@@ -4135,12 +4233,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.694,
+        0.258,
+        0.836,
+        0.484
+      ],
       "multiBuy": "4",
       "priceEvidence": "0,30",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-db9c5054.jpg",
       "canonicalProductId": "batonins-herkuless-musli-mass-25g-2cf819775306",
       "identityKey": "batonins herkuless musli|mass:25g"
     },
@@ -4163,12 +4268,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.536,
+        0.258,
+        0.687,
+        0.484
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,69",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-b0f2896d.jpg",
       "canonicalProductId": "granola-herkuless-muslis-mass-350g-126e2d650c38",
       "identityKey": "granola herkuless muslis|mass:350g"
     },
@@ -4294,11 +4406,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.56,
+        0.033,
+        0.687,
+        0.256
+      ],
       "priceEvidence": "0,79",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-a7c7e66c.jpg",
       "canonicalProductId": "knorr-nudeles-ramen-mass-61g-dd23057d2ea7",
       "identityKey": "knorr nudeles ramen|mass:61g"
     },
@@ -4697,12 +4816,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.485,
+        0.164,
+        0.71
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-956a9388.jpg",
       "canonicalProductId": "druva-maize-pilngraudu-rudzu-spekavota-mass-800g-796abb18038e",
       "identityKey": "druva maize pilngraudu rudzu spekavota|mass:800g"
     },
@@ -4927,12 +5053,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.711,
+        0.164,
+        0.937
+      ],
       "multiBuy": "2",
       "priceEvidence": "0,89",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-b0203c1f.jpg",
       "canonicalProductId": "4x100-dobele-g-grubas-perlu-732c5f2dcf24",
       "identityKey": "4x100 dobele g grubas perlu|"
     },
@@ -5022,12 +5155,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.843,
+        0.485,
+        0.988,
+        0.71
+      ],
       "multiBuy": "3",
       "priceEvidence": "4,29",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-3fcbbfa2.jpg",
       "canonicalProductId": "arimex-maisijumi-rieksti-un-9840a2354a5c",
       "identityKey": "arimex maisijumi rieksti un|"
     },
@@ -5050,12 +5190,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.843,
+        0.712,
+        0.988,
+        0.938
+      ],
       "multiBuy": "2",
       "priceEvidence": "3,99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-d5b0c131.jpg",
       "canonicalProductId": "alis-co-maisijums-riekstu-mass-300g-2c958248e1ea",
       "identityKey": "alis co maisijums riekstu|mass:300g"
     },
@@ -5179,12 +5326,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.172,
+        0.711,
+        0.314,
+        0.937
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,59",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-5f87ee92.jpg",
       "canonicalProductId": "klasiskie-risi-valdo-mass-1000g-24020e925fdd",
       "identityKey": "klasiskie risi valdo|mass:1000g"
     },
@@ -5411,12 +5565,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.694,
+        0.713,
+        0.836,
+        0.937
+      ],
       "multiBuy": "2",
       "priceEvidence": "2,19",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-feea4276.jpg",
       "canonicalProductId": "bazaro-saulespuku-seklas-mass-300g-1b5a4b48c27d",
       "identityKey": "bazaro saulespuku seklas|mass:300g"
     },
@@ -5439,42 +5600,21 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.172,
+        0.485,
+        0.314,
+        0.711
+      ],
       "multiBuy": "2",
       "priceEvidence": "0,75",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-c7b42d09.jpg",
       "canonicalProductId": "flint-sausini-mass-100g-17e01bdf693e",
       "identityKey": "flint sausini|mass:100g"
-    },
-    {
-      "offerId": "citro-citro-avize-p6-188b83a8",
-      "name": "SAUSMAIZĪTES SELGA 200 g",
-      "brand": "Selga",
-      "packageSize": "200 g",
-      "price": 1.19,
-      "regularPrice": 2.39,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
-      "pdfPage": 6,
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-16",
-      "store": "citro",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "multiBuy": "2",
-      "priceEvidence": "1,19",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "canonicalProductId": "sausmaizites-selga-mass-200g-d68b06aea6e4",
-      "identityKey": "sausmaizites selga|mass:200g"
     },
     {
       "offerId": "citro-citro-avize-p6-921ccb73",
@@ -5495,12 +5635,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.536,
+        0.486,
+        0.687,
+        0.71
+      ],
       "multiBuy": "2",
       "priceEvidence": "1,99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-921ccb73.jpg",
       "canonicalProductId": "brokastis-foxi-sausas-mass-420g-f82c9d138383",
       "identityKey": "brokastis foxi sausas|mass:420g"
     },
@@ -5523,12 +5670,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.694,
+        0.485,
+        0.836,
+        0.71
+      ],
       "multiBuy": "2",
       "priceEvidence": "3,19",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-a00805a4.jpg",
       "canonicalProductId": "brokastis-nestle-sausas-mass-300g-d21088a52e10",
       "identityKey": "brokastis nestle sausas|mass:300g"
     },
@@ -5979,6 +6133,34 @@
       "identityKey": "2 schweppes toniks veidi|volume:1500ml"
     },
     {
+      "offerId": "citro-citro-avize-p1-423bd8a3",
+      "name": "TORTE BILLE 700 g",
+      "brand": null,
+      "packageSize": "700 g",
+      "price": 5.99,
+      "regularPrice": 7.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-16",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "5,99 €",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "bille-torte-mass-700g-dcafd7348e1a",
+      "identityKey": "bille torte|mass:700g"
+    },
+    {
       "offerId": "citro-citro-avize-p10-ba276b3b",
       "name": "TUALETES PAPĪRS GRITE BLOSSOM 8 rulli",
       "brand": "GRITE",
@@ -6202,11 +6384,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.049,
+        0.037,
+        0.161,
+        0.256
+      ],
       "priceEvidence": "1,85",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/citro-img/citro-citro-avize-p6-1d3dd03a.jpg",
       "canonicalProductId": "garsviela-universala-vegeta-mass-250g-0042d1b20b4e",
       "identityKey": "garsviela universala vegeta|mass:250g"
     },
@@ -6858,6 +7047,34 @@
       "identityKey": "kinas merce saldskaba spilva|mass:500g"
     },
     {
+      "offerId": "citro-citro-avize-p1-01f431c0",
+      "name": "ŠOKOLĀDES BISKVĪTA RULETE AR KĪRŠIEM 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 6.99,
+      "regularPrice": 9.5,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-16",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "6,99 €",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "ar-biskvita-kirsiem-rulete-sokolades-mass-1000g-95550ed57394",
+      "identityKey": "ar biskvita kirsiem rulete sokolades|mass:1000g"
+    },
+    {
       "offerId": "citro-citro-avize-p8-fa5fa6b2",
       "name": "ŠOKOLĀDES TĀFELE LACMI ROSHEN 90 g",
       "brand": "ROSHEN",
@@ -7199,38 +7416,6 @@
       "reviewReason": "missing_price"
     },
     {
-      "offerId": "citro-citro-avize-p1-5228afdd",
-      "name": "CĪSIŅŠ MĪKLĀ 1 gab.",
-      "brand": null,
-      "packageSize": "1 gab.",
-      "price": 0.65,
-      "regularPrice": 0.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-16",
-      "store": "citro",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.561,
-        0.329,
-        0.655,
-        0.38
-      ],
-      "priceEvidence": "0,65 €",
-      "textCheck": {
-        "name": false,
-        "price": true
-      },
-      "reviewReason": "name_not_in_text"
-    },
-    {
       "offerId": "citro-citro-avize-p8-ab20db0a",
       "name": "GĀZĒTS DZĒRIENS VITAFRUIT MANGAĻI 1,5 l",
       "brand": "MANGAĻI",
@@ -7259,7 +7444,42 @@
       "priceEvidence": "4",
       "textCheck": {
         "name": true,
-        "price": false
+        "price": false,
+        "byName": true
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "citro-citro-avize-p6-188b83a8",
+      "name": "SAUSMAIZĪTES SELGA 200 g",
+      "brand": "Selga",
+      "packageSize": "200 g",
+      "price": 1.19,
+      "regularPrice": 2.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Citro akciju avīze",
+      "campaignId": "citro-avize",
+      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
+      "pdfPage": 6,
+      "validFrom": "2026-12-03",
+      "validUntil": "2026-12-16",
+      "store": "citro",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.321,
+        0.485,
+        0.465,
+        0.71
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": false,
+        "byName": true
       },
       "reviewReason": "price_not_in_text"
     },
@@ -7297,38 +7517,6 @@
       "reviewReason": "missing_price"
     },
     {
-      "offerId": "citro-citro-avize-p1-423bd8a3",
-      "name": "TORTE BILLE 700 g",
-      "brand": null,
-      "packageSize": "700 g",
-      "price": 5.99,
-      "regularPrice": 7.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-16",
-      "store": "citro",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.485,
-        0.092,
-        0.569,
-        0.14
-      ],
-      "priceEvidence": "5,99 €",
-      "textCheck": {
-        "name": false,
-        "price": true
-      },
-      "reviewReason": "name_not_in_text"
-    },
-    {
       "offerId": "citro-citro-avize-p4-eccbb3be",
       "name": "VISTU PUSSPĀRNIŅI NĀKOTNE 2 veidi",
       "brand": "NĀKOTNE",
@@ -7360,44 +7548,12 @@
         "price": null
       },
       "reviewReason": "missing_price"
-    },
-    {
-      "offerId": "citro-citro-avize-p1-01f431c0",
-      "name": "ŠOKOLĀDES BISKVĪTA RULETE AR KĪRŠIEM 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 6.99,
-      "regularPrice": 9.5,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Citro akciju avīze",
-      "campaignId": "citro-avize",
-      "source": "https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-03",
-      "validUntil": "2026-12-16",
-      "store": "citro",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.424,
-        0.217,
-        0.518,
-        0.278
-      ],
-      "priceEvidence": "6,99 €",
-      "textCheck": {
-        "name": false,
-        "price": true
-      },
-      "reviewReason": "name_not_in_text"
     }
   ],
   "summary": {
-    "offerVariants": 213,
-    "uniqueProducts": 213,
-    "reviewOffers": 8,
+    "offerVariants": 215,
+    "uniqueProducts": 215,
+    "reviewOffers": 6,
     "catalogues": 1
   }
 }

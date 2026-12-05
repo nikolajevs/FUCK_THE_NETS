@@ -1,7 +1,7 @@
 {
   "source": "https://veskoveikals.lv/",
   "store": "vesko",
-  "updatedAt": "2026-12-05T15:32:37+00:00",
+  "updatedAt": "2026-12-05T16:33:25+00:00",
   "catalogues": [
     {
       "id": "vesko-93",
@@ -9,8 +9,8 @@
       "source": "https://veskoveikals.lv/booklets/93/lv/pdf_download",
       "validFrom": "2026-11-30",
       "validUntil": "2026-12-27",
-      "verifiedOffers": 93,
-      "reviewOffers": 2,
+      "verifiedOffers": 94,
+      "reviewOffers": 1,
       "complete": true,
       "pageCount": 8,
       "visionPages": 8,
@@ -37,12 +37,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.675,
+        0.037,
+        0.944,
+        0.205
+      ],
       "discountPercent": 32,
       "priceEvidence": "1 15 1 71",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-018843ef.jpg",
       "canonicalProductId": "baltmaize-brokastu-mass-500g-621e20a40f19",
       "identityKey": "baltmaize brokastu|mass:500g"
     },
@@ -65,11 +72,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.347,
+        0.194,
+        0.631,
+        0.368
+      ],
       "priceEvidence": "0,66",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-b49c8ef0.jpg",
       "canonicalProductId": "baltmaize-rita-mass-300g-6f11baa14c89",
       "identityKey": "baltmaize rita|mass:300g"
     },
@@ -440,11 +454,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.626,
+        0.599,
+        0.917,
+        0.755
+      ],
       "priceEvidence": "2,79",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-35489675.jpg",
       "canonicalProductId": "cukgalas-kupinats-ragu-mass-800g-57811b0540f8",
       "identityKey": "cukgalas kupinats ragu|mass:800g"
     },
@@ -467,11 +488,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.039,
+        0.599,
+        0.321,
+        0.751
+      ],
       "priceEvidence": "1,95",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-b93d4292.jpg",
       "canonicalProductId": "desa-piena-mass-400g-2e4d46e5ee18",
       "identityKey": "desa piena|mass:400g"
     },
@@ -529,11 +557,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.63,
+        0.4,
+        0.919,
+        0.563
+      ],
       "priceEvidence": "1,95",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-2f307515.jpg",
       "canonicalProductId": "desinas-mednieku-puszavetas-mass-420g-8d62f9a34b45",
       "identityKey": "desinas mednieku puszavetas|mass:420g"
     },
@@ -556,12 +591,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.083,
+        0.601,
+        0.351,
+        0.77
+      ],
       "discountPercent": 23,
       "priceEvidence": "2 29 2 99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-61cd7db4.jpg",
       "canonicalProductId": "doktordesa-majas-mass-600g-50b9ac445333",
       "identityKey": "doktordesa majas|mass:600g"
     },
@@ -758,11 +800,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.638,
+        0.189,
+        0.922,
+        0.368
+      ],
       "priceEvidence": "0,92",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-b92f3950.jpg",
       "canonicalProductId": "formas-maize-zemnieku-mass-600g-cf4355a1ed99",
       "identityKey": "formas maize zemnieku|mass:600g"
     },
@@ -820,12 +869,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.675,
+        0.786,
+        0.944,
+        0.955
+      ],
       "discountPercent": 22,
       "priceEvidence": "1 75 2 25",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-a6f04dfc.jpg",
       "canonicalProductId": "4-griki-valdo-x-mass-125g-751ef8b0f51b",
       "identityKey": "4 griki valdo x|mass:125g"
     },
@@ -953,12 +1009,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.083,
+        0.037,
+        0.351,
+        0.203
+      ],
       "discountPercent": 20,
       "priceEvidence": "0 95 1 19",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-bdf9d22a.jpg",
       "canonicalProductId": "fantasia-jogurts-mass-100g-b38cd8da43f4",
       "identityKey": "fantasia jogurts|mass:100g"
     },
@@ -981,12 +1044,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.083,
+        0.222,
+        0.351,
+        0.39
+      ],
       "discountPercent": 15,
       "priceEvidence": "1 39 1 65",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-f2f2b5c7.jpg",
       "canonicalProductId": "baltais-jogurts-krejuma-salda-mass-400g-29440d9f4bad",
       "identityKey": "baltais jogurts krejuma salda|mass:400g"
     },
@@ -1009,11 +1079,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.047,
+        0.419,
+        0.33,
+        0.563
+      ],
       "priceEvidence": "3,29",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-fa7cf4e7.jpg",
       "canonicalProductId": "ar-barbeles-garsu-karameles-mass-1000g-62c0e74b13d1",
       "identityKey": "ar barbeles garsu karameles|mass:1000g"
     },
@@ -1036,12 +1113,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.378,
+        0.404,
+        0.647,
+        0.572
+      ],
       "discountPercent": 26,
       "priceEvidence": "3 15 4 29",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-8da76015.jpg",
       "canonicalProductId": "aviko-fri-kartupeli-mass-150g-mass-750g-e7ec626bdfea",
       "identityKey": "aviko fri kartupeli|mass:150g mass:750g"
     },
@@ -1273,12 +1357,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.083,
+        0.404,
+        0.351,
+        0.572
+      ],
       "discountPercent": 30,
       "priceEvidence": "1 59 2 29",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-c9d332aa.jpg",
       "canonicalProductId": "dimdini-kaposti-stoveti-mass-500g-dc7e0f09762d",
       "identityKey": "dimdini kaposti stoveti|mass:500g"
     },
@@ -1336,12 +1427,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.378,
+        0.037,
+        0.647,
+        0.204
+      ],
       "discountPercent": 22,
       "priceEvidence": "1 05 1 35",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-f9bd0ff1.jpg",
       "canonicalProductId": "kursu-maize-pilngraudu-mass-390g-3e50cc0cc6ae",
       "identityKey": "kursu maize pilngraudu|mass:390g"
     },
@@ -1399,12 +1497,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.083,
+        0.786,
+        0.351,
+        0.955
+      ],
       "discountPercent": 41,
       "priceEvidence": "0 82 1 39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-f89ac40b.jpg",
       "canonicalProductId": "dobele-makaroni-mass-500g-e5e4e6c24157",
       "identityKey": "dobele makaroni|mass:500g"
     },
@@ -1636,12 +1741,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.675,
+        0.221,
+        0.944,
+        0.39
+      ],
       "discountPercent": 21,
       "priceEvidence": "1 09 1 39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-ee4b96ae.jpg",
       "canonicalProductId": "nammiki-pelmeni-mass-400g-56b059db945f",
       "identityKey": "nammiki pelmeni|mass:400g"
     },
@@ -1664,12 +1776,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.378,
+        0.786,
+        0.647,
+        0.955
+      ],
       "discountPercent": 22,
       "priceEvidence": "1 35 1 75",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-89a5419e.jpg",
       "canonicalProductId": "pelekie-valdo-zirni-mass-500g-1fec6977ca2b",
       "identityKey": "pelekie valdo zirni|mass:500g"
     },
@@ -1692,12 +1811,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.675,
+        0.404,
+        0.944,
+        0.572
+      ],
       "discountPercent": 26,
       "priceEvidence": "3 29 4 49",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-29f58ccc.jpg",
       "canonicalProductId": "320-feliciana-pica-mass-360g-42a0c589e230",
       "identityKey": "320 feliciana pica|mass:360g"
     },
@@ -1858,12 +1984,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.378,
+        0.221,
+        0.649,
+        0.39
+      ],
       "discountPercent": 21,
       "priceEvidence": "1 49 1 89",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-3e04f1bf.jpg",
       "canonicalProductId": "gardmaize-maize-rudzu-mass-500g-7fc04d459be4",
       "identityKey": "gardmaize maize rudzu|mass:500g"
     },
@@ -1921,11 +2054,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.329,
+        0.603,
+        0.617,
+        0.752
+      ],
       "priceEvidence": "2,39",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-ef411504.jpg",
       "canonicalProductId": "danu-salami-mass-350g-8ddcd53cd56f",
       "identityKey": "danu salami|mass:350g"
     },
@@ -2193,12 +2333,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.378,
+        0.601,
+        0.647,
+        0.77
+      ],
       "discountPercent": 22,
       "priceEvidence": "2 09 2 69",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-b715b5c8.jpg",
       "canonicalProductId": "240-fileja-silku-zigmas-mass-192g-765d98f7bc6c",
       "identityKey": "240 fileja silku zigmas|mass:192g"
     },
@@ -2501,12 +2648,19 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
+      "cardBox": [
+        0.675,
+        0.601,
+        0.944,
+        0.77
+      ],
       "discountPercent": 21,
       "priceEvidence": "3 15 3 99",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p3-83510c73.jpg",
       "canonicalProductId": "160-kaija-tuncis-mass-104g-95336e9952ee",
       "identityKey": "160 kaija tuncis|mass:104g"
     },
@@ -2807,11 +2961,18 @@
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.9,
+      "cardBox": [
+        0.339,
+        0.42,
+        0.622,
+        0.562
+      ],
       "priceEvidence": "1,05",
       "textCheck": {
         "name": true,
         "price": true
       },
+      "image": "data/vesko-img/vesko-vesko-93-p8-e7293689.jpg",
       "canonicalProductId": "choice-pirkstini-smart-zivju-mass-250g-99bb60c089a4",
       "identityKey": "choice pirkstini smart zivju|mass:250g"
     },
@@ -2991,6 +3152,35 @@
       "identityKey": "2 konfektes putnu sapni sokolades veidi|mass:1000g"
     },
     {
+      "offerId": "vesko-vesko-93-p5-dc028074",
+      "name": "ŠOKOLĀDES KRĒMS NUTELLA",
+      "brand": "Nutella",
+      "packageSize": "",
+      "price": 4.49,
+      "regularPrice": 5.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-93",
+      "source": "https://veskoveikals.lv/booklets/93/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-30",
+      "validUntil": "2026-12-27",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "discountPercent": 18,
+      "priceEvidence": "4 49 5 49",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "krems-nutella-sokolades-da52e2ca1e3f",
+      "identityKey": "krems nutella sokolades|"
+    },
+    {
       "offerId": "vesko-vesko-93-p5-5942fb05",
       "name": "ŠOKOLĀDES KRĒMS NUTELLA 52; 230; 350; 600 g",
       "brand": "Nutella",
@@ -3129,45 +3319,12 @@
         "price": true
       },
       "reviewReason": "price_mismatch"
-    },
-    {
-      "offerId": "vesko-vesko-93-p5-dc028074",
-      "name": "ŠOKOLĀDES KRĒMS NUTELLA",
-      "brand": "Nutella",
-      "packageSize": null,
-      "price": 4.49,
-      "regularPrice": 5.49,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Vesko buklets",
-      "campaignId": "vesko-93",
-      "source": "https://veskoveikals.lv/booklets/93/lv/pdf_download",
-      "pdfPage": 5,
-      "validFrom": "2026-11-30",
-      "validUntil": "2026-12-27",
-      "store": "vesko",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.606,
-        0.599,
-        0.943,
-        0.768
-      ],
-      "discountPercent": 18,
-      "priceEvidence": "4 49 5 49",
-      "textCheck": {
-        "name": false,
-        "price": true
-      },
-      "reviewReason": "name_not_in_text"
     }
   ],
   "summary": {
-    "offerVariants": 93,
-    "uniqueProducts": 93,
-    "reviewOffers": 2,
+    "offerVariants": 94,
+    "uniqueProducts": 94,
+    "reviewOffers": 1,
     "catalogues": 1
   }
 }
