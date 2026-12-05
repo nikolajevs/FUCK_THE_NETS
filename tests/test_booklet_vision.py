@@ -163,12 +163,69 @@ class OfferRuleTests(unittest.TestCase):
         self.assertEqual(reviews[0]["reviewReason"], "name_not_in_text")
 
     def test_words_outside_the_box_do_not_count(self):
-        far = [(0.8, 0.8, 0.9, 0.82, w[4]) for w in CARD_WORDS]
+        # Only the price is printed far away, the name is not on the page.
+        far = [(0.8, 0.8, 0.9, 0.82, "0,99")]
         _, reviews = judge(TEXT_STORE, card(), far)
         self.assertEqual(reviews[0]["reviewReason"], "price_not_in_text")
+        self.assertEqual(reviews[0]["textCheck"], {"name": False, "price": False})
         # Without a box the whole page is searched.
-        offers, _ = judge(TEXT_STORE, card(box_2d=None), far)
+        offers, _ = judge(TEXT_STORE, card(box_2d=None, confidence=0.9), far + [
+            (0.1, 0.1, 0.2, 0.12, "PIENS"), (0.21, 0.1, 0.3, 0.12, "ALMA")])
         self.assertEqual(len(offers), 1)
+
+    def test_a_box_off_the_card_is_replaced_by_the_printed_name(self):
+        # Flash-lite sometimes answers a rough grid instead of the card's box.
+        moved = [(x0 + 0.5, y0 + 0.5, x1 + 0.5, y1 + 0.5, text) for x0, y0, x1, y1, text in CARD_WORDS]
+        offers, reviews = judge(TEXT_STORE, card(confidence=0.6), moved)
+        self.assertEqual(reviews, [])
+        self.assertEqual(offers[0]["textCheck"], {"name": True, "price": True, "byName": True})
+        self.assertNotIn("cardBox", offers[0])  # no photo is cut from a box off the card
+
+    def test_a_price_printed_by_another_card_is_not_taken(self):
+        # Two cards side by side; the model gave the pears the pomegranates' price.
+        words = [(0.05, 0.40, 0.20, 0.42, "Granātāboli"), (0.30, 0.40, 0.40, 0.45, "1,99"),
+                 (0.55, 0.40, 0.70, 0.42, "Lielie"), (0.71, 0.40, 0.80, 0.42, "bumbieri"),
+                 (0.85, 0.40, 0.95, 0.45, "1,39")]
+        pears = card(name="Lielie bumbieri", packageSize=None, price=1.99, regularPrice=None,
+                     discountPercent=None, box_2d=[0, 0, 50, 50])
+        pomegranates = card(name="Granātāboli", packageSize=None, price=1.99, regularPrice=None,
+                            discountPercent=None, box_2d=[0, 0, 50, 50])
+        offers, reviews = offers_from_result({"results": [pears, pomegranates]}, page(words),
+                                             TEXT_STORE, "m")
+        self.assertEqual([o["name"] for o in offers], ["Granātāboli"])
+        self.assertEqual([(r["name"], r["reviewReason"]) for r in reviews],
+                         [("Lielie bumbieri", "price_not_in_text")])
+
+    def test_a_nearer_card_with_another_price_does_not_block(self):
+        # Lidl's non-food cards print the price at the card's foot, just above
+        # the next card's name.
+        words = [(0.05, 0.58, 0.20, 0.61, "Salokāmas"), (0.21, 0.58, 0.28, 0.61, "kāpnes"),
+                 (0.31, 0.60, 0.48, 0.67, "18,99"),
+                 (0.29, 0.71, 0.40, 0.74, "Apavu"), (0.41, 0.71, 0.50, 0.74, "žāvētājs"),
+                 (0.28, 0.87, 0.44, 0.94, "11,99")]
+        ladder = card(name="Salokāmas kāpnes", packageSize=None, price=18.99, regularPrice=None,
+                      discountPercent=None, box_2d=[0, 0, 50, 50])
+        dryer = card(name="Apavu žāvētājs", packageSize=None, price=11.99, regularPrice=None,
+                     discountPercent=None, box_2d=[0, 0, 50, 50])
+        offers, reviews = offers_from_result({"results": [ladder, dryer]}, page(words),
+                                             TEXT_STORE, "m")
+        self.assertEqual(reviews, [])
+        self.assertEqual(len(offers), 2)
+
+    def test_box_shapes_models_return(self):
+        from scripts.booklet_vision import card_box
+        flat = card_box({"box_2d": [100, 200, 300, 400]})
+        self.assertEqual(flat, (0.2, 0.1, 0.4, 0.3))
+        self.assertEqual(card_box({"box_2d": [[100, 200, 300, 400]]}), flat)
+        self.assertEqual(card_box({"box_2d": [[100, 200, 300, 400], [100, 200, 300, 400]]}), flat)
+        self.assertEqual(card_box({"box_2d": [[100, 200, 300, 400], [0.9, "1,49"]]}), flat)
+        self.assertEqual(card_box({"box_2d": [[100, 200, 300, 400], [1.0], ["5 99"]]}), flat)
+        self.assertEqual(card_box({"box_2d": [100, 200, 300, 400, 0.95, "1,89"]}), flat)
+        self.assertEqual(card_box({"box_2d": [[100, 200, 300, 400], [120, 180, 320, 380]]}),
+                         (0.18, 0.1, 0.4, 0.32))
+        self.assertIsNone(card_box({"box_2d": [[0.9, "1,49"]]}))
+        self.assertIsNone(card_box({"box_2d": [300, 200, 100, 400]}))
+        self.assertIsNone(card_box({"box_2d": None}))
 
     def test_artwork_prices_only_check_names(self):
         words = [w for w in CARD_WORDS if not w[4][0].isdigit()]
@@ -184,6 +241,9 @@ class OfferRuleTests(unittest.TestCase):
         self.assertTrue(price_in_words(0.99, words("099")))  # Mego / Vesko / Citro cents
         self.assertTrue(price_in_words(0.25, words("025", "€")))
         self.assertFalse(price_in_words(1.29, words("1,92", "2,29")))
+        # Lidl's text layer can glue the article number to the price.
+        self.assertTrue(price_in_words(2.49, words("1742312,49")))
+        self.assertFalse(price_in_words(2.49, words("12,49")))
         self.assertTrue(name_in_words("Rēzeknes desiņas", words("REZEKNES", "DESIŅAS")))
         self.assertTrue(name_in_words("Šokolāde Laima", words("ŠOKOLĀ-", "DE", "LAIMA")))
         self.assertFalse(name_in_words("Kefīrs Valio", words("PIENS", "ALMA")))
@@ -204,6 +264,30 @@ class PromptIdTests(unittest.TestCase):
             old.save()
             self.assertIsNone(VisionCache("demo", Path(temp), prompt="v1-bbbb").get("k"))
             self.assertIsNotNone(VisionCache("demo", Path(temp), prompt="v1-aaaa").get("k"))
+
+    def test_old_prompt_answer_stands_in_until_read_again(self):
+        with tempfile.TemporaryDirectory() as temp:
+            old = VisionCache("demo", Path(temp), prompt="v1-aaaa", today="2026-12-01")
+            old.put("test:1", {"results": [card()]}, "gemini-old")
+            old.save()
+            cache = VisionCache("demo", Path(temp), prompt="v1-bbbb", today="2026-12-05")
+            # No quota: the old answer keeps the page instead of leaving it pending.
+            with tempfile.TemporaryDirectory() as pending:
+                reader = PageReader(TEXT_STORE, cache, None, Path(pending))
+                result, model = reader.read(page())
+                self.assertEqual(model, "gemini-old")
+                self.assertEqual(list(Path(pending).rglob("*.json")), [])
+
+            class Client:
+                model = "gemini-new"
+                quota_exhausted = False
+                def generate(self, *args, **kwargs):
+                    return {"results": []}
+
+            # With quota the page is read again under the new prompt.
+            result, model = PageReader(TEXT_STORE, cache, Client()).read(page())
+            self.assertEqual(model, "gemini-new (Gemini API)")
+            self.assertEqual(cache.get("test:1")["model"], "gemini-new (Gemini API)")
 
 
 class CacheTests(unittest.TestCase):

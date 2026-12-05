@@ -67,12 +67,15 @@ GEMINI = ("GEMINI_API_KEY",)
 # Order is the order the site loads feeds in and the runner groups lanes in.
 STORES: tuple[Store, ...] = (
     Store("maxima", "Maxima", "scrape_maxima.py", "data/offers.json", "maxima", required=True,
-          extractor="hybrid", secrets=GEMINI,
-          vision_hint="The small red price in the 'paldies' badge is the promotional price for "
-                      "PALDIES card holders (requiresCard true, cardName PALDIES); the big price "
-                      "under it is the regular price."),
+          extractor="vision", secrets=GEMINI,
+          vision_hint="Maxima prints PALDIES card prices as two stacked prices: a red price with "
+                      "a small 'paldies' tab above it, and a second price in a blue box under it. "
+                      "The red 'paldies' price is the promotional price for PALDIES card holders: "
+                      "give it as price with requiresCard true and cardName PALDIES, and give the "
+                      "blue price under it as regularPrice. A single price in a 'ZILA CENA' / "
+                      "'ZEMA CENA' box is an ordinary price."),
     Store("mego", "Mego", "scrape_mego.py", "data/mego-offers.json", "small",
-          campaign_label="slug", extractor="hybrid", secrets=GEMINI),
+          campaign_label="slug", extractor="vision", secrets=GEMINI),
     Store("top", "Top!", "scrape_top.py", "data/top-offers.json", "small"),
     Store("lidl", "Lidl", "scrape_lidl.py", "data/lidl-offers.json", "lidl",
           extractor="hybrid", secrets=GEMINI),
@@ -83,7 +86,7 @@ STORES: tuple[Store, ...] = (
     Store("elvi", "Elvi", "scrape_elvi.py", "data/elvi-offers.json", "small"),
     Store("latts", "LaTS", "scrape_latts.py", "data/latts-offers.json", "small"),
     Store("vesko", "Vesko", "scrape_vesko.py", "data/vesko-offers.json", "small",
-          extractor="hybrid", secrets=GEMINI),
+          extractor="vision", secrets=GEMINI),
     Store("aibe", "Aibe", "scrape_aibe.py", "data/aibe-offers.json", "small"),
     Store("citro", "Citro", "scrape_citro.py", "data/citro-offers.json", "small",
           extractor="hybrid", secrets=GEMINI),

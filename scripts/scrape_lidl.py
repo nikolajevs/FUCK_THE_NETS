@@ -184,6 +184,26 @@ def session() -> requests.Session:
     return s
 
 
+def pdf_version(headers) -> str | None:
+    """The CDN's version of a booklet PDF: its ETag, else its Last-Modified date."""
+    return headers.get("ETag") or headers.get("Last-Modified") or None
+
+
+def current_pdf_version(sess: requests.Session, url: str) -> str | None:
+    """Ask the CDN which version of the PDF it serves now (``None`` if it will not say).
+
+    Lidl re-uploads a booklet under the same address now and then (the
+    Christmas recipes booklet changed on 03.12.2026), so the address alone
+    does not prove the booklet is unchanged.
+    """
+    try:
+        response = sess.head(url, timeout=30, allow_redirects=True)
+        response.raise_for_status()
+    except requests.RequestException:
+        return None
+    return pdf_version(response.headers)
+
+
 def dec_val(token: str) -> float | None:
     m = DEC_RE.match(token)
     if not m:
@@ -757,6 +777,7 @@ def main() -> None:
             "reviewOffers": review,
             "complete": offers > 0,
             "parserVersion": PARSER_VERSION,
+            "pdfVersion": booklet.get("pdfVersion"),
         }
 
     def carried(items: list[dict], booklet: dict) -> list[dict]:
@@ -781,6 +802,17 @@ def main() -> None:
             if known and STORE.extractor == "hybrid" and not (
                     known.get("reason") == "alcohol" or known.get("visionComplete")):
                 known = None
+            if known and known.get("reason") != "alcohol":
+                version = current_pdf_version(sess, booklet["pdf"])
+                if version and version != known.get("pdfVersion"):
+                    # Feeds written before versions were kept are read once more
+                    # (unchanged pages come from the vision cache at no cost).
+                    why = ("the PDF was uploaded again" if known.get("pdfVersion")
+                           else "no PDF version recorded yet")
+                    print(f"Changed {booklet['name']}: {why}, reading it anew")
+                    known = None
+                else:
+                    booklet["pdfVersion"] = known.get("pdfVersion")
             if known and known.get("reason") == "alcohol":
                 print(f"Skipping {booklet['name']}: wine catalogue")
                 skipped.append(known)
@@ -800,6 +832,7 @@ def main() -> None:
             print(f"Downloading {booklet['pdf']} ...")
             r = sess.get(booklet["pdf"], timeout=240)
             r.raise_for_status()
+            booklet["pdfVersion"] = pdf_version(r.headers)
             pdf_path = Path("tmp/pdfs") / f"lidl_{booklet['id']}.pdf"
             pdf_path.parent.mkdir(parents=True, exist_ok=True)
             pdf_path.write_bytes(r.content)

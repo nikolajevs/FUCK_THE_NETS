@@ -15,12 +15,16 @@ page images. Everything else is the same for every chain:
    pair, bundle totals divided locally, alcohol dropped. When the page has a
    text layer, the card's name must be found in the words under its box,
    and — for chains whose prices are text (``Store.prices_in_text``) — so
-   must its price. Cards that fail go to ``reviewOffers`` with a reason.
+   must its price. A box that misses the card is replaced by the place the
+   name is printed, and the price must then stand next to that name — not
+   nearer to another card the model gave the same price. Cards that fail go
+   to ``reviewOffers`` with a reason.
 3. **A cache per page** (``data/vision-cache/<store>.json``) keyed by the page
    content (PDF sha256 + page number, or the image's sha256) and
    the chain's prompt (``prompt_id``: ``PROMPT_VERSION`` plus a hash of the
    prompt with its hint). A page is sent to a model once; unchanged booklets
-   cost nothing on later runs, and changing the prompt deliberately re-reads.
+   cost nothing on later runs, and changing the prompt deliberately re-reads
+   — page by page as the quota allows, the old answer standing in meanwhile.
 4. **Free Gemini quota first, local Qwen after**: pages go to Gemini while the
    shared daily budget (``data/gemini-usage.json``) lasts. The rest are left
    in ``BOOKLET_VISION_PENDING_DIR``; the workflow's single Qwen step
@@ -237,17 +241,37 @@ def _int(value, low: int, high: int) -> int | None:
     return int(number) if number is not None and low <= number <= high else None
 
 
-def card_box(item: dict) -> tuple[float, float, float, float] | None:
-    box = item.get("box_2d")
-    if not isinstance(box, (list, tuple)) or len(box) != 4:
+def _box_values(values) -> tuple[float, float, float, float] | None:
+    """``[ymin, xmin, ymax, xmax, ...]`` on the 0-1000 grid as page fractions."""
+    if not isinstance(values, (list, tuple)) or len(values) < 4:
         return None
-    values = [_number(v) for v in box]
-    if any(v is None or not 0 <= v <= 1000 for v in values):
+    numbers = [_number(v) for v in values[:4]]
+    if any(v is None or not 0 <= v <= 1000 for v in numbers):
         return None
-    ymin, xmin, ymax, xmax = (v / 1000 for v in values)
+    ymin, xmin, ymax, xmax = (v / 1000 for v in numbers)
     if xmax <= xmin or ymax <= ymin:
         return None
     return xmin, ymin, xmax, ymax
+
+
+def card_box(item: dict) -> tuple[float, float, float, float] | None:
+    """The card's box as page fractions ``(x0, y0, x1, y1)``, or ``None``.
+
+    Models do not always keep to ``[ymin, xmin, ymax, xmax]``: Gemini also
+    answers ``[[box]]``, ``[[box], [box]]``, ``[[box], [confidence, evidence]]``
+    and ``[ymin, xmin, ymax, xmax, confidence, evidence]``. The first four
+    numbers of a list are its box, and several boxes are joined.
+    """
+    box = item.get("box_2d")
+    if not isinstance(box, (list, tuple)) or not box:
+        return None
+    if not isinstance(box[0], (list, tuple)):
+        return _box_values(box)
+    boxes = [found for part in box if (found := _box_values(part)) is not None]
+    if not boxes:
+        return None
+    return (min(b[0] for b in boxes), min(b[1] for b in boxes),
+            max(b[2] for b in boxes), max(b[3] for b in boxes))
 
 
 def words_in_box(words: list, box: tuple | None, margin: float = BOX_MARGIN) -> list:
@@ -264,7 +288,13 @@ def price_in_words(price: float, words: list) -> bool:
     cents = int(round(price * 100))
     euros, rest = divmod(cents, 100)
     text = " ".join(str(w[4]) for w in words)
-    decimals = {m.replace(",", ".") for m in re.findall(r"\d+[.,]\d{2}(?!\d)", text)}
+    decimals = set()
+    for whole, part in re.findall(r"(\d+)[.,](\d{2})(?!\d)", text):
+        decimals.add(f"{whole}.{part}")
+        if len(whole) >= 6:
+            # An article number printed against the price ("174231" + "2,49"
+            # read as "1742312,49"): no shelf price has six euro digits.
+            decimals.update(f"{int(whole[-size:])}.{part}" for size in (1, 2, 3))
     if f"{euros}.{rest:02d}" in decimals:
         return True
     # Cent-style prices ("129", "099" for 0.99) and superscript cents ("1" + "29")
@@ -284,6 +314,87 @@ def name_in_words(name: str, words: list) -> bool:
     found = sum(1 for t in wanted
                 if t in present or (len(t) >= 5 and any(p.startswith(t[:5]) for p in present)))
     return found / len(wanted) >= NAME_MATCH
+
+
+# --- finding a card by its printed name ------------------------------------------------
+#
+# A model's card box is sometimes nowhere near the card (a rough grid such as
+# [100, 50, 800, 250]), so the name and price checks under it fail for a card
+# that was read correctly. The text layer still says where the card is: its
+# name is printed in one place, and its price next to it.
+
+NAME_GROUP = 0.1     # name words this close to each other belong to one printed name
+PRICE_REACH = 0.25   # how far from its printed name a card's price may stand
+
+
+def _gap(a, b) -> float:
+    """Distance between two boxes ``(x0, y0, x1, y1)``; 0 when they touch."""
+    dx = max(0.0, a[0] - b[2], b[0] - a[2])
+    dy = max(0.0, a[1] - b[3], b[1] - a[3])
+    return (dx * dx + dy * dy) ** 0.5
+
+
+def _around(boxes) -> tuple[float, float, float, float]:
+    return (min(b[0] for b in boxes), min(b[1] for b in boxes),
+            max(b[2] for b in boxes), max(b[3] for b in boxes))
+
+
+def name_anchor(name: str, words: list) -> tuple[float, float, float, float] | None:
+    """The box around the place where the page prints ``name``, or ``None``.
+
+    The place is the group of nearby words that covers the most of the name's
+    words; it must cover at least ``NAME_MATCH`` of them.
+    """
+    wanted = [t for t in re.findall(r"[a-z0-9]+", fold(name)) if len(t) >= 3 and not t.isdigit()]
+    if not wanted:
+        return None
+    hits = []
+    for word in words:
+        present = set(re.findall(r"[a-z0-9]+", fold(str(word[4]))))
+        matched = {t for t in wanted
+                   if t in present or (len(t) >= 5 and any(p.startswith(t[:5]) for p in present))}
+        if matched:
+            hits.append((tuple(word[:4]), matched))
+    best, best_cover = None, 0
+    for seed, _ in hits:
+        group = [(box, matched) for box, matched in hits if _gap(seed, box) <= NAME_GROUP]
+        cover = len(set().union(*(matched for _, matched in group)))
+        if cover > best_cover:
+            best, best_cover = _around([box for box, _ in group]), cover
+    return best if best_cover / len(wanted) >= NAME_MATCH else None
+
+
+def price_spots(price: float, words: list) -> list[tuple[float, float, float, float]]:
+    """Boxes of the words, or superscript euro and cent pairs, that print ``price``."""
+    spots = [tuple(word[:4]) for word in words if price_in_words(price, [word])]
+    euros, rest = divmod(int(round(price * 100)), 100)
+    bare = lambda word: str(word[4]).strip().strip("€").rstrip(".,-")
+    whole = [word for word in words if bare(word) == str(euros)]
+    cents = [word for word in words if bare(word) == f"{rest:02d}"]
+    spots += [_around([tuple(a[:4]), tuple(b[:4])]) for a in whole for b in cents
+              if a is not b and _gap(a[:4], b[:4]) <= 0.03]
+    return spots
+
+
+def price_next_to_name(anchor, spots: list, rival_anchors: list) -> bool:
+    """Whether a printed price stands by this name and no rival stands nearer to it.
+
+    Rivals are the other cards the model gave the same price: when two cards
+    claim one printed price, it belongs to the nearer one (a price read off
+    the neighbouring card is not confirmed by that card's price tag).
+    """
+    for spot in spots:
+        gap = _gap(anchor, spot)
+        if gap <= PRICE_REACH and all(gap <= _gap(rival, spot) for rival in rival_anchors):
+            return True
+    return False
+
+
+def _claimed_price(item: dict) -> float | None:
+    """The price a card's answer says is printed: the bundle total for "N for X"."""
+    count = _int(item.get("multiBuyCount"), 2, 24)
+    total = _number(item.get("multiBuyTotal")) if count else None
+    return total if total else _number(item.get("price"))
 
 
 # "cenas no 0,27 €/gb" (prices from ... per piece): a "from" or unit price, not the card's price.
@@ -316,7 +427,8 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
     has_text = bool(page.words)
     meta = page.meta
     seen: set[str] = set()
-    for item in items:
+    anchors: list | None = None   # where each card's name is printed, found when needed
+    for index, item in enumerate(items):
         if not isinstance(item, dict):
             continue
         raw_name = " ".join(str(item.get("name") or "").split())[:180]
@@ -347,15 +459,35 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
 
         box = card_box(item)
         name_ok = price_ok = None
+        anchored = box_off_card = False
         if has_text:
             # Model boxes are sometimes tight or shifted onto a neighbour: look a
             # little around the box first, then wider before failing a check.
             near = words_in_box(page.words, box)
             around = words_in_box(page.words, box, WIDE_BOX_MARGIN)
             name_ok = name_in_words(raw_name, near) or name_in_words(raw_name, around)
+            target = None
             if store.prices_in_text and price is not None:
                 target = bundle_total if (count and bundle_total) else price
                 price_ok = price_in_words(target, near) or price_in_words(target, around)
+            if box is not None and (name_ok is False or price_ok is False):
+                # The box may be nowhere near the card: find the card by its name.
+                if anchors is None:
+                    anchors = [name_anchor(str(other.get("name") or ""), page.words)
+                               if isinstance(other, dict) else None for other in items]
+                anchor = anchors[index]
+                if anchor is not None:
+                    anchored = True
+                    # The name is not under the box: the box is off the card.
+                    box_off_card = name_ok is False
+                    name_ok = True
+                    if price_ok is False:
+                        rivals = [a for i, a in enumerate(anchors)
+                                  if a is not None and i != index and a != anchor
+                                  and isinstance(items[i], dict)
+                                  and (claimed := _claimed_price(items[i])) is not None
+                                  and abs(claimed - target) < 0.005]
+                        price_ok = price_next_to_name(anchor, price_spots(target, page.words), rivals)
 
         key = f"{fold(name)}|{price}"
         if key in seen:
@@ -384,7 +516,7 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
         }
         if page.source_page:
             offer["sourcePage"] = page.source_page
-        if box is not None:
+        if box is not None and not box_off_card:  # a box off the card would cut a wrong photo
             offer["cardBox"] = [round(value, 3) for value in box]
         if offer["requiresCard"] and item.get("cardName"):
             offer["cardName"] = str(item["cardName"]).strip()[:60]
@@ -397,6 +529,8 @@ def offers_from_result(result: dict, page: Page, store: Store, model: str) -> tu
             offer["priceEvidence"] = evidence[:160]
         if has_text:
             offer["textCheck"] = {"name": name_ok, "price": price_ok}
+            if anchored:
+                offer["textCheck"]["byName"] = True
 
         triple = regular is not None and price is not None and badge is not None
         mismatch = triple and abs(round((regular - price) / regular * 100) - badge) > 5
@@ -449,6 +583,24 @@ class VisionCache:
         entry = self.pages.get(self._key(page_key))
         if not isinstance(entry, dict) or not is_result(entry.get("result")):
             return None
+        if entry.get("usedAt") != self.today:
+            entry["usedAt"] = self.today
+            self.changed = True
+        return entry
+
+    def previous(self, page_key: str) -> dict | None:
+        """The latest answer for this page read with an earlier prompt.
+
+        After a prompt or hint change pages are read again as the daily quota
+        allows; until then the old answer keeps the page on the site.
+        """
+        prefix = f"{page_key}|"
+        older = [entry for key, entry in self.pages.items()
+                 if key.startswith(prefix) and key != self._key(page_key)
+                 and isinstance(entry, dict) and is_result(entry.get("result"))]
+        if not older:
+            return None
+        entry = max(older, key=lambda item: str(item.get("at", "")))
         if entry.get("usedAt") != self.today:
             entry["usedAt"] = self.today
             self.changed = True
@@ -526,6 +678,10 @@ class PageReader:
                     break
         if entry:
             return entry["result"], entry["model"]
+        # Read with an earlier prompt: kept until Gemini has quota to read it again.
+        older = self.cache.previous(page.key)
+        if older:
+            return older["result"], older["model"]
         if self.pending_dir is not None:
             self._leave_pending(page)
         return None, None
@@ -651,6 +807,9 @@ class HybridReader:
     parser's offers on that page. Pages not read yet keep the parser's
     offers, so the site never loses a booklet while the free quota reads it
     over a few days. For ``"parser"`` chains ``merge`` changes nothing.
+
+    ``"vision"`` chains have no parser: ``read`` gives the engine's offers
+    alone, and a page not read yet adds nothing until the quota reaches it.
     """
 
     def __init__(self, store: Store, photo_dir: Path | None = None):
@@ -661,7 +820,7 @@ class HybridReader:
         self._cache: VisionCache | None = None
 
     def __enter__(self) -> "HybridReader":
-        if self.store.extractor == "hybrid":
+        if self.store.extractor in ("hybrid", "vision"):
             self._cache = VisionCache(self.store.id)
             self._client = gemini_client(self.store)
             client = self._client.__enter__()
@@ -685,23 +844,43 @@ class HybridReader:
         """
         if self.reader is None:
             return offers, reviews, {}
-        meta_for = meta if callable(meta) else (lambda number, text: dict(meta))
         try:
-            with open_pdf_pages(content, meta_for) as pages:
-                outcome = read_booklet(pages, self.reader)
-                if self.photo_dir is not None:
-                    attach_photos(pages, outcome.offers, self.photo_dir)
-                total = len(pages)
+            outcome, total = self._read(content, meta)
         except Exception as exc:  # the parser's offers always survive an engine failure
             print(f"Warning: vision reading failed ({exc!r}); keeping the parser's offers")
             return offers, reviews, {}
         source = meta.get("source") if (match_source and isinstance(meta, dict)) else None
         merged_offers = replace_read_pages(offers, source, outcome.resolved, outcome.offers)
         merged_reviews = replace_read_pages(reviews, source, outcome.resolved, outcome.reviews)
-        stats = {"pageCount": total, "visionPages": len(outcome.resolved),
-                 "visionComplete": bool(total) and len(outcome.resolved) == total}
         print(f"  vision read {len(outcome.resolved)}/{total} pages; the parser covers the rest")
-        return merged_offers, merged_reviews, stats
+        return merged_offers, merged_reviews, self._stats(outcome, total)
+
+    def read(self, content: bytes, meta) -> tuple[list[dict], list[dict], dict]:
+        """A ``"vision"`` chain's offers and review items for one booklet PDF.
+
+        ``meta`` is as for ``merge``. Pages not read yet are counted in the
+        stats and add nothing; an engine failure propagates, since there is
+        no parser to fall back on.
+        """
+        if self.reader is None:
+            raise RuntimeError(f"{self.store.label} is not read by the vision engine "
+                               f"(extractor {self.store.extractor!r})")
+        outcome, total = self._read(content, meta)
+        print(f"  vision read {len(outcome.resolved)}/{total} pages")
+        return outcome.offers, outcome.reviews, self._stats(outcome, total)
+
+    def _read(self, content: bytes, meta) -> tuple[BookletResult, int]:
+        meta_for = meta if callable(meta) else (lambda number, text: dict(meta))
+        with open_pdf_pages(content, meta_for) as pages:
+            outcome = read_booklet(pages, self.reader)
+            if self.photo_dir is not None:
+                attach_photos(pages, outcome.offers, self.photo_dir)
+            return outcome, len(pages)
+
+    @staticmethod
+    def _stats(outcome: BookletResult, total: int) -> dict:
+        return {"pageCount": total, "visionPages": len(outcome.resolved),
+                "visionComplete": bool(total) and len(outcome.resolved) == total}
 
 
 # --- local Qwen step ----------------------------------------------------------------------------
