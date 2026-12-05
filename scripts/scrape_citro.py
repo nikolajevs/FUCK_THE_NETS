@@ -111,16 +111,22 @@ def discover_booklet(sess: requests.Session) -> dict | None:
     r.raise_for_status()
     pdfs = [urljoin(BASE, m) for m in PDF_LINK_RE.findall(r.text)]
     # The page also links the sister-chain ELDO avīze and a lottery booklet;
-    # prefer the Citro newspaper itself. Match on the filename, not the host.
+    # prefer the Citro newspaper itself. Match on the filename, not the host:
+    # Citro renames the file per issue ("Citro_Avize_PDF_lidz_10MB.pdf",
+    # "CITRO_03.12-16.12.2026_lidz_10MB.pdf"), so either word is enough.
     def fname(u):
         return _fold(u.rsplit("/", 1)[-1])
-    citro_avize = [u for u in pdfs
-                   if "citro" in fname(u) and "avize" in fname(u) and "loterij" not in fname(u)]
-    fallback = [u for u in pdfs
-                if "avize" in fname(u) and "loterij" not in fname(u) and "eldo" not in fname(u)]
-    main = citro_avize[0] if citro_avize else (fallback[0] if fallback else None)
-    if not main:
+
+    def rank(u):
+        name = fname(u)
+        if "loterij" in name or "eldo" in name:
+            return 0
+        return ("citro" in name) + ("avize" in name)
+
+    ranked = [u for u in pdfs if rank(u)]
+    if not ranked:
         return None
+    main = max(ranked, key=rank)
     return {"id": "citro-avize", "name": "Citro akciju avīze", "pdf": main,
             "validFrom": None, "validUntil": None}
 

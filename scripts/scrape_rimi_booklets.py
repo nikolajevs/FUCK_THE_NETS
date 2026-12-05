@@ -173,8 +173,20 @@ def parse_validity(text: str, today: date | None = None) -> tuple[str | None, st
         r"(\d{4})\.(\d{1,2})\.(\d{1,2})\.?\s*[-–]\s*"
         r"(\d{4})\.(\d{1,2})\.(\d{1,2})\.?", text)
     if explicit:
-        y1, d1, m1, y2, d2, m2 = map(int, explicit.groups())
-        start, end = _parse_date(y1, d1, m1), _parse_date(y2, d2, m2)
+        # Rimi writes year-first titles both as year.day.month ("2026.24.11.")
+        # and as year.month.day ("2026.12.01."). Keep the reading that gives
+        # an ordered period, the shortest if both do (a booklet runs days or
+        # weeks, not half a year); day.month wins a tie.
+        y1, a1, b1, y2, a2, b2 = map(int, explicit.groups())
+        readings = []
+        for (d1, m1), (d2, m2) in (((a1, b1), (a2, b2)), ((b1, a1), (b2, a2))):
+            start, end = _parse_date(y1, d1, m1), _parse_date(y2, d2, m2)
+            if start and end and start <= end:
+                readings.append((end - start, start, end))
+        if readings:
+            _, start, end = min(readings, key=lambda reading: reading[0])
+            return start.isoformat(), end.isoformat()
+        start, end = _parse_date(y1, a1, b1), _parse_date(y2, a2, b2)
         return (start.isoformat() if start else None, end.isoformat() if end else None)
 
     short = re.search(

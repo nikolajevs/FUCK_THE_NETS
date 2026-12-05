@@ -32,6 +32,24 @@ class DiscoveryTests(unittest.TestCase):
         self.assertNotIn("Eldo", booklet["pdf"])
         self.assertNotIn("Loterija", booklet["pdf"])
 
+    def test_newspaper_named_by_dates_only(self):
+        # From 03.12.2026 the file name dropped "Avize" and carries the period.
+        html = """
+        <a href="https://citro.lv/wp-content/uploads/2026/11/CitroLoterija2026-Buklets-A4.pdf">Loterija</a>
+        <a href="https://citro.lv/wp-content/uploads/2026/12/CITRO_03.12-16.12.2026_lidz_10MB.pdf">Citro</a>
+        <a href="https://citro.lv/wp-content/uploads/2026/12/EldoAvize_13E_03.12.2026-06.01.2027.-preview.pdf">Eldo</a>
+        """
+        booklet = discover_booklet(self._session(html))
+        self.assertIsNotNone(booklet)
+        self.assertIn("CITRO_03.12-16.12.2026", booklet["pdf"])
+
+    def test_only_eldo_and_lottery_returns_none(self):
+        html = """
+        <a href="https://citro.lv/wp-content/uploads/2026/12/EldoAvize_13E.pdf">Eldo</a>
+        <a href="https://citro.lv/wp-content/uploads/2026/11/CitroLoterija2026-Buklets-A4.pdf">Loterija</a>
+        """
+        self.assertIsNone(discover_booklet(self._session(html)))
+
     def test_no_pdf_returns_none(self):
         self.assertIsNone(discover_booklet(self._session("<p>nav</p>")))
 
