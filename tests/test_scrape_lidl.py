@@ -2,9 +2,12 @@ import unittest
 
 import pymupdf as fitz
 
+import requests
+
 from scripts.scrape_lidl import (
     SIZE_LINE_RE,
     brand_from_name,
+    current_pdf_version,
     dec_val,
     dedupe_offers,
     discount_pair,
@@ -32,6 +35,31 @@ def _card(page, x, name, sale, regular=None, plus=False):
         page.insert_text(fitz.Point(x + 100, 150), regular, fontsize=9)
     if plus:
         page.insert_text(fitz.Point(x, 170), "Ar Lidl Plus", fontsize=7)
+
+
+class PdfVersionTests(unittest.TestCase):
+    def _session(self, headers=None, error=None):
+        class Response:
+            def __init__(self):
+                self.headers = requests.structures.CaseInsensitiveDict(headers or {})
+            def raise_for_status(self):
+                if error:
+                    raise error
+        class Session:
+            def head(self, url, timeout=0, allow_redirects=False):
+                return Response()
+        return Session()
+
+    def test_etag_first_then_last_modified(self):
+        both = {"ETag": '"78e7"', "Last-Modified": "Thu, 03 Dec 2026 10:44:43 GMT"}
+        self.assertEqual(current_pdf_version(self._session(both), "u"), '"78e7"')
+        dated = {"Last-Modified": "Thu, 03 Dec 2026 10:44:43 GMT"}
+        self.assertEqual(current_pdf_version(self._session(dated), "u"), dated["Last-Modified"])
+
+    def test_unknown_version_when_the_cdn_will_not_say(self):
+        self.assertIsNone(current_pdf_version(self._session({}), "u"))
+        failing = self._session(error=requests.HTTPError("405"))
+        self.assertIsNone(current_pdf_version(failing, "u"))
 
 
 class DecimalTests(unittest.TestCase):

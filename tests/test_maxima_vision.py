@@ -1,7 +1,6 @@
 import unittest
 from datetime import date
 
-from scripts.booklet_vision import HybridReader, PageReader, VisionCache, replace_read_pages
 from scripts.scrape_maxima import STORE, adapt_vision_items, vision_page_meta
 
 WEEKLY = {
@@ -47,7 +46,7 @@ class PageMetaTests(unittest.TestCase):
 
 class AdapterTests(unittest.TestCase):
     def test_vision_offer_gets_maxima_fields(self):
-        items = [vision_offer(), {"offerId": "parser", "name": "x", "sourceId": "maxima-weekly"}]
+        items = [vision_offer(), {"offerId": "done", "name": "x", "sourceId": "maxima-weekly"}]
         adapt_vision_items(items, [WEEKLY, WDP], "2026-11-28T10:00:00+02:00", review=False)
         offer = items[0]
         self.assertEqual((offer["sourceId"], offer["store"], offer["campaignSource"]),
@@ -57,7 +56,7 @@ class AdapterTests(unittest.TestCase):
         self.assertEqual(offer["storeFormats"], ["X", "XX", "XXX"])
         self.assertEqual(offer["quality"], {"priceStatus": "verified", "issues": [], "source": "vision"})
         self.assertTrue(offer["canonicalProductId"] and offer["identityKey"])
-        self.assertEqual(items[1], {"offerId": "parser", "name": "x", "sourceId": "maxima-weekly"})
+        self.assertEqual(items[1], {"offerId": "done", "name": "x", "sourceId": "maxima-weekly"})
 
     def test_card_free_offer_and_review_items(self):
         items = [vision_offer(requiresCard=False, regularPrice=None, reviewReason="low_confidence")]
@@ -74,22 +73,9 @@ class AdapterTests(unittest.TestCase):
         self.assertTrue(items[0]["requiresPaldies"])
 
 
-class MergeTests(unittest.TestCase):
-    def test_page_only_matching_for_combined_pdfs(self):
-        parser = [{"offerId": "a", "source": "https://other.pdf", "pdfPage": 7},
-                  {"offerId": "b", "source": "https://weekly.pdf", "pdfPage": 8}]
-        merged = replace_read_pages(parser, None, {7}, [{"offerId": "v", "pdfPage": 7}])
-        self.assertEqual([item["offerId"] for item in merged], ["b", "v"])
-
-    def test_engine_failure_keeps_the_parser_offers(self):
-        hybrid = HybridReader(STORE)
-        hybrid.reader = PageReader(STORE, VisionCache("maxima-test", prompt="t"))
-        offers = [{"offerId": "a"}]
-        self.assertEqual(hybrid.merge(b"not a pdf", {}, offers, [], match_source=False),
-                         (offers, [], {}))
-
-    def test_maxima_is_hybrid_with_the_gemini_secret(self):
-        self.assertEqual(STORE.extractor, "hybrid")
+class RegistryTests(unittest.TestCase):
+    def test_maxima_is_read_by_vision_with_the_gemini_secret(self):
+        self.assertEqual(STORE.extractor, "vision")
         self.assertIn("GEMINI_API_KEY", STORE.secrets)
         self.assertTrue(STORE.required)
 

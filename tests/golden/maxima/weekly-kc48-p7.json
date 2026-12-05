@@ -1726,6 +1726,254 @@
      }
     ]
    }
+  },
+  "v2-fa952be8": {
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "at": "2026-12-05",
+   "result": {
+    "results": [
+     {
+      "name": "Piena dražējas JOYCO sniegavīrs",
+      "brand": "JOYCO",
+      "packageSize": "50 g",
+      "price": 1.19,
+      "regularPrice": 1.69,
+      "discountPercent": 30,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       16,
+       28,
+       242,
+       335
+      ],
+      "confidence": 0.95,
+      "evidence": "1 19"
+     },
+     {
+      "name": "Šokolādes ola KINDER SURPRISE",
+      "brand": "KINDER",
+      "packageSize": "20 g",
+      "price": 1.39,
+      "regularPrice": 2.09,
+      "discountPercent": 33,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       16,
+       352,
+       242,
+       655
+      ],
+      "confidence": 0.95,
+      "evidence": "1 39"
+     },
+     {
+      "name": "Marcipāna batoniņš ZENTIS",
+      "brand": "ZENTIS",
+      "packageSize": "100 g",
+      "price": 1.59,
+      "regularPrice": 2.29,
+      "discountPercent": 31,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       16,
+       669,
+       242,
+       973
+      ],
+      "confidence": 0.95,
+      "evidence": "1 59"
+     },
+     {
+      "name": "Želejas konfektes FINI piparkūku vīriņš",
+      "brand": "FINI",
+      "packageSize": "90 g",
+      "price": 0.99,
+      "regularPrice": 1.49,
+      "discountPercent": 34,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       256,
+       28,
+       480,
+       335
+      ],
+      "confidence": 0.95,
+      "evidence": "0 99"
+     },
+     {
+      "name": "Želejas konfektes PEELERZ AMOS",
+      "brand": "AMOS",
+      "packageSize": "65 g",
+      "price": 1.69,
+      "regularPrice": 2.49,
+      "discountPercent": 32,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       256,
+       352,
+       480,
+       655
+      ],
+      "confidence": 0.95,
+      "evidence": "1 69"
+     },
+     {
+      "name": "Cepumi OREO GINGERBREAD",
+      "brand": "OREO",
+      "packageSize": "154 g",
+      "price": 1.69,
+      "regularPrice": 2.69,
+      "discountPercent": 37,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       256,
+       669,
+       480,
+       973
+      ],
+      "confidence": 0.95,
+      "evidence": "1 69"
+     },
+     {
+      "name": "Cukura cepumi MĀJIŅA FRIENDY",
+      "brand": "FRIENDY",
+      "packageSize": "330 g",
+      "price": 1.69,
+      "regularPrice": 2.49,
+      "discountPercent": 32,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       491,
+       28,
+       715,
+       335
+      ],
+      "confidence": 0.95,
+      "evidence": "1 69"
+     },
+     {
+      "name": "Stropvafeles ar karameles pildījumu DEMI",
+      "brand": "DEMI",
+      "packageSize": "33 g",
+      "price": 0.35,
+      "regularPrice": 0.49,
+      "discountPercent": 29,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       491,
+       352,
+       715,
+       655
+      ],
+      "confidence": 0.95,
+      "evidence": "0 35"
+     },
+     {
+      "name": "Piparkūku mīkla LATVIJAS MAIZNIEKS",
+      "brand": "LATVIJAS MAIZNIEKS",
+      "packageSize": "500 g",
+      "price": 2.99,
+      "regularPrice": 3.99,
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       491,
+       669,
+       715,
+       973
+      ],
+      "confidence": 0.95,
+      "evidence": "2 99"
+     },
+     {
+      "name": "Piparkūku sirsniņas LAMBERTZ",
+      "brand": "LAMBERTZ",
+      "packageSize": "150 g",
+      "price": 1.89,
+      "regularPrice": 2.69,
+      "discountPercent": 30,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       726,
+       28,
+       950,
+       335
+      ],
+      "confidence": 0.95,
+      "evidence": "1 89"
+     },
+     {
+      "name": "Piparkūkas HANZAS MAIZNĪCA",
+      "brand": "HANZAS MAIZNĪCA",
+      "packageSize": "200 g",
+      "price": 2.79,
+      "regularPrice": 3.99,
+      "discountPercent": 30,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       726,
+       352,
+       950,
+       655
+      ],
+      "confidence": 0.95,
+      "evidence": "2 79"
+     },
+     {
+      "name": "Piparkūku sirsniņas LATVIJAS MAIZNIEKS",
+      "brand": "LATVIJAS MAIZNIEKS",
+      "packageSize": "1 kg",
+      "price": 4.99,
+      "regularPrice": 6.99,
+      "discountPercent": 29,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       726,
+       669,
+       950,
+       973
+      ],
+      "confidence": 0.95,
+      "evidence": "4 99"
+     }
+    ]
+   }
   }
  }
 }

@@ -7,8 +7,8 @@ Currently supported:
 | Store   | Scraper                    | Data file               | Status                        |
 |---------|----------------------------|-------------------------|-------------------------------|
 | Maxima  | `scripts/scrape_maxima.py` | `data/offers.json`      | Production (daily GH Actions) |
-| Mego    | `scripts/scrape_mego.py`   | `data/mego-offers.json` | Production (hybrid booklets)  |
-| Vesko   | `scripts/scrape_vesko.py`  | `data/vesko-offers.json`| Production (hybrid booklet)   |
+| Mego    | `scripts/scrape_mego.py`   | `data/mego-offers.json` | Production (booklet vision)   |
+| Vesko   | `scripts/scrape_vesko.py`  | `data/vesko-offers.json`| Production (booklet vision)   |
 | Aibe    | `scripts/scrape_aibe.py`   | `data/aibe-offers.json` | Production (SSR cards)        |
 | Citro   | `scripts/scrape_citro.py`  | `data/citro-offers.json`| Production (hybrid newspaper) |
 | Spar    | `scripts/scrape_spar.py`   | `data/spar-offers.json` | Production (booklet vision)   |
@@ -26,7 +26,7 @@ Currently supported:
 (the feed's `store` value), the label shown on the site, the scraper script,
 the feed file, the runner lane, whether a failure fails the daily job, the
 secrets the scraper may see and how its booklets are read (`extractor`:
-`parser`, `hybrid` or `vision`, see [Hybrid chains](#hybrid-chains)).
+`parser`, `hybrid` or `vision`, see [Booklet vision engine](#booklet-vision-engine)).
 Everything else is derived from it:
 
 - `scripts/run_scrapers.py` builds its parallel lanes from it;
@@ -70,16 +70,9 @@ Collects:
 - Full PALDIES-card catalogue (AJAX pagination)
 - All active brochures from https://www.maxima.lv/bukleti/ (PDF + store scope)
 
-PDF parsing uses PyMuPDF with word coordinates, column splitting, PALDIES price precedence, and a review queue for ambiguous cards. Product identity is conservative (normalized tokens + package size, no fuzzy merge).
+Campaign pages and the PALDIES catalogue are read from their HTML. Product identity is conservative (normalized tokens + package size, no fuzzy merge).
 
-The brochure PDFs are [hybrid](#hybrid-chains): every page the vision engine has read replaces the parser's cards on it. Page metadata follows the parser's rules (campaign by heading — Well Done Premium, book festival — page dates, the weekly PDF's duplicate Black Friday pages skipped), and pages are matched by number because a combined PDF names other campaigns' PDFs as their source. Vision offers get Maxima's fields (`sourceId`, `requiresPaldies`/`paldiesPrice`/`priceWithoutPaldies`, store formats, city, `quality.priceStatus`) so PALDIES reconciliation and the fail-closed review partition treat them like parser offers, and their product photos are saved to `data/maxima-img/`. If the engine fails, the parser's cards are kept — Maxima stays the one required scraper.
-
-When a newly published brochure contains ambiguous product cards, the review load is split between two vision models:
-
-1. **Gemini Flash-Lite first pass** (`scripts/gemini_pdf_review.py`) — new card crops go to the Gemini API (`gemini-3.5-flash-lite` by default; 2.5 Flash-Lite is closed to new API keys). Paced to ~13 RPM, capped per run (`GEMINI_MAX_REQUESTS`, default 40) and per day (`GEMINI_DAILY_BUDGET`, default 200, ledger in `data/gemini-usage.json`). Requires the `GEMINI_API_KEY` repository secret; without it the step is skipped. Locally a gitignored `gemini.token.txt` in the repo root works too.
-2. **Local Qwen3-VL fallback** (`scripts/qwen_pdf_review.py`) — cards Gemini could not resolve (quota exhausted, API errors, `decision=unclear`) are reviewed by the public Qwen3-VL-4B GGUF weights on the runner: GitHub Actions downloads them, builds CPU-only `llama-mtmd-cli`, and processes only the affected card crops. The model and projector are cached; no Hugging Face token is used. If every card was resolved by Gemini, the download/build steps are skipped entirely.
-
-Both layers attach advisory notes to `reviewEvidence.visionAssist` only and never promote prices into the verified feed. If either layer fails, the regular scrape and deployment continue.
+The brochure PDFs are read by the [booklet vision engine](#booklet-vision-engine) alone (`extractor="vision"`; the old PDF parser is gone). Page metadata gives each page its campaign — by heading (Well Done Premium) or by a related campaign's title printed on the page (e.g. the weekend campaign "Maximāli izdevīgas brīvdienas" inside the weekly PDF) — and its printed dates; the weekly PDF's duplicate Black Friday pages are skipped. Maxima's `vision_hint` describes its stacked PALDIES prices (red "paldies" price over a blue regular price). Vision offers get Maxima's fields (`sourceId`, `requiresPaldies`/`paldiesPrice`/`priceWithoutPaldies`, store formats, city, `quality.priceStatus`) so PALDIES reconciliation and the fail-closed review partition apply to them, and their product photos are saved to `data/maxima-img/`. A page the engine has not read yet adds nothing until the free Gemini quota or the local Qwen step reaches it; each catalogue entry records `pdfPages`, `pageCount`, `visionPages` and `visionComplete`, and is `complete` only once its PDF is read in full.
 
 ```bash
 python scripts/scrape_maxima.py
@@ -92,9 +85,8 @@ python scripts/scrape_maxima.py
 Collects active PDF booklets from https://mego.lv/akcijas-un-piedavajumi/ (WordPress page + DFLIP embeds).
 
 - Discovers current weekly / campaign PDFs and date ranges
-- Parses with word coordinates; handles cent-style prices (`129` → €1.29) and multi-column layout
-- Flags `requiresCard` / `onlyInApp` when detected
-- Ambiguous names go to `reviewOffers`
+- The [booklet vision engine](#booklet-vision-engine) reads the pages
+  (`extractor="vision"`); unclear cards go to `reviewOffers`
 - Product photos are recovered from the PDF's embedded images (see
   [Booklet product photos](#booklet-product-photos)) into `data/mego-img/`
 
@@ -111,11 +103,9 @@ Output: `data/mego-offers.json` (refreshed daily by the same workflow as Maxima)
 Four more Latvian chains, each read from its own published source:
 
 - **Vesko** (`veskoveikals.lv`) — the monthly booklet linked from the home
-  page (`/booklets/<id>/lv/pdf_download`) has a real text layer in three
-  columns. The tallest cent integer in a card is the sale price, the next is
-  the struck-through regular price; the printed `-NN%` badge validates the
-  pair. Names keep the package size; unit prices, discount badges and the
-  duplicated shadow text layer are removed.
+  page (`/booklets/<id>/lv/pdf_download`); the scraper finds it and its
+  period, and the [booklet vision engine](#booklet-vision-engine) reads the
+  pages (`extractor="vision"`).
 - **Aibe** (`aibe.lv/akcijas/`) — server-rendered WordPress cards grouped by
   category, with euro+cent sale price, regular price, discount, photo and a
   `Product, Brand, size` name. The akciju avīze (DearPDF flipbook) is recorded
@@ -171,8 +161,9 @@ the shared Gemini daily budget applies).
 `scripts/booklet_vision.py` reads booklet pages for any chain; a scraper only
 discovers its booklets and hands the engine `Page`s — from a PDF
 (`open_pdf_pages`: the rendered page plus its text layer, rendered only when a
-model needs it) or from page images (`image_page`). Spar and Beta are read by
-it alone; Maxima, Lidl, Rimi, Mego, Vesko and Citro are [hybrid](#hybrid-chains).
+model needs it) or from page images (`image_page`). Spar, Beta, Maxima, Mego
+and Vesko are read by it alone (`vision`); Lidl, Rimi and Citro are
+[hybrid](#hybrid-chains).
 
 - **One prompt** for every chain asks for each priced card's name, brand, pack
   size, price, crossed-out price, `-NN%` badge, "N for X" bundle (a total) or
@@ -187,7 +178,11 @@ it alone; Maxima, Lidl, Rimi, Mego, Vesko and Citro are [hybrid](#hybrid-chains)
   and — for chains whose prices are text (`prices_in_text`, the default) — so
   must the price (`1,29`, `1.29`, `129`, `099` or `1` + `29`), looked for
   around the box and then a little wider, since model boxes are sometimes
-  tight or shifted. A card price the model swapped with the regular price is
+  tight or shifted. Models also return boxes off the card (a rough grid, a
+  box in several pieces): when the name is not under the box, the place where
+  the name is printed stands in for it, and the price must then be printed
+  next to that name — and not nearer to another card that claims the same
+  price. A card price the model swapped with the regular price is
   put back (a loyalty-card price is the lower one). A card confirmed by
   the text layer or by a price, crossed-out price and `-NN%` badge that agree
   is published from confidence 0.5, any other card from 0.8 (a missing
@@ -199,7 +194,9 @@ it alone; Maxima, Lidl, Rimi, Mego, Vesko and Citro are [hybrid](#hybrid-chains)
   content (PDF sha256 + page number, or the image's sha256) and the chain's
   `prompt_id` (`PROMPT_VERSION` plus a hash of the prompt with its hint);
   entries unused for 45 days are pruned. Unchanged booklets cost no requests;
-  changing the prompt or a chain's hint re-reads its pages on purpose. A reply
+  changing the prompt or a chain's hint re-reads its pages on purpose, page by
+  page as the quota allows — until a page is read again, its answer to the
+  previous prompt stands in, so a prompt change never empties a booklet. A reply
   Gemini cut short is asked for once more before the page is left for Qwen.
 - **Free Gemini quota first, local Qwen after.** Each scraper reserves up to
   `BOOKLET_VISION_MAX_REQUESTS` (default 40) requests from the shared daily
@@ -218,24 +215,27 @@ it alone; Maxima, Lidl, Rimi, Mego, Vesko and Citro are [hybrid](#hybrid-chains)
 
 ### Hybrid chains
 
-Chains whose PDF has a text layer and a working parser (Maxima, Lidl, Rimi,
-Mego, Vesko, Citro) are `hybrid`: the parser still runs, and `HybridReader` hands
-each booklet to the engine. Every page the engine has an answer for (cache,
+Chains whose PDF has a text layer and a working parser (Lidl, Rimi, Citro)
+are `hybrid`: the parser still runs, and `HybridReader.merge` hands each
+booklet to the engine. Every page the engine has an answer for (cache,
 today's quota or the last Qwen run) replaces the parser's offers *and* review
 items on that page; pages not read yet keep the parser's. The site therefore
 never loses a booklet while the free quota reads it, and once a booklet is
 read the parser's layout quirks no longer matter — don't patch the parser
-for a new layout, the engine reads it. Vision offers get the product photo
-embedded inside their card box (`cardBox`) when the PDF has one. Catalogue
-entries record `pageCount`, `visionPages` and `visionComplete`; Lidl reuses
-an unchanged booklet from the previous feed only once vision has read all of
-it. Moving a chain to `vision` (and deleting its parser) is the next step,
-decided with [the golden pages](#measuring-the-vision-engine).
+for a new layout, the engine reads it. `vision` chains call
+`HybridReader.read` instead and have no parser to fall back on. Vision
+offers get the product photo embedded inside their card box (`cardBox`) when
+the PDF has one. Catalogue entries record `pageCount`, `visionPages` and
+`visionComplete`; Lidl reuses an unchanged booklet from the previous feed
+only once vision has read all of it. Maxima, Mego and Vesko moved from
+`hybrid` to `vision` after their first week; the rest follow once
+[the golden pages](#measuring-the-vision-engine) and a week of shadow runs
+agree.
 
 ## Measuring the vision engine
 
 `tests/golden/<store>/` keeps real booklet pages for every chain with a
-booklet (two each today): the page image, its text layer, what the chain's
+booklet (two or three each today): the page image, its text layer, what the chain's
 text parser published for it (`parser`), the priced offers actually printed
 on it (`expected`, checked against the image or where parser and vision
 agreed card for card) and the model's answer per `prompt_id` (`answers`).
@@ -259,21 +259,24 @@ were not read again. The manual workflow *Measure the booklet vision engine*
 prints the report to the job summary and can read new pages with the
 repository's Gemini secret (the answers come back as an artifact to commit).
 
-On the first 14 pages (prompt v2):
+On the first 15 pages (prompt v2):
 
 | Chain | Printed | Vision recall | Vision precision | Vision price ok | Parser recall | Parser precision |
 |---|---|---|---|---|---|---|
 | Beta | 55 | 98% | 98% | 100% | 100% | 78% |
 | Citro | 27 | 100% | 100% | 100% | 100% | 100% |
 | Lidl | 24 | 100% | 100% | 100% | 100% | 100% |
-| Maxima | 24 | 100% | 100% | 100% | 100% | 100% |
+| Maxima | 30 | 100% | 100% | 100% | 97% | 100% |
 | Mego | 32 | 100% | 100% | 100% | 100% | 100% |
 | Rimi | 20 | 100% | 100% | 100% | 100% | 100% |
 | Vesko | 31 | 100% | 100% | 100% | 87% | 100% |
 
 Beta's "parser" is its previous vision prompt, which published prices it took
 from neighbouring cards for badge-only cards; on Vesko the text parser missed
-four cards in layouts it does not know.
+four cards in layouts it does not know. Maxima's third page (a weekly page
+with stacked PALDIES prices) was added after the first week, when the model
+read the regular price as the card price; its `vision_hint` now describes
+that layout.
 
 ## Top! (etop.lv)
 
@@ -347,7 +350,9 @@ Extraction per page:
 Lidl publishes every booklet issue under a new PDF URL and the seasonal
 catalogues are over 100 MB. A booklet whose PDF URL and parser code
 (`scrape_lidl.py`, `booklet_images.py`, `product_identity.py`, hashed into
-`parserVersion` on each catalogue entry) are unchanged is not downloaded again;
+`parserVersion` on each catalogue entry) are unchanged is not downloaded again,
+unless a HEAD request shows the PDF itself was uploaded again under the same
+URL (its `ETag` or `Last-Modified`, kept as `pdfVersion`);
 its offers are carried over from the previous feed, so a quiet day takes seconds
 and any parser change re-parses everything. The wine catalogue ("Garšu
 atklājumi") is recognised by its statutory alcohol notice and not listed
@@ -378,8 +383,10 @@ publish PDF booklets, but those PDFs keep a real text layer **and** place each
 product photo as a separate embedded image, so clean photos (no printed text) can
 be recovered without OCR or vision models.
 
-`scripts/booklet_images.py` matches an embedded image's placement rectangle to a
-product card:
+For offers read by the vision engine, the embedded image inside the card's
+box (`cardBox`) is used. For cards from a text parser (Lidl, Rimi, Citro
+pages not read by vision yet), `scripts/booklet_images.py` matches an
+embedded image's placement rectangle to a product card:
 
 - the rectangle must stay inside the card's brochure column (page-wide banners and
   background art span several columns and are rejected);

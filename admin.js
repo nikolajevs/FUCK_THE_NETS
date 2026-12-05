@@ -226,10 +226,8 @@ function visionRecords() {
       if (model.includes("gemini")) gemini.push(record);
       if (model.includes("qwen")) qwen.push(record);
     }
-    if (feed.file === "offers.json") {
-      qwenPending += feedOffers(feed, "reviewOffers").filter(offer => !offer.reviewEvidence?.visionAssist).length;
-    }
-    if (feed.file === "spar-offers.json") {
+    if (feed.file === "offers.json" || feed.file === "spar-offers.json") {
+      // Cards a vision model already read (visionModel) are not waiting for Qwen.
       qwenPending += feedOffers(feed, "reviewOffers").filter(offer => !offer.reviewEvidence?.visionAssist && !offer.visionModel).length;
     }
   }

@@ -1943,6 +1943,254 @@
      }
     ]
    }
+  },
+  "v2-fa952be8": {
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "at": "2026-12-05",
+   "result": {
+    "results": [
+     {
+      "name": "KRAUKŠĶI ĀDAŽU SIERA BUMBAS",
+      "brand": "ĀDAŽU",
+      "packageSize": "165 g",
+      "price": 1.79,
+      "regularPrice": 2.99,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": true,
+      "cardName": "PALDIES",
+      "box_2d": [
+       18,
+       30,
+       243,
+       334
+      ],
+      "confidence": 0.95,
+      "evidence": "1.79"
+     },
+     {
+      "name": "ČIPSI ĀDAŽU KRĒMIGAIS ČILI",
+      "brand": "ĀDAŽU",
+      "packageSize": "130 g",
+      "price": 1.49,
+      "regularPrice": 2.49,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": true,
+      "cardName": "PALDIES",
+      "box_2d": [
+       18,
+       350,
+       243,
+       654
+      ],
+      "confidence": 0.95,
+      "evidence": "1.49"
+     },
+     {
+      "name": "KARTUPEĻU ČIPSI ĀDAŽU DRAUGU PAKA",
+      "brand": "ĀDAŽU",
+      "packageSize": "180 g",
+      "price": 1.79,
+      "regularPrice": 2.99,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": true,
+      "cardName": "PALDIES",
+      "box_2d": [
+       18,
+       670,
+       243,
+       974
+      ],
+      "confidence": 0.95,
+      "evidence": "1.79"
+     },
+     {
+      "name": "GRAUZDĒTI ZEMESRIESTI ESTRELLA",
+      "brand": "ESTRELLA",
+      "packageSize": "240 g",
+      "price": 2.19,
+      "regularPrice": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       253,
+       30,
+       480,
+       334
+      ],
+      "confidence": 0.95,
+      "evidence": "219"
+     },
+     {
+      "name": "ŽĀVĒTAS APAĻĀS PLŪMES BEZ KAULIŅIEM ĀLIS CO",
+      "brand": "ĀLIS CO",
+      "packageSize": "350 g",
+      "price": 2.49,
+      "regularPrice": 2.99,
+      "discountPercent": 17,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       253,
+       350,
+       480,
+       654
+      ],
+      "confidence": 0.95,
+      "evidence": "249"
+     },
+     {
+      "name": "RIEKSTU-AUGLU MAISĪJUMS KĀRUMNIEKIEM ĀLIS CO",
+      "brand": "ĀLIS CO",
+      "packageSize": "300 g",
+      "price": 3.99,
+      "regularPrice": 4.49,
+      "discountPercent": 11,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       253,
+       670,
+       480,
+       974
+      ],
+      "confidence": 0.95,
+      "evidence": "399"
+     },
+     {
+      "name": "KUKURŪZAS NŪJIŅAS MIO&RIO",
+      "brand": "MIO&RIO",
+      "packageSize": "100 g",
+      "price": 0.65,
+      "regularPrice": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       491,
+       30,
+       715,
+       334
+      ],
+      "confidence": 0.95,
+      "evidence": "065"
+     },
+     {
+      "name": "UZKODAS PIZZETTA CHIPS",
+      "brand": "PIZZETTA",
+      "packageSize": "70 g",
+      "price": 1.59,
+      "regularPrice": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       491,
+       350,
+       715,
+       654
+      ],
+      "confidence": 0.95,
+      "evidence": "159"
+     },
+     {
+      "name": "BRŪNO RISU ČIPSI RICE UP!",
+      "brand": "RICE UP!",
+      "packageSize": "60 g",
+      "price": 1.09,
+      "regularPrice": 1.65,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": true,
+      "cardName": "PALDIES",
+      "box_2d": [
+       491,
+       670,
+       715,
+       974
+      ],
+      "confidence": 0.95,
+      "evidence": "109"
+     },
+     {
+      "name": "KĀRTAINIE CEPUMI AR SĒKLIŅĀM",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 4.29,
+      "regularPrice": 6.99,
+      "discountPercent": 39,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       727,
+       30,
+       951,
+       334
+      ],
+      "confidence": 0.95,
+      "evidence": "429"
+     },
+     {
+      "name": "PRJAŅIKI",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.99,
+      "regularPrice": 3.99,
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       727,
+       350,
+       951,
+       654
+      ],
+      "confidence": 0.95,
+      "evidence": "299"
+     },
+     {
+      "name": "CEPUMI SUPER MONIKA FRIENDY",
+      "brand": "SUPER MONIKA",
+      "packageSize": "600 g",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "discountPercent": 33,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "requiresCard": false,
+      "cardName": null,
+      "box_2d": [
+       727,
+       670,
+       951,
+       974
+      ],
+      "confidence": 0.95,
+      "evidence": "199"
+     }
+    ]
+   }
   }
  }
 }
