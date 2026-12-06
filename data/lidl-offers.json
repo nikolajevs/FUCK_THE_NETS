@@ -1,7 +1,7 @@
 {
   "source": "https://www.lidl.lv/c/lv-LV/akciju-bukleti/s10024390",
   "store": "lidl",
-  "updatedAt": "2026-12-05T17:33:48+00:00",
+  "updatedAt": "2026-12-06T13:47:47+00:00",
   "catalogues": [
     {
       "id": "aktualais-akciju-buklets-piedavajumi-no-30-11",
@@ -28,14 +28,14 @@
       "preview": "https://imgproxy.leaflets.schwarz/VnwdPbyS7UPc2p_9WoiwZ1pvKJp1f8mXAQTU74GEWpA/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMWIyMGItMjQ4YS03NWYzLWJkZGItMjE4YTBjMDRkOWI1L3BhZ2UtMDFfMmY1NDUxMDE5ZTU5MGU5ODZlOTRmYWEwOWI0ZjlmODgucG5n.jpg",
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
-      "verifiedOffers": 151,
+      "verifiedOffers": 152,
       "reviewOffers": 11,
       "complete": true,
       "parserVersion": "33fbbaf48a87",
       "pdfVersion": "\"78e7722f230e9814b708949ce393b2d0\"",
       "pageCount": 41,
-      "visionPages": 14,
-      "visionComplete": false
+      "visionPages": 41,
+      "visionComplete": true
     },
     {
       "id": "lacplesa-iela-76-riga-30-11",
@@ -784,12 +784,12 @@
       "identityKey": "38 augstums bayer cm design lelle|"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-d38bfa24",
-      "name": "BELBAKE Aromātiskās garšvielas",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-bec5a507",
+      "name": "BELBAKE Aromātiskās garšvielas 20 g / 5 gab. / 3 gab.",
       "brand": "BELBAKE",
+      "packageSize": "20 g, 3 gab., 5 gab.",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -799,9 +799,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "aromatiskas-belbake-garsvielas-c70cfe80975d",
-      "identityKey": "aromatiskas belbake garsvielas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.818,
+        0.504,
+        0.965,
+        0.671
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "aromatiskas-belbake-garsvielas-count-3-count-5-mass-20g-028f104d3e7d",
+      "identityKey": "aromatiskas belbake garsvielas|count:3 count:5 mass:20g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p15-0fc81749",
@@ -840,12 +853,12 @@
       "identityKey": "belbake brunais cukurs|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-f762aff6",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p20-fdf8d0b7",
       "name": "BELBAKE Cukura dekori 16 g / 18 g",
       "brand": "BELBAKE",
+      "packageSize": "16 g, 18 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -855,9 +868,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.064,
+        0.705,
+        0.493,
+        0.961
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p20-fdf8d0b7.jpg",
       "canonicalProductId": "belbake-cukura-dekori-mass-16g-mass-18g-620e0dc01eca",
-      "identityKey": "belbake cukura dekori|mass:16g mass:18g",
-      "packageSize": "16 g, 18 g"
+      "identityKey": "belbake cukura dekori|mass:16g mass:18g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p21-6962b44c",
@@ -990,12 +1016,12 @@
       "identityKey": "belbake garsvielu maisijums piparkukam|mass:15g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-8c25bc60",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p20-8d3426da",
       "name": "BELBAKE Glazūras pulveris ar mirdzumu 80 g",
       "brand": "BELBAKE",
+      "packageSize": "80 g",
       "price": 1.19,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1005,10 +1031,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-8c25bc60.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.518,
+        0.705,
+        0.952,
+        0.965
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p20-8d3426da.jpg",
       "canonicalProductId": "ar-belbake-glazuras-mirdzumu-pulveris-mass-80g-4e4e15087200",
-      "identityKey": "ar belbake glazuras mirdzumu pulveris|mass:80g",
-      "packageSize": "80 g"
+      "identityKey": "ar belbake glazuras mirdzumu pulveris|mass:80g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-f7c0e053",
@@ -1039,12 +1077,12 @@
       "identityKey": "belbake grauzdeti lazdu rieksti smalcinati un|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-da243f75",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-b1741a8b",
       "name": "BELBAKE Karameles gabaliņi ar sāli 75 g",
       "brand": "BELBAKE",
+      "packageSize": "75 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1054,9 +1092,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.057,
+        0.673,
+        0.188,
+        0.949
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p23-b1741a8b.jpg",
       "canonicalProductId": "ar-belbake-gabalini-karameles-sali-mass-75g-d66a8786fdd2",
-      "identityKey": "ar belbake gabalini karameles sali|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "ar belbake gabalini karameles sali|mass:75g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p21-cb10ec5d",
@@ -1127,12 +1179,12 @@
       "identityKey": "550 belbake d kviesu milti|mass:2000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-2e949d4b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-bf9b09cd",
       "name": "BELBAKE Maisījums cepumu pagatavošanai 365 g / 455 g",
       "brand": "BELBAKE",
+      "packageSize": "365 g, 455 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1142,18 +1194,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p22-2e949d4b.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.622,
+        0.375,
+        0.965,
+        0.485
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "belbake-cepumu-maisijums-pagatavosanai-mass-365g-mass-455g-98f7b0f2a9ec",
-      "identityKey": "belbake cepumu maisijums pagatavosanai|mass:365g mass:455g",
-      "packageSize": "365 g, 455 g"
+      "identityKey": "belbake cepumu maisijums pagatavosanai|mass:365g mass:455g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-662aa648",
-      "name": "BELBAKE Maisījums šokolādes kūkas paga- tavošanai 360 g",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-cc4351c8",
+      "name": "BELBAKE Maisījums šokolādes kūkas pagatavošanai 360 g",
       "brand": "BELBAKE",
+      "packageSize": "360 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1163,9 +1227,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "belbake-kukas-maisijums-paga-sokolades-tavosanai-mass-360g-54ae96dee603",
-      "identityKey": "belbake kukas maisijums paga sokolades tavosanai|mass:360g",
-      "packageSize": "360 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.064,
+        0.457,
+        0.456,
+        0.619
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p23-cc4351c8.jpg",
+      "canonicalProductId": "belbake-kukas-maisijums-pagatavosanai-sokolades-mass-360g-69732b02c018",
+      "identityKey": "belbake kukas maisijums pagatavosanai sokolades|mass:360g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-b9cb497e",
@@ -1196,12 +1274,12 @@
       "identityKey": "belbake maltas mandeles mandelu skaidinas vai|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-231c8cd6",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-cb8c4e05",
       "name": "BELBAKE Vaniļas aromatizētājs 20 ml",
       "brand": "BELBAKE",
+      "packageSize": "20 ml",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1211,9 +1289,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.801,
+        0.891,
+        0.927,
+        0.949
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "aromatizetajs-belbake-vanilas-volume-20ml-0ad70849506f",
-      "identityKey": "aromatizetajs belbake vanilas|volume:20ml",
-      "packageSize": "20 ml"
+      "identityKey": "aromatizetajs belbake vanilas|volume:20ml"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-ea391472",
@@ -1244,12 +1335,12 @@
       "identityKey": "belbake gabalini sokolades|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-aa4c39e2",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-a3b6283c",
       "name": "BELBAKE Žāvētu augļu maisījums 100 g",
       "brand": "BELBAKE",
+      "packageSize": "100 g",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1259,10 +1350,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p22-aa4c39e2.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.312,
+        0.827,
+        0.455,
+        0.969
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "auglu-belbake-maisijums-zavetu-mass-100g-a086b0560e24",
-      "identityKey": "auglu belbake maisijums zavetu|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "auglu belbake maisijums zavetu|mass:100g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p32-8d7eca0a",
@@ -1300,12 +1403,12 @@
       "identityKey": "2 bellarom gold kafija x xxl|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-f1f30c67",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-65305ad9",
       "name": "BELLAROM Kafijas garšviela 90 g",
       "brand": "BELLAROM",
+      "packageSize": "90 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -1315,10 +1418,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-f1f30c67.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.059,
+        0.268,
+        0.468,
+        0.472
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-65305ad9.jpg",
       "canonicalProductId": "bellarom-garsviela-kafijas-mass-90g-6fc58ccb98df",
-      "identityKey": "bellarom garsviela kafijas|mass:90g",
-      "packageSize": "90 g"
+      "identityKey": "bellarom garsviela kafijas|mass:90g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p32-d8dcbb59",
@@ -2201,12 +2317,12 @@
       "identityKey": "combino makaroni penne xxl|mass:600g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-d63858f9",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-d96d83fb",
       "name": "CONFISERIE FIRENZE Mini šokolādes kūciņas 8 x 24 g",
-      "brand": "CONFISERIE FIRENZE",
+      "brand": "Confiserie Firenze",
+      "packageSize": "24 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -2216,9 +2332,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.576,
+        0.552,
+        0.963,
+        0.747
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p33-d96d83fb.jpg",
       "canonicalProductId": "8-confiserie-firenze-kucinas-mini-sokolades-x-mass-24g-86a7d63604bd",
-      "identityKey": "8 confiserie firenze kucinas mini sokolades x|mass:24g",
-      "packageSize": "24 g"
+      "identityKey": "8 confiserie firenze kucinas mini sokolades x|mass:24g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p17-6f468fa6",
@@ -3474,12 +3604,12 @@
       "identityKey": "batonins crownfield riekstu|mass:35g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-ad75aefe",
-      "name": "Cukura nūjiņas",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-d743f927",
+      "name": "Cukura nūjiņas 28 g",
       "brand": null,
+      "packageSize": "28 g",
       "price": 0.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3489,9 +3619,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "cukura-nujinas-48d30a2d0d75",
-      "identityKey": "cukura nujinas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.479,
+        0.363,
+        0.617,
+        0.474
+      ],
+      "priceEvidence": "0,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "cukura-nujinas-mass-28g-d09286b55ada",
+      "identityKey": "cukura nujinas|mass:28g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p1-6c68556c",
@@ -3806,12 +3949,12 @@
       "identityKey": "dekorativa eglite koka poda|"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-ef1d415b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-d6c4eeb3",
       "name": "DELUXE Astoņkāja taustekļi 250 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "250 g",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3821,9 +3964,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.561,
+        0.753,
+        0.95,
+        0.975
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p32-d6c4eeb3.jpg",
       "canonicalProductId": "astonkaja-deluxe-taustekli-mass-250g-70d8c3e11610",
-      "identityKey": "astonkaja deluxe taustekli|mass:250g",
-      "packageSize": "250 g"
+      "identityKey": "astonkaja deluxe taustekli|mass:250g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p30-37424537",
@@ -3860,12 +4017,12 @@
       "identityKey": "ar atlantijas deluxe lasis seklam sezama|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p8-7e2ad61e",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p9-37424537",
       "name": "DELUXE Atlantijas lasis ar sezama sēklām 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3875,17 +4032,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.548,
+        0.229,
+        0.939,
+        0.438
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p9-37424537.jpg",
       "canonicalProductId": "ar-atlantijas-deluxe-lasis-seklam-sezama-mass-100g-b9b198a26723",
-      "identityKey": "ar atlantijas deluxe lasis seklam sezama|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "ar atlantijas deluxe lasis seklam sezama|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-b1061ae0",
-      "name": "DELUXE Augstāka labuma olīveļļa 0,5 l",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-0fa3ace6",
+      "name": "DELUXE Augstāka labuma olīveļļa dažādi veidi 0,5 l",
       "brand": "DELUXE",
+      "packageSize": "0,5 l",
       "price": 6.99,
       "regularPrice": 7.99,
-      "discountPercent": 13,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3895,18 +4066,32 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.044,
+        0.347,
+        0.485,
+        0.677
+      ],
       "cardName": "Lidl Plus",
-      "canonicalProductId": "augstaka-deluxe-labuma-olivella-volume-500ml-1f4ca2a71f80",
-      "identityKey": "augstaka deluxe labuma olivella|volume:500ml",
-      "packageSize": "0,5 l"
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-0fa3ace6.jpg",
+      "canonicalProductId": "augstaka-dazadi-deluxe-labuma-olivella-veidi-volume-500ml-0e8f5ed22758",
+      "identityKey": "augstaka dazadi deluxe labuma olivella veidi|volume:500ml"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-48b7bdd8",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-8d8ee276",
       "name": "DELUXE Augstākā labuma olīveļļa 500 ml",
       "brand": "DELUXE",
+      "packageSize": "500 ml",
       "price": 8.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3916,18 +4101,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-48b7bdd8.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.241,
+        0.69,
+        0.396,
+        0.938
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-8d8ee276.jpg",
       "canonicalProductId": "augstaka-deluxe-labuma-olivella-volume-500ml-1f4ca2a71f80",
-      "identityKey": "augstaka deluxe labuma olivella|volume:500ml",
-      "packageSize": "500 ml"
+      "identityKey": "augstaka deluxe labuma olivella|volume:500ml"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-f2a1c518",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-830a33c6",
       "name": "DELUXE Augļu sukādes šokolādē 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3937,18 +4135,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-f2a1c518.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.485,
+        0.043,
+        0.994,
+        0.256
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-830a33c6.jpg",
       "canonicalProductId": "auglu-deluxe-sokolade-sukades-mass-100g-56bffbbf1dc4",
-      "identityKey": "auglu deluxe sokolade sukades|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "auglu deluxe sokolade sukades|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-868e2dcd",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-bbae701a",
       "name": "DELUXE Augļu sulu dzēriens 750 ml",
       "brand": "DELUXE",
+      "packageSize": "750 ml",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -3958,9 +4169,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.074,
+        0.371,
+        0.412,
+        0.65
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-bbae701a.jpg",
       "canonicalProductId": "auglu-deluxe-dzeriens-sulu-volume-750ml-e7d21f674058",
-      "identityKey": "auglu deluxe dzeriens sulu|volume:750ml",
-      "packageSize": "750 ml"
+      "identityKey": "auglu deluxe dzeriens sulu|volume:750ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p30-d599ce4c",
@@ -4065,12 +4290,12 @@
       "identityKey": "atlantijas auksti deluxe fileja kupinata lasa skeles|mass:320g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p7-60050c13",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p8-f122786c",
       "name": "DELUXE Auksti kūpināta Atlantijas laša fileja šķēlēs 320 g",
       "brand": "DELUXE",
+      "packageSize": "320 g",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4080,9 +4305,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.155,
+        0.737,
+        0.941,
+        0.965
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p8-f122786c.jpg",
       "canonicalProductId": "atlantijas-auksti-deluxe-fileja-kupinata-lasa-skeles-mass-320g-27d78b6b496f",
-      "identityKey": "atlantijas auksti deluxe fileja kupinata lasa skeles|mass:320g",
-      "packageSize": "320 g"
+      "identityKey": "atlantijas auksti deluxe fileja kupinata lasa skeles|mass:320g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p30-b9b73368",
@@ -4119,12 +4358,12 @@
       "identityKey": "auksti deluxe forele kupinata varaviksnes|mass:150g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p8-6af41390",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p9-b9b73368",
       "name": "DELUXE Auksti kūpināta varavīksnes forele 150 g",
       "brand": "DELUXE",
+      "packageSize": "150 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4134,9 +4373,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.048,
+        0.183,
+        0.493,
+        0.472
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p9-b9b73368.jpg",
       "canonicalProductId": "auksti-deluxe-forele-kupinata-varaviksnes-mass-150g-df60adf40a62",
-      "identityKey": "auksti deluxe forele kupinata varaviksnes|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "auksti deluxe forele kupinata varaviksnes|mass:150g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p11-b6b7ec6f",
@@ -4167,12 +4420,12 @@
       "identityKey": "atlantijas auksti deluxe filejas kupinatas lasa|mass:150g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p9-adf2e4c1",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p10-f75acb29",
       "name": "DELUXE Auksti kūpinātas Atlantijas laša filejas 430 g",
       "brand": "DELUXE",
+      "packageSize": "430 g",
       "price": 12.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4182,18 +4435,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p9-adf2e4c1.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.086,
+        0.715,
+        0.943,
+        0.918
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p10-f75acb29.jpg",
       "canonicalProductId": "atlantijas-auksti-deluxe-filejas-kupinatas-lasa-mass-430g-2313673d3b61",
-      "identityKey": "atlantijas auksti deluxe filejas kupinatas lasa|mass:430g",
-      "packageSize": "430 g"
+      "identityKey": "atlantijas auksti deluxe filejas kupinatas lasa|mass:430g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p29-dc5e002c",
-      "name": "DELUXE Austrālijas jēra stilbs ar kaulu",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-95ce48e1",
+      "name": "DELUXE Austrālijas jēra stilbs ar kaulu 1 kg",
       "brand": "DELUXE",
+      "packageSize": "1 kg",
       "price": 16.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4203,17 +4468,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "ar-australijas-deluxe-jera-kaulu-stilbs-f90c9b8c1bac",
-      "identityKey": "ar australijas deluxe jera kaulu stilbs|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.074,
+        0.761,
+        0.831,
+        0.963
+      ],
+      "priceEvidence": "16,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p30-95ce48e1.jpg",
+      "canonicalProductId": "ar-australijas-deluxe-jera-kaulu-stilbs-mass-1000g-d5c28db042b9",
+      "identityKey": "ar australijas deluxe jera kaulu stilbs|mass:1000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-c899d559",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-198b5cfd",
       "name": "DELUXE Avokado eļļa 250 ml",
       "brand": "DELUXE",
+      "packageSize": "250 ml",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4223,10 +4502,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-c899d559.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.725,
+        0.721,
+        0.966,
+        0.938
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-198b5cfd.jpg",
       "canonicalProductId": "avokado-deluxe-ella-volume-250ml-292a0b480327",
-      "identityKey": "avokado deluxe ella|volume:250ml",
-      "packageSize": "250 ml"
+      "identityKey": "avokado deluxe ella|volume:250ml"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-9d40f725",
@@ -4291,12 +4583,12 @@
       "identityKey": "baltas deluxe kaviars stores|mass:15g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-16ac9a41",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-b8e8466c",
       "name": "DELUXE Bekons 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4306,9 +4598,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.06,
+        0.782,
+        0.494,
+        0.953
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p31-b8e8466c.jpg",
       "canonicalProductId": "bekons-deluxe-mass-100g-98a411571ffa",
-      "identityKey": "bekons deluxe|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "bekons deluxe|mass:100g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p8-95e57bd2",
@@ -4378,12 +4684,12 @@
       "identityKey": "bagete bumbieru deluxe lazdu riekstu un vigu|mass:400g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-9c905c3e",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-919e1cc9",
       "name": "DELUXE Cietais siers Grana Padano DOP 200 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "200 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4393,17 +4699,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.4,
+        0.038,
+        0.67,
+        0.48
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "cietais-deluxe-dop-grana-padano-siers-mass-200g-45a7a51d16ed",
-      "identityKey": "cietais deluxe dop grana padano siers|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "cietais deluxe dop grana padano siers|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-078275ee",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-44d4d6ef",
       "name": "DELUXE Cukurotas apelsīnu šķēles šokolādē 150 g",
       "brand": "DELUXE",
+      "packageSize": "150 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4413,17 +4733,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.045,
+        0.038,
+        0.469,
+        0.268
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-44d4d6ef.jpg",
       "canonicalProductId": "apelsinu-cukurotas-deluxe-skeles-sokolade-mass-150g-34016fd5193a",
-      "identityKey": "apelsinu cukurotas deluxe skeles sokolade|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "apelsinu cukurotas deluxe skeles sokolade|mass:150g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-87916cae",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-1a5e5e35",
       "name": "DELUXE Cūkas fileja šķēlēs 80 g",
       "brand": "DELUXE",
+      "packageSize": "80 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4433,17 +4767,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.8,
+        0.479,
+        0.981,
+        0.664
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "cukas-deluxe-fileja-skeles-mass-80g-343753b150ff",
-      "identityKey": "cukas deluxe fileja skeles|mass:80g",
-      "packageSize": "80 g"
+      "identityKey": "cukas deluxe fileja skeles|mass:80g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-b7c083da",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-79c1aca0",
       "name": "DELUXE Cūkgaļas aknu pastēte 220 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "220 g",
       "price": 2.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4453,9 +4800,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.353,
+        0.723,
+        0.5,
+        0.946
+      ],
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "aknu-cukgalas-deluxe-pastete-mass-220g-3ae036480d0f",
-      "identityKey": "aknu cukgalas deluxe pastete|mass:220g",
-      "packageSize": "220 g"
+      "identityKey": "aknu cukgalas deluxe pastete|mass:220g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-13e14f80",
@@ -4519,12 +4879,12 @@
       "identityKey": "deluxe deserts tiramisu|mass:70g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-ee8012df",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-4d6156f6",
       "name": "DELUXE Džemu asorti 3 x 75 g",
       "brand": "DELUXE",
+      "packageSize": "75 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4534,17 +4894,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.513,
+        0.755,
+        0.922,
+        0.977
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-4d6156f6.jpg",
       "canonicalProductId": "3-asorti-deluxe-dzemu-x-mass-75g-4348ca581ae9",
-      "identityKey": "3 asorti deluxe dzemu x|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "3 asorti deluxe dzemu x|mass:75g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-9fb019d4",
-      "name": "DELUXE Eļļa ar piedevām 125 ml",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-fb263cfa",
+      "name": "DELUXE Eļļa ar piedevām dažādi veidi 125 ml",
       "brand": "DELUXE",
+      "packageSize": "125 ml",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4554,18 +4928,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-9fb019d4.png",
-      "canonicalProductId": "ar-deluxe-ella-piedevam-volume-125ml-058eb6f8db4a",
-      "identityKey": "ar deluxe ella piedevam|volume:125ml",
-      "packageSize": "125 ml"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.518,
+        0.953,
+        0.675
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-fb263cfa.png",
+      "canonicalProductId": "ar-dazadi-deluxe-ella-piedevam-veidi-volume-125ml-9166f7ff7d89",
+      "identityKey": "ar dazadi deluxe ella piedevam veidi|volume:125ml"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-f3ae221f",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-11be1048",
       "name": "DELUXE Eļļā marinēts astoņkāja karpačo 150 g / 80 g",
       "brand": "DELUXE",
+      "packageSize": "150 g, 80 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4575,18 +4962,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p24-f3ae221f.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.042,
+        0.642,
+        0.44,
+        0.974
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p25-11be1048.jpg",
       "canonicalProductId": "astonkaja-deluxe-ella-karpaco-marinets-mass-150g-mass-80g-8fe3d6f5cce2",
-      "identityKey": "astonkaja deluxe ella karpaco marinets|mass:150g mass:80g",
-      "packageSize": "150 g, 80 g"
+      "identityKey": "astonkaja deluxe ella karpaco marinets|mass:150g mass:80g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-0e0eea1d",
-      "name": "DELUXE Garšvielas",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-443802a6",
+      "name": "DELUXE Garšvielas dažādi veidi 20 g, 70 g, 75 g, 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g, 20 g, 70 g, 75 g",
       "price": 2.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4596,17 +4996,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "deluxe-garsvielas-91492e327844",
-      "identityKey": "deluxe garsvielas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.403,
+        0.032,
+        0.626,
+        0.334
+      ],
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-443802a6.jpg",
+      "canonicalProductId": "dazadi-deluxe-garsvielas-veidi-mass-100g-mass-20g-mass--bade5ae0a76a",
+      "identityKey": "dazadi deluxe garsvielas veidi|mass:100g mass:20g mass:70g mass:75g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-71deaa49",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-fcaf7755",
       "name": "DELUXE Gaļas uzkodu asorti 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4616,18 +5030,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p30-71deaa49.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.064,
+        0.383,
+        0.485,
+        0.559
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p31-fcaf7755.jpg",
       "canonicalProductId": "asorti-deluxe-galas-uzkodu-mass-100g-2e4210dcb05d",
-      "identityKey": "asorti deluxe galas uzkodu|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "asorti deluxe galas uzkodu|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-41a27a8a",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-d9999983",
       "name": "DELUXE Grauzdētas mandeles 200 g",
       "brand": "DELUXE",
+      "packageSize": "200 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4637,17 +5064,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.06,
+        0.472,
+        0.432,
+        0.711
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-d9999983.jpg",
       "canonicalProductId": "deluxe-grauzdetas-mandeles-mass-200g-e52fec226515",
-      "identityKey": "deluxe grauzdetas mandeles|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "deluxe grauzdetas mandeles|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-945ad052",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-639c869b",
       "name": "DELUXE Himalaju sāls dzirnaviņās 420 g",
       "brand": "DELUXE",
+      "packageSize": "420 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4657,18 +5098,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-945ad052.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.067,
+        0.059,
+        0.4,
+        0.334
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-639c869b.jpg",
       "canonicalProductId": "deluxe-dzirnavinas-himalaju-sals-mass-420g-dd950f5d313e",
-      "identityKey": "deluxe dzirnavinas himalaju sals|mass:420g",
-      "packageSize": "420 g"
+      "identityKey": "deluxe dzirnavinas himalaju sals|mass:420g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-cf4999c3",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-7a1abd5f",
       "name": "DELUXE Ibērijas cūkgaļas uzkodu izlase 70 g",
       "brand": "DELUXE",
+      "packageSize": "70 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4678,17 +5132,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.561,
+        0.068,
+        0.965,
+        0.342
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p31-7a1abd5f.jpg",
       "canonicalProductId": "cukgalas-deluxe-iberijas-izlase-uzkodu-mass-70g-c529b0790f62",
-      "identityKey": "cukgalas deluxe iberijas izlase uzkodu|mass:70g",
-      "packageSize": "70 g"
+      "identityKey": "cukgalas deluxe iberijas izlase uzkodu|mass:70g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-afba8b16",
-      "name": "DELUXE Kartupeļu klimpas Gnocchi 500 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-c1c1cda4",
+      "name": "DELUXE Kartupeļu klimpas Gnocchi dažādi veidi 500 g",
+      "brand": "Deluxe",
+      "packageSize": "500 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4698,18 +5166,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p13-afba8b16.jpg",
-      "canonicalProductId": "deluxe-gnocchi-kartupelu-klimpas-mass-500g-b38aa8f2723e",
-      "identityKey": "deluxe gnocchi kartupelu klimpas|mass:500g",
-      "packageSize": "500 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.049,
+        0.518,
+        0.448,
+        0.747
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-c1c1cda4.jpg",
+      "canonicalProductId": "dazadi-deluxe-gnocchi-kartupelu-klimpas-veidi-mass-500g-0587cce841e9",
+      "identityKey": "dazadi deluxe gnocchi kartupelu klimpas veidi|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-4b2ec79e",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-4127df29",
       "name": "DELUXE Konfektes ar riekstu šokolādi un pistācijām 150 g",
       "brand": "DELUXE",
+      "packageSize": "150 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4719,10 +5200,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p26-4b2ec79e.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.1,
+        0.739,
+        0.468,
+        0.946
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-4127df29.jpg",
       "canonicalProductId": "ar-deluxe-konfektes-pistacijam-riekstu-sokoladi-un-mass-150g-db4135463970",
-      "identityKey": "ar deluxe konfektes pistacijam riekstu sokoladi un|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "ar deluxe konfektes pistacijam riekstu sokoladi un|mass:150g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p28-5503c4b6",
@@ -4759,12 +5253,12 @@
       "identityKey": "ar deluxe deserts kartainais mascarpone sieru|mass:85g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-fd3b4aa5",
-      "name": "DELUXE Kārtainās sviesta mīklas groziņi",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-53c4f7d9",
+      "name": "DELUXE Kārtainās sviestas miklas groziņi 68 g, 80 g",
       "brand": "DELUXE",
+      "packageSize": "68 g, 80 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4774,10 +5268,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-fd3b4aa5.jpg",
-      "canonicalProductId": "deluxe-grozini-kartainas-miklas-sviesta-ced592c7eb44",
-      "identityKey": "deluxe grozini kartainas miklas sviesta|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.057,
+        0.333,
+        0.446,
+        0.642
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-53c4f7d9.jpg",
+      "canonicalProductId": "deluxe-grozini-kartainas-miklas-sviestas-mass-68g-mass-80g-1085abb2761d",
+      "identityKey": "deluxe grozini kartainas miklas sviestas|mass:68g mass:80g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-3b665068",
@@ -4808,12 +5315,12 @@
       "identityKey": "ar deluxe kekss kremu mini pandoro pistaciju|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-d699aa16",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p5-e95cea67",
       "name": "DELUXE Kēkss Mini Panettone ar bumbieru sukādēm 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4823,18 +5330,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p4-d699aa16.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.322,
+        0.313,
+        0.472,
+        0.538
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-bumbieru-deluxe-kekss-mini-panettone-sukadem-mass-100g-86e273d0e155",
-      "identityKey": "ar bumbieru deluxe kekss mini panettone sukadem|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "ar bumbieru deluxe kekss mini panettone sukadem|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-e07f223a",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p7-f325733a",
       "name": "DELUXE Kēkss Pandoro ar citronu krēma pildījumu 800 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "800 g",
       "price": 8.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4844,38 +5363,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.786,
+        0.751,
+        0.949,
+        0.95
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-citronu-deluxe-kekss-krema-pandoro-pildijumu-mass-800g-b2fc2255d864",
-      "identityKey": "ar citronu deluxe kekss krema pandoro pildijumu|mass:800g",
-      "packageSize": "800 g"
+      "identityKey": "ar citronu deluxe kekss krema pandoro pildijumu|mass:800g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-dd2c6c4e",
-      "name": "DELUXE Kēkss Panettone 750 g",
-      "brand": "DELUXE",
-      "price": 9.99,
-      "regularPrice": 11.99,
-      "discountPercent": 17,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "canonicalProductId": "deluxe-kekss-panettone-mass-750g-84ed88b11789",
-      "identityKey": "deluxe kekss panettone|mass:750g",
-      "packageSize": "750 g"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-7abc05a2",
-      "name": "DELUXE Kēkss Panettone ar kakao 800 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p7-30a7e758",
+      "name": "DELUXE Kēkss Panettone 800 g",
+      "brand": "Deluxe",
+      "packageSize": "800 g",
       "price": 8.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4885,9 +5396,56 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.045,
+        0.606,
+        0.395,
+        0.975
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p7-30a7e758.jpg",
+      "canonicalProductId": "deluxe-kekss-panettone-mass-800g-fa44027c1122",
+      "identityKey": "deluxe kekss panettone|mass:800g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p7-be25f937",
+      "name": "DELUXE Kēkss Panettone ar kakao 800 g",
+      "brand": "Deluxe",
+      "packageSize": "800 g",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 7,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.787,
+        0.542,
+        0.939,
+        0.741
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-deluxe-kakao-kekss-panettone-mass-800g-d0a1cb6da781",
-      "identityKey": "ar deluxe kakao kekss panettone|mass:800g",
-      "packageSize": "800 g"
+      "identityKey": "ar deluxe kakao kekss panettone|mass:800g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-ccc9e4dd",
@@ -4918,32 +5476,12 @@
       "identityKey": "ar deluxe kakao kekss panettone pildijumu sokolades un|mass:800g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-1417474a",
-      "name": "DELUXE Kēkss Panettone Classico 1 kg",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p7-859c001a",
+      "name": "DELUXE Kēkss Panettone ar pistācijas krēmu 750 g",
+      "brand": "Deluxe",
+      "packageSize": "750 g",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "classico-deluxe-kekss-panettone-mass-1000g-c0995e54977f",
-      "identityKey": "classico deluxe kekss panettone|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-08254aea",
-      "name": "DELUXE Kēkss Pannetone ar pistācijas krēmu 750 g",
-      "brand": "DELUXE",
-      "price": 9.99,
-      "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4953,17 +5491,98 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "ar-deluxe-kekss-kremu-pannetone-pistacijas-mass-750g-135f3000e199",
-      "identityKey": "ar deluxe kekss kremu pannetone pistacijas|mass:750g",
-      "packageSize": "750 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.561,
+        0.233,
+        0.981,
+        0.522
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p7-859c001a.jpg",
+      "canonicalProductId": "ar-deluxe-kekss-kremu-panettone-pistacijas-mass-750g-9616bc37ea00",
+      "identityKey": "ar deluxe kekss kremu panettone pistacijas|mass:750g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-f24b434b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p5-da1d8a39",
+      "name": "DELUXE Kēkss Panettone Classico 1 kg",
+      "brand": "DELUXE",
+      "packageSize": "1 kg",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.597,
+        0.025,
+        0.97,
+        0.179
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "classico-deluxe-kekss-panettone-mass-1000g-c0995e54977f",
+      "identityKey": "classico deluxe kekss panettone|mass:1000g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p5-e94bcc12",
+      "name": "DELUXE Kēkss Panettone dažādi veidi 750 g",
+      "brand": "DELUXE",
+      "packageSize": "750 g",
+      "price": 9.99,
+      "regularPrice": 11.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.642,
+        0.683,
+        0.94,
+        0.965
+      ],
+      "cardName": "Lidl Plus",
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dazadi-deluxe-kekss-panettone-veidi-mass-750g-ae2c8c3d5974",
+      "identityKey": "dazadi deluxe kekss panettone veidi|mass:750g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-4fc8ebe7",
       "name": "DELUXE Kūpināts šķiņķis Prāgas gaumē 1250 g",
       "brand": "DELUXE",
+      "packageSize": "1250 g",
       "price": 12.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4973,17 +5592,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.518,
+        0.685,
+        0.97,
+        0.96
+      ],
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p31-4fc8ebe7.jpg",
       "canonicalProductId": "deluxe-gaume-kupinats-pragas-skinkis-mass-1250g-6e7471315b5a",
-      "identityKey": "deluxe gaume kupinats pragas skinkis|mass:1250g",
-      "packageSize": "1250 g"
+      "identityKey": "deluxe gaume kupinats pragas skinkis|mass:1250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-df40e4b0",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-f312dac8",
       "name": "DELUXE Laša fileja kārtainajā mīklā 750 g",
       "brand": "DELUXE",
+      "packageSize": "750 g",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -4993,9 +5626,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.055,
+        0.097,
+        0.48,
+        0.367
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-f312dac8.jpg",
       "canonicalProductId": "deluxe-fileja-kartainaja-lasa-mikla-mass-750g-0d23d5d6514e",
-      "identityKey": "deluxe fileja kartainaja lasa mikla|mass:750g",
-      "packageSize": "750 g"
+      "identityKey": "deluxe fileja kartainaja lasa mikla|mass:750g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p11-686f3e08",
@@ -5129,12 +5776,12 @@
       "identityKey": "ar citronu deluxe mafins magonem un|mass:130g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-951e5b70",
-      "name": "DELUXE Maisījums Risotto pagatavošanai 300 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-14494ca3",
+      "name": "DELUXE Maisījums Risotto pagatavošanai dažādi veidi 300 g",
+      "brand": "Deluxe",
+      "packageSize": "300 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5144,10 +5791,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p13-951e5b70.jpg",
-      "canonicalProductId": "deluxe-maisijums-pagatavosanai-risotto-mass-300g-808a8b7fa76a",
-      "identityKey": "deluxe maisijums pagatavosanai risotto|mass:300g",
-      "packageSize": "300 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.472,
+        0.438,
+        0.958,
+        0.751
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-14494ca3.jpg",
+      "canonicalProductId": "dazadi-deluxe-maisijums-pagatavosanai-risotto-veidi-mass-300g-be3f039a5d12",
+      "identityKey": "dazadi deluxe maisijums pagatavosanai risotto veidi|mass:300g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p10-eb0741eb",
@@ -5219,12 +5879,12 @@
       "identityKey": "ar deluxe grikiem maize|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-fee019e7",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-d85403ad",
       "name": "DELUXE Maizes standziņas 250 g",
       "brand": "DELUXE",
+      "packageSize": "250 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5234,18 +5894,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-fee019e7.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.071,
+        0.657,
+        0.425,
+        0.966
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-d85403ad.jpg",
       "canonicalProductId": "deluxe-maizes-standzinas-mass-250g-aed1dc05a5d5",
-      "identityKey": "deluxe maizes standzinas|mass:250g",
-      "packageSize": "250 g"
+      "identityKey": "deluxe maizes standzinas|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-a538799b",
-      "name": "DELUXE Makaroni 500 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-25f09a3e",
+      "name": "DELUXE Makaroni dažādi veidi 500 g",
+      "brand": "Deluxe",
+      "packageSize": "500 g",
       "price": 2.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5255,10 +5928,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p13-a538799b.jpg",
-      "canonicalProductId": "deluxe-makaroni-mass-500g-24b90d5005ad",
-      "identityKey": "deluxe makaroni|mass:500g",
-      "packageSize": "500 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.045,
+        0.737,
+        0.44,
+        0.933
+      ],
+      "priceEvidence": "2,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-25f09a3e.jpg",
+      "canonicalProductId": "dazadi-deluxe-makaroni-veidi-mass-500g-ef4027031b7c",
+      "identityKey": "dazadi deluxe makaroni veidi|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-7f3cf377",
@@ -5294,12 +5980,12 @@
       "identityKey": "deluxe makaroni tortelloni|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-13925c17",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-8d3a2ff9",
       "name": "DELUXE Makarūni izlase 36 x 13 g",
       "brand": "DELUXE",
+      "packageSize": "13 g",
       "price": 12.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5309,9 +5995,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.079,
+        0.268,
+        0.99,
+        0.448
+      ],
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-8d3a2ff9.jpg",
       "canonicalProductId": "36-deluxe-izlase-makaruni-x-mass-13g-669a77cd0d01",
-      "identityKey": "36 deluxe izlase makaruni x|mass:13g",
-      "packageSize": "13 g"
+      "identityKey": "36 deluxe izlase makaruni x|mass:13g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-d32f3664",
@@ -5407,12 +6107,12 @@
       "identityKey": "deluxe galas karpaco liellopa marinets|mass:120g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-117968da",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-40ca62aa",
       "name": "DELUXE Mērce Scampi 300 g",
       "brand": "DELUXE",
+      "packageSize": "300 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5422,17 +6122,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.556,
+        0.13,
+        0.935,
+        0.383
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-40ca62aa.jpg",
       "canonicalProductId": "deluxe-merce-scampi-mass-300g-69cb0462ddb2",
-      "identityKey": "deluxe merce scampi|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "deluxe merce scampi|mass:300g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-9457d15d",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-80221342",
       "name": "DELUXE Mīkstā nuga 150 g",
       "brand": "DELUXE",
+      "packageSize": "150 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5442,17 +6156,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.413,
+        0.974,
+        0.654
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-80221342.jpg",
       "canonicalProductId": "deluxe-miksta-nuga-mass-150g-f6e9abf09e35",
-      "identityKey": "deluxe miksta nuga|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "deluxe miksta nuga|mass:150g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-a5bd681b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-ca28e367",
       "name": "DELUXE Nugas batoniņš 75 g",
       "brand": "DELUXE",
+      "packageSize": "75 g",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5462,17 +6190,59 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.518,
+        0.458,
+        0.987,
+        0.723
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-ca28e367.jpg",
       "canonicalProductId": "batonins-deluxe-nugas-mass-75g-5cbe057a5ef4",
-      "identityKey": "batonins deluxe nugas|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "batonins deluxe nugas|mass:75g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-2c7ef2e4",
-      "name": "DELUXE Olu makaroni ar pildījumu 250 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-4708f147",
+      "name": "DELUXE Olu makaroni ar pildijumu 250 g",
+      "brand": "Deluxe",
+      "packageSize": "250 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 26,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "ar-deluxe-makaroni-olu-pildijumu-mass-250g-0358d1c4101e",
+      "identityKey": "ar deluxe makaroni olu pildijumu|mass:250g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-1e13d147",
+      "name": "DELUXE Olu makaroni ar pildījumu Sacchettini vai Tortelloni 250 g",
+      "brand": "Deluxe",
+      "packageSize": "250 g",
+      "price": 1.99,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5482,39 +6252,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p25-0f605eed.jpg",
-      "canonicalProductId": "ar-deluxe-makaroni-olu-pildijumu-mass-250g-0358d1c4101e",
-      "identityKey": "ar deluxe makaroni olu pildijumu|mass:250g",
-      "packageSize": "250 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.485,
+        0.231,
+        0.965,
+        0.424
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-deluxe-makaroni-olu-pildijumu-sacchettini-tortellon-mass-250g-47a5ebd1f2fd",
+      "identityKey": "ar deluxe makaroni olu pildijumu sacchettini tortelloni vai|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-e36e98fa",
-      "name": "DELUXE Panettone Kēkss 800 g",
-      "brand": "DELUXE",
-      "price": 8.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 7,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p6-e36e98fa.jpg",
-      "canonicalProductId": "deluxe-kekss-panettone-mass-800g-fa44027c1122",
-      "identityKey": "deluxe kekss panettone|mass:800g",
-      "packageSize": "800 g"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-6e55996c",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-cf2e4f93",
       "name": "DELUXE Panētas tunzivs filejas porcijas 200 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "200 g",
       "price": 4.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5524,17 +6285,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.39,
+        0.129,
+        0.537,
+        0.323
+      ],
+      "priceEvidence": "4,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "deluxe-filejas-panetas-porcijas-tunzivs-mass-200g-28c67ed0a78b",
-      "identityKey": "deluxe filejas panetas porcijas tunzivs|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "deluxe filejas panetas porcijas tunzivs|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-94614bcf",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-da8251fd",
       "name": "DELUXE Pastētes asorti 10 x 20 g",
       "brand": "DELUXE",
+      "packageSize": "20 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5544,9 +6318,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.045,
+        0.308,
+        0.377,
+        0.4
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "10-asorti-deluxe-pastetes-x-mass-20g-455456b5e211",
-      "identityKey": "10 asorti deluxe pastetes x|mass:20g",
-      "packageSize": "20 g"
+      "identityKey": "10 asorti deluxe pastetes x|mass:20g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-9f4764c4",
@@ -5611,12 +6398,12 @@
       "identityKey": "deluxe pile|mass:2200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-ea6cdd4e",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-49417c15",
       "name": "DELUXE Rieksti šokolādē 175 g",
       "brand": "DELUXE",
+      "packageSize": "175 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5626,18 +6413,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-ea6cdd4e.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.077,
+        0.711,
+        0.508,
+        0.957
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-49417c15.jpg",
       "canonicalProductId": "deluxe-rieksti-sokolade-mass-175g-606cb714fbcf",
-      "identityKey": "deluxe rieksti sokolade|mass:175g",
-      "packageSize": "175 g"
+      "identityKey": "deluxe rieksti sokolade|mass:175g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-e2607936",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-fffeec25",
       "name": "DELUXE Salami izlase 3 x 120 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "120 g",
       "price": 7.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5647,9 +6447,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.363,
+        0.466,
+        0.5,
+        0.695
+      ],
+      "priceEvidence": "7,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "3-deluxe-izlase-salami-x-mass-120g-b4592f9ebee0",
-      "identityKey": "3 deluxe izlase salami x|mass:120g",
-      "packageSize": "120 g"
+      "identityKey": "3 deluxe izlase salami x|mass:120g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-cd34be8c",
@@ -5684,12 +6497,12 @@
       "identityKey": "deluxe salami standzinas|mass:80g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-f4815968",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-967c45bf",
       "name": "DELUXE Saldējuma deserts 650 g",
       "brand": "DELUXE",
+      "packageSize": "650 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5699,9 +6512,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.515,
+        0.683,
+        0.99,
+        0.98
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-967c45bf.jpg",
       "canonicalProductId": "deluxe-deserts-saldejuma-mass-650g-226d9e24043c",
-      "identityKey": "deluxe deserts saldejuma|mass:650g",
-      "packageSize": "650 g"
+      "identityKey": "deluxe deserts saldejuma|mass:650g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p28-925f7851",
@@ -5732,12 +6559,12 @@
       "identityKey": "deluxe saldejums|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-2341f330",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-ca451d09",
       "name": "DELUXE Saldējums ar šampanieša garšu 4 x 55 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "55 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5747,17 +6574,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.79,
+        0.771,
+        0.955,
+        0.94
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "4-ar-deluxe-garsu-saldejums-sampaniesa-x-mass-55g-28c694575fcd",
-      "identityKey": "4 ar deluxe garsu saldejums sampaniesa x|mass:55g",
-      "packageSize": "55 g"
+      "identityKey": "4 ar deluxe garsu saldejums sampaniesa x|mass:55g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-35e9cc15",
-      "name": "DELUXE Siera asorti 300 g",
-      "brand": "DELUXE",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-7a9fca6e",
+      "name": "DELUXE Siera assorti 300 g",
+      "brand": "Deluxe",
+      "packageSize": "300 g",
       "price": 6.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5767,17 +6607,25 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "asorti-deluxe-siera-mass-300g-2d084c5e6a0b",
-      "identityKey": "asorti deluxe siera|mass:300g",
-      "packageSize": "300 g"
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "assorti-deluxe-siera-mass-300g-8d4ad4c3379b",
+      "identityKey": "assorti deluxe siera|mass:300g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-439f2534",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-4dbe6cab",
       "name": "DELUXE Siers Gorgonzola 200 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "200 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5787,9 +6635,17 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "deluxe-gorgonzola-siers-mass-200g-54082c34480e",
-      "identityKey": "deluxe gorgonzola siers|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "deluxe gorgonzola siers|mass:200g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-3f5180fa",
@@ -5825,12 +6681,12 @@
       "identityKey": "deluxe gouda siers|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-2eb1c653",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-e8e59307",
       "name": "DELUXE Siers Grana Padano 90 g",
       "brand": "DELUXE",
+      "packageSize": "90 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5840,9 +6696,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.07,
+        0.025,
+        0.414,
+        0.323
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-e8e59307.jpg",
       "canonicalProductId": "deluxe-grana-padano-siers-mass-90g-89048c210c14",
-      "identityKey": "deluxe grana padano siers|mass:90g",
-      "packageSize": "90 g"
+      "identityKey": "deluxe grana padano siers|mass:90g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-051aca43",
@@ -5914,12 +6784,12 @@
       "identityKey": "ar deluxe juras kamargas sali sviests|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-9da10cd6",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-f2047917",
       "name": "DELUXE Sviests ar trifelēm 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 3.49,
       "regularPrice": 3.99,
-      "discountPercent": 13,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5929,18 +6799,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.036,
+        0.513,
+        0.424,
+        0.642
+      ],
       "cardName": "Lidl Plus",
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-deluxe-sviests-trifelem-mass-100g-7c849f95e40b",
-      "identityKey": "ar deluxe sviests trifelem|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "ar deluxe sviests trifelem|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-e1aba4e7",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-7d138da5",
       "name": "DELUXE Tomātu mērce 350 g",
       "brand": "DELUXE",
+      "packageSize": "350 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5950,18 +6833,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-e1aba4e7.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.494,
+        0.201,
+        0.946,
+        0.425
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-7d138da5.png",
       "canonicalProductId": "deluxe-merce-tomatu-mass-350g-42ecb357c9ef",
-      "identityKey": "deluxe merce tomatu|mass:350g",
-      "packageSize": "350 g"
+      "identityKey": "deluxe merce tomatu|mass:350g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-8ea5b1c0",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-e671f781",
       "name": "DELUXE Trifeļu majonēze 180 g",
       "brand": "DELUXE",
+      "packageSize": "180 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5971,18 +6867,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-8ea5b1c0.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.576,
+        0.028,
+        0.946,
+        0.187
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-e671f781.jpg",
       "canonicalProductId": "deluxe-majoneze-trifelu-mass-180g-ca7adb6e6954",
-      "identityKey": "deluxe majoneze trifelu|mass:180g",
-      "packageSize": "180 g"
+      "identityKey": "deluxe majoneze trifelu|mass:180g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-9a6acbbe",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-06ca400a",
       "name": "DELUXE Trifeļu mērce 180 g",
-      "brand": "DELUXE",
+      "brand": "Deluxe",
+      "packageSize": "180 g",
       "price": 2.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -5992,17 +6901,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.798,
+        0.16,
+        0.965,
+        0.313
+      ],
+      "priceEvidence": "2,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "deluxe-merce-trifelu-mass-180g-cdadc708b0ee",
-      "identityKey": "deluxe merce trifelu|mass:180g",
-      "packageSize": "180 g"
+      "identityKey": "deluxe merce trifelu|mass:180g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p14-399fa642",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-00c74caa",
       "name": "DELUXE Uzkodu grauzdiņi 130 g",
       "brand": "DELUXE",
+      "packageSize": "130 g",
       "price": 1.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6012,10 +6934,57 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p14-399fa642.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.5,
+        0.433,
+        0.965,
+        0.643
+      ],
+      "priceEvidence": "1,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-00c74caa.jpg",
       "canonicalProductId": "deluxe-grauzdini-uzkodu-mass-130g-2b209c51e3d9",
-      "identityKey": "deluxe grauzdini uzkodu|mass:130g",
-      "packageSize": "130 g"
+      "identityKey": "deluxe grauzdini uzkodu|mass:130g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-fb536010",
+      "name": "DELUXE Vitināta cūkgaļa šķēlēs Coppa ar kadiķogām 100 g",
+      "brand": "DELUXE",
+      "packageSize": "100 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 31,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.06,
+        0.584,
+        0.485,
+        0.774
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p31-fb536010.jpg",
+      "canonicalProductId": "ar-coppa-cukgala-deluxe-kadikogam-skeles-vitinata-mass-100g-0b806530a81f",
+      "identityKey": "ar coppa cukgala deluxe kadikogam skeles vitinata|mass:100g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-7c676f08",
@@ -6074,26 +7043,6 @@
       },
       "canonicalProductId": "deluxe-omars-varits-mass-375g-e3d2198c6f08",
       "identityKey": "deluxe omars varits|mass:375g"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p30-464d84a2",
-      "name": "DELUXE Vītināta cūkgaļa šķēlēs Coppa ar kadiķogām 100 g",
-      "brand": "DELUXE",
-      "price": 2.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 31,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "ar-coppa-cukgala-deluxe-kadikogam-skeles-vitinata-mass-100g-0b806530a81f",
-      "identityKey": "ar coppa cukgala deluxe kadikogam skeles vitinata|mass:100g",
-      "packageSize": "100 g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p30-cb08870c",
@@ -6163,12 +7112,12 @@
       "identityKey": "deluxe izlase uzkodu zivju|mass:240g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-c4454d1c",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-03cc79f4",
       "name": "DELUXE Čatnijs 150 g",
       "brand": "DELUXE",
+      "packageSize": "150 g",
       "price": 1.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6178,10 +7127,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-c4454d1c.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.513,
+        0.593,
+        0.922,
+        0.755
+      ],
+      "priceEvidence": "1,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-03cc79f4.png",
       "canonicalProductId": "catnijs-deluxe-mass-150g-6283e20fd24e",
-      "identityKey": "catnijs deluxe|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "catnijs deluxe|mass:150g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p31-8098c0b5",
@@ -6217,12 +7179,12 @@
       "identityKey": "cedaras deluxe siers|mass:300g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-5fc392df",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p19-b2424445",
       "name": "DELUXE Šokolāde 100 g",
       "brand": "DELUXE",
+      "packageSize": "100 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6232,17 +7194,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.472,
+        0.275,
+        0.981,
+        0.521
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p19-b2424445.jpg",
       "canonicalProductId": "deluxe-sokolade-mass-100g-9adc6c4fffd6",
-      "identityKey": "deluxe sokolade|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "deluxe sokolade|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-78424f45",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-012d5afb",
       "name": "DELUXE Šokolādes konfekšu asorti 185 g",
       "brand": "DELUXE",
+      "packageSize": "185 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6252,17 +7228,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.078,
+        0.435,
+        0.463,
+        0.727
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-012d5afb.jpg",
       "canonicalProductId": "asorti-deluxe-konfeksu-sokolades-mass-185g-c766fb394b80",
-      "identityKey": "asorti deluxe konfeksu sokolades|mass:185g",
-      "packageSize": "185 g"
+      "identityKey": "asorti deluxe konfeksu sokolades|mass:185g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-f229e68c",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-104df390",
       "name": "DELUXE Štīrijas ķirbju sēklu eļļa 250 ml",
       "brand": "DELUXE",
+      "packageSize": "250 ml",
       "price": 5.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6272,10 +7262,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-f229e68c.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.437,
+        0.716,
+        0.668,
+        0.935
+      ],
+      "priceEvidence": "5,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p17-104df390.jpg",
       "canonicalProductId": "deluxe-ella-kirbju-seklu-stirijas-volume-250ml-3c2a24fa4a0c",
-      "identityKey": "deluxe ella kirbju seklu stirijas|volume:250ml",
-      "packageSize": "250 ml"
+      "identityKey": "deluxe ella kirbju seklu stirijas|volume:250ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p39-b5208a9f",
@@ -6413,12 +7416,12 @@
       "identityKey": "580 desa dubiki majas|mass:680g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-58af13d5",
-      "name": "DULANO SELECTION Maigi kūpināts un vītināts bekons 140 g",
-      "brand": "DULANO SELECTION",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-6f0034f8",
+      "name": "DULANO SELECTION Maigi kūpināts un vitināts bekons 140 g",
+      "brand": "Dulano",
+      "packageSize": "140 g",
       "price": 3.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6428,17 +7431,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.099,
+        0.217,
+        0.438,
+        0.44
+      ],
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p32-6f0034f8.jpg",
       "canonicalProductId": "bekons-dulano-kupinats-maigi-selection-un-vitinats-mass-140g-e2eb5be38235",
-      "identityKey": "bekons dulano kupinats maigi selection un vitinats|mass:140g",
-      "packageSize": "140 g"
+      "identityKey": "bekons dulano kupinats maigi selection un vitinats|mass:140g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-37e2ff47",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-98d8eccf",
       "name": "DULANO SELECTION Salami šķēlēs 120 g",
       "brand": "DULANO SELECTION",
+      "packageSize": "120 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6448,9 +7465,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.8,
+        0.684,
+        0.975,
+        0.939
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "dulano-salami-selection-skeles-mass-120g-4c0d7ba33ff0",
-      "identityKey": "dulano salami selection skeles|mass:120g",
-      "packageSize": "120 g"
+      "identityKey": "dulano salami selection skeles|mass:120g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p24-15b385bf",
@@ -6486,12 +7516,12 @@
       "identityKey": "ar desa dulano pistacijam salami selection skeles vitinata|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-c470b5de",
-      "name": "Eglīšu bumba ar cepumiem",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-1ce28c78",
+      "name": "Eglišu bumba ar cepumiem 1 gab.",
       "brand": null,
+      "packageSize": "1 gab.",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6501,9 +7531,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "ar-bumba-cepumiem-eglisu-99833a568640",
-      "identityKey": "ar bumba cepumiem eglisu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.44,
+        0.489,
+        0.747,
+        0.713
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-1ce28c78.jpg",
+      "canonicalProductId": "ar-bumba-cepumiem-eglisu-count-1-bda12213c432",
+      "identityKey": "ar bumba cepumiem eglisu|count:1"
     },
     {
       "offerId": "lidl-rotallietas-2026-p27-1ce28c78",
@@ -6635,12 +7679,12 @@
       "identityKey": "faseti iepakojums mandarini|mass:1000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-abc3ceff",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-c2ef64e6",
       "name": "FAVORINA Adventes kalendārs 75 g",
       "brand": "FAVORINA",
+      "packageSize": "75 g",
       "price": 1.89,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6650,9 +7694,16 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "1,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "adventes-favorina-kalendars-mass-75g-608a5404274a",
-      "identityKey": "adventes favorina kalendars|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "adventes favorina kalendars|mass:75g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p29-a1853ba4",
@@ -6689,12 +7740,12 @@
       "identityKey": "adventes dazadi favorina kalendars veidi|mass:75g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-419fddc8",
-      "name": "FAVORINA Glazētas mīkstās piparkūkas",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-a42f42d5",
+      "name": "FAVORINA Glazētas mīkstās piparkūkas 200 g",
       "brand": "FAVORINA",
+      "packageSize": "200 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6704,9 +7755,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "favorina-glazetas-mikstas-piparkukas-b48a67c9236a",
-      "identityKey": "favorina glazetas mikstas piparkukas|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.042,
+        0.729,
+        0.476,
+        0.965
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p38-a42f42d5.jpg",
+      "canonicalProductId": "favorina-glazetas-mikstas-piparkukas-mass-200g-8d07b2cd7b8b",
+      "identityKey": "favorina glazetas mikstas piparkukas|mass:200g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p3-e72e47a8",
@@ -6743,13 +7808,13 @@
       "identityKey": "ar favorina kekss kremu panettone sokolades|mass:800g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-634181b6",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-7119a1c9",
       "name": "FAVORINA Kokosriekstu cepumi ar šokolādi 175 g",
       "brand": "FAVORINA",
+      "packageSize": "175 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": true,
+      "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
       "campaignId": "edienu-idejas-ziemassvetkiem-2026",
@@ -6758,11 +7823,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-634181b6.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.274,
+        0.521,
+        0.425,
+        0.715
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-cepumi-favorina-kokosriekstu-sokoladi-mass-175g-49a07d148aa6",
-      "identityKey": "ar cepumi favorina kokosriekstu sokoladi|mass:175g",
-      "packageSize": "175 g"
+      "identityKey": "ar cepumi favorina kokosriekstu sokoladi|mass:175g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-420a9742",
@@ -6799,12 +7875,12 @@
       "identityKey": "favorina kekss|mass:750g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-bf22bbd7",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p40-420a9742",
       "name": "FAVORINA Kēkss 750 g",
       "brand": "FAVORINA",
+      "packageSize": "750 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6814,9 +7890,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.11,
+        0.5,
+        0.493,
+        0.681
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p40-420a9742.jpg",
       "canonicalProductId": "favorina-kekss-mass-750g-281eb8aa6d0c",
-      "identityKey": "favorina kekss|mass:750g",
-      "packageSize": "750 g"
+      "identityKey": "favorina kekss|mass:750g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-c2b9edfb",
@@ -6882,12 +7972,12 @@
       "identityKey": "ar favorina kekss kremu panettone sokolades|mass:800g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p5-5204fd50",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-71804d7a",
       "name": "FAVORINA Kēkss Panettone bez glutēna 350 g",
       "brand": "FAVORINA",
+      "packageSize": "350 g",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6897,17 +7987,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.542,
+        0.648,
+        0.959,
+        0.97
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p6-71804d7a.jpg",
       "canonicalProductId": "bez-favorina-glutena-kekss-panettone-mass-350g-15896c627219",
-      "identityKey": "bez favorina glutena kekss panettone|mass:350g",
-      "packageSize": "350 g"
+      "identityKey": "bez favorina glutena kekss panettone|mass:350g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p5-62349ce5",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p6-6ac05f0d",
       "name": "FAVORINA Kēkss Panettone Classico 1 kg",
       "brand": "FAVORINA",
+      "packageSize": "1 kg",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6917,17 +8021,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.103,
+        0.631,
+        0.487,
+        0.96
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p6-6ac05f0d.jpg",
       "canonicalProductId": "classico-favorina-kekss-panettone-mass-1000g-9d6b9544b25b",
-      "identityKey": "classico favorina kekss panettone|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "classico favorina kekss panettone|mass:1000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-ae03ac62",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-52771c0b",
       "name": "FAVORINA Mandeļu-smilšu mīklas cepumi 300 g",
       "brand": "FAVORINA",
+      "packageSize": "300 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6937,18 +8055,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-ae03ac62.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.063,
+        0.86,
+        0.508,
+        0.944
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "cepumi-favorina-mandelu-miklas-smilsu-mass-300g-8786d916fee0",
-      "identityKey": "cepumi favorina mandelu miklas smilsu|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "cepumi favorina mandelu miklas smilsu|mass:300g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-e30cd20a",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-96772334",
       "name": "FAVORINA Marcipāna kēksiņi Stollen 350 g",
       "brand": "FAVORINA",
+      "packageSize": "350 g",
       "price": 4.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6958,17 +8088,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.527,
+        0.759,
+        0.965,
+        0.963
+      ],
+      "priceEvidence": "4,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p38-96772334.jpg",
       "canonicalProductId": "favorina-keksini-marcipana-stollen-mass-350g-8f07fd2f383c",
-      "identityKey": "favorina keksini marcipana stollen|mass:350g",
-      "packageSize": "350 g"
+      "identityKey": "favorina keksini marcipana stollen|mass:350g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-3458d68b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p40-252419d8",
       "name": "FAVORINA Marcipāna kēkss Stollen 500 g",
       "brand": "FAVORINA",
+      "packageSize": "500 g",
       "price": 3.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6978,17 +8122,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.052,
+        0.689,
+        0.518,
+        0.955
+      ],
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p40-252419d8.jpg",
       "canonicalProductId": "favorina-kekss-marcipana-stollen-mass-500g-2656eef4f338",
-      "identityKey": "favorina kekss marcipana stollen|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "favorina kekss marcipana stollen|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-ae4a08f5",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p40-18706e04",
       "name": "FAVORINA Marcipāns šokolādes glazūrā 200 g",
       "brand": "FAVORINA",
+      "packageSize": "200 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -6998,9 +8156,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.617,
+        0.607,
+        0.982,
+        0.956
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p40-18706e04.jpg",
       "canonicalProductId": "favorina-glazura-marcipans-sokolades-mass-200g-f8c173cd69bd",
-      "identityKey": "favorina glazura marcipans sokolades|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "favorina glazura marcipans sokolades|mass:200g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-bc0feadf",
@@ -7037,12 +8209,12 @@
       "identityKey": "favorina marcipans sokolade|mass:125g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-f833a15d",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p40-bc0feadf",
       "name": "FAVORINA Marcipāns šokolādē 125 g",
       "brand": "FAVORINA",
+      "packageSize": "125 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7052,17 +8224,30 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.617,
+        0.202,
+        0.981,
+        0.322
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-marcipans-sokolade-mass-125g-a01b21560105",
-      "identityKey": "favorina marcipans sokolade|mass:125g",
-      "packageSize": "125 g"
+      "identityKey": "favorina marcipans sokolade|mass:125g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-f3a1d5ad",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p40-05003dcc",
       "name": "FAVORINA Marcipāns šokolādē 175 g",
       "brand": "FAVORINA",
+      "packageSize": "175 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7072,9 +8257,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.617,
+        0.408,
+        0.982,
+        0.541
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-marcipans-sokolade-mass-175g-d4a6bb44ead8",
-      "identityKey": "favorina marcipans sokolade|mass:175g",
-      "packageSize": "175 g"
+      "identityKey": "favorina marcipans sokolade|mass:175g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p4-1b78ef54",
@@ -7145,12 +8343,12 @@
       "identityKey": "ar favorina konfektem miksta muzikala rotallieta|mass:82g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-89626a6e",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-1df05b67",
       "name": "FAVORINA Muzikāla mīkstā rotaļlieta ar konfektēm 82 g",
       "brand": "FAVORINA",
+      "packageSize": "82 g",
       "price": 14.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7160,19 +8358,32 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-89626a6e.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.66,
+        0.576,
+        0.975,
+        0.695
+      ],
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p36-1df05b67.png",
       "canonicalProductId": "ar-favorina-konfektem-miksta-muzikala-rotallieta-mass-82g-a9d06a7ab3c2",
-      "identityKey": "ar favorina konfektem miksta muzikala rotallieta|mass:82g",
-      "packageSize": "82 g"
+      "identityKey": "ar favorina konfektem miksta muzikala rotallieta|mass:82g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-b37ff3ef",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-c4f0e5f9",
       "name": "FAVORINA Mīkstās piparkūkas ar pildījumu 300 g",
       "brand": "FAVORINA",
+      "packageSize": "300 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": true,
+      "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
       "campaignId": "edienu-idejas-ziemassvetkiem-2026",
@@ -7181,33 +8392,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p37-b37ff3ef.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.268,
+        0.297,
+        0.485,
+        0.53
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-favorina-mikstas-pildijumu-piparkukas-mass-300g-d78e91811659",
-      "identityKey": "ar favorina mikstas pildijumu piparkukas|mass:300g",
-      "packageSize": "300 g"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-61617810",
-      "name": "FAVORINA Mīkstās piparkūkas šokolādē",
-      "brand": "FAVORINA",
-      "price": 3.99,
-      "regularPrice": 4.99,
-      "discountPercent": 20,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 38,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p37-61617810.jpg",
-      "canonicalProductId": "favorina-mikstas-piparkukas-sokolade-353f73bb24ba",
-      "identityKey": "favorina mikstas piparkukas sokolade|",
-      "packageSize": ""
+      "identityKey": "ar favorina mikstas pildijumu piparkukas|mass:300g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-5a48c316",
@@ -7246,12 +8446,48 @@
       "identityKey": "favorina mikstas piparkukas sokolade|mass:500g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-5dc82d37",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-5a48c316",
+      "name": "FAVORINA Mīkstās piparkūkas šokolādē 500 g",
+      "brand": "FAVORINA",
+      "packageSize": "500 g",
+      "price": 3.99,
+      "regularPrice": 4.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 38,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.508,
+        0.013,
+        0.988,
+        0.289
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p38-5a48c316.jpg",
+      "canonicalProductId": "favorina-mikstas-piparkukas-sokolade-mass-500g-a49f3138107d",
+      "identityKey": "favorina mikstas piparkukas sokolade|mass:500g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-3aa7f3f8",
       "name": "FAVORINA Nugas batoniņš 100 g",
       "brand": "FAVORINA",
+      "packageSize": "100 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7261,9 +8497,16 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "batonins-favorina-nugas-mass-100g-aec264392f6b",
-      "identityKey": "batonins favorina nugas|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "batonins favorina nugas|mass:100g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p39-117e3b70",
@@ -7294,12 +8537,12 @@
       "identityKey": "favorina nocciolato piena sokolade|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-07ba0bd2",
-      "name": "FAVORINA Piena šokolādes bumbiņas",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-ec653427",
+      "name": "FAVORINA Piena šokolādes bumbiņas 200 g",
       "brand": "FAVORINA",
+      "packageSize": "200 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7309,51 +8552,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "bumbinas-favorina-piena-sokolades-189e90030426",
-      "identityKey": "bumbinas favorina piena sokolades|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-8e637ec6",
-      "name": "FAVORINA Piena šokolādes figūriņa",
-      "brand": "FAVORINA",
-      "price": 0.69,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 34,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p33-8e637ec6.jpg",
-      "canonicalProductId": "favorina-figurina-piena-sokolades-d3b4a45e56a0",
-      "identityKey": "favorina figurina piena sokolades|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-0fdac442",
-      "name": "FAVORINA Piena šokolādes figūriņa",
-      "brand": "FAVORINA",
-      "price": 1.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 34,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p33-0fdac442.jpg",
-      "canonicalProductId": "favorina-figurina-piena-sokolades-d3b4a45e56a0",
-      "identityKey": "favorina figurina piena sokolades|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.591,
+        0.038,
+        0.97,
+        0.268
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-ec653427.jpg",
+      "canonicalProductId": "bumbinas-favorina-piena-sokolades-mass-200g-63af5e2b1ac3",
+      "identityKey": "bumbinas favorina piena sokolades|mass:200g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-a215273b",
@@ -7390,6 +8605,40 @@
       "identityKey": "favorina figurina piena sokolades|mass:125g"
     },
     {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-a215273b",
+      "name": "FAVORINA Piena šokolādes figūriņa 125 g",
+      "brand": "FAVORINA",
+      "packageSize": "125 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 34,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.682,
+        0.715,
+        0.987,
+        0.96
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p34-a215273b.jpg",
+      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-125g-cf74de8495c7",
+      "identityKey": "favorina figurina piena sokolades|mass:125g"
+    },
+    {
       "offerId": "lidl-rotallietas-2026-p26-a215273b",
       "name": "FAVORINA Piena šokolādes figūriņa 125 g",
       "brand": "FAVORINA",
@@ -7416,6 +8665,40 @@
       },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-125g-cf74de8495c7",
       "identityKey": "favorina figurina piena sokolades|mass:125g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-1a65e945",
+      "name": "FAVORINA Piena šokolādes figūriņa 150 g",
+      "brand": "FAVORINA",
+      "packageSize": "150 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 34,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.631,
+        0.342,
+        0.741
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p34-1a65e945.png",
+      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-150g-178ee98db5d7",
+      "identityKey": "favorina figurina piena sokolades|mass:150g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p26-1a65e945",
@@ -7452,6 +8735,39 @@
       "identityKey": "favorina figurina piena sokolades|mass:150g"
     },
     {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-d9026d93",
+      "name": "FAVORINA Piena šokolādes figūriņa 60 g",
+      "brand": "FAVORINA",
+      "packageSize": "60 g",
+      "price": 0.69,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 34,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.17,
+        0.801,
+        0.344,
+        0.946
+      ],
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-60g-4c3ae49c714b",
+      "identityKey": "favorina figurina piena sokolades|mass:60g"
+    },
+    {
       "offerId": "lidl-rotallietas-2026-p26-d9026d93",
       "name": "FAVORINA Piena šokolādes figūriņa 60 g",
       "brand": "FAVORINA",
@@ -7483,6 +8799,39 @@
       },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-60g-4c3ae49c714b",
       "identityKey": "favorina figurina piena sokolades|mass:60g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-86624182",
+      "name": "FAVORINA Piena šokolādes figūriņa 75 g",
+      "brand": "FAVORINA",
+      "packageSize": "75 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 34,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.533,
+        0.774,
+        0.7,
+        0.945
+      ],
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-75g-fec9f1baa12a",
+      "identityKey": "favorina figurina piena sokolades|mass:75g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p26-86624182",
@@ -7518,32 +8867,12 @@
       "identityKey": "favorina figurina piena sokolades|mass:75g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-2b842aea",
-      "name": "FAVORINA Piena šokolādes figūriņa FAVORINA Piena šokolādes figūriņa",
-      "brand": "FAVORINA",
-      "price": 2.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 34,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "favorina-favorina-figurina-figurina-piena-piena-sokola-c1d4fa698752",
-      "identityKey": "favorina favorina figurina figurina piena piena sokolades sokolades|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-200cf954",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-e7b5d969",
       "name": "FAVORINA Piena šokolādes monētas 150 g",
       "brand": "FAVORINA",
+      "packageSize": "150 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7553,9 +8882,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.801,
+        0.537,
+        0.93,
+        0.705
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-e7b5d969.png",
       "canonicalProductId": "favorina-monetas-piena-sokolades-mass-150g-3594813a740f",
-      "identityKey": "favorina monetas piena sokolades|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "favorina monetas piena sokolades|mass:150g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-79eaae7f",
@@ -7594,12 +8937,12 @@
       "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-98ca7d98",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-79eaae7f",
       "name": "FAVORINA Piparkūku figūriņu veidošanas komplekts 900 g vai 1035 g",
       "brand": "FAVORINA",
+      "packageSize": "1035 g, 900 g",
       "price": 7.99,
       "regularPrice": 9.99,
-      "discountPercent": 20,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7609,10 +8952,24 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.55,
+        0.269,
+        0.994,
+        0.377
+      ],
       "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-figurinu-komplekts-piparkuku-vai-veidosanas-mass-1035g-mass-900g-06e260fa4f40",
-      "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g",
-      "packageSize": "1035 g, 900 g"
+      "identityKey": "favorina figurinu komplekts piparkuku vai veidosanas|mass:1035g mass:900g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p28-79eaae7f",
@@ -7718,12 +9075,12 @@
       "identityKey": "favorina monetas piena sokolades|mass:150g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-9fd35dc7",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-e6bbe919",
       "name": "FAVORINA Smilšu mīklas cepumi 600 g",
       "brand": "FAVORINA",
+      "packageSize": "600 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7733,9 +9090,16 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "cepumi-favorina-miklas-smilsu-mass-600g-9ed088029ba5",
-      "identityKey": "cepumi favorina miklas smilsu|mass:600g",
-      "packageSize": "600 g"
+      "identityKey": "cepumi favorina miklas smilsu|mass:600g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-d9e8178c",
@@ -7772,12 +9136,12 @@
       "identityKey": "cepumi favorina miklas smilsu|mass:600g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-87b3cb8b",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-d9e8178c",
       "name": "FAVORINA Smilšu mīklas cepumi 600 g",
       "brand": "FAVORINA",
+      "packageSize": "600 g",
       "price": 4.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7787,9 +9151,57 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.521,
+        0.316,
+        0.965,
+        0.7
+      ],
+      "priceEvidence": "4,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p38-d9e8178c.jpg",
       "canonicalProductId": "cepumi-favorina-miklas-smilsu-mass-600g-9ed088029ba5",
-      "identityKey": "cepumi favorina miklas smilsu|mass:600g",
-      "packageSize": "600 g"
+      "identityKey": "cepumi favorina miklas smilsu|mass:600g"
+    },
+    {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-7219ed8e",
+      "name": "FAVORINA Zefiriņi 250 g",
+      "brand": "FAVORINA",
+      "packageSize": "250 g",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 35,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.048,
+        0.502,
+        0.388,
+        0.78
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-7219ed8e.jpg",
+      "canonicalProductId": "favorina-zefirini-mass-250g-231bfb6c953c",
+      "identityKey": "favorina zefirini|mass:250g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p29-b105ffe4",
@@ -7826,26 +9238,6 @@
       "identityKey": "dazadi favorina veidi zefirini|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-8040c8e8",
-      "name": "FAVORINA Zefīriņi 250 g",
-      "brand": "FAVORINA",
-      "price": 1.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 35,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "favorina-zefirini-mass-250g-231bfb6c953c",
-      "identityKey": "favorina zefirini|mass:250g",
-      "packageSize": "250 g"
-    },
-    {
       "offerId": "lidl-rotallietas-2026-p27-5c304835",
       "name": "FAVORINA Ziemassvētku figūrinās ar šokolādes dražējām 200 g",
       "brand": "FAVORINA",
@@ -7873,12 +9265,12 @@
       "identityKey": "ar drazejam favorina figurinas sokolades ziemassvetku|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-0356d303",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-1e4eacea",
       "name": "FAVORINA Ziemassvētku figūriņas 200 g",
       "brand": "FAVORINA",
+      "packageSize": "200 g",
       "price": 3.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7888,17 +9280,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.462,
+        0.718,
+        0.938,
+        0.946
+      ],
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-1e4eacea.jpg",
       "canonicalProductId": "favorina-figurinas-ziemassvetku-mass-200g-bcaadec38a8d",
-      "identityKey": "favorina figurinas ziemassvetku|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "favorina figurinas ziemassvetku|mass:200g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-a47e3369",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-d4111e39",
       "name": "FAVORINA Šokolādes figūriņas 125 g",
       "brand": "FAVORINA",
+      "packageSize": "125 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -7908,10 +9314,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p33-a47e3369.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.83,
+        0.485,
+        0.987,
+        0.684
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p34-d4111e39.png",
       "canonicalProductId": "favorina-figurinas-sokolades-mass-125g-66ea434e9b0b",
-      "identityKey": "favorina figurinas sokolades|mass:125g",
-      "packageSize": "125 g"
+      "identityKey": "favorina figurinas sokolades|mass:125g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p26-d4111e39",
@@ -8045,12 +9464,12 @@
       "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-13cca1b0",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-5ab6162f",
       "name": "FAVORINA Šokolādes konfektes uz kociņa 10 x 15 g",
       "brand": "FAVORINA",
+      "packageSize": "15 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -8060,9 +9479,22 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.61,
+        0.867,
+        0.951,
+        0.958
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "10-favorina-kocina-konfektes-sokolades-uz-x-mass-15g-ceed4a14bcdf",
-      "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g",
-      "packageSize": "15 g"
+      "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p28-5ab6162f",
@@ -8098,12 +9530,12 @@
       "identityKey": "10 favorina kocina konfektes sokolades uz x|mass:15g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-dda92b01",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-206b3175",
       "name": "FAVORINA Šokolādes trifeles 250 g",
       "brand": "FAVORINA",
+      "packageSize": "250 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -8113,9 +9545,16 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "favorina-sokolades-trifeles-mass-250g-f63ef31c1ae7",
-      "identityKey": "favorina sokolades trifeles|mass:250g",
-      "packageSize": "250 g"
+      "identityKey": "favorina sokolades trifeles|mass:250g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p24-96090cc8",
@@ -8213,12 +9652,12 @@
       "identityKey": "asorti favorina konfeksu zelejas|mass:1000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-5929b792",
-      "name": "FAVORINA Želejkonfektes un piena šokolāde",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-f65d97bc",
+      "name": "FAVORINA Želejkonfektes un piena šokolāde 197 g",
       "brand": "FAVORINA",
+      "packageSize": "197 g",
       "price": 6.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -8228,9 +9667,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "favorina-piena-sokolade-un-zelejkonfektes-9873cac0bde7",
-      "identityKey": "favorina piena sokolade un zelejkonfektes|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.392,
+        0.048,
+        0.591,
+        0.281
+      ],
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-f65d97bc.png",
+      "canonicalProductId": "favorina-piena-sokolade-un-zelejkonfektes-mass-197g-71e31bac4eb5",
+      "identityKey": "favorina piena sokolade un zelejkonfektes|mass:197g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p27-f65d97bc",
@@ -8867,12 +10320,12 @@
       "identityKey": "2 adazi ar baltas desinas galas nams sieru x|mass:400g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-96933185",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-64735645",
       "name": "GELATELLI Saldējuma konfektes 100 g",
       "brand": "GELATELLI",
+      "packageSize": "100 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -8882,17 +10335,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.042,
+        0.588,
+        0.485,
+        0.98
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-64735645.jpg",
       "canonicalProductId": "gelatelli-konfektes-saldejuma-mass-100g-e79fe4e3111a",
-      "identityKey": "gelatelli konfektes saldejuma|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "gelatelli konfektes saldejuma|mass:100g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-1823d983",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-6c395bae",
       "name": "GELATELLI Saldējums 300 g",
       "brand": "GELATELLI",
+      "packageSize": "300 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -8902,9 +10369,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.452,
+        0.472,
+        0.99,
+        0.656
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p18-6c395bae.jpg",
       "canonicalProductId": "gelatelli-saldejums-mass-300g-198c0846e9b9",
-      "identityKey": "gelatelli saldejums|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "gelatelli saldejums|mass:300g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p28-f59ba97e",
@@ -9404,12 +10885,12 @@
       "identityKey": "ingvers|mass:1000g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p31-72b84a18",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p32-90dd377d",
       "name": "ITALIAMO Baltkāju garneles ar čaulu 800 g / 720 g",
-      "brand": "ITALIAMO",
+      "brand": "Italiamo",
+      "packageSize": "720 g, 800 g",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -9419,17 +10900,31 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.561,
+        0.45,
+        0.946,
+        0.749
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p32-90dd377d.jpg",
       "canonicalProductId": "ar-baltkaju-caulu-garneles-italiamo-mass-720g-mass-800g-d5b0cd5a8ff2",
-      "identityKey": "ar baltkaju caulu garneles italiamo|mass:720g mass:800g",
-      "packageSize": "720 g, 800 g"
+      "identityKey": "ar baltkaju caulu garneles italiamo|mass:720g mass:800g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p26-94e21c24",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p27-a6cd5e99",
       "name": "J.D. GROSS Šokolādes konfektes 130 g",
       "brand": "J.D. GROSS",
+      "packageSize": "130 g",
       "price": 3.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -9439,9 +10934,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.541,
+        0.754,
+        0.952,
+        0.929
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p27-a6cd5e99.jpg",
       "canonicalProductId": "d-gross-j-konfektes-sokolades-mass-130g-171247929758",
-      "identityKey": "d gross j konfektes sokolades|mass:130g",
-      "packageSize": "130 g"
+      "identityKey": "d gross j konfektes sokolades|mass:130g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p33-81475975",
@@ -13272,12 +14781,12 @@
       "identityKey": "gramata macibu|count:1"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-2f844353",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p38-053f3725",
       "name": "Mīkstās piparkūkas ar ābolu-zemeņu pildījumu 800 g",
       "brand": null,
+      "packageSize": "800 g",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -13287,9 +14796,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.047,
+        0.514,
+        0.456,
+        0.735
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p38-053f3725.jpg",
       "canonicalProductId": "abolu-ar-mikstas-pildijumu-piparkukas-zemenu-mass-800g-c56fa0470d2b",
-      "identityKey": "abolu ar mikstas pildijumu piparkukas zemenu|mass:800g",
-      "packageSize": "800 g"
+      "identityKey": "abolu ar mikstas pildijumu piparkukas zemenu|mass:800g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p36-525f5859",
@@ -15738,12 +17261,12 @@
       "identityKey": "klasiskais siers smiltene|mass:250g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-66f1fd9f",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-b3844f04",
       "name": "SNACK DAY Kartupeļu čipsi 125 g",
       "brand": "SNACK DAY",
+      "packageSize": "125 g",
       "price": 1.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -15753,30 +17276,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.048,
+        0.66,
+        0.485,
+        0.959
+      ],
+      "priceEvidence": "1,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p16-b3844f04.jpg",
       "canonicalProductId": "cipsi-day-kartupelu-snack-mass-125g-5ef1febb603c",
-      "identityKey": "cipsi day kartupelu snack|mass:125g",
-      "packageSize": "125 g"
-    },
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-786fdc70",
-      "name": "SNACK DAY Kartupeļu čipsi 150 g",
-      "brand": "SNACK DAY",
-      "price": 1.89,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 16,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p15-786fdc70.jpg",
-      "canonicalProductId": "cipsi-day-kartupelu-snack-mass-150g-8fa77462b8ab",
-      "identityKey": "cipsi day kartupelu snack|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "cipsi day kartupelu snack|mass:125g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p36-d8d043cf",
@@ -17450,12 +18966,12 @@
       "identityKey": "baltkaju garneles varitas|mass:350g"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p36-9f4b9ada",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p37-2f829e24",
       "name": "WINDEL Adventes kalendārs 75 g",
       "brand": "WINDEL",
+      "packageSize": "75 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -17465,10 +18981,16 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p36-9f4b9ada.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "adventes-kalendars-windel-mass-75g-3567b9f23be7",
-      "identityKey": "adventes kalendars windel|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "adventes kalendars windel|mass:75g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p29-6f227be4",
@@ -17542,12 +19064,12 @@
       "identityKey": "avokado zalie|count:1"
     },
     {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-f3186e9f",
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p35-c2cb2fb4",
       "name": "Zefīrs uz kociņa 35 g",
       "brand": null,
+      "packageSize": "35 g",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Ēdienu idejas Ziemassvētkiem",
@@ -17557,9 +19079,23 @@
       "validFrom": "2026-11-09",
       "validUntil": "2026-12-27",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.064,
+        0.78,
+        0.425,
+        0.957
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-edienu-idejas-ziemassvetkiem-2026-p35-c2cb2fb4.jpg",
       "canonicalProductId": "kocina-uz-zefirs-mass-35g-a78586442968",
-      "identityKey": "kocina uz zefirs|mass:35g",
-      "packageSize": "35 g"
+      "identityKey": "kocina uz zefirs|mass:35g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p29-1ebfd298",
@@ -17865,24 +19401,6 @@
     }
   ],
   "reviewOffers": [
-    {
-      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p33-38306f50",
-      "name": "",
-      "brand": null,
-      "price": 1.29,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Ēdienu idejas Ziemassvētkiem",
-      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
-      "pdfPage": 34,
-      "validFrom": "2026-11-09",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "reviewReason": "weak_name"
-    },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p11-2407c207",
       "name": "ALESTO riekstu izlasei 200 g",
@@ -19745,6 +21263,33 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-dff059f8",
+      "name": "SNACK DAY Kartupeļu čipsi 150 g",
+      "brand": "SNACK DAY",
+      "packageSize": "150 g",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Ēdienu idejas Ziemassvētkiem",
+      "campaignId": "edienu-idejas-ziemassvetkiem-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a1b20b-248a-75f3-bddb-218a0c04d9b5/Edienu-idejas-Ziemassvetkiem-Atklat-svetku-gardumu-burvibu-00.pdf",
+      "pdfPage": 16,
+      "validFrom": "2026-11-09",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "priceEvidence": "1,89",
+      "textCheck": {
+        "name": true,
+        "price": false,
+        "byName": true
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-30-11-p40-eda3f0bf",
       "name": "SNACK DAY Čipsi 150 g",
       "brand": "Snack Day",
@@ -19916,8 +21461,8 @@
     }
   ],
   "summary": {
-    "offerVariants": 581,
-    "uniqueProducts": 550,
+    "offerVariants": 582,
+    "uniqueProducts": 545,
     "reviewOffers": 64,
     "catalogues": 5
   }
