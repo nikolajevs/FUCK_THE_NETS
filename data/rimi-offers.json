@@ -1,7 +1,7 @@
 {
   "source": "https://www.rimi.lv/akcijas-un-bukleti",
   "store": "rimi",
-  "updatedAt": "2026-12-08T16:37:22+00:00",
+  "updatedAt": "2026-12-09T19:03:28+00:00",
   "campaigns": [
     {
       "id": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
@@ -19,12 +19,12 @@
       "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
-      "offerVariants": 211,
-      "reviewOffers": 47,
+      "offerVariants": 203,
+      "reviewOffers": 68,
       "complete": true,
       "pageCount": 34,
-      "visionPages": 27,
-      "visionComplete": false
+      "visionPages": 34,
+      "visionComplete": true
     },
     {
       "id": "rimi-rimi-christmas-2026-lv",
@@ -347,24 +347,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-christmas-2026-lv-p17-a36cc7ae.jpg",
       "canonicalProductId": "41-adventes-cm-vainags-count-1-76170f741a4e",
       "identityKey": "41 adventes cm vainags|count:1"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-bb0ed2a1",
-      "name": "Ananasi sīrupā RIMI 2 veidi, 567/340 g",
-      "price": 2.59,
-      "regularPrice": 3.49,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 29,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "canonicalProductId": "2-567-ananasi-rimi-sirupa-veidi-mass-340g-d11ec0453ea4",
-      "identityKey": "2 567 ananasi rimi sirupa veidi|mass:340g",
-      "packageSize": "340 g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p14-4fa84694",
@@ -1072,8 +1054,10 @@
       "identityKey": "batonins kinder pingui|mass:120g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-6cd1495b",
-      "name": "Bezalkoholisks alus TĒRVETE SAULES, 0,5 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-73c5a570",
+      "name": "Bezalkoholisks alus TĒRVETE SAULES 0,5 l",
+      "brand": "TĒRVETE",
+      "packageSize": "0,5 l",
       "price": 1.25,
       "regularPrice": 1.85,
       "requiresCard": false,
@@ -1085,13 +1069,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.708,
+        0.322,
+        0.92
+      ],
+      "discountPercent": 32,
+      "priceEvidence": "1,25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-73c5a570.jpg",
       "canonicalProductId": "alus-bezalkoholisks-saules-tervete-volume-500ml-62880858b2e7",
-      "identityKey": "alus bezalkoholisks saules tervete|volume:500ml",
-      "packageSize": "0,5 l"
+      "identityKey": "alus bezalkoholisks saules tervete|volume:500ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-31875b3e",
-      "name": "Bezalkoholisks vīns BOSCA ROSE, 0,75 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-0b9b7f3a",
+      "name": "Bezalkoholisks vins BOSCA ROSE 0,75 l",
+      "brand": "BOSCA",
+      "packageSize": "0,75 l",
       "price": 4.59,
       "regularPrice": 5.99,
       "requiresCard": false,
@@ -1103,9 +1104,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.34,
+        0.708,
+        0.646,
+        0.92
+      ],
+      "discountPercent": 23,
+      "priceEvidence": "4,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-0b9b7f3a.jpg",
       "canonicalProductId": "bezalkoholisks-bosca-rose-vins-volume-750ml-509c638e2c96",
-      "identityKey": "bezalkoholisks bosca rose vins|volume:750ml",
-      "packageSize": "0,75 l"
+      "identityKey": "bezalkoholisks bosca rose vins|volume:750ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-50ff8084",
@@ -1577,8 +1593,10 @@
       "identityKey": "ceptas forevers ikdienas kotletes|mass:420g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-849534ce",
-      "name": "Cepumi BELVITA, 3 veidi, 300 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-6ff69692",
+      "name": "Cepumi BELVITA, 3 veidi 300 g",
+      "brand": "belVita",
+      "packageSize": "300 g",
       "price": 2.69,
       "regularPrice": 3.85,
       "requiresCard": false,
@@ -1590,9 +1608,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.0,
+        0.24,
+        0.333
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "2,69 3,85 -30%",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-6ff69692.jpg",
       "canonicalProductId": "3-belvita-cepumi-veidi-mass-300g-a8245938f480",
-      "identityKey": "3 belvita cepumi veidi|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "3 belvita cepumi veidi|mass:300g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p18-f84cc061",
@@ -2100,8 +2133,10 @@
       "identityKey": "bez cukgalas kaula krutina rimi skeles|mass:320g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-8f8df385",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-8f8df385",
       "name": "Dateles ALIS CO MEDJOUL, 500 g",
+      "brand": "ALIS CO",
+      "packageSize": "500 g",
       "price": 5.99,
       "regularPrice": 10.99,
       "requiresCard": false,
@@ -2113,10 +2148,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
       "discountPercent": 45,
+      "priceEvidence": "-45% 5,99 10,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "alis-co-dateles-medjoul-mass-500g-3960c4ff839f",
-      "identityKey": "alis co dateles medjoul|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "alis co dateles medjoul|mass:500g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p3-2de15b94",
@@ -3471,8 +3514,10 @@
       "identityKey": "action digitalais merkis zone|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-1d71d18c",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-1d71d18c",
       "name": "DJ miksēšanas rotaļlietu komplekts 1 gab.",
+      "brand": null,
+      "packageSize": "1 gab.",
       "price": 24.99,
       "regularPrice": 54.99,
       "requiresCard": false,
@@ -3484,10 +3529,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.019,
+        0.701,
+        0.335,
+        0.929
+      ],
       "discountPercent": 55,
+      "priceEvidence": "24,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-1d71d18c.jpg",
       "canonicalProductId": "dj-komplekts-miksesanas-rotallietu-count-1-6fd710869af5",
-      "identityKey": "dj komplekts miksesanas rotallietu|count:1",
-      "packageSize": "1 gab."
+      "identityKey": "dj komplekts miksesanas rotallietu|count:1"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p32-85a1796f",
@@ -3585,25 +3644,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p11-b1ef66c8.jpg",
       "canonicalProductId": "dzeramais-rimi-smart-udens-volume-1500ml-de04ff47391d",
       "identityKey": "dzeramais rimi smart udens|volume:1500ml"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-2f5c4fa6",
-      "name": "Dzirkstošs dzēriens MEŽEZERS 2 veidi, 0,75 l",
-      "price": 2.79,
-      "regularPrice": 3.69,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 31,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "discountPercent": 23,
-      "canonicalProductId": "2-dzeriens-dzirkstoss-mezezers-veidi-volume-750ml-d8db6ff3d428",
-      "identityKey": "2 dzeriens dzirkstoss mezezers veidi|volume:750ml",
-      "packageSize": "0,75 l"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p16-df2ee5a0",
@@ -4017,8 +4057,10 @@
       "identityKey": "ar elektroniskas klavieres mikrofonu|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-6ece245e",
-      "name": "Enerģijas dzēriens RED BULL dažādi veidi, 0,25 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-7eb469d4",
+      "name": "Enerģijas dzēriens RED BULL dažādi veidi 0,25 l",
+      "brand": "RED BULL",
+      "packageSize": "0,25 l",
       "price": 1.19,
       "regularPrice": 1.69,
       "requiresCard": false,
@@ -4030,9 +4072,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.661,
+        0.47,
+        0.969,
+        0.69
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-7eb469d4.jpg",
       "canonicalProductId": "bull-dazadi-dzeriens-energijas-red-veidi-volume-250ml-f0138afdb505",
-      "identityKey": "bull dazadi dzeriens energijas red veidi|volume:250ml",
-      "packageSize": "0,25 l"
+      "identityKey": "bull dazadi dzeriens energijas red veidi|volume:250ml"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p33-6b7bf3cd",
@@ -4385,8 +4442,10 @@
       "identityKey": "140 250 cm cozy galdauts home x|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-4e258cc8",
-      "name": "Garneles ar čaulu RIMI, 16/20, 1 kg",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-efae1958",
+      "name": "Garneles ar čaulu RIMI 1 kg",
+      "brand": "RIMI",
+      "packageSize": "1 kg",
       "price": 14.99,
       "regularPrice": 22.99,
       "requiresCard": false,
@@ -4398,14 +4457,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.021,
+        0.219,
+        0.333,
+        0.467
+      ],
       "discountPercent": 35,
-      "canonicalProductId": "16-20-ar-caulu-garneles-rimi-mass-1000g-b95dd4e10660",
-      "identityKey": "16 20 ar caulu garneles rimi|mass:1000g",
-      "packageSize": "1 kg"
+      "priceEvidence": "14,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-efae1958.jpg",
+      "canonicalProductId": "ar-caulu-garneles-rimi-mass-1000g-00635dc2a4d7",
+      "identityKey": "ar caulu garneles rimi|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-4fbbb47e",
-      "name": "Granātābolu sula GRANDA, 1 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-b1953d4e",
+      "name": "Granātābolu sula GRANDA 1 l",
+      "brand": "GRANDA",
+      "packageSize": "1 l",
       "price": 2.99,
       "regularPrice": 3.99,
       "requiresCard": false,
@@ -4417,9 +4492,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.664,
+        0.021,
+        0.969,
+        0.233
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-b1953d4e.jpg",
       "canonicalProductId": "granatabolu-granda-sula-volume-1000ml-22c0df0f3b29",
-      "identityKey": "granatabolu granda sula|volume:1000ml",
-      "packageSize": "1 l"
+      "identityKey": "granatabolu granda sula|volume:1000ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p10-23f1a129",
@@ -4582,43 +4672,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p1-817568db.jpg",
       "canonicalProductId": "hurma-mass-1000g-a9e937986842",
       "identityKey": "hurma|mass:1000g"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-fb878359",
-      "name": "Ievārījums PŪRE, dažādi veidi 900 g",
-      "price": 5.99,
-      "regularPrice": 7.69,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 29,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "discountPercent": 20,
-      "canonicalProductId": "dazadi-ievarijums-pure-veidi-mass-900g-2cc5a8b2c9c1",
-      "identityKey": "dazadi ievarijums pure veidi|mass:900g",
-      "packageSize": "900 g"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-b5635c9e",
-      "name": "Indijas rieksti vai valrieksti RIMI, 700 g",
-      "price": 6.99,
-      "regularPrice": 8.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 29,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "canonicalProductId": "indijas-rieksti-rimi-vai-valrieksti-mass-700g-bff8f72a0e46",
-      "identityKey": "indijas rieksti rimi vai valrieksti|mass:700g",
-      "packageSize": "700 g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p32-2779afc4",
@@ -5159,6 +5212,35 @@
       "identityKey": "darbnica desu karsti kupinata marupes vista|mass:1000g"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-580ceab4",
+      "name": "Kartupelų plāksnītes HROOM 3 veidi, 50 g",
+      "brand": "HROOM",
+      "packageSize": "50 g",
+      "price": 0.55,
+      "regularPrice": 0.75,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 27,
+      "priceEvidence": "0,55 0,75 -27%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "3-hroom-kartupelu-plaksnites-veidi-mass-50g-4c7c8e6d2476",
+      "identityKey": "3 hroom kartupelu plaksnites veidi|mass:50g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p13-6fc4cf2a",
       "name": "Kartupeļi RIMI FIRM 2 kg",
       "brand": "RIMI FIRM",
@@ -5192,25 +5274,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p13-6fc4cf2a.jpg",
       "canonicalProductId": "firm-kartupeli-rimi-mass-2000g-056cf13402bb",
       "identityKey": "firm kartupeli rimi|mass:2000g"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-580ceab4",
-      "name": "Kartupeļu plāksnītes HROOM 3 veidi, 50 g",
-      "price": 0.55,
-      "regularPrice": 0.75,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 29,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "discountPercent": 27,
-      "canonicalProductId": "3-hroom-kartupelu-plaksnites-veidi-mass-50g-4c7c8e6d2476",
-      "identityKey": "3 hroom kartupelu plaksnites veidi|mass:50g",
-      "packageSize": "50 g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p10-68b4f9c2",
@@ -5282,8 +5345,10 @@
       "identityKey": "heinz kecups|mass:700g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-b565069e",
-      "name": "Kečups SPILVA ORIĢINĀLAIS 500 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-b565069e",
+      "name": "Kečups SPILVA ORIGINĀLAIS 500 g",
+      "brand": "SPILVA",
+      "packageSize": "500 g",
       "price": 2.49,
       "regularPrice": 3.65,
       "requiresCard": false,
@@ -5295,9 +5360,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.339,
+        0.472,
+        0.647,
+        0.69
+      ],
+      "discountPercent": 32,
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-b565069e.jpg",
       "canonicalProductId": "kecups-originalais-spilva-mass-500g-4bd1bfad1dd7",
-      "identityKey": "kecups originalais spilva|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "kecups originalais spilva|mass:500g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p24-1a1e08a7",
@@ -5335,8 +5415,10 @@
       "identityKey": "edubebo koka lellu maja|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-9ede31ac",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-9ede31ac",
       "name": "Konfektes BUBS, dažādi veidi 155 g",
+      "brand": "BUBS",
+      "packageSize": "155 g",
       "price": 1.99,
       "regularPrice": 2.49,
       "requiresCard": false,
@@ -5348,14 +5430,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
       "discountPercent": 20,
+      "priceEvidence": "1,99 2,49 -20%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "bubs-dazadi-konfektes-veidi-mass-155g-ba3c41239798",
-      "identityKey": "bubs dazadi konfektes veidi|mass:155g",
-      "packageSize": "155 g"
+      "identityKey": "bubs dazadi konfektes veidi|mass:155g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-0bfe8064",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-0bfe8064",
       "name": "Konfektes TOFFIFEE 200 g",
+      "brand": "TOFFIFEE",
+      "packageSize": "200 g",
       "price": 3.99,
       "regularPrice": 6.39,
       "requiresCard": false,
@@ -5367,10 +5459,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "discountPercent": 34,
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.72,
+        0.666,
+        0.96,
+        1.0
+      ],
+      "discountPercent": 38,
+      "priceEvidence": "3,99 6,39 -38%",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-0bfe8064.jpg",
       "canonicalProductId": "konfektes-toffifee-mass-200g-2dfc15a0483c",
-      "identityKey": "konfektes toffifee|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "konfektes toffifee|mass:200g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-f215a188",
@@ -5611,8 +5717,10 @@
       "identityKey": "komplekts kosmetikas sence somina timeless touch|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-9b3556dc",
-      "name": "Krekeri PĒTERGAILIS dažādi veidi, 70 vai 72 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-83f32e22",
+      "name": "Krekeri PĒTERGALIS dažādi veidi 70 vai 72 g",
+      "brand": "PĒTERGALIS",
+      "packageSize": "72 g",
       "price": 0.59,
       "regularPrice": 0.99,
       "requiresCard": false,
@@ -5624,13 +5732,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "canonicalProductId": "70-dazadi-krekeri-petergailis-vai-veidi-mass-72g-4a8b28fc9941",
-      "identityKey": "70 dazadi krekeri petergailis vai veidi|mass:72g",
-      "packageSize": "72 g"
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 40,
+      "priceEvidence": "0,59 0,99 -40%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "70-dazadi-krekeri-petergalis-vai-veidi-mass-72g-4a17b032b6e7",
+      "identityKey": "70 dazadi krekeri petergalis vai veidi|mass:72g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-e4171818",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-e4171818",
       "name": "Kruasāni 7 DAYS, 2 veidi 5 x 37 g",
+      "brand": "7 DAYS",
+      "packageSize": "37 g",
       "price": 1.79,
       "regularPrice": 2.59,
       "requiresCard": false,
@@ -5642,9 +5761,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 31,
+      "priceEvidence": "1,79 2,59 -31%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "2-5-7-days-kruasani-veidi-x-mass-37g-75bb214fccd6",
-      "identityKey": "2 5 7 days kruasani veidi x|mass:37g",
-      "packageSize": "37 g"
+      "identityKey": "2 5 7 days kruasani veidi x|mass:37g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p31-812c6897",
@@ -5920,8 +6048,10 @@
       "identityKey": "kumelisu rimi smart teja|mass:20g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-8d785b03",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-8d785b03",
       "name": "Kvass TĒRVETE GODU 1,5 l",
+      "brand": "TĒRVETE",
+      "packageSize": "1,5 l",
       "price": 1.49,
       "regularPrice": 1.99,
       "requiresCard": false,
@@ -5933,9 +6063,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.47,
+        0.647,
+        0.691
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-8d785b03.jpg",
       "canonicalProductId": "godu-kvass-tervete-volume-1500ml-613c335df313",
-      "identityKey": "godu kvass tervete|volume:1500ml",
-      "packageSize": "1,5 l"
+      "identityKey": "godu kvass tervete|volume:1500ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p26-4d7e704c",
@@ -6343,8 +6488,10 @@
       "identityKey": "10 3 cm cozy home led svece veidi|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-5697d971",
-      "name": "Ledus tēja NESTEA 3 veidi, 1,5 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-b9ea179b",
+      "name": "Ledus tēja NESTEA 3 veidi 1,5 l",
+      "brand": "NESTEA",
+      "packageSize": "1,5 l",
       "price": 1.39,
       "regularPrice": 1.99,
       "requiresCard": false,
@@ -6356,9 +6503,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.341,
+        0.021,
+        0.646,
+        0.233
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "1,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-b9ea179b.jpg",
       "canonicalProductId": "3-ledus-nestea-teja-veidi-volume-1500ml-4ea186d6a2bf",
-      "identityKey": "3 ledus nestea teja veidi|volume:1500ml",
-      "packageSize": "1,5 l"
+      "identityKey": "3 ledus nestea teja veidi|volume:1500ml"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p37-7179dfa1",
@@ -8790,8 +8952,10 @@
       "identityKey": "5 5 5 5 9 9 cm karba metala x x|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-d99f00a4",
-      "name": "Minerālūdens VENDEN 3 veidi, 1,5 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-f8c7c108",
+      "name": "Minerālūdens VENDEN 3 veidi 1,5 l",
+      "brand": "VENDEN",
+      "packageSize": "1,5 l",
       "price": 0.59,
       "regularPrice": 0.79,
       "requiresCard": false,
@@ -8803,9 +8967,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.015,
+        0.021,
+        0.322,
+        0.233
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-f8c7c108.jpg",
       "canonicalProductId": "3-mineraludens-veidi-venden-volume-1500ml-0eec85184ac0",
-      "identityKey": "3 mineraludens veidi venden|volume:1500ml",
-      "packageSize": "1,5 l"
+      "identityKey": "3 mineraludens veidi venden|volume:1500ml"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p29-218b6744",
@@ -8843,24 +9022,6 @@
       "identityKey": "brands figurinu komplekts mini mini vinyls|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-5d707122",
-      "name": "Mini kruasāni vai vaniļas maizītes IZCEP PATS, 2 veidi, 300 vai 400 g",
-      "price": 2.79,
-      "regularPrice": 4.19,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 30,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "canonicalProductId": "2-300-izcep-kruasani-maizites-mini-pats-vai-vai-vanila-mass-400g-8e34e0309a85",
-      "identityKey": "2 300 izcep kruasani maizites mini pats vai vai vanilas veidi|mass:400g",
-      "packageSize": "400 g"
-    },
-    {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p32-0377d6fb",
       "name": "Miniatūru komplekts NBA ballers 1 gab.",
       "brand": "ZURU Ballers",
@@ -8895,10 +9056,12 @@
       "identityKey": "ballers komplekts miniaturu nba|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-a2b295b6",
-      "name": "Multifunkcionāls matu veidotājs STOLLAR, 1 gab.",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-9536ff45",
+      "name": "Multifunkcionāls matu veidotājs STOLLAR 1 gab.",
+      "brand": "STOLLAR",
+      "packageSize": "1 gab.",
       "price": 69.0,
-      "regularPrice": null,
+      "regularPrice": 119.0,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
@@ -8908,14 +9071,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.019,
+        0.241,
+        0.335,
+        0.467
+      ],
       "discountPercent": 42,
+      "priceEvidence": "69,00",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-9536ff45.jpg",
       "canonicalProductId": "matu-multifunkcionals-stollar-veidotajs-count-1-f4aa091b2fe9",
-      "identityKey": "matu multifunkcionals stollar veidotajs|count:1",
-      "packageSize": "1 gab."
+      "identityKey": "matu multifunkcionals stollar veidotajs|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-309e08dd",
-      "name": "Mērce HELLMANN‘S, 2 veidi 250 ml",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-35e9fe5a",
+      "name": "Mērce HELLMANN'S, 2 veidi 250 ml",
+      "brand": "HELLMANN'S",
+      "packageSize": "250 ml",
       "price": 2.39,
       "regularPrice": 3.99,
       "requiresCard": false,
@@ -8927,13 +9106,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.017,
+        0.472,
+        0.322,
+        0.69
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "2,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-35e9fe5a.jpg",
       "canonicalProductId": "2-hellmann-merce-s-veidi-volume-250ml-284b494f943a",
-      "identityKey": "2 hellmann merce s veidi|volume:250ml",
-      "packageSize": "250 ml"
+      "identityKey": "2 hellmann merce s veidi|volume:250ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-5cc12b6d",
-      "name": "Mērce SPILVA, 2 veidi, 310 vai 320 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-80153da2",
+      "name": "Mērce SPILVA, 2 veidi 310 vai 320 g",
+      "brand": "SPILVA",
+      "packageSize": "320 g",
       "price": 2.29,
       "regularPrice": 3.29,
       "requiresCard": false,
@@ -8945,9 +9141,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.339,
+        0.703,
+        0.647,
+        0.92
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-80153da2.jpg",
       "canonicalProductId": "2-310-merce-spilva-vai-veidi-mass-320g-e4deb74d3f8d",
-      "identityKey": "2 310 merce spilva vai veidi|mass:320g",
-      "packageSize": "320 g"
+      "identityKey": "2 310 merce spilva vai veidi|mass:320g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p24-343baa22",
@@ -8985,8 +9196,10 @@
       "identityKey": "miksts mill muzikas projektors puce|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-7c1d1ba8",
-      "name": "Nektārs RIMI 2 veidi, 1 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-625320a3",
+      "name": "Nektārs RIMI 2 veidi 1 l",
+      "brand": "RIMI",
+      "packageSize": "1 l",
       "price": 1.19,
       "regularPrice": 1.49,
       "requiresCard": false,
@@ -8998,9 +9211,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.66,
+        0.246,
+        0.966,
+        0.46
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-625320a3.jpg",
       "canonicalProductId": "2-nektars-rimi-veidi-volume-1000ml-d7e6992259bd",
-      "identityKey": "2 nektars rimi veidi|volume:1000ml",
-      "packageSize": "1 l"
+      "identityKey": "2 nektars rimi veidi|volume:1000ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p1-d46ed732",
@@ -9176,8 +9404,10 @@
       "identityKey": "adas asakam bez fileja pangasijas rimi un|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-5825c987",
-      "name": "Papīra dvieļi RIMI, 3 slāņi, 300 loksnes, 1 rullis",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-97674b0b",
+      "name": "Papīra dvieļi RIMI, 3 slāņi 300 loksnes, 1 rullis",
+      "brand": "RIMI",
+      "packageSize": "",
       "price": 2.39,
       "regularPrice": 3.99,
       "requiresCard": false,
@@ -9189,14 +9419,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "discountPercent": 43,
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.658,
+        0.701,
+        0.975,
+        0.929
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "2,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-97674b0b.jpg",
       "canonicalProductId": "1-3-300-dvieli-loksnes-papira-rimi-rullis-slani-ffcf935185b9",
-      "identityKey": "1 3 300 dvieli loksnes papira rimi rullis slani|",
-      "packageSize": ""
+      "identityKey": "1 3 300 dvieli loksnes papira rimi rullis slani|"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-60325695",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-60325695",
       "name": "Pelmeņi VECMĀMIŅAS EXTRA 700 g",
+      "brand": "VECMĀMIŅAS",
+      "packageSize": "700 g",
       "price": 2.79,
       "regularPrice": 4.29,
       "requiresCard": false,
@@ -9208,9 +9454,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.667,
+        0.248,
+        0.966,
+        0.459
+      ],
+      "discountPercent": 35,
+      "priceEvidence": "2,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-60325695.jpg",
       "canonicalProductId": "extra-pelmeni-vecmaminas-mass-700g-6609f24523fa",
-      "identityKey": "extra pelmeni vecmaminas|mass:700g",
-      "packageSize": "700 g"
+      "identityKey": "extra pelmeni vecmaminas|mass:700g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p21-a2682791",
@@ -9670,8 +9931,10 @@
       "identityKey": "1 3 cozy home iepak piekarinams veidi zvanins|count:2"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-c8661292",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-c8661292",
       "name": "Piena karameles saldējums TIO 460 ml/220 g",
+      "brand": "TIO",
+      "packageSize": "220 g, 460 ml",
       "price": 1.29,
       "regularPrice": 2.59,
       "requiresCard": false,
@@ -9683,9 +9946,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.667,
+        0.707,
+        0.965,
+        0.919
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-c8661292.jpg",
       "canonicalProductId": "karameles-piena-saldejums-tio-mass-220g-volume-460ml-3d37384b1858",
-      "identityKey": "karameles piena saldejums tio|mass:220g volume:460ml",
-      "packageSize": "220 g, 460 ml"
+      "identityKey": "karameles piena saldejums tio|mass:220g volume:460ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p2-4846f9df",
@@ -9757,8 +10035,10 @@
       "identityKey": "2 5 piens rimi smart|volume:1000ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-a265fe32",
-      "name": "Pildītas olīvas MIKADO 3 veidi, 300/110 vai 120 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-693caebf",
+      "name": "Pildītas olīvas MIKADO 300/110 vai 120 g",
+      "brand": "MIKADO",
+      "packageSize": "120 g",
       "price": 1.39,
       "regularPrice": 1.89,
       "requiresCard": false,
@@ -9770,9 +10050,59 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "canonicalProductId": "110-3-300-mikado-olivas-pilditas-vai-veidi-mass-120g-51695b0752cd",
-      "identityKey": "110 3 300 mikado olivas pilditas vai veidi|mass:120g",
-      "packageSize": "120 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.017,
+        0.251,
+        0.322,
+        0.46
+      ],
+      "discountPercent": 26,
+      "priceEvidence": "1,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-693caebf.jpg",
+      "canonicalProductId": "110-300-mikado-olivas-pilditas-vai-mass-120g-11f57de5ecab",
+      "identityKey": "110 300 mikado olivas pilditas vai|mass:120g"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-2a932969",
+      "name": "Pile, ķidāta 2,1 kg",
+      "brand": "Drosed",
+      "packageSize": "2,1 kg",
+      "price": 13.99,
+      "regularPrice": 19.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 30,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.482,
+        0.322,
+        0.688
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "13,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-2a932969.jpg",
+      "canonicalProductId": "kidata-pile-mass-2100g-d4ceaf204286",
+      "identityKey": "kidata pile|mass:2100g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p20-d90288b0",
@@ -9874,8 +10204,10 @@
       "identityKey": "action deluxe komplekts kuga piratu rotalu zone|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-cb698a58",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-e17b421a",
       "name": "Pistāciju krēms RIMI 200 g",
+      "brand": "RIMI",
+      "packageSize": "200 g",
       "price": 5.6,
       "regularPrice": 6.99,
       "requiresCard": false,
@@ -9887,9 +10219,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.0,
+        0.0,
+        0.14,
+        0.333
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "5,60 6,99 -20%",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-e17b421a.jpg",
       "canonicalProductId": "krems-pistaciju-rimi-mass-200g-1dab27ecacff",
-      "identityKey": "krems pistaciju rimi|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "krems pistaciju rimi|mass:200g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p25-24f0ee45",
@@ -10445,26 +10792,6 @@
       "identityKey": "ciekuru priedes virtene|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-19ba8bc3",
-      "name": "Produkcijai NIVEA",
-      "price": 69.89,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 34,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "multiBuy": "2",
-      "discountPercent": 40,
-      "canonicalProductId": "nivea-produkcijai-31b14a0402eb",
-      "identityKey": "nivea produkcijai|",
-      "packageSize": ""
-    },
-    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p13-97ad190f",
       "name": "Puansetija podiņā D10,5/H27-32 cm, 1 gab.",
       "brand": null,
@@ -10668,24 +10995,6 @@
       "identityKey": "magicorn parsteiguma rainbocorns rotallieta|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-6963e6df",
-      "name": "Pīle, ķidāta, 2,1 kg",
-      "price": 13.99,
-      "regularPrice": 19.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 30,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "canonicalProductId": "kidata-pile-mass-2100g-d4ceaf204286",
-      "identityKey": "kidata pile|mass:2100g",
-      "packageSize": "2,1 kg"
-    },
-    {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p31-f21b0025",
       "name": "Radiovadāma automašīna BMW CSL RASTAR 1 gab.",
       "brand": "RASTAR",
@@ -10883,8 +11192,10 @@
       "identityKey": "dazadi lakto piena produkts raudzets veidi|mass:450g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-2ea871b2",
-      "name": "Riekstu maisījums ALIS CO KARALISKAIS, 400 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-2ea871b2",
+      "name": "Riekstu maisijums ALIS CO KARALISKAIS, 400 g",
+      "brand": "ALIS CO",
+      "packageSize": "400 g",
       "price": 5.49,
       "regularPrice": 7.59,
       "requiresCard": false,
@@ -10896,10 +11207,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
       "discountPercent": 28,
+      "priceEvidence": "5,49 7,59 -28%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "alis-co-karaliskais-maisijums-riekstu-mass-400g-4573a163ffc0",
-      "identityKey": "alis co karaliskais maisijums riekstu|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "alis co karaliskais maisijums riekstu|mass:400g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p24-2c28e3db",
@@ -11390,8 +11709,10 @@
       "identityKey": "koniska paprika salda|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-6a1db1ce",
-      "name": "Saldējums BEN & JERRY‘S, dažādi veidi 465 ml/360, 388, 393 vai 406 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-f1a9b181",
+      "name": "Saldējums BEN & JERRY'S, dažādi veidi 465 ml/360, 388, 393 vai 406 g",
+      "brand": "BEN & JERRY'S",
+      "packageSize": "406 g, 465 ml",
       "price": 4.99,
       "regularPrice": 9.99,
       "requiresCard": false,
@@ -11403,13 +11724,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.705,
+        0.322,
+        0.918
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-f1a9b181.jpg",
       "canonicalProductId": "360-388-393-ben-dazadi-jerry-s-saldejums-vai-veidi-mass-406g-volume-465ml-e51ea24c8c07",
-      "identityKey": "360 388 393 ben dazadi jerry s saldejums vai veidi|mass:406g volume:465ml",
-      "packageSize": "406 g, 465 ml"
+      "identityKey": "360 388 393 ben dazadi jerry s saldejums vai veidi|mass:406g volume:465ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-b1647c4c",
-      "name": "Saldējums EKSELENCE, 2 veidi 1 l/500 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-4a3e3106",
+      "name": "Saldējums EKSELENCE 2 veidi 1l/500 g",
+      "brand": "EKSELENCE",
+      "packageSize": "1 l, 500 g",
       "price": 3.99,
       "regularPrice": 7.49,
       "requiresCard": false,
@@ -11421,31 +11759,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.343,
+        0.473,
+        0.644,
+        0.689
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-4a3e3106.jpg",
       "canonicalProductId": "2-ekselence-saldejums-veidi-mass-500g-volume-1000ml-d22890dce043",
-      "identityKey": "2 ekselence saldejums veidi|mass:500g volume:1000ml",
-      "packageSize": "1 l, 500 g"
+      "identityKey": "2 ekselence saldejums veidi|mass:500g volume:1000ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-07ea9b40",
-      "name": "Saldējums JUNGLE POP 2 veidi, 70 vai 80 g",
-      "price": 0.59,
-      "regularPrice": 0.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 30,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "canonicalProductId": "2-70-jungle-pop-saldejums-vai-veidi-mass-80g-67d8b3e02e60",
-      "identityKey": "2 70 jungle pop saldejums vai veidi|mass:80g",
-      "packageSize": "80 g"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-661c0934",
-      "name": "Saldējums vafeļu konusā RŪJIENA, dažādi veidi, 110 ml/60 vai 65 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-af68d7f9",
+      "name": "Saldējums vafeļu konusā RŪJIENA, dažādi veidi 110 ml/60 vai 65 g",
+      "brand": "RŪJIENA",
+      "packageSize": "110 ml, 65 g",
       "price": 0.59,
       "regularPrice": 0.75,
       "requiresCard": false,
@@ -11457,9 +11794,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.666,
+        0.473,
+        0.965,
+        0.688
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-af68d7f9.jpg",
       "canonicalProductId": "60-dazadi-konusa-rujiena-saldejums-vafelu-vai-veidi-mass-65g-volume-110ml-c4ce3377703d",
-      "identityKey": "60 dazadi konusa rujiena saldejums vafelu vai veidi|mass:65g volume:110ml",
-      "packageSize": "110 ml, 65 g"
+      "identityKey": "60 dazadi konusa rujiena saldejums vafelu vai veidi|mass:65g volume:110ml"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p12-ee66aaef",
@@ -11805,6 +12157,35 @@
       "identityKey": "26 5 altom cm design pusdienu sarkans skivis|count:1"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-74b50b15",
+      "name": "Saulespuku sēklas RIMI, 2 veidi 300 g",
+      "brand": "RIMI",
+      "packageSize": "300 g",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 33,
+      "priceEvidence": "1,99 no 2,79 -33%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "2-rimi-saulespuku-seklas-veidi-mass-300g-52ba1b09b8c6",
+      "identityKey": "2 rimi saulespuku seklas veidi|mass:300g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p12-a3138061",
       "name": "Saulespuķu eļļa RIMI SMART 1 l",
       "brand": "RIMI SMART",
@@ -11837,25 +12218,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p12-a3138061.jpg",
       "canonicalProductId": "ella-rimi-saulespuku-smart-volume-1000ml-e4aafbe588cc",
       "identityKey": "ella rimi saulespuku smart|volume:1000ml"
-    },
-    {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-74b50b15",
-      "name": "Saulespuķu sēklas RIMI, 2 veidi 300 g",
-      "price": 1.99,
-      "regularPrice": 2.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 29,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "discountPercent": 33,
-      "canonicalProductId": "2-rimi-saulespuku-seklas-veidi-mass-300g-52ba1b09b8c6",
-      "identityKey": "2 rimi saulespuku seklas veidi|mass:300g",
-      "packageSize": "300 g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p9-cdd49dc8",
@@ -13515,8 +13877,10 @@
       "identityKey": "53 apgaismojumu ar cm dekoracija led tris zvaigznu|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-0f78c8a5",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-0f78c8a5",
       "name": "Tualetes papīrs GRITE FOREST DEER, 3 slāņi 32 ruļļi",
+      "brand": "GRITE",
+      "packageSize": "",
       "price": 7.99,
       "regularPrice": 13.99,
       "requiresCard": false,
@@ -13528,9 +13892,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.338,
+        0.701,
+        0.655,
+        0.929
+      ],
+      "discountPercent": 43,
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-0f78c8a5.jpg",
       "canonicalProductId": "3-32-deer-forest-grite-papirs-rulli-slani-tualetes-ea11d005fa75",
-      "identityKey": "3 32 deer forest grite papirs rulli slani tualetes|",
-      "packageSize": ""
+      "identityKey": "3 32 deer forest grite papirs rulli slani tualetes|"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p11-7490ef33",
@@ -13567,8 +13946,10 @@
       "identityKey": "8 papirs rimi rulli smart tualetes|"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-0a49a246",
-      "name": "Tualetes tīrīšanas līdzeklis HARPIC 2 veidi, 750 ml",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-82fd5374",
+      "name": "Tualetes tīrīšanas līdzeklis HARPIC 2 veidi 750 ml",
+      "brand": "HARPIC",
+      "packageSize": "750 ml",
       "price": 2.89,
       "regularPrice": 4.89,
       "requiresCard": false,
@@ -13580,9 +13961,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.338,
+        0.01,
+        0.655,
+        0.237
+      ],
+      "discountPercent": 41,
+      "priceEvidence": "2,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-82fd5374.jpg",
       "canonicalProductId": "2-harpic-lidzeklis-tirisanas-tualetes-veidi-volume-750ml-a3aa88893354",
-      "identityKey": "2 harpic lidzeklis tirisanas tualetes veidi|volume:750ml",
-      "packageSize": "750 ml"
+      "identityKey": "2 harpic lidzeklis tirisanas tualetes veidi|volume:750ml"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p23-80a8400a",
@@ -13682,8 +14078,10 @@
       "identityKey": "1 holly iepak jolly komplekts kruzu tejas|count:4 volume:300ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-1b10f2d0",
-      "name": "Upeņu karstais dzēriens RIMI, 1 l",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-fbc76b1d",
+      "name": "Upeņu karstais dzēriens RIMI 1 l",
+      "brand": "RIMI",
+      "packageSize": "1 l",
       "price": 1.99,
       "regularPrice": 2.95,
       "requiresCard": false,
@@ -13695,9 +14093,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.246,
+        0.646,
+        0.46
+      ],
+      "discountPercent": 33,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-fbc76b1d.jpg",
       "canonicalProductId": "dzeriens-karstais-rimi-upenu-volume-1000ml-878fbeff0f86",
-      "identityKey": "dzeriens karstais rimi upenu|volume:1000ml",
-      "packageSize": "1 l"
+      "identityKey": "dzeriens karstais rimi upenu|volume:1000ml"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p27-ae296051",
@@ -13735,8 +14148,10 @@
       "identityKey": "2 bscool gerbsanas gramata spele uzlimju veidi|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-446e31fd",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-446e31fd",
       "name": "Vafeles SELGA, dažādi veidi 180 g",
+      "brand": "Selga",
+      "packageSize": "180 g",
       "price": 1.45,
       "regularPrice": 2.19,
       "requiresCard": false,
@@ -13748,9 +14163,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 34,
+      "priceEvidence": "1,45 2,19 -34%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "dazadi-selga-vafeles-veidi-mass-180g-8b6977abe95b",
-      "identityKey": "dazadi selga vafeles veidi|mass:180g",
-      "packageSize": "180 g"
+      "identityKey": "dazadi selga vafeles veidi|mass:180g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p2-83d5fcbb",
@@ -14443,26 +14867,6 @@
       "identityKey": "bante cozy home zelta|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-5a1b7629",
-      "name": "Zeķēm un zeķbiksēm",
-      "price": 69.89,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
-      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
-      "pdfPage": 34,
-      "validFrom": "2026-12-08",
-      "validUntil": "2026-12-14",
-      "store": "rimi",
-      "multiBuy": "2",
-      "discountPercent": 50,
-      "canonicalProductId": "un-zekbiksem-zekem-e7ac01451c4e",
-      "identityKey": "un zekbiksem zekem|",
-      "packageSize": ""
-    },
-    {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p21-c61e6bac",
       "name": "Ziamassvētku cepure MYWEAR, 2 veidi, 1 gab.",
       "brand": "MYWEAR",
@@ -14981,8 +15385,10 @@
       "identityKey": "b dazadi oral pasta veidi zobu|volume:75ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-4f85827d",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-4f85827d",
       "name": "Zupa ACTIVUS BIO, dažādi veidi 400 g",
+      "brand": "ACTIVUS",
+      "packageSize": "400 g",
       "price": 1.79,
       "regularPrice": 2.55,
       "requiresCard": false,
@@ -14994,10 +15400,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.021,
+        0.322,
+        0.231
+      ],
       "discountPercent": 30,
+      "priceEvidence": "1,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-4f85827d.jpg",
       "canonicalProductId": "activus-bio-dazadi-veidi-zupa-mass-400g-ef4511f5e951",
-      "identityKey": "activus bio dazadi veidi zupa|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "activus bio dazadi veidi zupa|mass:400g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p5-cb40b612",
@@ -15070,8 +15490,10 @@
       "identityKey": "robots zimesanas|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-4358ec2a",
-      "name": "Ātri pagatavojama maltīte KNORR dažādi veidi, 51, 55, 60 vai 71 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-dd9e35fd",
+      "name": "Ātri pagatavojama maltīte KNORR 51, 55, 60 vai 71 g",
+      "brand": "KNORR",
+      "packageSize": "71 g",
       "price": 1.39,
       "regularPrice": 2.15,
       "requiresCard": false,
@@ -15083,9 +15505,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "canonicalProductId": "51-55-60-atri-dazadi-knorr-maltite-pagatavojama-vai-ve-mass-71g-3fc1f818dde5",
-      "identityKey": "51 55 60 atri dazadi knorr maltite pagatavojama vai veidi|mass:71g",
-      "packageSize": "71 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.339,
+        0.251,
+        0.647,
+        0.46
+      ],
+      "discountPercent": 35,
+      "priceEvidence": "1,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-dd9e35fd.jpg",
+      "canonicalProductId": "51-55-60-atri-knorr-maltite-pagatavojama-vai-mass-71g-0d2c91ec8c52",
+      "identityKey": "51 55 60 atri knorr maltite pagatavojama vai|mass:71g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p10-f6837b2c",
@@ -15122,8 +15559,10 @@
       "identityKey": "cetru froia pica sieru|mass:345g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-b8e1ce1f",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-b8e1ce1f",
       "name": "Čipsi ESTRELLA, dažādi veidi 250 g",
+      "brand": "ESTRELLA",
+      "packageSize": "250 g",
       "price": 2.65,
       "regularPrice": 4.35,
       "requiresCard": false,
@@ -15135,13 +15574,59 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 39,
+      "priceEvidence": "2,65 4,35 -39%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "cipsi-dazadi-estrella-veidi-mass-250g-ccc78f846e01",
-      "identityKey": "cipsi dazadi estrella veidi|mass:250g",
-      "packageSize": "250 g"
+      "identityKey": "cipsi dazadi estrella veidi|mass:250g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-684a3619",
-      "name": "Čipsi ĀDAŽU DRAUGU PAKA, dažādi veidi, 180 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-9c6cc834",
+      "name": "Čipsi ĀDAŽU DRAUGU PAKA 180 g",
+      "brand": "ĀDAŽU",
+      "packageSize": "180 g",
+      "price": 1.59,
+      "regularPrice": 2.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 34,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.015,
+        0.485,
+        0.21,
+        0.664
+      ],
+      "discountPercent": 47,
+      "priceEvidence": "1,59 2,99 -47%",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-9c6cc834.jpg",
+      "canonicalProductId": "adazu-cipsi-draugu-paka-mass-180g-d66af88f0f9e",
+      "identityKey": "adazu cipsi draugu paka|mass:180g"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-7f969a51",
+      "name": "Čipsi ĀDAŽU DRAUGU PAKA, dažādi veidi 180 g",
+      "brand": "ĀDAŽU",
+      "packageSize": "180 g",
       "price": 1.59,
       "regularPrice": 2.99,
       "requiresCard": false,
@@ -15153,9 +15638,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.017,
+        0.703,
+        0.322,
+        0.92
+      ],
+      "discountPercent": 47,
+      "priceEvidence": "1,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p28-7f969a51.jpg",
       "canonicalProductId": "adazu-cipsi-dazadi-draugu-paka-veidi-mass-180g-2ba9fef58ae4",
-      "identityKey": "adazu cipsi dazadi draugu paka veidi|mass:180g",
-      "packageSize": "180 g"
+      "identityKey": "adazu cipsi dazadi draugu paka veidi|mass:180g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p21-33fbc713",
@@ -15438,8 +15938,10 @@
       "identityKey": "express kermena komplekts kopsanas santas sence|count:1"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-f2b0c4bd",
-      "name": "Ķidāta forele ar galvu, 1 kg 1 zivs = 2 - 3 kg",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-6cc4ea7a",
+      "name": "Ķidāta forele ar galvu 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
       "price": 6.99,
       "regularPrice": null,
       "requiresCard": false,
@@ -15451,14 +15953,28 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "discountPercent": 35,
-      "canonicalProductId": "1-2-ar-forele-galvu-kidata-zivs-mass-1000g-mass-3000g-71d92eb5ad2c",
-      "identityKey": "1 2 ar forele galvu kidata zivs|mass:1000g mass:3000g",
-      "packageSize": "1 kg, 3 kg"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.015,
+        0.138,
+        0.518,
+        0.278
+      ],
+      "priceEvidence": "6,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-forele-galvu-kidata-mass-1000g-176729e70138",
+      "identityKey": "ar forele galvu kidata|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-20eb6ec3",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-20eb6ec3",
       "name": "Ķirši bez kauliņiem RIMI 400 g",
+      "brand": "RIMI",
+      "packageSize": "400 g",
       "price": 2.89,
       "regularPrice": 3.89,
       "requiresCard": false,
@@ -15470,9 +15986,24 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.344,
+        0.248,
+        0.645,
+        0.459
+      ],
+      "discountPercent": 26,
+      "priceEvidence": "2,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-20eb6ec3.jpg",
       "canonicalProductId": "bez-kauliniem-kirsi-rimi-mass-400g-7eccc4e394e8",
-      "identityKey": "bez kauliniem kirsi rimi|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "bez kauliniem kirsi rimi|mass:400g"
     },
     {
       "offerId": "rimi-rimi-rimi-christmas-2026-lv-p12-444ea36a",
@@ -15603,8 +16134,10 @@
       "identityKey": "3 balzams matu sampuns syoss vai veidi|volume:440ml"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-5f7a6eeb",
-      "name": "Šokolādes dražejas M&M‘S 3 veidi, 77 vai 82 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-17fe6bbf",
+      "name": "Šokolādes draiežas M&M'S 3 veidi 77 vai 82 g",
+      "brand": "M&M'S",
+      "packageSize": "82 g",
       "price": 1.59,
       "regularPrice": 2.35,
       "requiresCard": false,
@@ -15616,14 +16149,30 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
-      "discountPercent": 34,
-      "canonicalProductId": "3-77-drazejas-m-m-s-sokolades-vai-veidi-mass-82g-18b9e5f006e1",
-      "identityKey": "3 77 drazejas m m s sokolades vai veidi|mass:82g",
-      "packageSize": "82 g"
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.24,
+        0.333,
+        0.48,
+        0.666
+      ],
+      "discountPercent": 32,
+      "priceEvidence": "1,59 2,35 -32%",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-17fe6bbf.jpg",
+      "canonicalProductId": "3-77-draiezas-m-m-s-sokolades-vai-veidi-mass-82g-225c8a02010e",
+      "identityKey": "3 77 draiezas m m s sokolades vai veidi|mass:82g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-c1f893e2",
-      "name": "Šokolādes tāfelīte MILKA dažādi veidi, 90, 92, 95, 97 vai 100 g",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-d240a5a8",
+      "name": "Šokolādes tāfēlite MILKA dažādi veidi 90, 92, 95, 97 vai 100 g",
+      "brand": "Milka",
+      "packageSize": "100 g",
       "price": 1.49,
       "regularPrice": 2.59,
       "requiresCard": false,
@@ -15635,9 +16184,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 42,
+      "priceEvidence": "1,49 2,59 -42%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "90-92-95-97-dazadi-milka-sokolades-tafelite-vai-veidi-mass-100g-50673ed9d1ed",
-      "identityKey": "90 92 95 97 dazadi milka sokolades tafelite vai veidi|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "90 92 95 97 dazadi milka sokolades tafelite vai veidi|mass:100g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p26-b14a2b2c",
@@ -15761,8 +16319,10 @@
       "identityKey": "kafija skistosa vespucci|mass:200g"
     },
     {
-      "offerId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-fd52f6ee",
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-fd52f6ee",
       "name": "Želejkonfektes FINI, dažādi veidi 90 g",
+      "brand": "FINI",
+      "packageSize": "90 g",
       "price": 0.99,
       "regularPrice": 1.45,
       "requiresCard": false,
@@ -15774,9 +16334,18 @@
       "validFrom": "2026-12-08",
       "validUntil": "2026-12-14",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 34,
+      "priceEvidence": "0,99 no 1,45 Līdz -34%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "dazadi-fini-veidi-zelejkonfektes-mass-90g-a0510684acae",
-      "identityKey": "dazadi fini veidi zelejkonfektes|mass:90g",
-      "packageSize": "90 g"
+      "identityKey": "dazadi fini veidi zelejkonfektes|mass:90g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p13-45ddc510",
@@ -15882,6 +16451,67 @@
       "reviewReason": "name_not_in_text"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-bb0ed2a1",
+      "name": "Ananasī sirupā RIMI 2 veidi, 567/340 g",
+      "brand": "RIMI",
+      "packageSize": "2 veidi, 567/340 g",
+      "price": 2.59,
+      "regularPrice": 3.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 32,
+      "priceEvidence": "2,59 no 3,49 -32%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "reviewReason": "price_mismatch"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-8834aa9e",
+      "name": "Apakšveļai un nakts veļai",
+      "brand": null,
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.338,
+        0.471,
+        0.655,
+        0.696
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "-40%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-3aaf59c0",
       "name": "Autinbiksites PAMPERS PANTS dažādi veidi, 74, 84, 96, 108 vai 128 gab.",
       "brand": "PAMPERS",
@@ -15908,6 +16538,39 @@
         "byName": true
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-308f041d",
+      "name": "Automašīnu kopšanas līdzekļiem",
+      "brand": null,
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.658,
+        0.471,
+        0.975,
+        0.696
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "-40%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-9e6d2b1e",
@@ -16036,6 +16699,39 @@
         "price": false
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-64cc9b13",
+      "name": "Dzirkstošs dzēriens MEŽEZERS 2 veidi 0,75 l",
+      "brand": "MEŽEZERS",
+      "packageSize": "0,75 l",
+      "price": 2.79,
+      "regularPrice": 3.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 31,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.661,
+        0.708,
+        0.969,
+        0.92
+      ],
+      "discountPercent": 42,
+      "priceEvidence": "2,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "reviewReason": "price_mismatch"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p4-a80e46bb",
@@ -16233,6 +16929,39 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-1428e9e1",
+      "name": "Filtrkrūzēm un to filtriem BRITA",
+      "brand": "BRITA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.338,
+        0.241,
+        0.655,
+        0.467
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p7-4b69428e",
       "name": "Galdauts 130x160 cm",
       "brand": "COZY HOME",
@@ -16300,6 +17029,72 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-ba95ae8f",
+      "name": "Garšvielām KOTANYI, noteiktiem veidiem",
+      "brand": "KOTANYI",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.14,
+        0.333,
+        0.28,
+        0.666
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "Līdz -30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-4d526461",
+      "name": "Graudaugu produkcijai HERKULESS",
+      "brand": "HERKULESS",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 34,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.808,
+        0.322,
+        0.981,
+        0.452
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "-40%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p23-4c525a4b",
       "name": "Ikriem FISH FACTORY",
       "brand": "FISH FACTORY",
@@ -16331,6 +17126,34 @@
         "price": null
       },
       "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-b5635c9e",
+      "name": "Indijas rieksti vai valrieksti RIMI, 700 g",
+      "brand": "RIMI",
+      "packageSize": "700 g",
+      "price": 6.99,
+      "regularPrice": 8.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 26,
+      "priceEvidence": "6,99 no 8,79 -26%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "reviewReason": "price_mismatch"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-1e37b6eb",
@@ -16425,6 +17248,39 @@
         "price": true
       },
       "reviewReason": "name_not_in_text"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-77153eeb",
+      "name": "Kartupeļiem AVIKO noteiktiem veidiem",
+      "brand": "AVIKO",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 30,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.85,
+      "cardBox": [
+        0.667,
+        0.022,
+        0.965,
+        0.231
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "-25%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p2-5ab439f9",
@@ -16527,6 +17383,34 @@
       "reviewReason": "name_not_in_text"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-78a392c0",
+      "name": "Konditorejas garšvielām SANTA MARIA noteiktiem veidiem",
+      "brand": "SANTA MARIA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null,
+        "byName": true
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p21-a981efc1",
       "name": "Konditorejas produkcijai LATVIJAS MAIZNIEKS",
       "brand": "LATVIJAS MAIZNIEKS",
@@ -16556,6 +17440,34 @@
       "textCheck": {
         "name": true,
         "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p27-b39f3e9e",
+      "name": "Konfektiem SKITTLES, noteiktiem veidiem",
+      "brand": "Skittles",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 27,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 31,
+      "priceEvidence": "Līdz -31%",
+      "textCheck": {
+        "name": true,
+        "price": null,
+        "byName": true
       },
       "reviewReason": "percent_only"
     },
@@ -16627,6 +17539,39 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-937d8d41",
+      "name": "Krēmsieram PHILADELPHIA",
+      "brand": "PHILADELPHIA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 34,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.002,
+        0.291,
+        0.191,
+        0.425
+      ],
+      "discountPercent": 35,
+      "priceEvidence": "-35%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p24-e2dd355a",
       "name": "Krēmsiers vai kausētais siers KLASISKAIS Smiltene 180 g",
       "brand": "Smiltene",
@@ -16658,6 +17603,34 @@
         "price": null
       },
       "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p29-dcc26133",
+      "name": "levārijums PŪRE, dažādi veidi 900 g",
+      "brand": "PŪRE",
+      "packageSize": "900 g",
+      "price": 5.99,
+      "regularPrice": 7.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 29,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 39,
+      "priceEvidence": "5,99 no 7,69 -39%",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "reviewReason": "price_mismatch"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p21-01c6a7ed",
@@ -16790,6 +17763,39 @@
         "price": null
       },
       "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-d00b4be3",
+      "name": "Mini kruasāni vai vaniļas maizītes IZCEP PATS 300 vai 400 g",
+      "brand": "IZCEP PATS",
+      "packageSize": "300 vai 400 g",
+      "price": 2.79,
+      "regularPrice": 4.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 30,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.34,
+        0.023,
+        0.645,
+        0.231
+      ],
+      "discountPercent": 46,
+      "priceEvidence": "2,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "reviewReason": "price_mismatch"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p22-da71cd4d",
@@ -16957,6 +17963,39 @@
       "reviewReason": "missing_price"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-cdf77553",
+      "name": "Piena produkcijai ALMA",
+      "brand": "ALMA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 34,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.805,
+        0.179,
+        0.986,
+        0.281
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p7-e7aabe58",
       "name": "Piena trauks",
       "brand": "COZY HOME",
@@ -17053,6 +18092,39 @@
         "price": true
       },
       "reviewReason": "price_mismatch"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p34-e3f49670",
+      "name": "Produkcijai NIVEA",
+      "brand": "NIVEA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 34,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.82,
+        0.531,
+        0.984,
+        0.638
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "-50%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p26-bb461e38",
@@ -17215,6 +18287,39 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p30-07ea9b40",
+      "name": "Saldējums JUNGLE POP 2 veidi, 70 vai 80 g",
+      "brand": "JUNGLE POP",
+      "packageSize": "2 veidi, 70 vai 80 g",
+      "price": 0.59,
+      "regularPrice": 0.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 30,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.344,
+        0.706,
+        0.645,
+        0.918
+      ],
+      "discountPercent": 31,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "reviewReason": "price_mismatch"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p24-3d855580",
       "name": "Sieram PRESIDENT CAMEMBERT 2 veidiem 120 g",
       "brand": "PRESIDENT",
@@ -17312,6 +18417,39 @@
         "price": true
       },
       "reviewReason": "name_not_in_text"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p31-3398a10d",
+      "name": "Sulām nektāriem un sulas dzērieniem PFANNER, noteiktiem veidiem",
+      "brand": "PFANNER",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 31,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.019,
+        0.242,
+        0.333,
+        0.697
+      ],
+      "discountPercent": 35,
+      "priceEvidence": "-35%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p23-0e344324",
@@ -17415,6 +18553,39 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-99e64aea",
+      "name": "Trauku mazgāšanas un skalošanas līdzekļiem SOMAT",
+      "brand": "SOMAT",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.019,
+        0.01,
+        0.335,
+        0.237
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "-50%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p23-810666b6",
       "name": "Tuncis RIO MARE 320/208 vai 224 g",
       "brand": "RIO MARE",
@@ -17446,6 +18617,72 @@
         "price": true
       },
       "reviewReason": "price_mismatch"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-b221fd49",
+      "name": "Uzkopšanas piederumiem SPONTEX",
+      "brand": "SPONTEX",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.658,
+        0.241,
+        0.975,
+        0.467
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "-40%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p33-85d50d43",
+      "name": "Veļas mazgāšanas līdzekļiem PERSIL",
+      "brand": "PERSIL",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Akciju Buklets 2026.12.08. - 2026.12.14. (Nr.24.2)",
+      "campaignId": "rimi-rimi-akciju-buklets-20261208-20261214-nr242",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/hmsm/rimi-akciju-buklets-20261208-20261214-nr242/",
+      "pdfPage": 33,
+      "validFrom": "2026-12-08",
+      "validUntil": "2026-12-14",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.658,
+        0.01,
+        0.975,
+        0.237
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "-40%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261208-20261214-nr242-p32-855f90a4",
@@ -17779,9 +19016,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 487,
-    "uniqueProducts": 473,
-    "reviewOffers": 60,
+    "offerVariants": 480,
+    "uniqueProducts": 466,
+    "reviewOffers": 81,
     "catalogues": 2
   }
 }

@@ -1,7 +1,7 @@
 {
   "source": "https://www.e-latts.lv/products.sale.ppl",
   "store": "latts",
-  "updatedAt": "2026-12-08T15:31:14+00:00",
+  "updatedAt": "2026-12-09T17:56:34+00:00",
   "campaigns": [
     {
       "id": "akcijas",
@@ -1994,7 +1994,7 @@
       "name": "Cepumi ar tumšās šokolādes gab. Lovita 150g, Roshen",
       "brand": "Roshen",
       "price": 1.0,
-      "regularPrice": 1.15,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -2298,7 +2298,7 @@
       "name": "Cāļa kroketes, sveramas, RM",
       "brand": "Rīgas Miesnieks",
       "price": 4.79,
-      "regularPrice": 5.29,
+      "regularPrice": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -6303,25 +6303,6 @@
       "packageSize": "2 kg"
     },
     {
-      "offerId": "latts-21904",
-      "name": "Minerālūdens dabīgs gāzēts 1.5l, Venden",
-      "brand": "Venden",
-      "price": 0.69,
-      "regularPrice": 1.05,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Akcijas",
-      "campaignId": "akcijas",
-      "source": "https://www.e-latts.lv/mineraludens-dabigs-gazets-1-5l-venden.21904.p",
-      "validFrom": null,
-      "validUntil": null,
-      "store": "latts",
-      "image": "https://www.e-latts.lv/i/mineraludens-dabigs-gazets-1-5l-venden.spm.190798-m1X.jpeg",
-      "canonicalProductId": "dabigs-gazets-mineraludens-venden-volume-1500ml-bf42dfcdd17c",
-      "identityKey": "dabigs gazets mineraludens venden|volume:1500ml",
-      "packageSize": "1,5 l"
-    },
-    {
       "offerId": "latts-14972",
       "name": "Mitrumu absorbējošas lupatiņas Toke 3gab",
       "brand": null,
@@ -8619,25 +8600,6 @@
       "canonicalProductId": "sukli-toke-virtuves-count-5-2dd0b00ae3ad",
       "identityKey": "sukli toke virtuves|count:5",
       "packageSize": "5 gab."
-    },
-    {
-      "offerId": "latts-55324",
-      "name": "Tomāti želejā 470g, Muižkungu",
-      "brand": "Muižkungu",
-      "price": 2.25,
-      "regularPrice": 2.49,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Akcijas",
-      "campaignId": "akcijas",
-      "source": "https://www.e-latts.lv/tomati-zeleja-470g-muizkungu.55324.p",
-      "validFrom": null,
-      "validUntil": null,
-      "store": "latts",
-      "image": "https://www.e-latts.lv/i/tomati-zeleja-470g-muizkungu.spm.326023-m1O.jpeg",
-      "canonicalProductId": "muizkungu-tomati-zeleja-mass-470g-b55ed270a285",
-      "identityKey": "muizkungu tomati zeleja|mass:470g",
-      "packageSize": "470 g"
     },
     {
       "offerId": "latts-34149",
@@ -12556,8 +12518,8 @@
   ],
   "reviewOffers": [],
   "summary": {
-    "offerVariants": 659,
-    "uniqueProducts": 659,
+    "offerVariants": 657,
+    "uniqueProducts": 657,
     "reviewOffers": 0,
     "catalogues": 3
   }
