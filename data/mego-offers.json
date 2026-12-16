@@ -1,7 +1,7 @@
 {
   "source": "https://mego.lv/akcijas-un-piedavajumi/",
   "store": "mego",
-  "updatedAt": "2026-12-14T20:53:45+00:00",
+  "updatedAt": "2026-12-16T00:23:18+00:00",
   "catalogues": [
     {
       "id": "kas-labs-sonedel-buklets-nr-51",
@@ -26,20 +26,6 @@
       "periodText": "15.12. &#8211; 18.12.",
       "verifiedOffers": 10,
       "reviewOffers": 0,
-      "complete": true,
-      "pageCount": 1,
-      "visionPages": 1,
-      "visionComplete": true
-    },
-    {
-      "id": "brivdienas-jasvin",
-      "name": "brivdienas-jasvin",
-      "pdf": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "periodText": "11.12. &#8211; 14.12.",
-      "verifiedOffers": 14,
-      "reviewOffers": 1,
       "complete": true,
       "pageCount": 1,
       "visionPages": 1,
@@ -775,41 +761,6 @@
       "identityKey": "adugs cepumi natalie|mass:550g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-800ef82c",
-      "name": "CEPUMI SVETLANA 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 5.99,
-      "regularPrice": 8.09,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.503,
-        0.585,
-        0.727,
-        0.756
-      ],
-      "cardName": "MEGO",
-      "priceEvidence": "5 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-800ef82c.jpg",
-      "canonicalProductId": "cepumi-svetlana-mass-1000g-d15a0933b975",
-      "identityKey": "cepumi svetlana|mass:1000g"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p8-9d1d9029",
       "name": "CĀĻA CEPETIS KLASISKAIS 1 kg",
       "brand": "Rīgas Miesnieks",
@@ -843,41 +794,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p8-9d1d9029.jpg",
       "canonicalProductId": "cala-cepetis-klasiskais-mass-1000g-daef23104e05",
       "identityKey": "cala cepetis klasiskais|mass:1000g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-7fb5f195",
-      "name": "CĀĻA CEPETIS ĶEKAVA 1 kg",
-      "brand": "ĶEKAVA",
-      "packageSize": "1 kg",
-      "price": 4.99,
-      "regularPrice": 7.29,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.027,
-        0.583,
-        0.257,
-        0.758
-      ],
-      "discountPercent": 31,
-      "priceEvidence": "4 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-7fb5f195.jpg",
-      "canonicalProductId": "cala-cepetis-kekava-mass-1000g-c1fb4371592c",
-      "identityKey": "cala cepetis kekava|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p8-03bfbf36",
@@ -1226,41 +1142,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p8-9e18fc62.jpg",
       "canonicalProductId": "cukgalas-krutina-miesnieks-rigas-mass-1000g-74d5035caa09",
       "identityKey": "cukgalas krutina miesnieks rigas|mass:1000g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-0dfa0f9e",
-      "name": "DESA FUET CASERO CON PAVO 150 g",
-      "brand": "Elpozo",
-      "packageSize": "150 g",
-      "price": 1.99,
-      "regularPrice": 3.45,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.272,
-        0.399,
-        0.727,
-        0.577
-      ],
-      "discountPercent": 42,
-      "priceEvidence": "1 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-0dfa0f9e.jpg",
-      "canonicalProductId": "casero-con-desa-fuet-pavo-mass-150g-6d84033b0f9d",
-      "identityKey": "casero con desa fuet pavo|mass:150g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p8-27f07dbf",
@@ -1886,40 +1767,6 @@
       "identityKey": "garsviela no valenzs|mass:20g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-9fe34408",
-      "name": "GURKI 1 gab.",
-      "brand": null,
-      "packageSize": "1 gab.",
-      "price": 0.79,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.034,
-        0.781,
-        0.256,
-        0.985
-      ],
-      "priceEvidence": "0 79",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-9fe34408.jpg",
-      "canonicalProductId": "gurki-count-1-e963f700b2ec",
-      "identityKey": "gurki|count:1"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p10-2095fe96",
       "name": "GURKI KOK 950/440 g vai 680/370 g",
       "brand": "KOK",
@@ -2057,40 +1904,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p14-37c7cf71.jpg",
       "canonicalProductId": "1-bella-higieniskas-iepak-paketes-6739541d5370",
       "identityKey": "1 bella higieniskas iepak paketes|"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-e1915853",
-      "name": "HURMA 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 2.79,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.741,
-        0.779,
-        0.965,
-        0.985
-      ],
-      "priceEvidence": "2 79",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-e1915853.jpg",
-      "canonicalProductId": "hurma-mass-1000g-a9e937986842",
-      "identityKey": "hurma|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p16-c3027875",
@@ -3417,40 +3230,6 @@
       "identityKey": "mandarini|mass:1000g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-c5ba26a0",
-      "name": "MANDARĪNI 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 1.49,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.505,
-        0.779,
-        0.726,
-        0.985
-      ],
-      "priceEvidence": "1 49",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-c5ba26a0.jpg",
-      "canonicalProductId": "mandarini-mass-1000g-1ab6393fb131",
-      "identityKey": "mandarini|mass:1000g"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p6-610e2755",
       "name": "MARGARĪNS EVESOL cepšanai 500 g",
       "brand": "EVESOL",
@@ -3905,42 +3684,6 @@
       "identityKey": "nudeles sun yan|mass:120g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-6844107e",
-      "name": "OLAS BALTICOVO 1 iepak. = 18 gab.",
-      "brand": "BALTICOVO",
-      "packageSize": "18 gab.",
-      "price": 3.19,
-      "regularPrice": 5.49,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.281,
-        0.205,
-        0.499,
-        0.383
-      ],
-      "cardName": "MEGO",
-      "discountPercent": 41,
-      "priceEvidence": "3 19",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-6844107e.jpg",
-      "canonicalProductId": "1-balticovo-iepak-olas-count-18-efe43b597933",
-      "identityKey": "1 balticovo iepak olas|count:18"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p16-b0aa13ee",
       "name": "OLAS BALTICOVO L/M 10 gab.",
       "brand": "BALTICOVO",
@@ -4147,42 +3890,6 @@
       "image": "data/mego-img/mego-tikai-3-dienas-p1-4c9ee998.jpg",
       "canonicalProductId": "donna-extra-olivella-sofia-virgin-volume-1000ml-dcb22560991d",
       "identityKey": "donna extra olivella sofia virgin|volume:1000ml"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-04512e6e",
-      "name": "OLĪVU IZSPAIDU EĻĻA SANTOLIŅO 1 l",
-      "brand": "SANTOLIŅO",
-      "packageSize": "1 l",
-      "price": 3.49,
-      "regularPrice": 8.99,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.508,
-        0.205,
-        0.727,
-        0.384
-      ],
-      "cardName": "MEGO",
-      "discountPercent": 61,
-      "priceEvidence": "3 49",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-04512e6e.jpg",
-      "canonicalProductId": "ella-izspaidu-olivu-santolino-volume-1000ml-8e985da8a549",
-      "identityKey": "ella izspaidu olivu santolino|volume:1000ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p14-357c6e17",
@@ -4459,40 +4166,6 @@
         "price": true
       },
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p16-054bf98b.jpg",
-      "canonicalProductId": "pomelo-mass-1000g-e89f790d5c80",
-      "identityKey": "pomelo|mass:1000g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-054bf98b",
-      "name": "POMELO 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 0.99,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.27,
-        0.778,
-        0.491,
-        0.984
-      ],
-      "priceEvidence": "0 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-054bf98b.jpg",
       "canonicalProductId": "pomelo-mass-1000g-e89f790d5c80",
       "identityKey": "pomelo|mass:1000g"
     },
@@ -5362,41 +5035,6 @@
       "identityKey": "siers tilsit|mass:1000g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-4130a7d8",
-      "name": "SIERS TILSIT 45% 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 5.99,
-      "regularPrice": 7.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.027,
-        0.396,
-        0.256,
-        0.574
-      ],
-      "discountPercent": 25,
-      "priceEvidence": "5 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-4130a7d8.jpg",
-      "canonicalProductId": "45-siers-tilsit-mass-1000g-9647c94133ab",
-      "identityKey": "45 siers tilsit|mass:1000g"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p9-f40440b7",
       "name": "SIĻĶU FILEJA TRADICIONĀLĀ 400/316 g",
       "brand": "VIČI",
@@ -5465,41 +5103,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p8-2c19fca8.jpg",
       "canonicalProductId": "iberico-spekis-mass-1000g-ad8cdbf0d703",
       "identityKey": "iberico spekis|mass:1000g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-5513a67e",
-      "name": "SULA REYNAR 100% granātābolu 1 l",
-      "brand": "REYNAR",
-      "packageSize": "1 l",
-      "price": 1.79,
-      "regularPrice": 2.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.737,
-        0.205,
-        0.965,
-        0.383
-      ],
-      "discountPercent": 40,
-      "priceEvidence": "1 79",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-5513a67e.jpg",
-      "canonicalProductId": "100-granatabolu-reynar-sula-volume-1000ml-96064e44f162",
-      "identityKey": "100 granatabolu reynar sula|volume:1000ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p13-de7d89fe",
@@ -5708,41 +5311,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p1-e07d67bb.jpg",
       "canonicalProductId": "merce-spilva-tomatu-mass-510g-65b6d2aac6b1",
       "identityKey": "merce spilva tomatu|mass:510g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-281150ea",
-      "name": "TORTE BIEPIENA AR ĶIRŠIEM 1 kg",
-      "brand": "Pellija A",
-      "packageSize": "1 kg",
-      "price": 8.99,
-      "regularPrice": 12.19,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.736,
-        0.395,
-        0.966,
-        0.577
-      ],
-      "discountPercent": 26,
-      "priceEvidence": "8 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-281150ea.jpg",
-      "canonicalProductId": "ar-biepiena-kirsiem-torte-mass-1000g-ce9ee6b56959",
-      "identityKey": "ar biepiena kirsiem torte|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p1-8eb43cb0",
@@ -6371,41 +5939,6 @@
       "identityKey": "ielas tornu zefirs|mass:350g"
     },
     {
-      "offerId": "mego-brivdienas-jasvin-p1-c0076ffb",
-      "name": "ZEKES ANGORAS 1 pāris",
-      "brand": null,
-      "packageSize": "",
-      "price": 0.99,
-      "regularPrice": 1.85,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.739,
-        0.585,
-        0.967,
-        0.756
-      ],
-      "cardName": "MEGO",
-      "priceEvidence": "0 99",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-c0076ffb.jpg",
-      "canonicalProductId": "1-angoras-paris-zekes-ba39a6854446",
-      "identityKey": "1 angoras paris zekes|"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p5-799d0646",
       "name": "ZEMEŅU KRĒMS 1 kg",
       "brand": null,
@@ -6577,41 +6110,6 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-51-p12-eba5e867.jpg",
       "canonicalProductId": "cipsi-doritos-mass-90g-b021ee4a24c6",
       "identityKey": "cipsi doritos|mass:90g"
-    },
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-b024ea16",
-      "name": "ČIPSI LAY'S 120 g",
-      "brand": "LAY'S",
-      "packageSize": "120 g",
-      "price": 1.79,
-      "regularPrice": 2.69,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.265,
-        0.583,
-        0.494,
-        0.759
-      ],
-      "discountPercent": 33,
-      "priceEvidence": "1 79",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-brivdienas-jasvin-p1-b024ea16.jpg",
-      "canonicalProductId": "cipsi-lay-s-mass-120g-e5e2429af341",
-      "identityKey": "cipsi lay s|mass:120g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p12-19cc5ed4",
@@ -7068,39 +6566,6 @@
     }
   ],
   "reviewOffers": [
-    {
-      "offerId": "mego-brivdienas-jasvin-p1-663ebd64",
-      "name": "BIEPIENS ŽEMAITIJOS 9% 1 kg",
-      "brand": "Žemaitijos",
-      "packageSize": "1 kg",
-      "price": 4.49,
-      "regularPrice": 6.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "brivdienas-jasvin",
-      "campaignId": "brivdienas-jasvin",
-      "source": "https://mego.lv/wp-content/uploads/2024/07/BA_W50.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-11",
-      "validUntil": "2026-12-14",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.95,
-      "cardBox": [
-        0.034,
-        0.205,
-        0.255,
-        0.392
-      ],
-      "discountPercent": 35,
-      "priceEvidence": "4 49",
-      "textCheck": {
-        "name": false,
-        "price": true
-      },
-      "reviewReason": "name_not_in_text"
-    },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-51-p4-711a3de6",
       "name": "BURGERS AR ČEDARAS SIERU ĀDAŽI",
@@ -8273,9 +7738,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 202,
-    "uniqueProducts": 190,
-    "reviewOffers": 37,
-    "catalogues": 3
+    "offerVariants": 188,
+    "uniqueProducts": 178,
+    "reviewOffers": 36,
+    "catalogues": 2
   }
 }

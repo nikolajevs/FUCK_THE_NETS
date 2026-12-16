@@ -9288,13 +9288,50 @@
    },
    "usedAt": "2026-12-02"
   },
+  "pdf:1a961d83ffd2638a846bd096afc26b6d3241a05a2fe6d8152eaa808ab73a6658:p1|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:1a961d83ffd2638a846bd096afc26b6d3241a05a2fe6d8152eaa808ab73a6658:p2|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       261,
+       542,
+       815,
+       838
+      ],
+      "brand": "Vita D'or",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,69 3,38 1+1",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 1.69,
+      "name": "Rapšu eļļa Vita D'or",
+      "packageSize": "1 l",
+      "price": null,
+      "regularPrice": 3.38,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p10|v2-040281a9": {
    "at": "2026-12-14",
    "model": "gemini-3.5-flash-lite (Gemini API)",
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p11|v2-040281a9": {
    "at": "2026-12-14",
@@ -9302,7 +9339,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p12|v2-040281a9": {
    "at": "2026-12-14",
@@ -9391,7 +9428,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p13|v2-040281a9": {
    "at": "2026-12-14",
@@ -9460,7 +9497,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p14|v2-040281a9": {
    "at": "2026-12-14",
@@ -9589,7 +9626,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p15|v2-040281a9": {
    "at": "2026-12-14",
@@ -9822,7 +9859,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p16|v2-040281a9": {
    "at": "2026-12-14",
@@ -9951,7 +9988,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p17|v2-040281a9": {
    "at": "2026-12-14",
@@ -10184,7 +10221,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p18|v2-040281a9": {
    "at": "2026-12-14",
@@ -10333,7 +10370,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p19|v2-040281a9": {
    "at": "2026-12-14",
@@ -10560,7 +10597,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p1|v2-040281a9": {
    "at": "2026-12-14",
@@ -10709,7 +10746,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p20|v2-040281a9": {
    "at": "2026-12-14",
@@ -10868,7 +10905,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p21|v2-040281a9": {
    "at": "2026-12-14",
@@ -10997,7 +11034,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p22|v2-040281a9": {
    "at": "2026-12-14",
@@ -11146,7 +11183,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p23|v2-040281a9": {
    "at": "2026-12-14",
@@ -11315,7 +11352,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p24|v2-040281a9": {
    "at": "2026-12-14",
@@ -11344,7 +11381,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p25|v2-040281a9": {
    "at": "2026-12-14",
@@ -11352,7 +11389,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p26|v2-040281a9": {
    "at": "2026-12-14",
@@ -11581,7 +11618,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p27|v2-040281a9": {
    "at": "2026-12-14",
@@ -11730,7 +11767,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p28|v2-040281a9": {
    "at": "2026-12-14",
@@ -11899,7 +11936,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p29|v2-040281a9": {
    "at": "2026-12-14",
@@ -12084,7 +12121,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p2|v2-040281a9": {
    "at": "2026-12-14",
@@ -12113,7 +12150,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p30|v2-040281a9": {
    "at": "2026-12-14",
@@ -12121,7 +12158,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p31|v2-040281a9": {
    "at": "2026-12-14",
@@ -12129,7 +12166,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p32|v2-040281a9": {
    "at": "2026-12-14",
@@ -12137,7 +12174,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p33|v2-040281a9": {
    "at": "2026-12-14",
@@ -12314,7 +12351,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p34|v2-040281a9": {
    "at": "2026-12-14",
@@ -12423,7 +12460,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p35|v2-040281a9": {
    "at": "2026-12-14",
@@ -12640,7 +12677,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p36|v2-040281a9": {
    "at": "2026-12-14",
@@ -12809,7 +12846,422 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p37|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        98,
+        28,
+        483,
+        317
+       ],
+       [
+        371,
+        31,
+        483,
+        147
+       ]
+      ],
+      "brand": "PIKOK",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karsti küpināti cāļu spārniņi",
+      "packageSize": "300 g",
+      "price": 1.59,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        60,
+        360,
+        252,
+        646
+       ],
+       [
+        194,
+        495,
+        252,
+        616
+       ]
+      ],
+      "brand": "PILOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "1,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siers Mini Mozzarella",
+      "packageSize": "285 g / 150 g",
+      "price": 1.19,
+      "regularPrice": 1.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        57,
+        666,
+        253,
+        977
+       ],
+       [
+        194,
+        796,
+        253,
+        930
+       ]
+      ],
+      "brand": "RĒZEKNES LEGENDA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Iebiezināts piens",
+      "packageSize": "250 g",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        288,
+        532,
+        473,
+        922
+       ],
+       [
+        418,
+        747,
+        473,
+        878
+       ]
+      ],
+      "brand": "VIČI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sālīta siļķu fileja eļļā",
+      "packageSize": "240 g / neto 190 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        510,
+        420,
+        725,
+        606
+       ],
+       [
+        670,
+        420,
+        725,
+        549
+       ]
+      ],
+      "brand": "NAUTICA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Marin. siļķu gabaliņi",
+      "packageSize": "180 g / 145 g",
+      "price": 1.49,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        735,
+        60,
+        940,
+        602
+       ],
+       [
+        876,
+        413,
+        930,
+        552
+       ]
+      ],
+      "brand": "NAUTICA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Atlantijas siļķes filejas",
+      "packageSize": "1300 g / 900 g",
+      "price": 5.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p38|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       110,
+       110,
+       484,
+       529,
+       0.95,
+       "3,99"
+      ],
+      "brand": "Alesto",
+      "cardName": null,
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Grauzdēti lazdu rieksti Alesto",
+      "packageSize": "200 g",
+      "price": 3.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       329,
+       542,
+       483,
+       965,
+       0.95,
+       "0,99"
+      ],
+      "brand": "SONDEY",
+      "cardName": "Lidl Plus",
+      "discountPercent": 34,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vafeļu rulliši Sondey",
+      "packageSize": "280 g",
+      "price": 0.99,
+      "regularPrice": 1.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       508,
+       170,
+       721,
+       363,
+       0.95,
+       "0,99"
+      ],
+      "brand": "Alesto",
+      "cardName": "Lidl Plus",
+      "discountPercent": 29,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Riekstu un sēklu maisījums Alesto Protein Mix",
+      "packageSize": "100 g",
+      "price": 0.99,
+      "regularPrice": 1.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       501,
+       377,
+       715,
+       681,
+       0.95,
+       "2,59"
+      ],
+      "brand": "SWEET CORNER",
+      "cardName": null,
+      "discountPercent": 21,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Želejkonfektes Party Mix Sweet Corner",
+      "packageSize": "425 g",
+      "price": 2.59,
+      "regularPrice": 3.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       673,
+       712,
+       991,
+       0.95,
+       "3,18"
+      ],
+      "brand": "SPORTYFEEL",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": 3,
+      "multiBuyTotal": 3.18,
+      "name": "Proteīna batoniņš Sportyfeel",
+      "packageSize": "3 x 45 g",
+      "price": null,
+      "regularPrice": 4.77,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       715,
+       29,
+       939,
+       484,
+       0.95,
+       "1,19"
+      ],
+      "brand": "SNACK DAY",
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kartupeļu čipsi Snack Day",
+      "packageSize": "125 g",
+      "price": 1.19,
+      "regularPrice": 1.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       714,
+       529,
+       939,
+       965,
+       0.95,
+       "2,69"
+      ],
+      "brand": "CONFISERIE FIREZE",
+      "cardName": null,
+      "discountPercent": 23,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Biskvitkūka Confiserie Firenze",
+      "packageSize": "600 g",
+      "price": 2.69,
+      "regularPrice": 3.49,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p39|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       268,
+       673,
+       484,
+       950
+      ],
+      "brand": "Oreo",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Virtulis Oreo ar pildījumu",
+      "packageSize": "73 g",
+      "price": 0.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       489,
+       0,
+       735,
+       463
+      ],
+      "brand": null,
+      "cardName": "Plus",
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5 gab. 1 €",
+      "multiBuyCount": 5,
+      "multiBuyTotal": 1.0,
+      "name": "Tumšā maizīte Ciabatta",
+      "packageSize": "5 x 70 g",
+      "price": null,
+      "regularPrice": 1.25,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       489,
+       485,
+       735,
+       999
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5 gab. 2 €",
+      "multiBuyCount": 5,
+      "multiBuyTotal": 2.0,
+      "name": "Maizīte ar biezpienu",
+      "packageSize": "5 x 100 g",
+      "price": null,
+      "regularPrice": 2.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       737,
+       0,
+       946,
+       1000
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 21,
+      "evidence": "0,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rudzu maize ar ķimenēm",
+      "packageSize": "500 g",
+      "price": 0.85,
+      "regularPrice": 1.08,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p3|v2-040281a9": {
    "at": "2026-12-14",
@@ -13098,7 +13550,434 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p40|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       293,
+       683,
+       493,
+       965
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "0,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sarkanās bietes, vārītas",
+      "packageSize": "500 g iepakojums",
+      "price": 0.59,
+      "regularPrice": 0.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       508,
+       155,
+       715,
+       521
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 42,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tomāti Sweet Marmande",
+      "packageSize": "1 kg",
+      "price": 3.49,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       494,
+       521,
+       716,
+       966
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "1,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Greipfrūti",
+      "packageSize": "1 kg",
+      "price": 1.59,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       733,
+       0,
+       946,
+       305
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 58,
+      "evidence": "0,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Burkāni",
+      "packageSize": "1 kg",
+      "price": 0.29,
+      "regularPrice": 0.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       738,
+       322,
+       945,
+       642
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 22,
+      "evidence": "0,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dzeltenie Kartupeļi mazgāti",
+      "packageSize": "1 kg",
+      "price": 0.69,
+      "regularPrice": 0.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       747,
+       642,
+       946,
+       982
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķiršu tomāti ķekaros",
+      "packageSize": "500 g iepakojums",
+      "price": 1.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p41|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       210,
+       1,
+       485,
+       646
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Roze ar mirdzumiem podiņā",
+      "packageSize": null,
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       55,
+       617,
+       377,
+       994
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dažādu ziedu pušķis",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       383,
+       677,
+       711,
+       994
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rožu pušķis",
+      "packageSize": "9 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       485,
+       1,
+       711,
+       342
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vaskots, raibs amarillis",
+      "packageSize": null,
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       345,
+       711,
+       681
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "21,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Falenopsis stikla puķpodā",
+      "packageSize": null,
+      "price": 21.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       21,
+       944,
+       329
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 30,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Puansetija",
+      "packageSize": null,
+      "price": 3.49,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       348,
+       944,
+       638
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Puansetija Deluxe",
+      "packageSize": null,
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       681,
+       944,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "1,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Puansetija Mini",
+      "packageSize": null,
+      "price": 1.39,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p42|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       371,
+       472,
+       485,
+       981
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Atlantijas laša fileja garšaugu-pētersīļu marinādē",
+      "packageSize": "1 kg",
+      "price": 13.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       508,
+       25,
+       711,
+       481
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vārītas baltkāju garneles XXL",
+      "packageSize": "400 g",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       509,
+       518,
+       724,
+       965
+      ],
+      "brand": "SUSHI TOKYO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUSHI TOKYO Suši Osaka",
+      "packageSize": "450 g",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       723,
+       13,
+       943,
+       322
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svaigs lasis",
+      "packageSize": "1-2 kg",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       720,
+       323,
+       946,
+       646
+      ],
+      "brand": "PELICANO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PELICANO Baltkāju garneles medus un kaņepju marinādē",
+      "packageSize": "300 g",
+      "price": 5.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       739,
+       642,
+       947,
+       975
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Stintes",
+      "packageSize": "300 g",
+      "price": 2.39,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p43|v2-040281a9": {
    "at": "2026-12-14",
@@ -13207,7 +14086,274 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p44|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       363,
+       356,
+       485,
+       954
+      ],
+      "brand": "BOPEPOR",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Marinēts cūkas stilbs",
+      "packageSize": "1 kg",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       518,
+       96,
+       693,
+       365
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Svaiga pīles krūtiņas fileja bez kaula",
+      "packageSize": "1 kg",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       806,
+       729,
+       943,
+       913
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Titara stilbiņi",
+      "packageSize": "1 kg",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p45|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       54,
+       110,
+       259,
+       342
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 29,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Malta cūkgaļa",
+      "packageSize": "700 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       300,
+       786,
+       485,
+       968
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Trusis",
+      "packageSize": "1,5 kg",
+      "price": 8.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       633,
+       107,
+       941,
+       363
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "10,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Liellopa šķiņķis",
+      "packageSize": "1 kg",
+      "price": 10.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p46|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       322,
+       0,
+       690,
+       498
+      ],
+      "brand": "PILOS",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 36,
+      "evidence": "0,89",
+      "multiBuyCount": 8,
+      "multiBuyTotal": null,
+      "name": "PILOS Sviests 82%",
+      "packageSize": "180 g",
+      "price": 0.89,
+      "regularPrice": 1.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       196,
+       508,
+       450,
+       970
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 17,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Banāni",
+      "packageSize": "2 kg",
+      "price": 0.99,
+      "regularPrice": 1.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       196,
+       508,
+       450,
+       970
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "0,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Banāni",
+      "packageSize": "2 kg",
+      "price": 0.89,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       452,
+       500,
+       684,
+       998
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgaļas kakla karbonāde",
+      "packageSize": "1 kg",
+      "price": 2.99,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       684,
+       500,
+       910,
+       998
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cālis bez iekšām",
+      "packageSize": "1,5–2,4 kg",
+      "price": 1.99,
+      "regularPrice": 3.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       723,
+       0,
+       908,
+       498
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "25 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Šķērslīniju lāzers ar statīvu PKLL 40",
+      "packageSize": "1 gab.",
+      "price": 25.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p4|v2-040281a9": {
    "at": "2026-12-14",
@@ -13296,7 +14442,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p5|v2-040281a9": {
    "at": "2026-12-14",
@@ -13385,7 +14531,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p6|v2-040281a9": {
    "at": "2026-12-14",
@@ -13494,7 +14640,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p7|v2-040281a9": {
    "at": "2026-12-14",
@@ -13583,7 +14729,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p8|v2-040281a9": {
    "at": "2026-12-14",
@@ -13732,7 +14878,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c796577ff9ae78baf5314e07b83353a6c28c6d65ef6344dff1c317f2a5f7e2d:p9|v2-040281a9": {
    "at": "2026-12-14",
@@ -13821,7 +14967,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:2c9adffab0d0c6665aff0e1d5a824cd815cf38f90478d2cb56875c5b02e2eded:p10|v2-040281a9": {
    "at": "2026-12-03",
@@ -44636,6 +45782,141 @@
    },
    "usedAt": "2026-11-29"
   },
+  "pdf:8605ab1fd90232f878024b09cf000e482f2ba1971a6f0adba51c35caa77cdd84:p10|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       1000,
+       650
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Mini spēļu galds",
+      "packageSize": null,
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       650,
+       1000,
+       999
+      ],
+      "brand": "LUPILU",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Rotaļu transportlīdzekļi",
+      "packageSize": "5 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:8605ab1fd90232f878024b09cf000e482f2ba1971a6f0adba51c35caa77cdd84:p21|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       500,
+       0,
+       999,
+       500
+      ],
+      "brand": "RAVENSBURGER",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RAVENSBURGER 3D puzzle",
+      "packageSize": "108 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       500,
+       500,
+       999
+      ],
+      "brand": "RAVENSBURGER",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RAVENSBURGER 3D puzzle Night Edition",
+      "packageSize": "216 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:8605ab1fd90232f878024b09cf000e482f2ba1971a6f0adba51c35caa77cdd84:p22|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       500,
+       300,
+       900,
+       700
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "49,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Rotaļu virtuve vai darbagalds",
+      "packageSize": null,
+      "price": 49.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:8605ab1fd90232f878024b09cf000e482f2ba1971a6f0adba51c35caa77cdd84:p2|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-16"
+  },
   "pdf:945070260c97a03091895d6a2a9e4a3ac27fc06695786384c959cb1ec87f55a1:p10|v2-040281a9": {
    "at": "2026-12-09",
    "model": "gemini-3.5-flash-lite (Gemini API)",
@@ -46113,6 +47394,95 @@
    },
    "usedAt": "2026-12-09"
   },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p10|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       268,
+       59,
+       363,
+       508
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Rokas pulkstenis un rokassprādze",
+      "packageSize": "1 gab.",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       388,
+       610,
+       539,
+       994
+      ],
+      "brand": "MEXX",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MEXX Maks",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       771,
+       132,
+       943,
+       542
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Termokrekls ar garām piedurknēm sievietēm",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       750,
+       596,
+       943,
+       964
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Termozeķubikses vai termolegingi",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p11|v2-040281a9": {
    "at": "2026-12-14",
    "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
@@ -46220,7 +47590,963 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p12|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       78,
+       34,
+       340,
+       493
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Velūra apģērba komplekts",
+      "packageSize": "Komplekts",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       131,
+       774,
+       348,
+       975
+      ],
+      "brand": "ESMARA MEN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA MEN Flīsa apģērba komplekts vīriešiem",
+      "packageSize": "Komplekts",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       433,
+       511,
+       681,
+       981
+      ],
+      "brand": "SANITAS",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SANITAS Apsildāms virsmatracis",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": 24.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       685,
+       511,
+       932,
+       987
+      ],
+      "brand": "SENISPLAST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "29,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SENISPLAST Uz augšdelma lietojama asinsspiediena mērītāce",
+      "packageSize": "1 gab.",
+      "price": 29.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       433,
+       18,
+       940,
+       499
+      ],
+      "brand": "SANITAS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "34,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SANITAS Termosega",
+      "packageSize": "1 gab.",
+      "price": 34.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p13|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       210,
+       37,
+       423,
+       256
+      ],
+      "brand": "SANITAS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SANITAS Kāju sildītājs",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       827,
+       71,
+       939,
+       424
+      ],
+      "brand": "SENSIPLAST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SENSIPLAST Termofors",
+      "packageSize": "1 gab.",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       460,
+       646,
+       946
+      ],
+      "brand": "SANITAS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SANITAS Lokans digitālais termometrs",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       620,
+       440,
+       937,
+       981
+      ],
+      "brand": "SENSIPLAST",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SENSIPLAST Aukstā/siltā komprese",
+      "packageSize": "1 gab./kompl.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p14|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        167,
+        586,
+        467,
+        1000
+       ]
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "18,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Slēpošanas jaka bērniem",
+      "packageSize": "1 gab.",
+      "price": 18.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        641,
+        0,
+        946,
+        503
+       ]
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Ziemas cimdi",
+      "packageSize": "Pāris",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        356,
+        488,
+        946,
+        1000
+       ]
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Sporta termoveļas bikses sievietēm vai vīriešiem",
+      "packageSize": "1 gab.",
+      "price": 6.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p15|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       485,
+       107,
+       696,
+       459
+      ],
+      "brand": "YAMAHA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 34,
+      "evidence": "99 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "YAMAHA Sintezators PSR-F52",
+      "packageSize": "1 gab.",
+      "price": 99.0,
+      "regularPrice": 149.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       493,
+       459,
+       699,
+       749
+      ],
+      "brand": "CRIVIT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "29 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CRIVIT Tālskatis 20-60 x 60",
+      "packageSize": "Komplekts",
+      "price": 29.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p16|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       329,
+       21,
+       484,
+       981
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "25 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Šķērsplīniju lāzers ar statīvu PKLL 40",
+      "packageSize": "1 gab.",
+      "price": 25.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       518,
+       21,
+       943,
+       484
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ar akumulatoru darbināms skrūvgriezis 4 V PASS 4",
+      "packageSize": "Komplekts",
+      "price": 16.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       518,
+       508,
+       943,
+       975
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE LED prožektors PBBK 4",
+      "packageSize": "1 gab.",
+      "price": 8.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p17|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       68,
+       773,
+       287,
+       957
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "79,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Daudzfunkcionālas kāpnes",
+      "packageSize": "1 gab.",
+      "price": 79.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       377,
+       34,
+       617,
+       256
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "49,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ratiņi kravas transportēšanai pa trepēm",
+      "packageSize": "1 gab.",
+      "price": 49.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       377,
+       783,
+       642,
+       965
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Urbjmašīnas statīvs ar ātrās nomaiņas urbjpatronu",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       632,
+       36,
+       939,
+       485
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Muciņu un uzgriežņu atslēgu komplekts",
+      "packageSize": "Komplekts",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       660,
+       771,
+       939,
+       967
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ar akumulatoru darbināms prožektors PASL 4000",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p18|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       335,
+       21,
+       435,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "24,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Kravas transportēšanas ratiņi ar rokturi",
+      "packageSize": "1 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       588,
+       31,
+       681,
+       478
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Uzgaļu/urbju/spraudatslēgu/caurumu zāģu komplekts",
+      "packageSize": "Komplekts",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       842,
+       31,
+       943,
+       508
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Sprūdrata atslēgas un uzgaļu komplekts",
+      "packageSize": "Komplekts",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       875,
+       531,
+       939,
+       950
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "15,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Darbarīku mugursoma",
+      "packageSize": "1 gab.",
+      "price": 15.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p19|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       110,
+       537,
+       299,
+       973
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Mēbeļu pārvietošanas ritenīšu komplekts",
+      "packageSize": null,
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       290,
+       18,
+       579,
+       569
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Cirvis vai uzsitējveseris",
+      "packageSize": null,
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       300,
+       576,
+       527,
+       965
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE LED gaismeklis PALC 3",
+      "packageSize": null,
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       537,
+       580,
+       761,
+       965
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Piederumi iepakošanai",
+      "packageSize": null,
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       583,
+       18,
+       925,
+       494
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Komplekts instrumentu uzglabāšanai",
+      "packageSize": null,
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       759,
+       511,
+       942,
+       973
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Urbju uzgaļu komplekts",
+      "packageSize": "11 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p1|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       286,
+       14,
+       484,
+       322
+      ],
+      "brand": "CIEN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "39 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Air Intelligence matu fēns ar jonu tehnoloģiju un MI funkciju",
+      "packageSize": "1 gab.",
+      "price": 39.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       10,
+       714,
+       324
+      ],
+      "brand": "ESMARA / ESMARA MEN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "18 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Premium kvalitātes ādas čibas ar aitas vilnu",
+      "packageSize": "Pāris",
+      "price": 18.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       723,
+       10,
+       939,
+       323
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Premium kvalitātes ādas cimdi vai dūraiņi",
+      "packageSize": "Pāris",
+      "price": 12.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       339,
+       946,
+       644
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "25 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šķērsslīniju lāzers ar statīvu PKLL 40",
+      "packageSize": "1 gab.",
+      "price": 25.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       756,
+       655,
+       946,
+       987
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "16 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ar akumulatoru darbināms skrūvgriezis 4 V PASS 4",
+      "packageSize": "Komplekts",
+      "price": 16.0,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p20|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       256,
+       15,
+       354,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Krāsošanas instrumentu komplekts",
+      "packageSize": "Komplekts",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       400,
+       273,
+       591,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Otu komplekts",
+      "packageSize": "Komplekts",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       363,
+       493,
+       581,
+       973
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Krāsošanas rullīši",
+      "packageSize": "1 gab./kompl.",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       591,
+       39,
+       820,
+       493
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Aizsargpārsegs",
+      "packageSize": "1 gab./kompl.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       572,
+       493,
+       820,
+       973
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Celtniecības nažu komplekts",
+      "packageSize": "Komplekts",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       839,
+       39,
+       939,
+       973
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Instruments",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p21|v2-040281a9": {
    "at": "2026-12-14",
@@ -46369,7 +48695,153 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p22|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       289,
+       39,
+       436,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Lāzera mērierīce",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       436,
+       50,
+       663,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Darba bikses vīriešiem",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       436,
+       501,
+       691,
+       965
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ar akumulatoru darbināms skrūvgriezis ar nomaināmiem uzgaļiem 4 V Rapidfire 2.2",
+      "packageSize": "1 gab.",
+      "price": 11.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       684,
+       21,
+       930,
+       479
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE Ziemassvētku džemperis vīriešiem",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       684,
+       501,
+       930,
+       965
+      ],
+      "brand": "PARKSIDE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PARKSIDE LED lupas brilles",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p23|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p24|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       400,
+       642,
+       617,
+       981
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mūzikas instruments",
+      "packageSize": "1 gab.",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p25|v2-040281a9": {
    "at": "2026-12-14",
@@ -46438,7 +48910,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p26|v2-040281a9": {
    "at": "2026-12-14",
@@ -46467,7 +48939,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p27|v2-040281a9": {
    "at": "2026-12-14",
@@ -46556,7 +49028,56 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p28|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       405,
+       42,
+       651,
+       354
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Fotoaparāts bērniem",
+      "packageSize": "1 gab.",
+      "price": 19.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       797,
+       521,
+       939,
+       958
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LED digitālā tāfele zīmēšanai",
+      "packageSize": "1 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p29|v2-040281a9": {
    "at": "2026-12-14",
@@ -46625,7 +49146,125 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p2|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       138,
+       50,
+       479,
+       550,
+       0.95,
+       "39 €"
+      ],
+      "brand": "CIEN",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CIEN Air Intelligence matu fēns ar jonu tehnoloģiju un MI funkciju",
+      "packageSize": "1 gab.",
+      "price": 39.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       521,
+       229,
+       939,
+       525,
+       0.95,
+       "59,99"
+      ],
+      "brand": "CIEN",
+      "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CIEN Premium kvalitātes daudzfunkcionāla matu veidošanas ierīce",
+      "packageSize": "1 gab.",
+      "price": 59.99,
+      "regularPrice": 79.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       533,
+       513,
+       939,
+       994,
+       0.95,
+       "24,99"
+      ],
+      "brand": "CIEN",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CIEN UltraLite Pro Premium kvalitātes matu fēns",
+      "packageSize": "1 gab.",
+      "price": 24.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p30|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       52,
+       48,
+       410,
+       968
+      ],
+      "brand": "JAMARA",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "20 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JAMARA Helikopters vai kvadrokopters",
+      "packageSize": null,
+      "price": 20.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       423,
+       29,
+       944,
+       968
+      ],
+      "brand": "LUPIILU",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPIILU Mini spēļu galds",
+      "packageSize": null,
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p33|v2-040281a9": {
    "at": "2026-12-14",
@@ -46694,7 +49333,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p3|v2-040281a9": {
    "at": "2026-12-14",
@@ -46763,7 +49402,44 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p4|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       718,
+       65,
+       928,
+       286
+      ],
+      "brand": "G. BELLINI / SUDDENLY",
+      "cardName": "Lidl Plus",
+      "confidence": 0.9,
+      "discountPercent": 20,
+      "evidence": "-20%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "G. BELLINI / SUDDENLY Smaržas sievietēm vai vīriešiem",
+      "packageSize": "50–100 ml",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p5|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p6|v2-040281a9": {
    "at": "2026-12-14",
@@ -46872,7 +49548,156 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p7|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       339,
+       36,
+       433,
+       786
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Frotē dvieļi",
+      "packageSize": "4 gab. 30 x 50 cm",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       339,
+       36,
+       433,
+       786
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Frotē dvieļi",
+      "packageSize": "2 gab. 50 x 100 cm",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       339,
+       36,
+       433,
+       786
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Frotē dvieļi",
+      "packageSize": "70 x 140 cm",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       434,
+       43,
+       658,
+       494
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Paklājs vannas istabai",
+      "packageSize": "1 gab. Izmērs: 60 x 90 cm",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       434,
+       523,
+       658,
+       975
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Paklājs vannas istabai",
+      "packageSize": "1 gab. Izmērs: apm. 50 x 80 cm",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       660,
+       0,
+       944,
+       521
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Dušas aizkars",
+      "packageSize": "1 gab. Izmērs: 180 x 200 cm",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       660,
+       521,
+       944,
+       1000
+      ],
+      "brand": "LIVARNO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LIVARNO Rokas dušas komplekts",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p8|v2-040281a9": {
    "at": "2026-12-14",
@@ -46921,7 +49746,136 @@
      }
     ]
    },
-   "usedAt": "2026-12-14"
+   "usedAt": "2026-12-16"
+  },
+  "pdf:9db5c5238f06037e54a19328ea439f52038e2b289c3b9ea24fc656c4a26ec8f8:p9|v2-040281a9": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       261,
+       37,
+       388,
+       485
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Jaka",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       533,
+       37,
+       629,
+       479
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Krekls ar garām piedurknēm",
+      "packageSize": "1 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       747,
+       606,
+       965
+      ],
+      "brand": "ESMARA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Adīta kleita",
+      "packageSize": "1 gab.",
+      "price": 8.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       651,
+       258,
+       942,
+       457
+      ],
+      "brand": "ESMARA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 37,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Džinsa bikses ar platām starām sievietēm",
+      "packageSize": "1 gab.",
+      "price": 9.99,
+      "regularPrice": 15.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       617,
+       815,
+       771,
+       964
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Plānās zeķbikses",
+      "packageSize": "2 gab.",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       786,
+       815,
+       939,
+       968
+      ],
+      "brand": "ESMARA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ESMARA Aksesuāri",
+      "packageSize": "1 gab.",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
   },
   "pdf:a0562f0a4506f0d4b649a33e2c200ccee768bd48fe4b0b45c0e05c3f332b97cc:p10|v2-040281a9": {
    "at": "2026-12-03",
