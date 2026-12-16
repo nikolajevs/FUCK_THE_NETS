@@ -1,7 +1,7 @@
 {
   "source": "https://aibe.lv/akcijas/",
   "store": "aibe",
-  "updatedAt": "2026-12-16T00:23:59+00:00",
+  "updatedAt": "2026-12-16T15:25:17+00:00",
   "campaigns": [
     {
       "id": "ipasie-piedavajumi",
@@ -59,6 +59,48 @@
       "canonicalProductId": "dobeles-dzirnavnieks-gardas-kukas-maisijums-svetku-mass-450g-5ebd984c826b",
       "identityKey": "dobeles dzirnavnieks gardas kukas maisijums svetku|mass:450g",
       "packageSize": "450 g"
+    },
+    {
+      "offerId": "aibe-92443",
+      "name": "Gāzēts dzēriens Pepsi 0,5l",
+      "brand": null,
+      "price": 0.79,
+      "regularPrice": 1.25,
+      "discountPercent": 36,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Īpašie piedāvājumi",
+      "campaignId": "ipasie-piedavajumi",
+      "category": "Dzērieni",
+      "source": "https://aibe.lv/akcijas/",
+      "validFrom": null,
+      "validUntil": null,
+      "store": "aibe",
+      "image": "https://aibe.lv/wp-content/uploads/2026/12/Pepsi-05-L-1.png",
+      "canonicalProductId": "dzeriens-gazets-pepsi-volume-500ml-5f2063a4d8fd",
+      "identityKey": "dzeriens gazets pepsi|volume:500ml",
+      "packageSize": "0,5 l"
+    },
+    {
+      "offerId": "aibe-92437",
+      "name": "Gāzēts dzēriens Pepsi zero sugar, 2l",
+      "brand": null,
+      "price": 1.69,
+      "regularPrice": 2.9,
+      "discountPercent": 41,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Īpašie piedāvājumi",
+      "campaignId": "ipasie-piedavajumi",
+      "category": "Dzērieni",
+      "source": "https://aibe.lv/akcijas/",
+      "validFrom": null,
+      "validUntil": null,
+      "store": "aibe",
+      "image": "https://aibe.lv/wp-content/uploads/2026/12/4770477233572-1.png",
+      "canonicalProductId": "dzeriens-gazets-pepsi-sugar-zero-volume-2000ml-af4e559594dd",
+      "identityKey": "dzeriens gazets pepsi sugar zero|volume:2000ml",
+      "packageSize": "2 l"
     },
     {
       "offerId": "aibe-92280",
@@ -185,12 +227,33 @@
       "canonicalProductId": "galsaimnieks-kurzemes-premium-salami-sverams-svetku-9b51a9ccaf34",
       "identityKey": "galsaimnieks kurzemes premium salami sverams svetku|",
       "packageSize": ""
+    },
+    {
+      "offerId": "aibe-92431",
+      "name": "Valrieksti čaumalā, sverami",
+      "brand": null,
+      "price": 5.99,
+      "regularPrice": 6.6,
+      "discountPercent": 9,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Īpašie piedāvājumi",
+      "campaignId": "ipasie-piedavajumi",
+      "category": "Bakaleja",
+      "source": "https://aibe.lv/akcijas/",
+      "validFrom": null,
+      "validUntil": null,
+      "store": "aibe",
+      "image": "https://aibe.lv/wp-content/uploads/2026/12/4779032250627.png",
+      "canonicalProductId": "caumala-sverami-valrieksti-27ea68d22daf",
+      "identityKey": "caumala sverami valrieksti|",
+      "packageSize": ""
     }
   ],
   "reviewOffers": [],
   "summary": {
-    "offerVariants": 8,
-    "uniqueProducts": 8,
+    "offerVariants": 11,
+    "uniqueProducts": 11,
     "reviewOffers": 0,
     "catalogues": 1
   }

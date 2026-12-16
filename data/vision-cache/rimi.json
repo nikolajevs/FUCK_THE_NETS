@@ -1334,6 +1334,809 @@
    },
    "usedAt": "2026-11-29"
   },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p20|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       333,
+       230
+      ],
+      "brand": "ALMA",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 21,
+      "evidence": "1,15",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lauku piens ALMA, 3,8 - 4,2%, 1 l",
+      "packageSize": "1 l",
+      "price": 1.15,
+      "regularPrice": 1.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       0,
+       666,
+       230
+      ],
+      "brand": "BALTAIS BIO",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 22,
+      "evidence": "0,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kefirs BALTAIS BIO, 2%, 330 g",
+      "packageSize": "330 g",
+      "price": 0.85,
+      "regularPrice": 1.09,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       0,
+       1000,
+       230
+      ],
+      "brand": "Spilva",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 22,
+      "evidence": "1,09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Majonėze BROKASTU, Spilva, 250 g",
+      "packageSize": "250 g",
+      "price": 1.09,
+      "regularPrice": 1.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       230,
+       333,
+       460
+      ],
+      "brand": "Forevers",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 20,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vistas stilbinī, karsti kūpināti Forevers, 1 kg",
+      "packageSize": "1 kg",
+      "price": 6.99,
+      "regularPrice": 8.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       230,
+       666,
+       460
+      ],
+      "brand": "Ķekava",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 29,
+      "evidence": "3,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāla fileja BBQ marinādē, lēni gatavota, Ķekava, 400 g",
+      "packageSize": "400 g",
+      "price": 3.89,
+      "regularPrice": 5.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       230,
+       1000,
+       460
+      ],
+      "brand": "Ādaži",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 26,
+      "evidence": "1,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vārita desa PIENA, Ādaži, 400 g",
+      "packageSize": "400 g",
+      "price": 1.69,
+      "regularPrice": 2.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       460,
+       333,
+       690
+      ],
+      "brand": "ARVI",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 24,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vārīts titaru krūtīnās škinkis ARVI, 90 g",
+      "packageSize": "90 g",
+      "price": 1.29,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       460,
+       666,
+       690
+      ],
+      "brand": "Rigas Miesnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 20,
+      "evidence": "4,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cisini RAKVERES, Rigas Miesnieks, 900 g",
+      "packageSize": "900 g",
+      "price": 4.79,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       460,
+       1000,
+       690
+      ],
+      "brand": "Rīgas Miesnieks",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 26,
+      "evidence": "2,15",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Nageti RĪGAS MIESNIEKS, 300 g",
+      "packageSize": "300 g",
+      "price": 2.15,
+      "regularPrice": 2.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       690,
+       333,
+       920
+      ],
+      "brand": "Ādaži",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 24,
+      "evidence": "2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāla galas burgers COLLECTION Ādaži, 400 g",
+      "packageSize": "400 g",
+      "price": 2.59,
+      "regularPrice": 3.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       690,
+       666,
+       920
+      ],
+      "brand": "ONIORS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 20,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šilkes fileja ONIORS, mazsālīta, 1 kg",
+      "packageSize": "1 kg",
+      "price": 6.99,
+      "regularPrice": 8.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       690,
+       1000,
+       920
+      ],
+      "brand": "KHAN",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 26,
+      "evidence": "19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Forelu ikrī KHAN 200 g",
+      "packageSize": "200 g",
+      "price": 19.99,
+      "regularPrice": 26.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p2|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       382,
+       382,
+       482,
+       965
+      ],
+      "brand": null,
+      "cardName": "Mans Rimi",
+      "confidence": 0.9,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Ziemassvētku dekorācijām, eglīšu rotājumiem, gaismas virtenēm un dekoratīvajām eglēm",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       808,
+       268,
+       919,
+       463
+      ],
+      "brand": null,
+      "cardName": "Mans Rimi",
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "-40%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Dāvanu ietinamajam papīram, maisiņiem, kastēm un lentēm, bantēm",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       518,
+       769,
+       617,
+       968
+      ],
+      "brand": null,
+      "cardName": "Mans Rimi",
+      "confidence": 0.9,
+      "discountPercent": 40,
+      "evidence": "-40%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Svecēm un svečturiem",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p3|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       21,
+       28,
+       322,
+       357
+      ],
+      "brand": "HOME STYLING",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 40,
+      "evidence": "9,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Galdauts HOME STYLING, 3 veidi",
+      "packageSize": "1 gab.",
+      "price": 9.59,
+      "regularPrice": 15.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       21,
+       642,
+       322,
+       965
+      ],
+      "brand": "COZY HOME",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dekoratīvais spilvens COZY HOME, dažādi veidi",
+      "packageSize": "1 gab.",
+      "price": 4.99,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p4|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       61,
+       465,
+       205,
+       638
+      ],
+      "brand": "LA CUINA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pastēte LA CUINA",
+      "packageSize": "3 x 40 g",
+      "price": 2.99,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       230,
+       185,
+       377,
+       357
+      ],
+      "brand": "ARGAL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitināta desa FUET ARGAL",
+      "packageSize": "160 g",
+      "price": 2.39,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       446,
+       409,
+       585,
+       581
+      ],
+      "brand": "ARGAL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitināta desa FUET ARGAL CLASSIC",
+      "packageSize": "90 g",
+      "price": 1.99,
+      "regularPrice": 2.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       807,
+       467,
+       979
+      ],
+      "brand": "ARGAL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 22,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitināta desa ar tītaru gaļu ARGAL",
+      "packageSize": "150 g",
+      "price": 2.49,
+      "regularPrice": 3.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       632,
+       31,
+       783,
+       202
+      ],
+      "brand": "NOEL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "3,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitināta desa FUET NOEL",
+      "packageSize": "170 g",
+      "price": 3.19,
+      "regularPrice": 3.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       713,
+       523,
+       857,
+       695
+      ],
+      "brand": "CAN DURAN",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 23,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitinātu desu komplekts CAN DURAN",
+      "packageSize": "320 g",
+      "price": 9.99,
+      "regularPrice": 12.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p6|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       18,
+       671,
+       151,
+       844
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 23,
+      "evidence": "1,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Āboli MAGIC STAR",
+      "packageSize": "1 kg",
+      "price": 1.69,
+      "regularPrice": 2.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       308,
+       88,
+       446,
+       260
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Nektarini",
+      "packageSize": "1 kg",
+      "price": 3.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       748,
+       173,
+       883,
+       346
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 33,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Alpu vijolīte podiņā",
+      "packageSize": "1 gab.",
+      "price": 2.99,
+      "regularPrice": 4.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       662,
+       781,
+       797,
+       954
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 33,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Melone SNOWBALL",
+      "packageSize": "1 kg",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p7|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       18,
+       160,
+       159,
+       332
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 34,
+      "evidence": "2,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Paciprese podiņā ELLWOODI",
+      "packageSize": "1 gab.",
+      "price": 2.29,
+      "regularPrice": 3.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       28,
+       793,
+       172,
+       966
+      ],
+      "brand": "DIMDINI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,19",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Vārītas bietes DIMDINI",
+      "packageSize": "2 x 350 g",
+      "price": 1.19,
+      "regularPrice": 2.38,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       342,
+       237,
+       479,
+       411
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 34,
+      "evidence": "0,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Riekstu ķirbis",
+      "packageSize": "1 kg",
+      "price": 0.79,
+      "regularPrice": 1.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       696,
+       385,
+       834,
+       558
+      ],
+      "brand": "Rimi",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 33,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kartupeļi RIMI FIRM",
+      "packageSize": "2 kg",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
+  "pdf:498eea286ac736e9a5eebb4e20aad1117a9aed580a23ca54a4a5ee2890dbc619:p8|v2-72182680": {
+   "at": "2026-12-16",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       18,
+       349,
+       159,
+       522
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "15,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Biezpiena torte ar zemenēm",
+      "packageSize": "1,5 kg",
+      "price": 15.99,
+      "regularPrice": 19.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       353,
+       34,
+       483,
+       208
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 27,
+      "evidence": "10,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Jogurta torte",
+      "packageSize": "1,2 kg",
+      "price": 10.99,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       316,
+       621,
+       454,
+       794
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 34,
+      "evidence": "0,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ogu smalkmaizīte",
+      "packageSize": "80 g",
+      "price": 0.59,
+      "regularPrice": 0.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       507,
+       271,
+       644,
+       443
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "0,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Biezpiena maizīte ar marmelādi",
+      "packageSize": "110 g",
+      "price": 0.69,
+      "regularPrice": 0.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       636,
+       798,
+       770,
+       970
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "8,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kliņģeris SVĒTKU",
+      "packageSize": "1 kg",
+      "price": 8.99,
+      "regularPrice": 11.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       838,
+       433,
+       973,
+       606
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "11,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kliņģeris ar augļiem",
+      "packageSize": "1 kg",
+      "price": 11.99,
+      "regularPrice": 14.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-16"
+  },
   "pdf:50581e81946b27270b2e55bc41ea69717c8df1b705f37f754e57ea5ee33da104:p10|v2-72182680": {
    "at": "2026-11-29",
    "model": "gemini-3.5-flash-lite (Gemini API)",
