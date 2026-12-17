@@ -1,7 +1,7 @@
 {
   "source": "https://www.lidl.lv/c/lv-LV/akciju-bukleti/s10024390",
   "store": "lidl",
-  "updatedAt": "2026-12-16T16:37:14+00:00",
+  "updatedAt": "2026-12-17T12:06:36+00:00",
   "catalogues": [
     {
       "id": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -11,13 +11,13 @@
       "preview": "https://imgproxy.leaflets.schwarz/DdgLLPXLyLnkrGv_Ts6t4RLBZvYm_VQ94FU8rOEzATs/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMjY1YTAtMmM0ZS03OGVmLWFhZjctYWIyNjQzZmQwZTY3L3BhZ2UtMDFfMmU1NjZiMGMwZDEzZDUyNmZmYWFmOTU0Y2UxZTAwY2UucG5n.jpg",
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
-      "verifiedOffers": 220,
-      "reviewOffers": 2,
+      "verifiedOffers": 224,
+      "reviewOffers": 9,
       "complete": true,
       "parserVersion": "33fbbaf48a87",
-      "pdfVersion": "\"2407ded65707968604d670ce7e71fd0f\"",
+      "pdfVersion": "\"4098ef15e9a6d1fe69a1e9f6f7ec4903\"",
       "pageCount": 46,
-      "visionPages": 2,
+      "visionPages": 21,
       "visionComplete": false
     },
     {
@@ -79,13 +79,13 @@
       "preview": "https://imgproxy.leaflets.schwarz/JTBNhgC3ZjCp8JHhFVz97mX3L6W1QIxQUYipK5_ThNs/rs:fit:400:400:1/g:no/czM6Ly9sZWFmbGV0cy9pbWFnZXMvMDFhMThkMzEtNzlhMC03MzZmLWI4ZmQtYzUyZWIwNTFhZGM1L3BhZ2UtMDFfNTkzMmU5OTU2MmI0ZDczODkxOGNhMWFmNGFiMmY5YjgucG5n.jpg",
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
-      "verifiedOffers": 61,
-      "reviewOffers": 0,
+      "verifiedOffers": 59,
+      "reviewOffers": 2,
       "complete": true,
       "parserVersion": "33fbbaf48a87",
       "pdfVersion": "\"f0eb90102be2f021073065e18bec251e\"",
       "pageCount": 30,
-      "visionPages": 0,
+      "visionPages": 1,
       "visionComplete": false
     }
   ],
@@ -147,6 +147,40 @@
       "identityKey": "15 3m 50 limlente m mm x|"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-a82c2cfb",
+      "name": "885 Dabigais minerālūdens 1,5 l",
+      "brand": "885",
+      "packageSize": "1,5 l",
+      "price": 0.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 21,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.057,
+        0.426,
+        0.252
+      ],
+      "priceEvidence": "0,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-a82c2cfb.jpg",
+      "canonicalProductId": "885-dabigais-mineraludens-volume-1500ml-3852f092d465",
+      "identityKey": "885 dabigais mineraludens|volume:1500ml"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p30-b224fc4f",
       "name": "Aktivitāšu komplekts",
       "brand": null,
@@ -187,12 +221,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-5c28abd6",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-aee8a5b1",
       "name": "ALESTO Indijas rieksti XXL 500 g",
-      "brand": "ALESTO",
+      "brand": "Alesto",
+      "packageSize": "500 g",
       "price": 5.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -202,18 +236,32 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-5c28abd6.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.017,
+        0.094,
+        0.417,
+        0.477
+      ],
+      "discountPercent": 27,
+      "priceEvidence": "5,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-aee8a5b1.jpg",
       "canonicalProductId": "alesto-indijas-rieksti-xxl-mass-500g-fa42fcaaff4a",
-      "identityKey": "alesto indijas rieksti xxl|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "alesto indijas rieksti xxl|mass:500g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-09f8ca01",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-01e3b43d",
       "name": "ALESTO Indijas riekstu un zemesriekstu maisījums 200 g",
-      "brand": "ALESTO",
+      "brand": "Alesto",
+      "packageSize": "200 g",
       "price": 1.89,
       "regularPrice": 2.49,
-      "discountPercent": 24,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -223,11 +271,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.595,
+        0.492,
+        0.968,
+        0.725
+      ],
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-09f8ca01.png",
+      "discountPercent": 24,
+      "priceEvidence": "1,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-01e3b43d.jpg",
       "canonicalProductId": "alesto-indijas-maisijums-riekstu-un-zemesriekstu-mass-200g-5cab7c2737d5",
-      "identityKey": "alesto indijas maisijums riekstu un zemesriekstu|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "alesto indijas maisijums riekstu un zemesriekstu|mass:200g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p37-688bf01a",
@@ -274,33 +336,12 @@
       "packageSize": "200 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-3f520b43",
-      "name": "ALMA Krējuma jogurts 380 g",
-      "brand": "ALMA",
-      "price": 1.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-3f520b43.jpg",
-      "canonicalProductId": "alma-jogurts-krejuma-mass-380g-a0a538a8fc12",
-      "identityKey": "alma jogurts krejuma|mass:380g",
-      "packageSize": "380 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-4bad097f",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-3ec56daa",
       "name": "ANNAS Piparkūkas 150 g",
-      "brand": "ANNAS",
+      "brand": "Annas",
+      "packageSize": "150 g",
       "price": 1.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -310,19 +351,32 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-4bad097f.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.467,
+        0.755,
+        0.959,
+        0.933
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-3ec56daa.jpg",
       "canonicalProductId": "annas-piparkukas-mass-150g-c8a4afe3eb9f",
-      "identityKey": "annas piparkukas|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "annas piparkukas|mass:150g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-c0198754",
-      "name": "Apelsīni",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-a4187243",
+      "name": "Apelsīni 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 0.99,
       "regularPrice": 1.69,
-      "discountPercent": 41,
-      "requiresCard": false,
+      "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -331,18 +385,33 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-c0198754.jpg",
-      "canonicalProductId": "apelsini-d5b2d4d3ebb5",
-      "identityKey": "apelsini|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.528,
+        0.506,
+        0.941
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 41,
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-a4187243.jpg",
+      "canonicalProductId": "apelsini-mass-1000g-700034f1220d",
+      "identityKey": "apelsini|mass:1000g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-ae1debf6",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-002e4927",
       "name": "Apelsīni 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 1.29,
       "regularPrice": 1.69,
-      "discountPercent": 24,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -352,9 +421,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.365,
+        0.867,
+        0.683,
+        0.946
+      ],
+      "discountPercent": 24,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "apelsini-mass-1000g-700034f1220d",
-      "identityKey": "apelsini|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "apelsini|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p27-5b032eee",
@@ -397,10 +479,10 @@
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.028,
+        0.025,
         0.452,
-        0.326,
-        0.576
+        0.329,
+        0.579
       ],
       "cardName": "Lidl Plus",
       "discountPercent": 23,
@@ -474,12 +556,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-eba8ea82",
-      "name": "AVIKO Kartupeļi frī Super Long 600 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-889c42d9",
+      "name": "AVIKO Kartupeļi fri Super Long 600 g",
       "brand": "AVIKO",
+      "packageSize": "600 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -489,18 +571,30 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-eba8ea82.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.679,
+        0.716,
+        0.975,
+        0.945
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-889c42d9.jpg",
       "canonicalProductId": "aviko-fri-kartupeli-long-super-mass-600g-1c24453abcc2",
-      "identityKey": "aviko fri kartupeli long super|mass:600g",
-      "packageSize": "600 g"
+      "identityKey": "aviko fri kartupeli long super|mass:600g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-2eeca66c",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-96c25e06",
       "name": "Avokado zaļie 1 gab.",
       "brand": null,
+      "packageSize": "1 gab.",
       "price": 0.39,
-      "regularPrice": null,
-      "discountPercent": null,
+      "regularPrice": 1.39,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -510,10 +604,90 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
       "cardName": "Lidl Plus",
+      "multiBuy": "2",
+      "discountPercent": 72,
+      "priceEvidence": "0,39",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "avokado-zalie-count-1-437866e619ff",
-      "identityKey": "avokado zalie|count:1",
-      "packageSize": "1 gab."
+      "identityKey": "avokado zalie|count:1"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-f66247b4",
+      "name": "Aļņa gaļas cepamdesiņas 400 g",
+      "brand": "RGK",
+      "packageSize": "400 g",
+      "price": 4.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.159,
+        0.448,
+        0.256
+      ],
+      "priceEvidence": "4,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-f66247b4.png",
+      "canonicalProductId": "alna-cepamdesinas-galas-mass-400g-7ff1bedb63f6",
+      "identityKey": "alna cepamdesinas galas|mass:400g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-5952cc03",
+      "name": "BALTI Maizes raugs 2 x 100 g",
+      "brand": "BALTI",
+      "packageSize": "100 g",
+      "price": 0.5,
+      "regularPrice": 1.18,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 17,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.051,
+        0.287,
+        0.26
+      ],
+      "cardName": "Lidl Plus",
+      "multiBuy": "2",
+      "priceEvidence": "1 €",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-5952cc03.jpg",
+      "canonicalProductId": "2-balti-maizes-raugs-x-mass-100g-165d13e9c2b9",
+      "identityKey": "2 balti maizes raugs x|mass:100g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p1-c1137454",
@@ -535,10 +709,10 @@
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.031,
-        0.589,
-        0.333,
-        0.739
+        0.025,
+        0.588,
+        0.332,
+        0.735
       ],
       "priceEvidence": "2,69",
       "textCheck": {
@@ -550,12 +724,12 @@
       "identityKey": "balticovo detas kuti olas|count:18"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-2b5efd6f",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-d4bb83b3",
       "name": "BALTICOVO Olu baltums 500 g",
       "brand": "BALTICOVO",
+      "packageSize": "500 g",
       "price": 1.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -565,17 +739,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.69,
+        0.05,
+        0.981,
+        0.273
+      ],
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-d4bb83b3.jpg",
       "canonicalProductId": "balticovo-baltums-olu-mass-500g-303f045013e8",
-      "identityKey": "balticovo baltums olu|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "balticovo baltums olu|mass:500g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-27392363",
-      "name": "Baltie šampinjoni 400 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-45023812",
+      "name": "Baltie šampinjoni 400 g iepakojums",
       "brand": null,
+      "packageSize": "400 g",
       "price": 1.59,
       "regularPrice": 2.19,
-      "discountPercent": 27,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -585,10 +773,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-27392363.jpg",
-      "canonicalProductId": "baltie-sampinjoni-mass-400g-5460056d227b",
-      "identityKey": "baltie sampinjoni|mass:400g",
-      "packageSize": "400 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.021,
+        0.397,
+        0.363,
+        0.485
+      ],
+      "discountPercent": 27,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "baltie-iepakojums-sampinjoni-mass-400g-ee3dddd03f33",
+      "identityKey": "baltie iepakojums sampinjoni|mass:400g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p45-ff4c2bcc",
@@ -612,12 +812,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-bea268e2",
-      "name": "BARESA Olīvas Kalamata bez kauliņiem 370 ml / 160 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-5fcceb0d",
+      "name": "BARESA Olivas Kalamata bez kaulīniem 370 ml / 160 g",
       "brand": "BARESA",
+      "packageSize": "160 g, 370 ml",
       "price": 1.59,
       "regularPrice": 1.99,
-      "discountPercent": 20,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -627,18 +827,60 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-bea268e2.png",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 20,
+      "priceEvidence": "1,59",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "baresa-bez-kalamata-kauliniem-olivas-mass-160g-volume-370ml-2e74c4e5c7fc",
-      "identityKey": "baresa bez kalamata kauliniem olivas|mass:160g volume:370ml",
-      "packageSize": "160 g, 370 ml"
+      "identityKey": "baresa bez kalamata kauliniem olivas|mass:160g volume:370ml"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-40f1f561",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-0e24ff71",
+      "name": "Batoņiņi ar karameļu siera kūkas garšu 240 g",
+      "brand": "KINDER PINGUI",
+      "packageSize": "240 g",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 15,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.293,
+        0.051,
+        0.632,
+        0.265
+      ],
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-0e24ff71.jpg",
+      "canonicalProductId": "ar-batonini-garsu-karamelu-kukas-siera-mass-240g-d932c598ce8e",
+      "identityKey": "ar batonini garsu karamelu kukas siera|mass:240g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e9a1c2b4",
       "name": "BAUSKA Cāļa gaļas desa 1 kg",
       "brand": "BAUSKA",
+      "packageSize": "1 kg",
       "price": 1.45,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -648,10 +890,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-40f1f561.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.805,
+        0.483,
+        0.965,
+        0.713
+      ],
+      "priceEvidence": "1,45",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e9a1c2b4.png",
       "canonicalProductId": "bauska-cala-desa-galas-mass-1000g-65ee7f731cbe",
-      "identityKey": "bauska cala desa galas|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "bauska cala desa galas|mass:1000g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-d38bfa24",
@@ -857,12 +1112,12 @@
       "packageSize": "50 g, 55 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-09cba8dc",
-      "name": "BELBAKE Kviešu milti D 2 kg",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-fdd9e783",
+      "name": "BELBAKE Kviešu milti 550 D 2 kg",
       "brand": "BELBAKE",
+      "packageSize": "2 kg",
       "price": 1.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -872,9 +1127,52 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "belbake-d-kviesu-milti-mass-2000g-ece7a384e8be",
-      "identityKey": "belbake d kviesu milti|mass:2000g",
-      "packageSize": "2 kg"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.684,
+        0.266,
+        0.953,
+        0.493
+      ],
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-fdd9e783.jpg",
+      "canonicalProductId": "550-belbake-d-kviesu-milti-mass-2000g-b8d29458b9ec",
+      "identityKey": "550 belbake d kviesu milti|mass:2000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-e6bacc9f",
+      "name": "BELBAKE Maisijums šokolādes kūkas pagatavošanai 400 g",
+      "brand": "BELBAKE",
+      "packageSize": "400 g",
+      "price": 1.49,
+      "regularPrice": 1.89,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 35,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 21,
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "belbake-kukas-maisijums-pagatavosanai-sokolades-mass-400g-c0c46fcb831a",
+      "identityKey": "belbake kukas maisijums pagatavosanai sokolades|mass:400g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-2e949d4b",
@@ -918,27 +1216,6 @@
       "packageSize": "360 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-ace76906",
-      "name": "BELBAKE Maisījums šokolādes kūkas pagatavošanai 400 g",
-      "brand": "BELBAKE",
-      "price": 1.49,
-      "regularPrice": 1.89,
-      "discountPercent": 21,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 35,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-ace76906.png",
-      "canonicalProductId": "belbake-kukas-maisijums-pagatavosanai-sokolades-mass-400g-c0c46fcb831a",
-      "identityKey": "belbake kukas maisijums pagatavosanai sokolades|mass:400g",
-      "packageSize": "400 g"
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p21-84f0caf0",
       "name": "BELBAKE Maltas mandeles vai mandeļu skaidiņas 200 g",
       "brand": "BELBAKE",
@@ -960,12 +1237,12 @@
       "packageSize": "200 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-c1f8fda0",
-      "name": "BELBAKE Miltu maisījums picai 400 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-6266b416",
+      "name": "BELBAKE Miltu maisijums picai 400 g",
       "brand": "BELBAKE",
+      "packageSize": "400 g",
       "price": 0.69,
       "regularPrice": 0.89,
-      "discountPercent": 22,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -975,18 +1252,32 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-c1f8fda0.jpg",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.05,
+        0.01,
+        0.2,
+        0.25
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-6266b416.jpg",
       "canonicalProductId": "belbake-maisijums-miltu-picai-mass-400g-345722522bb8",
-      "identityKey": "belbake maisijums miltu picai|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "belbake maisijums miltu picai|mass:400g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-01811f05",
-      "name": "BELBAKE Miltu maisījums plānajām pankūkām 400 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-b1f10ddc",
+      "name": "BELBAKE Miltu maisijums plānajām pankūkām 400 g",
       "brand": "BELBAKE",
+      "packageSize": "400 g",
       "price": 0.79,
       "regularPrice": 0.99,
-      "discountPercent": 20,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -996,10 +1287,18 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-01811f05.png",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 20,
+      "priceEvidence": "0,79",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "belbake-maisijums-miltu-pankukam-planajam-mass-400g-2e366a289347",
-      "identityKey": "belbake maisijums miltu pankukam planajam|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "belbake maisijums miltu pankukam planajam|mass:400g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p22-231c8cd6",
@@ -1107,12 +1406,48 @@
       "packageSize": "1 kg"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-9dc0893c",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-bb35b5e3",
+      "name": "BELLAROM Kafijas pupiņas Crema Classico 1 kg",
+      "brand": "BELLAROM",
+      "packageSize": "1 kg",
+      "price": 9.99,
+      "regularPrice": 14.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 21,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.319,
+        0.503,
+        0.63,
+        0.94
+      ],
+      "cardName": "Ar Lidl Plus",
+      "discountPercent": 33,
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-bb35b5e3.jpg",
+      "canonicalProductId": "bellarom-classico-crema-kafijas-pupinas-mass-1000g-3ed5bec5f664",
+      "identityKey": "bellarom classico crema kafijas pupinas|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-92904e50",
       "name": "BIBIGO Cīsiņš kukurūzas mīklā Corn Dog 240 g",
       "brand": "BIBIGO",
+      "packageSize": "240 g",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -1122,10 +1457,21 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-9dc0893c.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.021,
+        0.508,
+        0.328,
+        0.946
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "bibigo-cisins-corn-dog-kukuruzas-mikla-mass-240g-ac0af602d083",
-      "identityKey": "bibigo cisins corn dog kukuruzas mikla|mass:240g",
-      "packageSize": "240 g"
+      "identityKey": "bibigo cisins corn dog kukuruzas mikla|mass:240g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p33-61b826f4",
@@ -1149,12 +1495,12 @@
       "packageSize": "0,33 l"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-07a8c609",
-      "name": "BONDUELLE Konservēti zirnīši vai kukurūza 545 g / 360 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-17a08cc6",
+      "name": "BONDUELLE Konservēti zirnīši vai kukurūza 545 g / 360 g vai 440 g / 390 g",
       "brand": "BONDUELLE",
+      "packageSize": "360 g, 390 g, 440 g, 545 g",
       "price": 1.29,
       "regularPrice": 1.69,
-      "discountPercent": 24,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -1164,10 +1510,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.02,
+        0.518,
+        0.344,
+        0.939
+      ],
       "cardName": "Lidl Plus",
-      "canonicalProductId": "bonduelle-konserveti-kukuruza-vai-zirnisi-mass-360g-mass-545g-75e648fd68f0",
-      "identityKey": "bonduelle konserveti kukuruza vai zirnisi|mass:360g mass:545g",
-      "packageSize": "360 g, 545 g"
+      "discountPercent": 24,
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-17a08cc6.jpg",
+      "canonicalProductId": "bonduelle-konserveti-kukuruza-vai-vai-zirnisi-mass-360g-mass-390g-mass-f668801a96a3",
+      "identityKey": "bonduelle konserveti kukuruza vai vai zirnisi|mass:360g mass:390g mass:440g mass:545g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p43-305088f2",
@@ -1190,32 +1551,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-0f1255d0",
-      "name": "Burkāni",
-      "brand": null,
-      "price": 0.29,
-      "regularPrice": 0.69,
-      "discountPercent": 58,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 10,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "canonicalProductId": "burkani-2e11897ae273",
-      "identityKey": "burkani|",
-      "packageSize": ""
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-a500427d",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-1ebf6554",
       "name": "Burkāni 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 0.29,
       "regularPrice": 0.69,
-      "discountPercent": 58,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -1225,9 +1566,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.022,
+        0.867,
+        0.339,
+        0.946
+      ],
+      "discountPercent": 58,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "burkani-mass-1000g-b37bdc1d43fa",
-      "identityKey": "burkani|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "burkani|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p39-37806680",
@@ -1250,6 +1604,41 @@
       "packageSize": "10 kg"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-fe269a08",
+      "name": "Burkāni 10 kg iepakojums",
+      "brand": null,
+      "packageSize": "10 kg",
+      "price": 0.29,
+      "regularPrice": 0.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 10,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.67,
+        0.713,
+        1.0,
+        0.946
+      ],
+      "discountPercent": 58,
+      "priceEvidence": "0,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-fe269a08.jpg",
+      "canonicalProductId": "burkani-iepakojums-mass-10000g-a80c83a3a2ce",
+      "identityKey": "burkani iepakojums|mass:10000g"
+    },
+    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p20-a487eb8b",
       "name": "CAKE ANGELS Cukura dekori",
       "brand": "CAKE ANGELS",
@@ -1270,12 +1659,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-e26afd08",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-de3e79ac",
       "name": "CHEF SELECT & YOU Kārtainā mīkla 275 g",
-      "brand": "CHEF SELECT",
+      "brand": "CHEF SELECT & YOU",
+      "packageSize": "275 g",
       "price": 1.19,
       "regularPrice": 1.59,
-      "discountPercent": 25,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -1285,18 +1674,33 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.355,
+        0.071,
+        0.668,
+        0.252
+      ],
       "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-de3e79ac.png",
       "canonicalProductId": "chef-kartaina-mikla-select-you-mass-275g-4d3273617918",
-      "identityKey": "chef kartaina mikla select you|mass:275g",
-      "packageSize": "275 g"
+      "identityKey": "chef kartaina mikla select you|mass:275g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-40b8f701",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-9059ac66",
       "name": "CHEF SELECT Krabju salāti 1 kg",
       "brand": "CHEF SELECT",
+      "packageSize": "1 kg",
       "price": 3.99,
       "regularPrice": 5.49,
-      "discountPercent": 27,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -1306,10 +1710,59 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.5,
+        0.123,
+        1.0,
+        0.489
+      ],
       "cardName": "Lidl Plus",
+      "discountPercent": 27,
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-9059ac66.png",
       "canonicalProductId": "chef-krabju-salati-select-mass-1000g-4c025d548864",
-      "identityKey": "chef krabju salati select|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "chef krabju salati select|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-8c72f2e4",
+      "name": "CHEF SELECT Rauga mīkla ar pildījumu 600 g",
+      "brand": "CHEF SELECT",
+      "packageSize": "600 g",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 17,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.263,
+        0.298,
+        0.493
+      ],
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-8c72f2e4.jpg",
+      "canonicalProductId": "ar-chef-mikla-pildijumu-rauga-select-mass-600g-2ac02b09b18a",
+      "identityKey": "ar chef mikla pildijumu rauga select|mass:600g"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p3-27d0abdf",
@@ -2055,26 +2508,6 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-fd814b1d",
-      "name": "Cālis bez ķidām",
-      "brand": null,
-      "price": 1.99,
-      "regularPrice": 3.29,
-      "discountPercent": 40,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 11,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "canonicalProductId": "bez-calis-kidam-997599a166b4",
-      "identityKey": "bez calis kidam|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p45-4602d403",
       "name": "Cālis bez ķidām",
       "brand": null,
@@ -2096,12 +2529,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-8d0ab5c1",
-      "name": "Cūkgaļas kakla karbonāde 1 kg",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e160c3b4",
+      "name": "Cālis bez ķidām 1,5–2,4 kg",
       "brand": null,
-      "price": 2.99,
-      "regularPrice": 5.99,
-      "discountPercent": 50,
+      "packageSize": "2,4 kg",
+      "price": 1.99,
+      "regularPrice": 3.29,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -2111,18 +2544,67 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-8d0ab5c1.jpg",
-      "canonicalProductId": "cukgalas-kakla-karbonade-mass-1000g-8d14a91664ba",
-      "identityKey": "cukgalas kakla karbonade|mass:1000g",
-      "packageSize": "1 kg"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.367,
+        0.731,
+        0.655,
+        0.939
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e160c3b4.jpg",
+      "canonicalProductId": "1-5-bez-calis-kidam-mass-2400g-a19dc6ba245a",
+      "identityKey": "1 5 bez calis kidam|mass:2400g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-38752f6d",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-0c9e04b0",
+      "name": "Cūkgaļas kakla karbonāde 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.99,
+      "regularPrice": 5.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 11,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.029,
+        0.73,
+        0.353,
+        0.939
+      ],
+      "discountPercent": 50,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-0c9e04b0.jpg",
+      "canonicalProductId": "cukgalas-kakla-karbonade-mass-1000g-8d14a91664ba",
+      "identityKey": "cukgalas kakla karbonade|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-a08e6cd5",
       "name": "Cūkgaļas kakla karbonāde šķēlēs 800 g",
       "brand": null,
+      "packageSize": "800 g",
       "price": 4.39,
       "regularPrice": 5.49,
-      "discountPercent": 20,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -2132,9 +2614,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.632,
+        0.383,
+        0.975,
+        0.485
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "4,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "cukgalas-kakla-karbonade-skeles-mass-800g-c9fef392c417",
-      "identityKey": "cukgalas kakla karbonade skeles|mass:800g",
-      "packageSize": "800 g"
+      "identityKey": "cukgalas kakla karbonade skeles|mass:800g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p44-d29e10f5",
@@ -2157,34 +2653,13 @@
       "packageSize": "700 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-818cd76e",
-      "name": "Dabīgais minerālūdens 1,5 l",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-82e6d343",
+      "name": "Dateles Medjoul 1 kg iepakojums",
       "brand": null,
-      "price": 0.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 21,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-818cd76e.jpg",
-      "canonicalProductId": "dabigais-mineraludens-volume-1500ml-5b2d096a7054",
-      "identityKey": "dabigais mineraludens|volume:1500ml",
-      "packageSize": "1,5 l"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-f750dffa",
-      "name": "Dateles Medjoul 1 kg",
-      "brand": null,
+      "packageSize": "1 kg",
       "price": 8.49,
       "regularPrice": 9.99,
-      "discountPercent": 15,
-      "requiresCard": false,
+      "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -2193,10 +2668,24 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-f750dffa.jpg",
-      "canonicalProductId": "dateles-medjoul-mass-1000g-ad9ac6f46009",
-      "identityKey": "dateles medjoul|mass:1000g",
-      "packageSize": "1 kg"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.326,
+        0.839,
+        0.508,
+        0.939
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 15,
+      "priceEvidence": "8,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dateles-iepakojums-medjoul-mass-1000g-6024b43e6803",
+      "identityKey": "dateles iepakojums medjoul|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p40-011875fb",
@@ -2566,26 +3055,6 @@
       "packageSize": "430 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p3-8f9c5173",
-      "name": "DELUXE Austrālijas jēra stilbs ar kaulu",
-      "brand": "DELUXE",
-      "price": 15.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 4,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "canonicalProductId": "ar-australijas-deluxe-jera-kaulu-stilbs-f90c9b8c1bac",
-      "identityKey": "ar australijas deluxe jera kaulu stilbs|",
-      "packageSize": ""
-    },
-    {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p23-4ff2343e",
       "name": "DELUXE Austrālijas jēra stilbs ar kaulu",
       "brand": "DELUXE",
@@ -2604,6 +3073,40 @@
       "canonicalProductId": "ar-australijas-deluxe-jera-kaulu-stilbs-f90c9b8c1bac",
       "identityKey": "ar australijas deluxe jera kaulu stilbs|",
       "packageSize": ""
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-140d9517",
+      "name": "DELUXE Austrālijas jēra stilbs ar kaulu 1,8-2,5 kg",
+      "brand": "DELUXE",
+      "packageSize": "2,5 kg",
+      "price": 15.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 4,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.383,
+        0.997,
+        0.485
+      ],
+      "priceEvidence": "15,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-140d9517.jpg",
+      "canonicalProductId": "1-8-ar-australijas-deluxe-jera-kaulu-stilbs-mass-2500g-dd51ea2a539a",
+      "identityKey": "1 8 ar australijas deluxe jera kaulu stilbs|mass:2500g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p16-c899d559",
@@ -2709,12 +3212,12 @@
       "packageSize": "40 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-9b59ea60",
-      "name": "DELUXE Bumbieru, vīģu un lazdu riekstu bagete",
-      "brand": "DELUXE",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-8e0046cd",
+      "name": "DELUXE Bumbieru, vīģu un lazdu riekstu bagete 400 g",
+      "brand": "Deluxe",
+      "packageSize": "400 g",
       "price": 2.24,
       "regularPrice": 2.99,
-      "discountPercent": 25,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -2724,9 +3227,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "bagete-bumbieru-deluxe-lazdu-riekstu-un-vigu-24cf32dab559",
-      "identityKey": "bagete bumbieru deluxe lazdu riekstu un vigu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.715,
+        0.299,
+        0.939,
+        0.521
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "2,24",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "bagete-bumbieru-deluxe-lazdu-riekstu-un-vigu-mass-400g-be0c6b7706c0",
+      "identityKey": "bagete bumbieru deluxe lazdu riekstu un vigu|mass:400g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p18-078275ee",
@@ -3245,12 +3762,12 @@
       "packageSize": "123 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p3-7335ccd6",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-87449c18",
       "name": "DELUXE Liellopa muguras daļas steiks Rib Eye 250 g",
       "brand": "DELUXE",
+      "packageSize": "250 g",
       "price": 13.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -3260,17 +3777,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.456,
+        0.715,
+        0.958,
+        0.943
+      ],
+      "priceEvidence": "13,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-87449c18.jpg",
       "canonicalProductId": "dalas-deluxe-eye-liellopa-muguras-rib-steiks-mass-250g-7597bf8ce8ef",
-      "identityKey": "dalas deluxe eye liellopa muguras rib steiks|mass:250g",
-      "packageSize": "250 g"
+      "identityKey": "dalas deluxe eye liellopa muguras rib steiks|mass:250g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p3-25f365bf",
-      "name": "DELUXE Liellopa muguras daļas steiks Sirloin",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-5ef330cf",
+      "name": "DELUXE Liellopa muguras daļas steiks Sirloin 200 g",
       "brand": "DELUXE",
+      "packageSize": "200 g",
       "price": 7.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -3280,18 +3811,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p3-25f365bf.jpg",
-      "canonicalProductId": "dalas-deluxe-liellopa-muguras-sirloin-steiks-18e1341e1bdc",
-      "identityKey": "dalas deluxe liellopa muguras sirloin steiks|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.038,
+        0.735,
+        0.423,
+        0.943
+      ],
+      "priceEvidence": "7,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-5ef330cf.jpg",
+      "canonicalProductId": "dalas-deluxe-liellopa-muguras-sirloin-steiks-mass-200g-86fab0f4376f",
+      "identityKey": "dalas deluxe liellopa muguras sirloin steiks|mass:200g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p3-06756180",
-      "name": "DELUXE Liellopa muguras daļas steiks Striploin",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-ad4f2d36",
+      "name": "DELUXE Liellopa muguras daļas steiks Striploin 250 g",
       "brand": "DELUXE",
+      "packageSize": "250 g",
       "price": 12.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -3301,17 +3845,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "dalas-deluxe-liellopa-muguras-steiks-striploin-ac920f1a9ab0",
-      "identityKey": "dalas deluxe liellopa muguras steiks striploin|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.6,
+        0.528,
+        0.981,
+        0.715
+      ],
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-ad4f2d36.jpg",
+      "canonicalProductId": "dalas-deluxe-liellopa-muguras-steiks-striploin-mass-250g-fc10321407e9",
+      "identityKey": "dalas deluxe liellopa muguras steiks striploin|mass:250g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-fbf6cc97",
-      "name": "DELUXE Mafins ar citronu krēmu un magonēm",
-      "brand": "DELUXE",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-d99cbd40",
+      "name": "DELUXE Mafins ar citronu krēmu un magonēm 130 g",
+      "brand": "Deluxe",
+      "packageSize": "130 g",
       "price": 1.49,
       "regularPrice": 1.99,
-      "discountPercent": 25,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -3321,9 +3879,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "ar-citronu-deluxe-kremu-mafins-magonem-un-9fb83eb78605",
-      "identityKey": "ar citronu deluxe kremu mafins magonem un|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.693,
+        0.539,
+        0.957,
+        0.716
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-citronu-deluxe-kremu-mafins-magonem-un-mass-130g-f6f04c08e97e",
+      "identityKey": "ar citronu deluxe kremu mafins magonem un|mass:130g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p13-951e5b70",
@@ -3347,12 +3919,12 @@
       "packageSize": "300 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-908c6a11",
-      "name": "DELUXE Maize ar griķiem",
-      "brand": "DELUXE",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-eb0741eb",
+      "name": "DELUXE Maize ar griķiem 500 g",
+      "brand": "Deluxe",
+      "packageSize": "500 g",
       "price": 2.24,
       "regularPrice": 2.99,
-      "discountPercent": 25,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -3362,9 +3934,24 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "ar-deluxe-grikiem-maize-f96f2673ee30",
-      "identityKey": "ar deluxe grikiem maize|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.531,
+        0.717,
+        0.997,
+        0.943
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "2,24",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-eb0741eb.jpg",
+      "canonicalProductId": "ar-deluxe-grikiem-maize-mass-500g-b3f423384efa",
+      "identityKey": "ar deluxe grikiem maize|mass:500g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p15-d85403ad",
@@ -3839,10 +4426,10 @@
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.644,
-        0.62,
-        0.963,
-        0.723
+        0.648,
+        0.617,
+        0.965,
+        0.733
       ],
       "cardName": "Lidl Plus",
       "discountPercent": 30,
@@ -3998,12 +4585,12 @@
       "packageSize": "250 ml"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-afbb1d12",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-cdaa7f44",
       "name": "DIMDIŅI Salāti Korejas gaumē 380 g",
       "brand": "DIMDIŅI",
+      "packageSize": "380 g",
       "price": 1.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -4013,17 +4600,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.667,
+        0.747,
+        0.998,
+        0.943
+      ],
+      "priceEvidence": "1,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-cdaa7f44.jpg",
       "canonicalProductId": "dimdini-gaume-korejas-salati-mass-380g-12578a465b79",
-      "identityKey": "dimdini gaume korejas salati|mass:380g",
-      "packageSize": "380 g"
+      "identityKey": "dimdini gaume korejas salati|mass:380g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-d553eca4",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-25446943",
       "name": "DIMDIŅI Štovēti kāposti 1 kg",
       "brand": "DIMDIŅI",
+      "packageSize": "1 kg",
       "price": 2.79,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -4033,10 +4634,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-d553eca4.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.747,
+        0.667,
+        0.943
+      ],
+      "priceEvidence": "2,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-25446943.jpg",
       "canonicalProductId": "dimdini-kaposti-stoveti-mass-1000g-3ea23f8e11e9",
-      "identityKey": "dimdini kaposti stoveti|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "dimdini kaposti stoveti|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p27-2614aaaf",
@@ -4060,12 +4674,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-0aa679e6",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-b28d94e8",
       "name": "DR.OETKER Četru sieru pica Feliciana 325 g",
       "brand": "DR.OETKER",
+      "packageSize": "325 g",
       "price": 2.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -4075,17 +4689,30 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.495,
+        0.975,
+        0.715
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-b28d94e8.jpg",
       "canonicalProductId": "cetru-dr-feliciana-oetker-pica-sieru-mass-325g-e5433826b0ec",
-      "identityKey": "cetru dr feliciana oetker pica sieru|mass:325g",
-      "packageSize": "325 g"
+      "identityKey": "cetru dr feliciana oetker pica sieru|mass:325g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-60867b6a",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-c5836f65",
       "name": "DULANO Delikatešu salami 150 g",
-      "brand": "DULANO",
+      "brand": "Dulano",
+      "packageSize": "150 g",
       "price": 1.35,
       "regularPrice": 1.79,
-      "discountPercent": 25,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -4095,11 +4722,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.006,
+        0.122,
+        0.565,
+        0.488
+      ],
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-60867b6a.jpg",
+      "discountPercent": 25,
+      "priceEvidence": "1,35",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-c5836f65.jpg",
       "canonicalProductId": "delikatesu-dulano-salami-mass-150g-8eb8f45937f5",
-      "identityKey": "delikatesu dulano salami|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "delikatesu dulano salami|mass:150g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-9d0df862",
@@ -4122,12 +4763,12 @@
       "packageSize": "140 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-ef876de1",
-      "name": "Dzeltenie Kartupeļi mazgāti",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-060b9aa5",
+      "name": "Dzeltenie Kartupeļi mazgāti 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 0.69,
       "regularPrice": 0.89,
-      "discountPercent": 22,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -4137,9 +4778,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "dzeltenie-kartupeli-mazgati-6454d3f03ae5",
-      "identityKey": "dzeltenie kartupeli mazgati|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.358,
+        0.713,
+        0.683,
+        0.946
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dzeltenie-kartupeli-mazgati-mass-1000g-7236dc94c8b2",
+      "identityKey": "dzeltenie kartupeli mazgati|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-ccdf7e21",
@@ -5366,32 +6021,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-37e6c834",
-      "name": "FAVORINA Piena šokolādes figūriņa 125 g",
-      "brand": "FAVORINA",
-      "price": 2.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 26,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-125g-cf74de8495c7",
-      "identityKey": "favorina figurina piena sokolades|mass:125g",
-      "packageSize": "125 g"
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p25-8a99bb47",
+      "offerId": "lidl-rotallietas-2026-p26-1a65e945",
       "name": "FAVORINA Piena šokolādes figūriņa 150 g",
       "brand": "FAVORINA",
+      "packageSize": "150 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -5401,18 +6036,25 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p25-8a99bb47.jpg",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-150g-178ee98db5d7",
-      "identityKey": "favorina figurina piena sokolades|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "favorina figurina piena sokolades|mass:150g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-6ba7757b",
+      "offerId": "lidl-rotallietas-2026-p26-d9026d93",
       "name": "FAVORINA Piena šokolādes figūriņa 60 g",
       "brand": "FAVORINA",
+      "packageSize": "60 g",
       "price": 0.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -5422,30 +6064,17 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-rotallietas-2026-p25-6ba7757b.jpg",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "favorina-figurina-piena-sokolades-mass-60g-4c3ae49c714b",
-      "identityKey": "favorina figurina piena sokolades|mass:60g",
-      "packageSize": "60 g"
-    },
-    {
-      "offerId": "lidl-rotallietas-2026-p25-aa6b1db0",
-      "name": "FAVORINA Piena šokolādes figūriņa 75 g",
-      "brand": "FAVORINA",
-      "price": 1.29,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rotaļlietas 2026",
-      "campaignId": "rotallietas-2026",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
-      "pdfPage": 26,
-      "validFrom": "2026-11-02",
-      "validUntil": "2026-12-27",
-      "store": "lidl",
-      "canonicalProductId": "favorina-figurina-piena-sokolades-mass-75g-fec9f1baa12a",
-      "identityKey": "favorina figurina piena sokolades|mass:75g",
-      "packageSize": "75 g"
+      "identityKey": "favorina figurina piena sokolades|mass:60g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p29-9b6da738",
@@ -5735,12 +6364,12 @@
       "packageSize": "125 g"
     },
     {
-      "offerId": "lidl-rotallietas-2026-p25-1b807b70",
-      "name": "FAVORINA Šokolādes figūriņas 125 g",
+      "offerId": "lidl-rotallietas-2026-p26-41761525",
+      "name": "FAVORINA Šokolādes figūrīnas dažādi veidi 125 g",
       "brand": "FAVORINA",
+      "packageSize": "125 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Rotaļlietas 2026",
@@ -5750,9 +6379,16 @@
       "validFrom": "2026-11-02",
       "validUntil": "2026-12-27",
       "store": "lidl",
-      "canonicalProductId": "favorina-figurinas-sokolades-mass-125g-66ea434e9b0b",
-      "identityKey": "favorina figurinas sokolades|mass:125g",
-      "packageSize": "125 g"
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dazadi-favorina-figurinas-sokolades-veidi-mass-125g-feed94986a38",
+      "identityKey": "dazadi favorina figurinas sokolades veidi|mass:125g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-5084369c",
@@ -5937,12 +6573,12 @@
       "packageSize": "197 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-de7173a4",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-e3cbb3d3",
       "name": "FAZER Tostermaize 500 g",
       "brand": "FAZER",
+      "packageSize": "500 g",
       "price": 1.29,
       "regularPrice": 1.68,
-      "discountPercent": 23,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -5952,17 +6588,32 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.739,
+        0.985,
+        0.951
+      ],
+      "discountPercent": 23,
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-e3cbb3d3.jpg",
       "canonicalProductId": "fazer-tostermaize-mass-500g-421cd88f8ab2",
-      "identityKey": "fazer tostermaize|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "fazer tostermaize|mass:500g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-ed6424dc",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-8985fe43",
       "name": "FERRERO Konfektes Raffaello 150 g",
-      "brand": "FERRERO",
+      "brand": "Ferrero",
+      "packageSize": "150 g",
       "price": 2.89,
       "regularPrice": 3.99,
-      "discountPercent": 28,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -5972,19 +6623,33 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.038,
+        0.518,
+        0.545,
+        0.711
+      ],
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-ed6424dc.jpg",
+      "discountPercent": 28,
+      "priceEvidence": "2,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-8985fe43.jpg",
       "canonicalProductId": "ferrero-konfektes-raffaello-mass-150g-74ae900fdac4",
-      "identityKey": "ferrero konfektes raffaello|mass:150g",
-      "packageSize": "150 g"
+      "identityKey": "ferrero konfektes raffaello|mass:150g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-5fcccfd8",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-d34a8d27",
       "name": "FILO mīkla 450 g",
       "brand": "FILO",
+      "packageSize": "450 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -5994,9 +6659,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.326,
+        0.561,
+        0.667,
+        0.715
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-d34a8d27.jpg",
       "canonicalProductId": "filo-mikla-mass-450g-6a3f1a81ffef",
-      "identityKey": "filo mikla|mass:450g",
-      "packageSize": "450 g"
+      "identityKey": "filo mikla|mass:450g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p2-7fba3148",
@@ -6181,10 +6859,10 @@
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.794,
-        0.751,
-        0.97,
-        0.943
+        0.658,
+        0.747,
+        0.975,
+        0.946
       ],
       "cardName": "Lidl Plus",
       "discountPercent": 25,
@@ -6193,6 +6871,7 @@
         "name": true,
         "price": true
       },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p1-10fdbb3f.jpg",
       "canonicalProductId": "francis-majoneze-provansas-mass-500g-663a3b04f61f",
       "identityKey": "francis majoneze provansas|mass:500g"
     },
@@ -6218,12 +6897,12 @@
       "packageSize": "1,5 l"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-284a1eb9",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-938d17e2",
       "name": "FRESHONA Marinēti šampinjoni 720 ml / 420 g",
       "brand": "FRESHONA",
+      "packageSize": "420 g, 720 ml",
       "price": 2.29,
       "regularPrice": 2.89,
-      "discountPercent": 21,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6233,10 +6912,18 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-284a1eb9.png",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "discountPercent": 21,
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "freshona-marineti-sampinjoni-mass-420g-volume-720ml-3f7bc65c194a",
-      "identityKey": "freshona marineti sampinjoni|mass:420g volume:720ml",
-      "packageSize": "420 g, 720 ml"
+      "identityKey": "freshona marineti sampinjoni|mass:420g volume:720ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p28-3650718f",
@@ -6281,12 +6968,12 @@
       "packageSize": "1 l"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-6146553a",
-      "name": "GAĻAS NAMS ĀDAŽI Cūkgaļas rulete",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-097cbf60",
+      "name": "GAĻAS NAMS ĀDAŽI Cūkgaļas rulete 1 kg",
       "brand": "GAĻAS NAMS ĀDAŽI",
+      "packageSize": "1 kg",
       "price": 5.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6296,9 +6983,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "adazi-cukgalas-galas-nams-rulete-a2351c3db7b9",
-      "identityKey": "adazi cukgalas galas nams rulete|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.335,
+        0.5,
+        0.489
+      ],
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "adazi-cukgalas-galas-nams-rulete-mass-1000g-ab2e1d02bf1a",
+      "identityKey": "adazi cukgalas galas nams rulete|mass:1000g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p17-96933185",
@@ -6381,12 +7081,12 @@
       "packageSize": "7 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-8f97ee5d",
-      "name": "GOLDEN SUN Basmati rīsi 1 kg",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-e5cb1eeb",
+      "name": "GOLDEN SUN Basmati risi 1 kg",
       "brand": "GOLDEN SUN",
+      "packageSize": "1 kg",
       "price": 2.39,
       "regularPrice": 2.99,
-      "discountPercent": 20,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6396,10 +7096,19 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "cardName": "Lidl Plus",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardName": "Ar Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "2,39",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "basmati-golden-risi-sun-mass-1000g-eadbda151dbd",
-      "identityKey": "basmati golden risi sun|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "basmati golden risi sun|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p37-348b4b27",
@@ -6505,6 +7214,42 @@
       "identityKey": "ar berniem gramata skanam|count:1"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-4df9771e",
+      "name": "Gāzēts dzēriens 0,33 l",
+      "brand": null,
+      "packageSize": "0,33 l",
+      "price": 0.5,
+      "regularPrice": 1.18,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 21,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.016,
+        0.271,
+        0.471,
+        0.485
+      ],
+      "cardName": "Ar Lidl Plus",
+      "multiBuy": "2",
+      "priceEvidence": "2 gab. 1 €",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-4df9771e.png",
+      "canonicalProductId": "dzeriens-gazets-volume-330ml-d413be6426bb",
+      "identityKey": "dzeriens gazets|volume:330ml"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p1-465c3fd9",
       "name": "Gāzēts dzēriens Coca-Cola / Fanta / Sprite 2 l",
       "brand": "Coca-Cola",
@@ -6524,10 +7269,10 @@
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.344,
+        0.333,
         0.242,
         0.695,
-        0.383
+        0.382
       ],
       "cardName": "Lidl Plus",
       "multiBuy": "2",
@@ -6562,12 +7307,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-10a2e1fb",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-03a9c5e5",
       "name": "HEINZ Tomātu kečups 875 ml",
       "brand": "HEINZ",
+      "packageSize": "875 ml",
       "price": 3.49,
-      "regularPrice": null,
-      "discountPercent": null,
+      "regularPrice": 3.99,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6577,9 +7322,17 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "heinz-kecups-tomatu-volume-875ml-a6ff806727ec",
-      "identityKey": "heinz kecups tomatu|volume:875ml",
-      "packageSize": "875 ml"
+      "identityKey": "heinz kecups tomatu|volume:875ml"
     },
     {
       "offerId": "lidl-rotallietas-2026-p23-c8a7504f",
@@ -6602,12 +7355,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-9e7afbd5",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-ea360182",
       "name": "Hurma 180 g",
       "brand": null,
+      "packageSize": "180 g",
       "price": 0.39,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6617,10 +7370,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.617,
+        0.335,
+        0.968,
+        0.489
+      ],
       "cardName": "Lidl Plus",
+      "multiBuy": "2",
+      "discountPercent": 61,
+      "priceEvidence": "0,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "hurma-mass-180g-c750bdfe5512",
-      "identityKey": "hurma|mass:180g",
-      "packageSize": "180 g"
+      "identityKey": "hurma|mass:180g"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p25-496d53d4",
@@ -6643,12 +7411,12 @@
       "packageSize": "720 g, 800 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-7733991b",
-      "name": "ITLV Zaļās olīvas 314 ml / 110 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-0f4a3fc0",
+      "name": "ITLV Zaļās olīvas ar omāru pildījumu vai ar garnelēm 314 ml / 110 g",
       "brand": "ITLV",
+      "packageSize": "110 g, 314 ml",
       "price": 1.59,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6658,9 +7426,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "itlv-olivas-zalas-mass-110g-volume-314ml-6f70c9dbfff2",
-      "identityKey": "itlv olivas zalas|mass:110g volume:314ml",
-      "packageSize": "110 g, 314 ml"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.052,
+        0.344,
+        0.259
+      ],
+      "priceEvidence": "1,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-0f4a3fc0.jpg",
+      "canonicalProductId": "ar-ar-garnelem-itlv-olivas-omaru-pildijumu-vai-zalas-mass-110g-volume-314ml-808bcd4ba37a",
+      "identityKey": "ar ar garnelem itlv olivas omaru pildijumu vai zalas|mass:110g volume:314ml"
     },
     {
       "offerId": "lidl-rotallietas-2026-p14-58cfc139",
@@ -6703,12 +7485,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-98d2f8ac",
-      "name": "KAIJA",
-      "brand": null,
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-5ca6c543",
+      "name": "KAIJA Tunča produkti dažādi veidi",
+      "brand": "KAIJA",
+      "packageSize": "",
       "price": 1.89,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6718,10 +7500,58 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-98d2f8ac.jpg",
-      "canonicalProductId": "kaija-38a65870cb65",
-      "identityKey": "kaija|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.329,
+        0.268,
+        0.677,
+        0.484
+      ],
+      "priceEvidence": "1,89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-5ca6c543.jpg",
+      "canonicalProductId": "dazadi-kaija-produkti-tunca-veidi-013078e3b0a2",
+      "identityKey": "dazadi kaija produkti tunca veidi|"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-b3e5d80a",
+      "name": "KANIA Mārrutki klasiskie vai ar saldo krējumu 185 g vai 190 g",
+      "brand": "KANIA",
+      "packageSize": "185 g, 190 g",
+      "price": 0.65,
+      "regularPrice": 0.81,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 19,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.354,
+        0.063,
+        0.677,
+        0.259
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "0,65",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-b3e5d80a.jpg",
+      "canonicalProductId": "ar-kania-klasiskie-krejumu-marrutki-saldo-vai-vai-mass-185g-mass-190g-d1d09f9de32c",
+      "identityKey": "ar kania klasiskie krejumu marrutki saldo vai vai|mass:185g mass:190g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p28-f9bed7a7",
@@ -6814,33 +7644,12 @@
       "identityKey": "kids media sintezators|count:1"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-4dd3ff62",
-      "name": "KINDER PINGUI Batoniņi 240 g",
-      "brand": "KINDER PINGUI",
-      "price": 3.99,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-4dd3ff62.png",
-      "canonicalProductId": "batonini-kinder-pingui-mass-240g-2e204d7da311",
-      "identityKey": "batonini kinder pingui|mass:240g",
-      "packageSize": "240 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-15e20bbf",
-      "name": "KOK produkti",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-83475337",
+      "name": "KOK produkti dažādi veidi",
       "brand": "KOK",
+      "packageSize": "",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6850,10 +7659,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-15e20bbf.jpg",
-      "canonicalProductId": "kok-produkti-6237ee6fb0d8",
-      "identityKey": "kok produkti|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.029,
+        0.261,
+        0.316,
+        0.484
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-83475337.jpg",
+      "canonicalProductId": "dazadi-kok-produkti-veidi-6784f15034cd",
+      "identityKey": "dazadi kok produkti veidi|"
     },
     {
       "offerId": "lidl-rotallietas-2026-p14-6ffa0b1d",
@@ -6896,12 +7718,12 @@
       "packageSize": "1 kg"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-1724f370",
-      "name": "KREKENAVOS Vārītā desa Bajorų 400 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-ee9f473c",
+      "name": "KREKENAVOS Vārītā desa Bajoru 400 g",
       "brand": "KREKENAVOS",
+      "packageSize": "400 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6911,17 +7733,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.503,
+        0.342,
+        0.943
+      ],
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-ee9f473c.jpg",
       "canonicalProductId": "bajoru-desa-krekenavos-varita-mass-400g-ffabe3cdcd4a",
-      "identityKey": "bajoru desa krekenavos varita|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "bajoru desa krekenavos varita|mass:400g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-e75875e4",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-06de8c97",
       "name": "Kruasāns XXL 100 g",
       "brand": null,
+      "packageSize": "100 g",
       "price": 0.59,
-      "regularPrice": null,
-      "discountPercent": null,
+      "regularPrice": 0.65,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -6931,70 +7767,197 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.015,
+        0.511,
+        0.299,
+        0.723
+      ],
+      "discountPercent": 10,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-06de8c97.jpg",
       "canonicalProductId": "kruasans-xxl-mass-100g-4bbca82a4eca",
-      "identityKey": "kruasans xxl|mass:100g",
-      "packageSize": "100 g"
+      "identityKey": "kruasans xxl|mass:100g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-2bb8a5a6",
-      "name": "Kviešu maizīte ar sieru 80 g",
-      "brand": null,
-      "price": 0.49,
-      "regularPrice": null,
-      "discountPercent": null,
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-9940b04c",
+      "name": "Krēmsiers Original 195 g",
+      "brand": "PHILADELPHIA",
+      "packageSize": "195 g",
+      "price": 2.29,
+      "regularPrice": 2.99,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
       "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 8,
+      "pdfPage": 15,
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "ar-kviesu-maizite-sieru-mass-80g-2e4aaf0cb768",
-      "identityKey": "ar kviesu maizite sieru|mass:80g",
-      "packageSize": "80 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.349,
+        0.283,
+        0.656,
+        0.485
+      ],
+      "discountPercent": 23,
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-9940b04c.jpg",
+      "canonicalProductId": "kremsiers-original-mass-195g-a05cb3ef9d29",
+      "identityKey": "kremsiers original|mass:195g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-82ce7420",
-      "name": "LATVIJAS MAIZNIEKS Piparkūku glazūra 90 g",
-      "brand": "LATVIJAS MAIZNIEKS",
-      "price": 1.19,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 17,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "canonicalProductId": "glazura-latvijas-maiznieks-piparkuku-mass-90g-85e8b63c5d90",
-      "identityKey": "glazura latvijas maiznieks piparkuku|mass:90g",
-      "packageSize": "90 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-f9d400a4",
-      "name": "LATVIJAS MAIZNIEKS Piparkūku mīkla ar medu un mandarīniem 500 g",
-      "brand": "LATVIJAS MAIZNIEKS",
-      "price": 3.19,
-      "regularPrice": null,
-      "discountPercent": null,
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-358a7cb0",
+      "name": "Kulinārijas biezpiens 1 kg",
+      "brand": "PILOS",
+      "packageSize": "1 kg",
+      "price": 2.59,
+      "regularPrice": 3.49,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
       "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 15,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.711,
+        0.618,
+        0.936
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 26,
+      "priceEvidence": "2,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-358a7cb0.jpg",
+      "canonicalProductId": "biezpiens-kulinarijas-mass-1000g-9f68fcf3ff84",
+      "identityKey": "biezpiens kulinarijas|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-76a37668",
+      "name": "Kviešu maizīte ar sieru 80 g",
+      "brand": null,
+      "packageSize": "80 g",
+      "price": 0.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 8,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.336,
+        0.739,
+        0.649,
+        0.95
+      ],
+      "priceEvidence": "0,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-76a37668.jpg",
+      "canonicalProductId": "ar-kviesu-maizite-sieru-mass-80g-2e4aaf0cb768",
+      "identityKey": "ar kviesu maizite sieru|mass:80g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-e323691e",
+      "name": "LATVIJAS MAIZNIEKS Piparkūku glazūra 90 g",
+      "brand": "LATVIJAS MAIZNIEKS",
+      "packageSize": "90 g",
+      "price": 1.19,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
       "pdfPage": 17,
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "cardName": "Lidl Plus",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.077,
+        0.688,
+        0.574,
+        0.951
+      ],
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-e323691e.jpg",
+      "canonicalProductId": "glazura-latvijas-maiznieks-piparkuku-mass-90g-85e8b63c5d90",
+      "identityKey": "glazura latvijas maiznieks piparkuku|mass:90g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-e77f13bf",
+      "name": "LATVIJAS MAIZNIEKS Piparkūku mīkla ar medu un mandarīniem 500 g",
+      "brand": "LATVIJAS MAIZNIEKS",
+      "packageSize": "500 g",
+      "price": 3.19,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 17,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.025,
+        0.494,
+        0.693,
+        0.715
+      ],
+      "priceEvidence": "3,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-e77f13bf.jpg",
       "canonicalProductId": "ar-latvijas-maiznieks-mandariniem-medu-mikla-piparkuku-mass-500g-15dc010b8bd2",
-      "identityKey": "ar latvijas maiznieks mandariniem medu mikla piparkuku un|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "ar latvijas maiznieks mandariniem medu mikla piparkuku un|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p2-a67181cf",
@@ -7019,12 +7982,47 @@
       "packageSize": "1 kg"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-0f80174c",
-      "name": "LAY'S MAX Kartupeļu čipsi 120 g",
-      "brand": "LAY'S MAX",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-69a2e362",
+      "name": "LAVAZZA Kafijas pupiņas Creme e Aroma 1 kg",
+      "brand": "LAVAZZA",
+      "packageSize": "1 kg",
+      "price": 15.99,
+      "regularPrice": 16.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 21,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.477,
+        0.052,
+        0.977,
+        0.26
+      ],
+      "cardName": "Ar Lidl Plus",
+      "priceEvidence": "15,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-69a2e362.jpg",
+      "canonicalProductId": "aroma-creme-e-kafijas-lavazza-pupinas-mass-1000g-50961eeccc16",
+      "identityKey": "aroma creme e kafijas lavazza pupinas|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-a06d4ea5",
+      "name": "LAY'S MAX Kartupeļu čipsi dažādi veidi 120 g",
+      "brand": "Lay's",
+      "packageSize": "120 g",
       "price": 1.45,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -7034,19 +8032,32 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-0f80174c.jpg",
-      "canonicalProductId": "cipsi-kartupelu-lay-max-s-mass-120g-71d8f1d618ca",
-      "identityKey": "cipsi kartupelu lay max s|mass:120g",
-      "packageSize": "120 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.469,
+        0.135,
+        0.966,
+        0.482
+      ],
+      "priceEvidence": "1,45",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-a06d4ea5.jpg",
+      "canonicalProductId": "cipsi-dazadi-kartupelu-lay-max-s-veidi-mass-120g-d5acfd3ea4e1",
+      "identityKey": "cipsi dazadi kartupelu lay max s veidi|mass:120g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-1ce45aa5",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-5d776dd4",
       "name": "Laša fileja ar ādu 4 x 125 g",
       "brand": null,
+      "packageSize": "125 g",
       "price": 8.29,
       "regularPrice": 10.99,
-      "discountPercent": 25,
-      "requiresCard": false,
+      "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -7055,32 +8066,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-1ce45aa5.png",
-      "canonicalProductId": "4-adu-ar-fileja-lasa-x-mass-125g-19763a2614be",
-      "identityKey": "4 adu ar fileja lasa x|mass:125g",
-      "packageSize": "125 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-43e4a9da",
-      "name": "LEAFOOD Mikrozaļumi 50 g / 25 g",
-      "brand": "LEAFOOD",
-      "price": 3.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 17,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.091,
+        0.389,
+        0.425,
+        0.485
+      ],
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-43e4a9da.jpg",
-      "canonicalProductId": "leafood-mikrozalumi-mass-25g-mass-50g-9edb5f725700",
-      "identityKey": "leafood mikrozalumi|mass:25g mass:50g",
-      "packageSize": "25 g, 50 g"
+      "discountPercent": 25,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "4-adu-ar-fileja-lasa-x-mass-125g-19763a2614be",
+      "identityKey": "4 adu ar fileja lasa x|mass:125g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p7-2eb71c4c",
@@ -7197,12 +8199,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-a6517b3f",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-c94ad662",
       "name": "Lietuvas fasēti āboli Boiken 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 1.29,
       "regularPrice": 1.99,
-      "discountPercent": 35,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -7212,18 +8214,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.664,
+        0.397,
+        0.981,
+        0.485
+      ],
+      "discountPercent": 35,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "aboli-boiken-faseti-lietuvas-mass-1000g-05195aabb10c",
-      "identityKey": "aboli boiken faseti lietuvas|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "aboli boiken faseti lietuvas|mass:1000g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-8e4c6286",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-163051e4",
       "name": "LIMPO Gāzēta limonāde Klasiskā 1,5 l",
       "brand": "LIMPO",
+      "packageSize": "1,5 l",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": true,
+      "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -7232,10 +8247,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "cardName": "Lidl Plus",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.011,
+        0.503,
+        0.311,
+        0.94
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-163051e4.jpg",
       "canonicalProductId": "gazeta-klasiska-limonade-limpo-volume-1500ml-2c8cfb39f08f",
-      "identityKey": "gazeta klasiska limonade limpo|volume:1500ml",
-      "packageSize": "1,5 l"
+      "identityKey": "gazeta klasiska limonade limpo|volume:1500ml"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p7-433cf510",
@@ -7994,12 +9022,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-25aea4bc",
-      "name": "MAMMA Biezpiena- banānu pankūkas 200 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-c22f0b23",
+      "name": "MAMMA Biezpiena-banānu pankūkas 200 g",
       "brand": "MAMMA",
+      "packageSize": "200 g",
       "price": 1.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8009,53 +9037,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-25aea4bc.jpg",
-      "canonicalProductId": "bananu-biezpiena-mamma-pankukas-mass-200g-23f11b221ab3",
-      "identityKey": "bananu biezpiena mamma pankukas|mass:200g",
-      "packageSize": "200 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p1-d37cceee",
-      "name": "Mandarīni 1 kg",
-      "brand": null,
-      "packageSize": "1 kg",
-      "price": 1.29,
-      "regularPrice": 2.39,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
       "visionConfidence": 0.95,
       "cardBox": [
-        0.783,
-        0.238,
-        0.973,
-        0.392
+        0.686,
+        0.289,
+        0.977,
+        0.483
       ],
-      "cardName": "Lidl Plus",
-      "discountPercent": 46,
-      "priceEvidence": "1,29",
+      "priceEvidence": "1,99",
       "textCheck": {
         "name": true,
         "price": true
       },
-      "canonicalProductId": "mandarini-mass-1000g-1ab6393fb131",
-      "identityKey": "mandarini|mass:1000g"
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-c22f0b23.jpg",
+      "canonicalProductId": "bananu-biezpiena-mamma-pankukas-mass-200g-23f11b221ab3",
+      "identityKey": "bananu biezpiena mamma pankukas|mass:200g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-85092c81",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-c4096901",
       "name": "Mango 1 gab.",
       "brand": null,
+      "packageSize": "1 gab.",
       "price": 1.22,
       "regularPrice": 1.99,
-      "discountPercent": 39,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8065,31 +9071,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.299,
+        0.526,
+        0.486,
+        0.739
+      ],
       "cardName": "Lidl Plus",
+      "multiBuy": "2",
+      "discountPercent": 39,
+      "priceEvidence": "1,22",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "mango-count-1-0df074898717",
-      "identityKey": "mango|count:1",
-      "packageSize": "1 gab."
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-0c5e1881",
-      "name": "MARIBEL produkti",
-      "brand": "MARIBEL",
-      "price": 0.65,
-      "regularPrice": 0.81,
-      "discountPercent": 20,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 19,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-0c5e1881.jpg",
-      "canonicalProductId": "maribel-produkti-7158dbb4e506",
-      "identityKey": "maribel produkti|",
-      "packageSize": ""
+      "identityKey": "mango|count:1"
     },
     {
       "offerId": "lidl-rotallietas-2026-p14-edda7488",
@@ -8160,9 +9160,9 @@
       "visionConfidence": 0.95,
       "cardBox": [
         0.462,
-        0.747,
-        0.679,
-        0.942
+        0.737,
+        0.683,
+        0.946
       ],
       "cardName": "Lidl Plus",
       "multiBuy": "2",
@@ -8209,13 +9209,13 @@
       "identityKey": "maks mexx|count:1"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-12c1fffe",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-92b099f5",
       "name": "MILBONA Siers Mini Mozzarella 125 g",
       "brand": "MILBONA",
+      "packageSize": "125 g",
       "price": 0.95,
       "regularPrice": 1.39,
-      "discountPercent": 32,
-      "requiresCard": false,
+      "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
       "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
@@ -8224,17 +9224,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.576,
+        0.389,
+        0.952,
+        0.48
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 32,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "milbona-mini-mozzarella-siers-mass-125g-75cf500b6b31",
-      "identityKey": "milbona mini mozzarella siers|mass:125g",
-      "packageSize": "125 g"
+      "identityKey": "milbona mini mozzarella siers|mass:125g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-09df48b5",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-80d27b42",
       "name": "Mini pārlocītā pica Margherita 110 g",
       "brand": null,
+      "packageSize": "110 g",
       "price": 1.19,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8244,10 +9258,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-09df48b5.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.015,
+        0.739,
+        0.335,
+        0.95
+      ],
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-80d27b42.jpg",
       "canonicalProductId": "margherita-mini-parlocita-pica-mass-110g-9976bdbf8936",
-      "identityKey": "margherita mini parlocita pica|mass:110g",
-      "packageSize": "110 g"
+      "identityKey": "margherita mini parlocita pica|mass:110g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p22-4a54a1e6",
@@ -8385,12 +9412,12 @@
       "identityKey": "instruments muzikas|count:1"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-381a6fdb",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-03f19bfd",
       "name": "NAUTICA Atlantijas laša fileja 170 g",
-      "brand": "NAUTICA",
+      "brand": "Nautica",
+      "packageSize": "170 g",
       "price": 2.99,
       "regularPrice": 3.99,
-      "discountPercent": 25,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8400,11 +9427,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.567,
+        0.026,
+        0.965,
+        0.487
+      ],
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-381a6fdb.png",
+      "discountPercent": 25,
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-03f19bfd.jpg",
       "canonicalProductId": "atlantijas-fileja-lasa-nautica-mass-170g-efba9cd9299d",
-      "identityKey": "atlantijas fileja lasa nautica|mass:170g",
-      "packageSize": "170 g"
+      "identityKey": "atlantijas fileja lasa nautica|mass:170g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p42-d1d4484e",
@@ -8493,12 +9534,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-2fd0b079",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-ae42cabf",
       "name": "NOWACO Baltkāju garneles ķiploku sviesta mērcē 240 g",
       "brand": "NOWACO",
+      "packageSize": "240 g",
       "price": 4.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8508,18 +9549,30 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-2fd0b079.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.354,
+        0.712,
+        0.667,
+        0.95
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-ae42cabf.jpg",
       "canonicalProductId": "baltkaju-garneles-kiploku-merce-nowaco-sviesta-mass-240g-ac7487cf4f2a",
-      "identityKey": "baltkaju garneles kiploku merce nowaco sviesta|mass:240g",
-      "packageSize": "240 g"
+      "identityKey": "baltkaju garneles kiploku merce nowaco sviesta|mass:240g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-9f5a0e9e",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-e02809e2",
       "name": "NOWACO EXCLUSIVE Siļķu filejas bez ādas Matjes 320 g",
-      "brand": "NOWACO EXCLUSIVE",
+      "brand": "NOWACO",
+      "packageSize": "320 g",
       "price": 6.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8529,18 +9582,30 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-9f5a0e9e.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.014,
+        0.119,
+        0.441,
+        0.485
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-e02809e2.jpg",
       "canonicalProductId": "adas-bez-exclusive-filejas-matjes-nowaco-silku-mass-320g-7a6031c080a1",
-      "identityKey": "adas bez exclusive filejas matjes nowaco silku|mass:320g",
-      "packageSize": "320 g"
+      "identityKey": "adas bez exclusive filejas matjes nowaco silku|mass:320g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-fa2c85da",
-      "name": "OCEAN SEA Aļaskas mintaja fileja",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-d68cc545",
+      "name": "OCEAN SEA Aļaskas mintaja fileja 500 g",
       "brand": "OCEAN SEA",
+      "packageSize": "500 g",
       "price": 2.59,
       "regularPrice": 3.49,
-      "discountPercent": 26,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8550,10 +9615,24 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.462,
+        0.053,
+        0.982,
+        0.484
+      ],
       "cardName": "Lidl Plus",
-      "canonicalProductId": "alaskas-fileja-mintaja-ocean-sea-901ba201d42c",
-      "identityKey": "alaskas fileja mintaja ocean sea|",
-      "packageSize": ""
+      "discountPercent": 26,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-d68cc545.jpg",
+      "canonicalProductId": "alaskas-fileja-mintaja-ocean-sea-mass-500g-2d8540878678",
+      "identityKey": "alaskas fileja mintaja ocean sea|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p2-3cf199ed",
@@ -8598,12 +9677,12 @@
       "packageSize": "1 l"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-40e296b3",
-      "name": "Paipalu olas",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-10b31a9b",
+      "name": "Paipalu olas 30 gab.",
       "brand": null,
+      "packageSize": "30 gab.",
       "price": 2.29,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -8613,10 +9692,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-40e296b3.png",
-      "canonicalProductId": "olas-paipalu-5ec4359b2756",
-      "identityKey": "olas paipalu|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.513,
+        0.613,
+        0.715
+      ],
+      "priceEvidence": "2,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-10b31a9b.jpg",
+      "canonicalProductId": "olas-paipalu-count-30-b7e5a8ad0fcb",
+      "identityKey": "olas paipalu|count:30"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p28-f0a4c9c8",
@@ -9624,26 +10716,6 @@
       "packageSize": "300 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-c535aecc",
-      "name": "PHILADELPHIA Krēmsiers 195 g",
-      "brand": "PHILADELPHIA",
-      "price": 2.29,
-      "regularPrice": 2.99,
-      "discountPercent": 23,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "canonicalProductId": "kremsiers-philadelphia-mass-195g-057bcdab39d2",
-      "identityKey": "kremsiers philadelphia|mass:195g",
-      "packageSize": "195 g"
-    },
-    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p36-f3108750",
       "name": "PIKOK Karsti kūpināti cāļu spārniņi 300 g",
       "brand": "PIKOK",
@@ -9664,12 +10736,12 @@
       "packageSize": "300 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-7d146647",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e79e99e0",
       "name": "PILOS Dzeramais jogurts 1 kg",
       "brand": "PILOS",
+      "packageSize": "1 kg",
       "price": 0.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -9679,10 +10751,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-7d146647.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.364,
+        0.282,
+        0.682,
+        0.493
+      ],
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-e79e99e0.jpg",
       "canonicalProductId": "dzeramais-jogurts-pilos-mass-1000g-2f1b5f510993",
-      "identityKey": "dzeramais jogurts pilos|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "dzeramais jogurts pilos|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p2-673cd94a",
@@ -9706,12 +10791,12 @@
       "packageSize": "360 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-c9b925da",
-      "name": "PILOS Kefīrs 1 kg",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-95a417c1",
+      "name": "PILOS Kefirs 2% 1 kg",
       "brand": "PILOS",
+      "packageSize": "1 kg",
       "price": 0.75,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -9721,52 +10806,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-c9b925da.png",
-      "canonicalProductId": "kefirs-pilos-mass-1000g-cc314297c18e",
-      "identityKey": "kefirs pilos|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-3adc9224",
-      "name": "PILOS Kulinārijas biezpiens 1 kg",
-      "brand": "PILOS",
-      "price": 2.59,
-      "regularPrice": 3.49,
-      "discountPercent": 26,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "canonicalProductId": "biezpiens-kulinarijas-pilos-mass-1000g-60ffe2c11cb7",
-      "identityKey": "biezpiens kulinarijas pilos|mass:1000g",
-      "packageSize": "1 kg"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-47740f0e",
-      "name": "PILOS Piens 1 l",
-      "brand": "PILOS",
-      "price": 0.52,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 11,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-47740f0e.jpg",
-      "canonicalProductId": "piens-pilos-volume-1000ml-aae86542b4b2",
-      "identityKey": "piens pilos|volume:1000ml",
-      "packageSize": "1 l"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.345,
+        0.042,
+        0.617,
+        0.268
+      ],
+      "priceEvidence": "0,75",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-95a417c1.jpg",
+      "canonicalProductId": "2-kefirs-pilos-mass-1000g-6162123ea862",
+      "identityKey": "2 kefirs pilos|mass:1000g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-8ffaa437",
@@ -9790,12 +10846,12 @@
       "packageSize": "1 l"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-c8839c3d",
-      "name": "PILOS Pilnpiena biezpiens XXL 1200 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-1117a72e",
+      "name": "PILOS Piens 2% 1 l",
       "brand": "PILOS",
-      "price": 4.29,
+      "packageSize": "1 l",
+      "price": 0.52,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -9805,10 +10861,58 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-c8839c3d.jpg",
-      "canonicalProductId": "biezpiens-pilnpiena-pilos-xxl-mass-1200g-3eb10c9c272b",
-      "identityKey": "biezpiens pilnpiena pilos xxl|mass:1200g",
-      "packageSize": "1200 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.043,
+        0.293,
+        0.268
+      ],
+      "priceEvidence": "0,52",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-1117a72e.jpg",
+      "canonicalProductId": "2-piens-pilos-volume-1000ml-93b07ddf39de",
+      "identityKey": "2 piens pilos|volume:1000ml"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-74d584fa",
+      "name": "PILOS Pilnpiena biezpiens XXL 9% 1200 g",
+      "brand": "PILOS",
+      "packageSize": "1200 g",
+      "price": 4.29,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 11,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.032,
+        0.269,
+        0.363,
+        0.479
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "4,29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-74d584fa.jpg",
+      "canonicalProductId": "9-biezpiens-pilnpiena-pilos-xxl-mass-1200g-044e122e0bbc",
+      "identityKey": "9 biezpiens pilnpiena pilos xxl|mass:1200g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-4eb3e988",
@@ -9871,27 +10975,6 @@
       "canonicalProductId": "mini-mozzarella-pilos-siers-mass-150g-mass-285g-987578014dad",
       "identityKey": "mini mozzarella pilos siers|mass:150g mass:285g",
       "packageSize": "150 g, 285 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-93c5c050",
-      "name": "PILOS Siers Salami 300 g",
-      "brand": "PILOS",
-      "price": 2.59,
-      "regularPrice": 3.29,
-      "discountPercent": 21,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-93c5c050.png",
-      "canonicalProductId": "pilos-salami-siers-mass-300g-278e0a09589c",
-      "identityKey": "pilos salami siers|mass:300g",
-      "packageSize": "300 g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p2-a9a540d7",
@@ -10096,27 +11179,6 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-069ba6dc",
-      "name": "RGK Aļņa gaļas cepamdesiņas 400 g",
-      "brand": "RGK",
-      "price": 4.49,
-      "regularPrice": null,
-      "discountPercent": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-069ba6dc.jpg",
-      "canonicalProductId": "alna-cepamdesinas-galas-rgk-mass-400g-203395b94818",
-      "identityKey": "alna cepamdesinas galas rgk|mass:400g",
-      "packageSize": "400 g"
-    },
-    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p25-08fcc152",
       "name": "Rotaļu mūzikas instrumentu komplekts",
       "brand": null,
@@ -10247,12 +11309,12 @@
       "packageSize": "250 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-86bba8f7",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-d3251045",
       "name": "Saldēta zoss 1 kg",
       "brand": null,
+      "packageSize": "1 kg",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10262,9 +11324,52 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.1,
+        0.711,
+        0.399,
+        0.939
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "saldeta-zoss-mass-1000g-b670045f4e1f",
-      "identityKey": "saldeta zoss|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "saldeta zoss|mass:1000g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p6-c8f11ba5",
+      "name": "Salāti lapu",
+      "brand": null,
+      "packageSize": "",
+      "price": 0.99,
+      "regularPrice": 1.39,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 6,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardName": "Lidl Plus",
+      "discountPercent": 29,
+      "priceEvidence": "0,99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "lapu-salati-74934f847f8c",
+      "identityKey": "lapu salati|"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p12-05f9135f",
@@ -10403,12 +11508,12 @@
       "identityKey": "sanitas termosega|count:1"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-f5abe738",
-      "name": "Sarkanās bietes, vārītas 500 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-d6bc509e",
+      "name": "Sarkanās bietes, vārītas 500 g iepakojums",
       "brand": null,
+      "packageSize": "500 g",
       "price": 0.59,
       "regularPrice": 0.79,
-      "discountPercent": 25,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10418,10 +11523,24 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-f5abe738.jpg",
-      "canonicalProductId": "bietes-sarkanas-varitas-mass-500g-8e37410d49ab",
-      "identityKey": "bietes sarkanas varitas|mass:500g",
-      "packageSize": "500 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.0,
+        0.713,
+        0.377,
+        0.946
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-d6bc509e.jpg",
+      "canonicalProductId": "bietes-iepakojums-sarkanas-varitas-mass-500g-2971ed8fe7ab",
+      "identityKey": "bietes iepakojums sarkanas varitas|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p45-e9409a3f",
@@ -10566,12 +11685,48 @@
       "packageSize": "40 gab."
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-5b18c1d8",
-      "name": "SIERŠTELLE Siers Ziema 310 g",
-      "brand": "SIERŠTELLE",
-      "price": 4.39,
-      "regularPrice": null,
-      "discountPercent": null,
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-e2a5b0cb",
+      "name": "Siers Atleet Cheddar 250 g",
+      "brand": "VALIO",
+      "packageSize": "250 g",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 15,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.285,
+        0.344,
+        0.487
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 33,
+      "priceEvidence": "1,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-e2a5b0cb.jpg",
+      "canonicalProductId": "atleet-cheddar-siers-mass-250g-1105b2c006c2",
+      "identityKey": "atleet cheddar siers|mass:250g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-a3351b9f",
+      "name": "Siers Salami šķēlēs 300 g",
+      "brand": "PILOS",
+      "packageSize": "300 g",
+      "price": 2.59,
+      "regularPrice": 3.29,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10581,10 +11736,58 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-5b18c1d8.jpg",
-      "canonicalProductId": "siers-sierstelle-ziema-mass-310g-6314eb10ceac",
-      "identityKey": "siers sierstelle ziema|mass:310g",
-      "packageSize": "310 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.639,
+        0.075,
+        0.978,
+        0.262
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "2,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-a3351b9f.jpg",
+      "canonicalProductId": "salami-siers-skeles-mass-300g-85816bcddb62",
+      "identityKey": "salami siers skeles|mass:300g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-d9f8ed5a",
+      "name": "Siers Ziema šķēlēs 310 g",
+      "brand": "SIERŠTELLE",
+      "packageSize": "310 g",
+      "price": 4.39,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 15,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.672,
+        0.271,
+        0.988,
+        0.485
+      ],
+      "priceEvidence": "4,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-d9f8ed5a.jpg",
+      "canonicalProductId": "siers-skeles-ziema-mass-310g-74457b1c936b",
+      "identityKey": "siers skeles ziema|mass:310g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p37-cc216851",
@@ -10779,12 +11982,12 @@
       "packageSize": "280 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-e843f17b",
-      "name": "SPILVA Mērces",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-f060ac97",
+      "name": "SPILVA Mērces dažādi veidi",
       "brand": "SPILVA",
+      "packageSize": "",
       "price": 1.39,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10794,17 +11997,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "merces-spilva-827fd51fc371",
-      "identityKey": "merces spilva|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.354,
+        0.527,
+        0.613,
+        0.938
+      ],
+      "priceEvidence": "1,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-f060ac97.jpg",
+      "canonicalProductId": "dazadi-merces-spilva-veidi-ed7b26ed4a35",
+      "identityKey": "dazadi merces spilva veidi|"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-eba112ef",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-cf2bab42",
       "name": "SPILVA Sinepes Klasiskās 220 g",
       "brand": "SPILVA",
+      "packageSize": "220 g",
       "price": 1.35,
       "regularPrice": 1.69,
-      "discountPercent": 20,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10814,11 +12031,25 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p34-eba112ef.jpg",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.25,
+        0.01,
+        0.35,
+        0.25
+      ],
+      "cardName": "Ar Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "1,35",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
       "canonicalProductId": "klasiskas-sinepes-spilva-mass-220g-8a4e32781cf0",
-      "identityKey": "klasiskas sinepes spilva|mass:220g",
-      "packageSize": "220 g"
+      "identityKey": "klasiskas sinepes spilva|mass:220g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p37-4fe7c11b",
@@ -10881,12 +12112,12 @@
       "packageSize": "300 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-da9c168c",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-28c7572f",
       "name": "SUDRABLĪNIS Dabīgie foreļu ikri 200 g",
-      "brand": "SUDRABLĪNIS",
+      "brand": "Sudrablīnis",
+      "packageSize": "200 g",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10896,18 +12127,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-da9c168c.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.061,
+        0.528,
+        0.518,
+        0.714
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-28c7572f.jpg",
       "canonicalProductId": "dabigie-forelu-ikri-sudrablinis-mass-200g-7f8ada6c2c10",
-      "identityKey": "dabigie forelu ikri sudrablinis|mass:200g",
-      "packageSize": "200 g"
+      "identityKey": "dabigie forelu ikri sudrablinis|mass:200g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-dee0ab79",
-      "name": "SUN Dzirkstošs tējas dzēriens 750 ml",
-      "brand": "SUN",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-d0fa0a1e",
+      "name": "SUN 365 Dzirkstošs tējas dzēriens 750 ml",
+      "brand": "SUN 365",
+      "packageSize": "750 ml",
       "price": 4.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10917,10 +12161,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-dee0ab79.jpg",
-      "canonicalProductId": "dzeriens-dzirkstoss-sun-tejas-volume-750ml-0c2eeed58851",
-      "identityKey": "dzeriens dzirkstoss sun tejas|volume:750ml",
-      "packageSize": "750 ml"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.471,
+        0.283,
+        0.97,
+        0.483
+      ],
+      "priceEvidence": "4,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p21-d0fa0a1e.jpg",
+      "canonicalProductId": "365-dzeriens-dzirkstoss-sun-tejas-volume-750ml-d70765c05f12",
+      "identityKey": "365 dzeriens dzirkstoss sun tejas|volume:750ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p41-0637a89e",
@@ -10963,12 +12220,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-c9717a84",
-      "name": "Svaigs lasis",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-d9fb8431",
+      "name": "Svaigs lasis 1–2 kg",
       "brand": null,
+      "packageSize": "2 kg",
       "price": 8.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10978,17 +12235,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "lasis-svaigs-b5c65deecf16",
-      "identityKey": "lasis svaigs|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.669,
+        0.731,
+        0.981,
+        0.939
+      ],
+      "priceEvidence": "8,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-d9fb8431.jpg",
+      "canonicalProductId": "1-lasis-svaigs-mass-2000g-57277a0dfc67",
+      "identityKey": "1 lasis svaigs|mass:2000g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-71d73b72",
-      "name": "SVEIKS Majonēze 250 ml",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-1e5addc0",
+      "name": "SVEIKS Majonēze dažādi veidi 250 ml",
       "brand": "SVEIKS",
+      "packageSize": "250 ml",
       "price": 0.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -10998,10 +12269,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p18-71d73b72.jpg",
-      "canonicalProductId": "majoneze-sveiks-volume-250ml-749ec8c56ef2",
-      "identityKey": "majoneze sveiks|volume:250ml",
-      "packageSize": "250 ml"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.69,
+        0.268,
+        0.975,
+        0.484
+      ],
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-1e5addc0.jpg",
+      "canonicalProductId": "dazadi-majoneze-sveiks-veidi-volume-250ml-1defddc3b082",
+      "identityKey": "dazadi majoneze sveiks veidi|volume:250ml"
     },
     {
       "offerId": "lidl-edienu-idejas-ziemassvetkiem-2026-p34-2b666e71",
@@ -11024,12 +12308,12 @@
       "packageSize": "750 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-9afcd134",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-c2cb2a01",
       "name": "SWEET CORNER Želejkonfektes Cola 300 g",
-      "brand": "SWEET CORNER",
+      "brand": "Sweet Corner",
+      "packageSize": "300 g",
       "price": 1.19,
       "regularPrice": 1.49,
-      "discountPercent": 20,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11039,10 +12323,24 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-9afcd134.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.99,
+      "cardBox": [
+        0.029,
+        0.749,
+        0.452,
+        0.938
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p20-c2cb2a01.jpg",
       "canonicalProductId": "cola-corner-sweet-zelejkonfektes-mass-300g-100779916f60",
-      "identityKey": "cola corner sweet zelejkonfektes|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "cola corner sweet zelejkonfektes|mass:300g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p37-3954dd3f",
@@ -11103,12 +12401,12 @@
       "store": "lidl",
       "priceSource": "vision",
       "visionModel": "gemini-3.5-flash-lite (Gemini API)",
-      "visionConfidence": 0.9,
+      "visionConfidence": 0.95,
       "cardBox": [
-        0.524,
-        0.638,
-        0.971,
-        0.944
+        0.523,
+        0.636,
+        0.969,
+        0.94
       ],
       "cardName": "Lidl Plus",
       "priceEvidence": "14,99",
@@ -11121,12 +12419,12 @@
       "identityKey": "0 9 adu ar atlantijas fileja lasa salita|mass:1400g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-d0e810b0",
-      "name": "Sēklu un graudu maize",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p9-cc79cdc4",
+      "name": "Sēklu un graudu maize 400 g",
       "brand": null,
+      "packageSize": "400 g",
       "price": 2.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11136,18 +12434,30 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-d0e810b0.jpg",
-      "canonicalProductId": "graudu-maize-seklu-un-e1bec55495ca",
-      "identityKey": "graudu maize seklu un|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.005,
+        0.717,
+        0.499,
+        0.943
+      ],
+      "priceEvidence": "2,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "graudu-maize-seklu-un-mass-400g-226bf276c28c",
+      "identityKey": "graudu maize seklu un|mass:400g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-ac42f7d2",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-5a38ccdd",
       "name": "TASTINO Baltmaize šķēlēs 300 g",
       "brand": "TASTINO",
+      "packageSize": "300 g",
       "price": 0.31,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11157,17 +12467,31 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.367,
+        0.513,
+        0.684,
+        0.714
+      ],
+      "priceEvidence": "0,31",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-5a38ccdd.jpg",
       "canonicalProductId": "baltmaize-skeles-tastino-mass-300g-9b1f76a284d2",
-      "identityKey": "baltmaize skeles tastino|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "baltmaize skeles tastino|mass:300g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-67007135",
-      "name": "TASTINO Rudzu maize 375 g",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-58492f3f",
+      "name": "TASTINO Rudzu maize šķēlēs 375 g",
       "brand": "TASTINO",
+      "packageSize": "375 g",
       "price": 0.45,
       "regularPrice": 0.59,
-      "discountPercent": 24,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11177,9 +12501,59 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "maize-rudzu-tastino-mass-375g-11c9e3eaa8e6",
-      "identityKey": "maize rudzu tastino|mass:375g",
-      "packageSize": "375 g"
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.521,
+        0.985,
+        0.733
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "0,45",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-58492f3f.jpg",
+      "canonicalProductId": "maize-rudzu-skeles-tastino-mass-375g-c80e681abe06",
+      "identityKey": "maize rudzu skeles tastino|mass:375g"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-96122ad6",
+      "name": "Titara kāju maltā gaļa 500 g",
+      "brand": null,
+      "packageSize": "500 g",
+      "price": 2.39,
+      "regularPrice": 3.09,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 5,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.036,
+        0.377,
+        0.464,
+        0.479
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 23,
+      "priceEvidence": "2,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "gala-kaju-malta-titara-mass-500g-817d9f54ea7b",
+      "identityKey": "gala kaju malta titara|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p39-572c97da",
@@ -11303,28 +12677,6 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-27fa21ae",
-      "name": "Tītara kāju maltā gaļa 500 g",
-      "brand": null,
-      "price": 2.39,
-      "regularPrice": 3.09,
-      "discountPercent": 23,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 5,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p4-27fa21ae.jpg",
-      "canonicalProductId": "gala-kaju-malta-titara-mass-500g-817d9f54ea7b",
-      "identityKey": "gala kaju malta titara|mass:500g",
-      "packageSize": "500 g"
-    },
-    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p43-cafd51d7",
       "name": "Tītara stilbiņi",
       "brand": null,
@@ -11346,34 +12698,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-264e6f25",
-      "name": "VALIO Siers Atleet Cheddar 250 g",
-      "brand": "VALIO",
-      "price": 1.99,
-      "regularPrice": 2.99,
-      "discountPercent": 33,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 15,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-264e6f25.jpg",
-      "canonicalProductId": "atleet-cheddar-siers-valio-mass-250g-e4d8d20e5e2f",
-      "identityKey": "atleet cheddar siers valio|mass:250g",
-      "packageSize": "250 g"
-    },
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-8a561a07",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-d1106c68",
       "name": "VALMIERA Skābais krējums 450 g",
       "brand": "VALMIERA",
-      "price": 1.49,
+      "price": 1.39,
       "regularPrice": 1.99,
-      "discountPercent": 25,
+      "discountPercent": 30,
       "requiresCard": true,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11384,7 +12714,7 @@
       "validUntil": "2026-12-20",
       "store": "lidl",
       "cardName": "Lidl Plus",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-8a561a07.jpg",
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p35-d1106c68.jpg",
       "canonicalProductId": "krejums-skabais-valmiera-mass-450g-dfb91825dcfc",
       "identityKey": "krejums skabais valmiera|mass:450g",
       "packageSize": "450 g"
@@ -11411,12 +12741,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-ff7df63b",
-      "name": "VENTSPILS GAĻA Vītināts šķiņķis Bajāru",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-1d4e72f2",
+      "name": "VENTSPILS GAĻA Vītināts šķiņķis Bajāru 1 kg",
       "brand": "VENTSPILS GAĻA",
+      "packageSize": "1 kg",
       "price": 9.99,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11426,9 +12756,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "canonicalProductId": "bajaru-gala-skinkis-ventspils-vitinats-a5ae00807591",
-      "identityKey": "bajaru gala skinkis ventspils vitinats|",
-      "packageSize": ""
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.503,
+        0.998,
+        0.747
+      ],
+      "priceEvidence": "9,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p16-1d4e72f2.jpg",
+      "canonicalProductId": "bajaru-gala-skinkis-ventspils-vitinats-mass-1000g-862b0e753051",
+      "identityKey": "bajaru gala skinkis ventspils vitinats|mass:1000g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p22-76b24bf5",
@@ -11451,12 +12795,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p7-5d2185af",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-ad794a4e",
       "name": "Virtulis ar karameļu pildījumu 73 g",
       "brand": null,
+      "packageSize": "73 g",
       "price": 0.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11466,9 +12810,22 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.787,
+        0.275,
+        0.987,
+        0.487
+      ],
+      "priceEvidence": "0,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "ar-karamelu-pildijumu-virtulis-mass-73g-8fa46e449335",
-      "identityKey": "ar karamelu pildijumu virtulis|mass:73g",
-      "packageSize": "73 g"
+      "identityKey": "ar karamelu pildijumu virtulis|mass:73g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p38-6b0717c5",
@@ -11492,12 +12849,12 @@
       "packageSize": "73 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-f38e21b3",
-      "name": "VITA D’OR Rapšu eļļa 1 l",
-      "brand": "VITA D’OR",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-58ffe643",
+      "name": "VITA D'OR Rapšu eļļa 1 l",
+      "brand": "VITA D'OR",
+      "packageSize": "1 l",
       "price": 1.69,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11507,10 +12864,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p10-f38e21b3.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.035,
+        0.483,
+        0.316,
+        0.714
+      ],
+      "priceEvidence": "1,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p11-58ffe643.jpg",
       "canonicalProductId": "d-ella-or-rapsu-vita-volume-1000ml-57f8abc604a7",
-      "identityKey": "d ella or rapsu vita|volume:1000ml",
-      "packageSize": "1 l"
+      "identityKey": "d ella or rapsu vita|volume:1000ml"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p42-eeae7e05",
@@ -11533,12 +12903,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-06e847f1",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-8aeb562f",
       "name": "VIČI Surimi nūjiņas Classic 500 g",
       "brand": "VIČI",
+      "packageSize": "500 g",
       "price": 3.59,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11548,10 +12918,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-06e847f1.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.494,
+        0.741,
+        0.966,
+        0.939
+      ],
+      "priceEvidence": "3,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-8aeb562f.jpg",
       "canonicalProductId": "classic-nujinas-surimi-vici-mass-500g-a6de3818597b",
-      "identityKey": "classic nujinas surimi vici|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "classic nujinas surimi vici|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p36-91e3a17f",
@@ -11725,12 +13108,12 @@
       "packageSize": "35 g"
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-791900cf",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-0f95b6b5",
       "name": "ZIGMAS Siļķu fileja bez eļļas 500 g",
-      "brand": "ZIGMAS",
+      "brand": "Zigmas",
+      "packageSize": "500 g",
       "price": 3.49,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11740,10 +13123,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-791900cf.jpg",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.059,
+        0.731,
+        0.462,
+        0.939
+      ],
+      "priceEvidence": "3,49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-0f95b6b5.jpg",
       "canonicalProductId": "bez-ellas-fileja-silku-zigmas-mass-500g-be1cb68d5ea6",
-      "identityKey": "bez ellas fileja silku zigmas|mass:500g",
-      "packageSize": "500 g"
+      "identityKey": "bez ellas fileja silku zigmas|mass:500g"
     },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p42-6b74144a",
@@ -11766,12 +13162,12 @@
       "packageSize": ""
     },
     {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-3617522a",
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-717840c8",
       "name": "ZIGMAS Siļķu filejas gabaliņi 300 g",
-      "brand": "ZIGMAS",
+      "brand": "Zigmas",
+      "packageSize": "300 g",
       "price": 2.19,
       "regularPrice": null,
-      "discountPercent": null,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Aktuālais akciju buklets",
@@ -11781,10 +13177,23 @@
       "validFrom": "2026-12-14",
       "validUntil": "2026-12-20",
       "store": "lidl",
-      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-3617522a.png",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.537,
+        0.52,
+        0.939,
+        0.702
+      ],
+      "priceEvidence": "2,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p14-717840c8.jpg",
       "canonicalProductId": "filejas-gabalini-silku-zigmas-mass-300g-9c6b9ef89d44",
-      "identityKey": "filejas gabalini silku zigmas|mass:300g",
-      "packageSize": "300 g"
+      "identityKey": "filejas gabalini silku zigmas|mass:300g"
     },
     {
       "offerId": "lidl-rotallietas-2026-p10-8bf5d2d9",
@@ -11829,6 +13238,42 @@
       "packageSize": ""
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-f32b774f",
+      "name": "Ābolu-kanēļa maizīte 4 x 50 g",
+      "brand": null,
+      "packageSize": "50 g",
+      "price": 0.25,
+      "regularPrice": 1.2,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 8,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.3,
+        0.511,
+        0.649,
+        0.723
+      ],
+      "multiBuy": "4",
+      "priceEvidence": "4 gab. 1 €",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "image": "data/lidl-img/lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p8-f32b774f.jpg",
+      "canonicalProductId": "4-abolu-kanela-maizite-x-mass-50g-6bd0487531ec",
+      "identityKey": "4 abolu kanela maizite x|mass:50g"
+    },
+    {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p39-c60a8568",
       "name": "Ķiršu tomāti ķekaros 500 g",
       "brand": null,
@@ -11870,25 +13315,6 @@
     }
   ],
   "reviewOffers": [
-    {
-      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p5-1b205414",
-      "name": "",
-      "brand": null,
-      "price": 0.99,
-      "regularPrice": 1.39,
-      "discountPercent": 29,
-      "requiresCard": true,
-      "onlyInApp": false,
-      "campaign": "Aktuālais akciju buklets",
-      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
-      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
-      "pdfPage": 6,
-      "validFrom": "2026-12-14",
-      "validUntil": "2026-12-20",
-      "store": "lidl",
-      "cardName": "Lidl Plus",
-      "reviewReason": "weak_name"
-    },
     {
       "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p29-9fc9df69",
       "name": "",
@@ -12123,6 +13549,40 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-7ede6eb7",
+      "name": "Deluxe produktu izlase",
+      "brand": "Deluxe",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 12,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.507,
+        0.528,
+        0.999,
+        0.718
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "priceEvidence": "-20%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p8-490ada65",
       "name": "ESMARA / ESMARA MEN Premium kvalitātes aitas vilnas čības",
       "brand": "ESMARA",
@@ -12187,6 +13647,105 @@
         "byName": true
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p26-a215273b",
+      "name": "FAVORINA Piena šokolādes figūriņa 125 g",
+      "brand": "FAVORINA",
+      "packageSize": "125 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 26,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.65,
+        0.6,
+        0.82,
+        0.9
+      ],
+      "priceEvidence": "2,49",
+      "textCheck": {
+        "name": true,
+        "price": false,
+        "byName": true
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-rotallietas-2026-p26-86624182",
+      "name": "FAVORINA Piena šokolādes figūriņa 75 g",
+      "brand": "FAVORINA",
+      "packageSize": "75 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rotaļlietas 2026",
+      "campaignId": "rotallietas-2026",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a18d31-79a0-736f-b8fd-c52eb051adc5/Rotallietas-2026-Davat-rotaligus-mirklus-ir-vertigi-00.pdf",
+      "pdfPage": 26,
+      "validFrom": "2026-11-02",
+      "validUntil": "2026-12-27",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+      "visionConfidence": 0.98,
+      "cardBox": [
+        0.65,
+        0.3,
+        0.82,
+        0.6
+      ],
+      "priceEvidence": "1,29",
+      "textCheck": {
+        "name": true,
+        "price": false,
+        "byName": true
+      },
+      "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p13-e8edafc7",
+      "name": "FLORALYS papīra dvieļu izlase",
+      "brand": "FLORALYS",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 13,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.591,
+        0.801,
+        0.979,
+        0.925
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 40,
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p4-2a462fb6",
@@ -12256,6 +13815,72 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p15-4d7e6568",
+      "name": "Kreējuma jogurts 380 g",
+      "brand": "ALMA",
+      "packageSize": "380 g",
+      "price": 1.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 15,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.036,
+        0.057,
+        0.29,
+        0.269
+      ],
+      "priceEvidence": "1,49",
+      "textCheck": {
+        "name": false,
+        "price": true
+      },
+      "reviewReason": "name_not_in_text"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p17-ee13e733",
+      "name": "LEAFOOD Mikrozaļumi 50 g / 25 g",
+      "brand": "LEAFOOD",
+      "packageSize": "50 g / 25 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 17,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.307,
+        0.249,
+        0.661,
+        0.49
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "priceEvidence": "-25%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p11-63bffdc6",
       "name": "LIVARNO Smalka flaneļa gultas veļa 2 x 50 x 70 cm, 200 x 220 cm",
       "brand": "LIVARNO",
@@ -12287,6 +13912,73 @@
         "byName": true
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p1-d37cceee",
+      "name": "Mandarīni 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 1.29,
+      "regularPrice": 2.39,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.783,
+        0.238,
+        0.975,
+        0.399
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "priceEvidence": "1,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "reviewReason": "price_mismatch"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p19-f98260c6",
+      "name": "MARIBEL produkti dažādi veidi",
+      "brand": "MARIBEL",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 19,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.687,
+        0.068,
+        0.965,
+        0.254
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "-24%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p16-80ed2fa2",
@@ -12388,6 +14080,40 @@
       "reviewReason": "price_not_in_text"
     },
     {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-6e9f3f4c",
+      "name": "PILOS šķēlēs griezto sieru izlase 150 g",
+      "brand": "PILOS",
+      "packageSize": "150 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 12,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.064,
+        0.166,
+        0.557,
+        0.479
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p1-38f67384",
       "name": "Premium kvalitātes ādas cimdi vai dūraiņi Pāris",
       "brand": "ESMARA",
@@ -12452,6 +14178,40 @@
         "byName": true
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "lidl-aktualais-akciju-buklets-piedavajumi-no-14-12-p12-b306021e",
+      "name": "SOLEVITA produktu izlase 1 l",
+      "brand": "SOLEVITA",
+      "packageSize": "1 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Aktuālais akciju buklets",
+      "campaignId": "aktualais-akciju-buklets-piedavajumi-no-14-12",
+      "source": "https://assets.leaflets.schwarz/leaflets/pdfs/01a265a0-2c4e-78ef-aaf7-ab2643fd0e67/Aktualais-akciju-buklets-Piedavajumi-no-14-12-00.pdf",
+      "pdfPage": 12,
+      "validFrom": "2026-12-14",
+      "validUntil": "2026-12-20",
+      "store": "lidl",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.507,
+        0.719,
+        0.999,
+        0.941
+      ],
+      "cardName": "Lidl Plus",
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
     },
     {
       "offerId": "lidl-nepartikas-precu-piedavajums-piedavajumi-no-14-12-p15-9bab305e",
@@ -12564,9 +14324,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 511,
-    "uniqueProducts": 468,
-    "reviewOffers": 22,
+    "offerVariants": 513,
+    "uniqueProducts": 472,
+    "reviewOffers": 31,
     "catalogues": 5
   }
 }
