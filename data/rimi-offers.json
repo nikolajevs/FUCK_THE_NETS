@@ -1,7 +1,7 @@
 {
   "source": "https://www.rimi.lv/akcijas-un-bukleti",
   "store": "rimi",
-  "updatedAt": "2026-12-18T11:39:49+00:00",
+  "updatedAt": "2026-12-19T10:05:01+00:00",
   "campaigns": [
     {
       "id": "rimi-rimi-akciju-buklets-20261512-20262112-nr251",
@@ -49,12 +49,12 @@
       "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-21",
-      "offerVariants": 37,
+      "offerVariants": 38,
       "reviewOffers": 4,
       "complete": true,
       "pageCount": 4,
-      "visionPages": 3,
-      "visionComplete": false
+      "visionPages": 4,
+      "visionComplete": true
     }
   ],
   "offers": [
@@ -711,6 +711,39 @@
       "identityKey": "7 atlantijas fileja lasa lasa no|mass:1000g mass:8000g"
     },
     {
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-7f398906",
+      "name": "Atlantijas laša fileja, no 7 - 8 kg laša, vakuumā 1 kg",
+      "brand": null,
+      "packageSize": "1 kg, 8 kg",
+      "price": 15.99,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
+      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
+      "pdfPage": 4,
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-21",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.035,
+        0.221,
+        0.178,
+        0.344
+      ],
+      "priceEvidence": "15,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "7-atlantijas-fileja-lasa-lasa-no-vakuuma-mass-1000g-mass-8000g-f89494b2819f",
+      "identityKey": "7 atlantijas fileja lasa lasa no vakuuma|mass:1000g mass:8000g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p32-8b59ce5b",
       "name": "Attīritas garneles RIMI, 31/40 1 kg",
       "brand": "Rimi",
@@ -746,8 +779,10 @@
       "identityKey": "31 40 attiritas garneles rimi|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-c82ed3af",
-      "name": "Attīrītas garneles RIMI, 31/40, 1 kg",
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-53e92cfa",
+      "name": "Attīrītas garneles RIMI 1 kg",
+      "brand": "Rimi",
+      "packageSize": "1 kg",
       "price": 12.99,
       "regularPrice": 25.99,
       "requiresCard": false,
@@ -759,10 +794,24 @@
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-21",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.517,
+        0.752,
+        0.691,
+        0.903
+      ],
       "discountPercent": 50,
-      "canonicalProductId": "31-40-attiritas-garneles-rimi-mass-1000g-0d57f778ab27",
-      "identityKey": "31 40 attiritas garneles rimi|mass:1000g",
-      "packageSize": "1 kg"
+      "priceEvidence": "12,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-53e92cfa.jpg",
+      "canonicalProductId": "attiritas-garneles-rimi-mass-1000g-d405148e6781",
+      "identityKey": "attiritas garneles rimi|mass:1000g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p19-736327c1",
@@ -1883,8 +1932,10 @@
       "identityKey": "calu fileju gabalini krutinu rimi|mass:400g"
     },
     {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-8733a692",
-      "name": "Cāļu krūtiņu fileju gabaliņi RIMI, 400 g",
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-d69bf3c9",
+      "name": "Cāļu krūtiņu fileju gabaliņi RIMI 400 g",
+      "brand": "Rimi",
+      "packageSize": "400 g",
       "price": 2.69,
       "regularPrice": 3.69,
       "requiresCard": false,
@@ -1896,10 +1947,23 @@
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-21",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.367,
+        0.203,
+        0.488
+      ],
       "discountPercent": 27,
+      "priceEvidence": "2,69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "calu-fileju-gabalini-krutinu-rimi-mass-400g-ac67e16561dd",
-      "identityKey": "calu fileju gabalini krutinu rimi|mass:400g",
-      "packageSize": "400 g"
+      "identityKey": "calu fileju gabalini krutinu rimi|mass:400g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p9-f97ef2ba",
@@ -3763,6 +3827,41 @@
       "identityKey": "20 5 altom cm deserta design skivis|count:1"
     },
     {
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-dc14f07e",
+      "name": "Deserts KĀRUMS PANNA COTTA 140 g",
+      "brand": "Kārums",
+      "packageSize": "140 g",
+      "price": 0.59,
+      "regularPrice": 1.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
+      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
+      "pdfPage": 4,
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-21",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.459,
+        0.552,
+        0.634,
+        0.709
+      ],
+      "discountPercent": 58,
+      "priceEvidence": "0,59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-dc14f07e.jpg",
+      "canonicalProductId": "cotta-deserts-karums-panna-mass-140g-a51060c288e6",
+      "identityKey": "cotta deserts karums panna|mass:140g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p32-d11a7343",
       "name": "Deserts KĀRUMS PANNA COTTA, 3 veidi 140 g",
       "brand": "KĀRUMS",
@@ -3796,25 +3895,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p32-d11a7343.jpg",
       "canonicalProductId": "3-cotta-deserts-karums-panna-veidi-mass-140g-658112663771",
       "identityKey": "3 cotta deserts karums panna veidi|mass:140g"
-    },
-    {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-d04de58d",
-      "name": "Deserts KĀRUMS PANNA COTTA, 3 veidi, 140 g",
-      "price": 0.59,
-      "regularPrice": 1.39,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
-      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
-      "pdfPage": 4,
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-21",
-      "store": "rimi",
-      "discountPercent": 58,
-      "canonicalProductId": "3-cotta-deserts-karums-panna-veidi-mass-140g-658112663771",
-      "identityKey": "3 cotta deserts karums panna veidi|mass:140g",
-      "packageSize": "140 g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p30-66616c8f",
@@ -4950,6 +5030,41 @@
       "identityKey": "garneles mare rimi|mass:300g"
     },
     {
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-96a2ef1e",
+      "name": "Gaudainais biezpiens SMILTENE 800 g",
+      "brand": "Smiltene",
+      "packageSize": "800 g",
+      "price": 3.99,
+      "regularPrice": 5.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
+      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
+      "pdfPage": 4,
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-21",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.034,
+        0.54,
+        0.235,
+        0.699
+      ],
+      "discountPercent": 36,
+      "priceEvidence": "3,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-96a2ef1e.jpg",
+      "canonicalProductId": "biezpiens-gaudainais-smiltene-mass-800g-2f62f109e4ff",
+      "identityKey": "biezpiens gaudainais smiltene|mass:800g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p27-966c0db4",
       "name": "Granātābolu sula 1 l",
       "brand": null,
@@ -5898,8 +6013,10 @@
       "identityKey": "jacobs kafijas pupinas|mass:1000g"
     },
     {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-31424520",
-      "name": "Kafijas pupiņas LAVAZZA ORO, 1 kg",
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-ade5147b",
+      "name": "Kafijas pupiņas LAVAZZA ORO 1 kg",
+      "brand": "Lavazza",
+      "packageSize": "1 kg",
       "price": 19.99,
       "regularPrice": 35.99,
       "requiresCard": false,
@@ -5911,10 +6028,24 @@
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-21",
       "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.793,
+        0.789,
+        0.966,
+        0.933
+      ],
       "discountPercent": 44,
+      "priceEvidence": "19,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/rimi-img/rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-ade5147b.jpg",
       "canonicalProductId": "kafijas-lavazza-oro-pupinas-mass-1000g-5e67f6f50348",
-      "identityKey": "kafijas lavazza oro pupinas|mass:1000g",
-      "packageSize": "1 kg"
+      "identityKey": "kafijas lavazza oro pupinas|mass:1000g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p32-476e92cb",
@@ -9540,6 +9671,40 @@
       "identityKey": "ar bolero garsu margarins sviesta|mass:400g"
     },
     {
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-69e973d5",
+      "name": "Marinēta pils pildīta ar āboliem RIMI 1 kg",
+      "brand": "Rimi",
+      "packageSize": "1 kg",
+      "price": 5.99,
+      "regularPrice": 9.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
+      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
+      "pdfPage": 4,
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-21",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.796,
+        0.224,
+        0.966,
+        0.336
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "5,99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "aboliem-ar-marineta-pildita-pils-rimi-mass-1000g-4f1620f0846e",
+      "identityKey": "aboliem ar marineta pildita pils rimi|mass:1000g"
+    },
+    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p12-a0067b49",
       "name": "Marinēta pils, pildīta ar āboliem RIMI 1 kg",
       "brand": "RIMI",
@@ -9572,25 +9737,6 @@
       },
       "canonicalProductId": "aboliem-ar-marineta-pildita-pils-rimi-mass-1000g-4f1620f0846e",
       "identityKey": "aboliem ar marineta pildita pils rimi|mass:1000g"
-    },
-    {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-ff861b42",
-      "name": "Marinēta pīle pildīta ar āboliem RIMI, 1 kg",
-      "price": 5.99,
-      "regularPrice": 9.99,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
-      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
-      "pdfPage": 4,
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-21",
-      "store": "rimi",
-      "discountPercent": 40,
-      "canonicalProductId": "aboliem-ar-marineta-pildita-pile-rimi-mass-1000g-45aad4e6b949",
-      "identityKey": "aboliem ar marineta pildita pile rimi|mass:1000g",
-      "packageSize": "1 kg"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p11-bd5596f8",
@@ -10410,24 +10556,6 @@
       "image": "data/rimi-img/rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p27-64be497d.jpg",
       "canonicalProductId": "dazadi-gutta-max-nektars-veidi-volume-2000ml-88b193ecfbb7",
       "identityKey": "dazadi gutta max nektars veidi|volume:2000ml"
-    },
-    {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-40795d97",
-      "name": "no Graudainais biezpiens SMILTENE, 0,5 vai 9%, 800 g",
-      "price": 3.99,
-      "regularPrice": 5.79,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
-      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
-      "pdfPage": 4,
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-21",
-      "store": "rimi",
-      "canonicalProductId": "0-5-9-biezpiens-graudainais-no-smiltene-vai-mass-800g-0c40d2edc403",
-      "identityKey": "0 5 9 biezpiens graudainais no smiltene vai|mass:800g",
-      "packageSize": "800 g"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p16-66311b84",
@@ -18252,35 +18380,6 @@
       "reviewReason": "name_not_in_text"
     },
     {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-5bbdad8e",
-      "name": "Atlantijas laša fileja, no 7 - 8 kg laša, vakuumā, 1 kg",
-      "price": 15.99,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
-      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
-      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
-      "pdfPage": 4,
-      "validFrom": "2026-12-15",
-      "validUntil": "2026-12-21",
-      "store": "rimi",
-      "reviewReason": "no_discount",
-      "reviewEvidence": {
-        "pdfSha256": "9fc0da0335c3cafd01f42ea7e81d02edd24333bb4602c68498cf70a21ea07cae",
-        "pdfCrop": [
-          0.0,
-          200.61,
-          135.18,
-          360.42
-        ],
-        "parsedPrices": [
-          15.99
-        ],
-        "rawCellText": "IZDEVĪGI 15,99 Atlantijas laša fileja, no 7 - 8 kg laša, vakuumā, 1 kg -27% 2,69"
-      }
-    },
-    {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p22-d29c1fc2",
       "name": "Batoninš THE BEGINNINGS",
       "brand": "THE BEGINNINGS",
@@ -18428,6 +18527,39 @@
         0.316,
         0.966,
         0.456
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "-30%",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-4947e7d9",
+      "name": "Dūmdesām NEPARASTĀ, Rīgas Miesnieks 3 veidi",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "3 veidi",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Rimi Mini Akciju buklets 15.12.-21.12.2026.",
+      "campaignId": "rimi-rimi-mini-akciju-buklets-1512-21122026",
+      "source": "https://bukleti.rimi.lv/2026/akciju-bukleti/mr/rimi-mini-akciju-buklets-1512-21122026/",
+      "pdfPage": 4,
+      "validFrom": "2026-12-15",
+      "validUntil": "2026-12-21",
+      "store": "rimi",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.834,
+        0.419,
+        0.966,
+        0.518
       ],
       "discountPercent": 30,
       "priceEvidence": "-30%",
@@ -18961,8 +19093,10 @@
       "reviewReason": "price_mismatch"
     },
     {
-      "offerId": "rimi-rimi-mini-akciju-buklets-1512-21122026-p4-5ed14edd",
-      "name": "no",
+      "offerId": "rimi-rimi-rimi-mini-akciju-buklets-1512-21122026-p4-3c0a5e06",
+      "name": "Ogas un augļi RIMI 400 g",
+      "brand": "Rimi",
+      "packageSize": "400 g",
       "price": 2.79,
       "regularPrice": 3.89,
       "requiresCard": false,
@@ -18974,21 +19108,22 @@
       "validFrom": "2026-12-15",
       "validUntil": "2026-12-21",
       "store": "rimi",
-      "reviewReason": "weak_name",
-      "reviewEvidence": {
-        "pdfSha256": "9fc0da0335c3cafd01f42ea7e81d02edd24333bb4602c68498cf70a21ea07cae",
-        "pdfCrop": [
-          0.0,
-          696.85,
-          130.21,
-          841.89
-        ],
-        "parsedPrices": [
-          2.79,
-          3.89
-        ],
-        "rawCellText": "-39% Līdz 2,79 3,89 no Ogas un augļi RIMI, 3 veidi, 400 g (6,98 €/kg; 11,48 €/kg) Preču pieejamība, to pamata cena un piedāvājums var atšķirties, ar aktuālo preču piedāvājumu aicinām iepazīties uz vietas veikalā. Piedāvājums nav spēkā Reklāmā minētajai informācijai var būt operatīvas izmaiņas, par kurām informēsim veikalā. Cena ar atlaidi norādīta pie preces."
-      }
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.035,
+        0.811,
+        0.253,
+        0.942
+      ],
+      "discountPercent": 39,
+      "priceEvidence": "2,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "reviewReason": "price_mismatch"
     },
     {
       "offerId": "rimi-rimi-rimi-akciju-buklets-20261512-20262112-nr251-p32-0fee6a62",
@@ -20175,8 +20310,8 @@
     }
   ],
   "summary": {
-    "offerVariants": 533,
-    "uniqueProducts": 496,
+    "offerVariants": 534,
+    "uniqueProducts": 498,
     "reviewOffers": 61,
     "catalogues": 3
   }
