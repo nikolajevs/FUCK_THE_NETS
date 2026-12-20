@@ -371,7 +371,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p11|v2-fa952be8": {
    "at": "2026-12-16",
@@ -604,7 +604,352 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
+  },
+  "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p12|v2-fa952be8": {
+   "at": "2026-12-20",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        14,
+        27,
+        203,
+        335
+       ],
+       [
+        14,
+        27,
+        203,
+        335
+       ]
+      ],
+      "brand": "ELPOZO",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 99 3 19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vitināta desa FUET ar titara gaļu ELPOZO",
+      "packageSize": "150 g",
+      "price": 1.99,
+      "regularPrice": 3.19,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        14,
+        349,
+        203,
+        654
+       ],
+       [
+        14,
+        349,
+        203,
+        654
+       ]
+      ],
+      "brand": "ĀDAŽI",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 99 4 29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pusžāvēta Prāgas servelāde vai Doktora desa ar krējuma garšu ĀDAŽI",
+      "packageSize": "700 g vai 800 g",
+      "price": 2.99,
+      "regularPrice": 4.29,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        14,
+        668,
+        203,
+        973
+       ],
+       [
+        14,
+        668,
+        203,
+        973
+       ]
+      ],
+      "brand": "BIOVELA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0 99 1 19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Auksti kūpināta Uzkodu vai Gardēžu desa BIOVELA",
+      "packageSize": "90 g",
+      "price": 0.99,
+      "regularPrice": 1.19,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        215,
+        27,
+        405,
+        335
+       ],
+       [
+        215,
+        27,
+        405,
+        335
+       ]
+      ],
+      "brand": "RĪGAS MIESNIEKS",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 99 3 09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa filejas Požarska kotletes RĪGAS MIESNIEKS",
+      "packageSize": "350 g",
+      "price": 1.99,
+      "regularPrice": 3.09,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        215,
+        349,
+        405,
+        654
+       ],
+       [
+        215,
+        349,
+        405,
+        654
+       ]
+      ],
+      "brand": "ĶEKAVA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 29 2 99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa filejas nageti panējumā ĶEKAVA",
+      "packageSize": "290 g",
+      "price": 2.29,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        215,
+        668,
+        405,
+        973
+       ],
+       [
+        215,
+        668,
+        405,
+        973
+       ]
+      ],
+      "brand": "ĀDAŽI",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 89 3 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Burgers ar Čedaras sieru ĀDAŽI",
+      "packageSize": "400 g",
+      "price": 2.89,
+      "regularPrice": 3.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        412,
+        27,
+        602,
+        335
+       ],
+       [
+        412,
+        27,
+        602,
+        335
+       ]
+      ],
+      "brand": "RGK",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0 99 1 59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Latgales Doktordesa ar šķiņķi RGK",
+      "packageSize": "130 g",
+      "price": 0.99,
+      "regularPrice": 1.59,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        412,
+        349,
+        602,
+        654
+       ],
+       [
+        412,
+        349,
+        602,
+        654
+       ]
+      ],
+      "brand": "NĀKOTNE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 69 4 59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mini cīsiņi ar sieru NĀKOTNE",
+      "packageSize": "400 g",
+      "price": 2.69,
+      "regularPrice": 4.59,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        412,
+        668,
+        602,
+        973
+       ],
+       [
+        412,
+        668,
+        602,
+        973
+       ]
+      ],
+      "brand": "RGK",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5 89 7 69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karsti kūpinātas cāļu kājas RGK",
+      "packageSize": "1 kg",
+      "price": 5.89,
+      "regularPrice": 7.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        609,
+        27,
+        799,
+        335
+       ],
+       [
+        609,
+        27,
+        799,
+        335
+       ]
+      ],
+      "brand": "WELL DONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2 19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgaljas sardeles WELL DONE",
+      "packageSize": "400 g",
+      "price": 2.19,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        609,
+        349,
+        799,
+        654
+       ],
+       [
+        609,
+        349,
+        799,
+        654
+       ]
+      ],
+      "brand": "WELL DONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karsti kūpinātas Mednieku cepamdesas ar sieru WELL DONE",
+      "packageSize": "260 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        609,
+        668,
+        799,
+        973
+       ],
+       [
+        609,
+        668,
+        799,
+        973
+       ]
+      ],
+      "brand": "WELL DONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1 59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Karsti kūpināta bekona rulete šķēlēs WELL DONE",
+      "packageSize": "100 g",
+      "price": 1.59,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p13|v2-fa952be8": {
    "at": "2026-12-16",
@@ -813,7 +1158,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p14|v2-fa952be8": {
    "at": "2026-12-16",
@@ -1062,7 +1407,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p15|v2-fa952be8": {
    "at": "2026-12-16",
@@ -1251,7 +1596,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p16|v2-fa952be8": {
    "at": "2026-12-16",
@@ -1652,7 +1997,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p17|v2-fa952be8": {
    "at": "2026-12-16",
@@ -1921,7 +2266,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p18|v2-fa952be8": {
    "at": "2026-12-16",
@@ -2130,7 +2475,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p19|v2-fa952be8": {
    "at": "2026-12-16",
@@ -2403,7 +2748,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p1|v2-fa952be8": {
    "at": "2026-12-16",
@@ -2748,7 +3093,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p20|v2-fa952be8": {
    "at": "2026-12-16",
@@ -3405,7 +3750,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p21|v2-fa952be8": {
    "at": "2026-12-16",
@@ -4010,7 +4355,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p22|v2-fa952be8": {
    "at": "2026-12-16",
@@ -4219,7 +4564,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p23|v2-fa952be8": {
    "at": "2026-12-16",
@@ -4428,7 +4773,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p24|v2-fa952be8": {
    "at": "2026-12-16",
@@ -4497,7 +4842,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p2|v2-fa952be8": {
    "at": "2026-12-16",
@@ -4846,7 +5191,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p3|v2-fa952be8": {
    "at": "2026-12-16",
@@ -5229,7 +5574,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p4|v2-fa952be8": {
    "at": "2026-12-16",
@@ -5578,7 +5923,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p5|v2-fa952be8": {
    "at": "2026-12-16",
@@ -6063,7 +6408,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p6|v2-fa952be8": {
    "at": "2026-12-16",
@@ -6412,7 +6757,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p7|v2-fa952be8": {
    "at": "2026-12-16",
@@ -6897,7 +7242,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p8|v2-fa952be8": {
    "at": "2026-12-16",
@@ -7146,7 +7491,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:06f2e8fc3deacb20541bb8eeb547ebcf1f90945faddd48644a4786afd0bc5de5:p9|v2-fa952be8": {
    "at": "2026-12-16",
@@ -7495,7 +7840,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:414d1a8704b6f8e2412f786f3c7ca8a2d8c9a04d49a5e777a9f09b238058bee8:p10|v2-a1b81d56": {
    "at": "2026-12-02",
@@ -40350,7 +40695,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p11|v2-fa952be8": {
    "at": "2026-12-08",
@@ -40539,7 +40884,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p12|v2-fa952be8": {
    "at": "2026-12-08",
@@ -40688,7 +41033,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p13|v2-fa952be8": {
    "at": "2026-12-08",
@@ -40877,7 +41222,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p14|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41006,7 +41351,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p15|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41195,7 +41540,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p16|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41304,7 +41649,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p17|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41493,7 +41838,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p18|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41678,7 +42023,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p19|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41867,7 +42212,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p1|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41875,7 +42220,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p20|v2-fa952be8": {
    "at": "2026-12-08",
@@ -41972,7 +42317,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p21|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42233,7 +42578,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p22|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42354,7 +42699,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p23|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42543,7 +42888,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p24|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42652,7 +42997,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p25|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42859,7 +43204,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p26|v2-fa952be8": {
    "at": "2026-12-08",
@@ -42956,7 +43301,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p27|v2-fa952be8": {
    "at": "2026-12-10",
@@ -43125,7 +43470,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p28|v2-fa952be8": {
    "at": "2026-12-09",
@@ -43254,7 +43599,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p29|v2-fa952be8": {
    "at": "2026-12-09",
@@ -43443,7 +43788,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p2|v2-fa952be8": {
    "at": "2026-12-08",
@@ -43584,7 +43929,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p30|v2-fa952be8": {
    "at": "2026-12-10",
@@ -43773,7 +44118,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p31|v2-fa952be8": {
    "at": "2026-12-10",
@@ -44034,7 +44379,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p32|v2-fa952be8": {
    "at": "2026-12-09",
@@ -44155,7 +44500,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p33|v2-fa952be8": {
    "at": "2026-12-10",
@@ -44324,7 +44669,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p34|v2-fa952be8": {
    "at": "2026-12-09",
@@ -44433,7 +44778,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p35|v2-fa952be8": {
    "at": "2026-12-09",
@@ -44562,7 +44907,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p36|v2-fa952be8": {
    "at": "2026-12-09",
@@ -44691,7 +45036,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p37|v2-fa952be8": {
    "at": "2026-12-10",
@@ -44820,7 +45165,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p38|v2-fa952be8": {
    "at": "2026-12-10",
@@ -44949,7 +45294,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p39|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45078,7 +45423,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p3|v2-fa952be8": {
    "at": "2026-12-08",
@@ -45171,7 +45516,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p40|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45334,7 +45679,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p41|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45463,7 +45808,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p42|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45552,7 +45897,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p43|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45693,7 +46038,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p44|v2-fa952be8": {
    "at": "2026-12-10",
@@ -45822,7 +46167,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p45|v2-fa952be8": {
    "at": "2026-12-08",
@@ -45951,7 +46296,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p46|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46060,7 +46405,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p47|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46169,7 +46514,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p48|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46338,7 +46683,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p49|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46527,7 +46872,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p4|v2-fa952be8": {
    "at": "2026-12-08",
@@ -46696,7 +47041,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p50|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46825,7 +47170,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p51|v2-fa952be8": {
    "at": "2026-12-10",
@@ -46978,7 +47323,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p52|v2-fa952be8": {
    "at": "2026-12-09",
@@ -47107,7 +47452,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p53|v2-fa952be8": {
    "at": "2026-12-10",
@@ -47216,7 +47561,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p54|v2-fa952be8": {
    "at": "2026-12-10",
@@ -47365,7 +47710,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p55|v2-fa952be8": {
    "at": "2026-12-10",
@@ -47554,7 +47899,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p56|v2-fa952be8": {
    "at": "2026-12-10",
@@ -47703,7 +48048,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p57|v2-fa952be8": {
    "at": "2026-12-10",
@@ -47892,7 +48237,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p58|v2-fa952be8": {
    "at": "2026-12-10",
@@ -48013,7 +48358,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p59|v2-fa952be8": {
    "at": "2026-12-10",
@@ -48262,7 +48607,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p5|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48451,7 +48796,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p60|v2-fa952be8": {
    "at": "2026-12-10",
@@ -48658,7 +49003,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p6|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48827,7 +49172,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p7|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48996,7 +49341,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p8|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49165,7 +49510,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p9|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49354,7 +49699,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-19"
+   "usedAt": "2026-12-20"
   },
   "pdf:bdadffb0ba7611a951db09c1023b18d453da7ff3e9cbb095a5a22fd491d5f345:p10|v2-a1b81d56": {
    "at": "2026-11-30",
