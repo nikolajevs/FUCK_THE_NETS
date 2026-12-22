@@ -1,7 +1,7 @@
 {
   "source": "https://mego.lv/akcijas-un-piedavajumi/",
   "store": "mego",
-  "updatedAt": "2026-12-21T11:50:25+00:00",
+  "updatedAt": "2026-12-22T11:38:01+00:00",
   "catalogues": [
     {
       "id": "kas-labs-sonedel-buklets-nr-52",
@@ -20,12 +20,12 @@
     {
       "id": "tikai-3-dienas",
       "name": "tikai-3-dienas",
-      "pdf": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
+      "pdf": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
       "validFrom": "2026-12-21",
       "validUntil": "2026-12-27",
       "periodText": "21.12. &#8211; 27.12.",
-      "verifiedOffers": 8,
-      "reviewOffers": 2,
+      "verifiedOffers": 12,
+      "reviewOffers": 0,
       "complete": true,
       "pageCount": 1,
       "visionPages": 1,
@@ -397,6 +397,41 @@
       "identityKey": "biezpiens zemaitijos|mass:1000g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-9d02895c",
+      "name": "BIEZPIENS ŽEMAITIJOS vājpiena, 0,5% Žemaitijos Pienas 1 kg",
+      "brand": "Žemaitijos Pienas",
+      "packageSize": "1 kg",
+      "price": 3.99,
+      "regularPrice": 6.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.586,
+        0.264,
+        0.77
+      ],
+      "discountPercent": 36,
+      "priceEvidence": "399",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-9d02895c.jpg",
+      "canonicalProductId": "0-5-biezpiens-pienas-vajpiena-zemaitijos-zemaitijos-mass-1000g-17dc04eb15ab",
+      "identityKey": "0 5 biezpiens pienas vajpiena zemaitijos zemaitijos|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p9-d3613b4a",
       "name": "BIEŠU SALĀTI LIDO ar marinētiem gurķiem 250 g",
       "brand": "LIDO",
@@ -479,35 +514,6 @@
       "campaignId": "kas-labs-sonedel-buklets-nr-52",
       "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W52.pdf",
       "pdfPage": 2,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "discountPercent": 37,
-      "priceEvidence": "219",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "adazi-ar-cepamdesinas-gn-mednieku-sieru-mass-400g-96f64a9b3d01",
-      "identityKey": "adazi ar cepamdesinas gn mednieku sieru|mass:400g"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-ae986462",
-      "name": "CEPAMDESINĀS MEDNIEKU ar sieru GN Ādaži 400 g",
-      "brand": "GN Ādaži",
-      "packageSize": "400 g",
-      "price": 2.19,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
       "validFrom": "2026-12-21",
       "validUntil": "2026-12-27",
       "store": "mego",
@@ -830,6 +836,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p8-abc7b8da.jpg",
       "canonicalProductId": "calis-mass-1000g-37d04cfa2190",
       "identityKey": "calis|mass:1000g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-5ec78b94",
+      "name": "CĀĻA GALA RĪGAS MIESNIEKS grieķu jogurta marinādē 400 g",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "400 g",
+      "price": 2.99,
+      "regularPrice": 4.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.5,
+        0.771,
+        0.729,
+        0.959
+      ],
+      "discountPercent": 28,
+      "priceEvidence": "299",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-5ec78b94.jpg",
+      "canonicalProductId": "cala-gala-grieku-jogurta-marinade-miesnieks-rigas-mass-400g-4aa74f7292d7",
+      "identityKey": "cala gala grieku jogurta marinade miesnieks rigas|mass:400g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p8-28880649",
@@ -1292,6 +1333,41 @@
       "identityKey": "desa doktora|mass:1000g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-783d0899",
+      "name": "DESA DOKTORA vārīta, ar pienu Rīgas Miesnieks 1 kg",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "1 kg",
+      "price": 3.49,
+      "regularPrice": 5.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.269,
+        0.395,
+        0.729,
+        0.584
+      ],
+      "discountPercent": 41,
+      "priceEvidence": "349",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-783d0899.jpg",
+      "canonicalProductId": "ar-desa-doktora-miesnieks-pienu-rigas-varita-mass-1000g-661760443c7c",
+      "identityKey": "ar desa doktora miesnieks pienu rigas varita|mass:1000g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p8-003cbcc6",
       "name": "DESA PARMEZĀNA 250 g",
       "brand": "Nõo Lihatööstus",
@@ -1325,6 +1401,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p8-003cbcc6.jpg",
       "canonicalProductId": "desa-parmezana-mass-250g-aee5d5ce5524",
       "identityKey": "desa parmezana|mass:250g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-b59eefb9",
+      "name": "DESA PARMEZĀNA pilndūmu Nöo Lihatööstus 250 g",
+      "brand": "Nöo Lihatööstus",
+      "packageSize": "250 g",
+      "price": 3.19,
+      "regularPrice": 4.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.024,
+        0.0,
+        0.401,
+        0.384
+      ],
+      "discountPercent": 25,
+      "priceEvidence": "319",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-b59eefb9.jpg",
+      "canonicalProductId": "desa-lihatoostus-noo-parmezana-pilndumu-mass-250g-3e030790e4e6",
+      "identityKey": "desa lihatoostus noo parmezana pilndumu|mass:250g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p8-4c5ea46e",
@@ -1673,6 +1784,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p12-c8b98e3f.jpg",
       "canonicalProductId": "dzeriens-pepsi-volume-2000ml-959be7f8bffd",
       "identityKey": "dzeriens pepsi|volume:2000ml"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-38c05059",
+      "name": "DZĒRIENS TĒRVETE gāzēts 1,5 l",
+      "brand": "Tērvete",
+      "packageSize": "1,5 l",
+      "price": 1.09,
+      "regularPrice": 1.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.755,
+        0.0,
+        0.989,
+        0.381
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "109",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-38c05059.jpg",
+      "canonicalProductId": "dzeriens-gazets-tervete-volume-1500ml-d117d6ea3527",
+      "identityKey": "dzeriens gazets tervete|volume:1500ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p9-d04f64fa",
@@ -2208,41 +2354,6 @@
         0.55,
         0.6,
         0.71,
-        0.9
-      ],
-      "discountPercent": 25,
-      "priceEvidence": "599",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "catch-forelu-ikri-royal-saliti-mass-95g-d034f4e8ae89",
-      "identityKey": "catch forelu ikri royal saliti|mass:95g"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-9a1294aa",
-      "name": "IKRI ROYAL CATCH forelu, sālīti 95 g",
-      "brand": "Royal Catch",
-      "packageSize": "95 g",
-      "price": 5.99,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "cardBox": [
-        0.5,
-        0.6,
-        0.7,
         0.9
       ],
       "discountPercent": 25,
@@ -3095,35 +3206,6 @@
       "identityKey": "christmas konfektes merry verze|mass:500g"
     },
     {
-      "offerId": "mego-tikai-3-dienas-p1-178baa7b",
-      "name": "KONFEKTES VERZĒ Merry Christmas 500 g",
-      "brand": "Merry Christmas",
-      "packageSize": "500 g",
-      "price": 2.29,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "discountPercent": 54,
-      "priceEvidence": "229",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "christmas-konfektes-merry-verze-mass-500g-f36f264038d5",
-      "identityKey": "christmas konfektes merry verze|mass:500g"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p11-ed308a57",
       "name": "KONFEKTĒM KURAGA vai MELNĀ PLŪME šokolādes, ar riekstiem SantaVita, 1 kg",
       "brand": "KURAGA",
@@ -3256,6 +3338,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p6-f0c947c1.jpg",
       "canonicalProductId": "alma-krejums-mass-400g-37d2458e2518",
       "identityKey": "alma krejums|mass:400g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-15b393ed",
+      "name": "KRĒJUMS JAUNPILS ZELTA skābais, 20% Jaunpils Pienotava 400 g",
+      "brand": "Jaunpils",
+      "packageSize": "400 g",
+      "price": 1.49,
+      "regularPrice": 2.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.395,
+        0.26,
+        0.584
+      ],
+      "discountPercent": 40,
+      "priceEvidence": "149",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-15b393ed.jpg",
+      "canonicalProductId": "20-jaunpils-jaunpils-krejums-pienotava-skabais-zelta-mass-400g-5fec6f3550a7",
+      "identityKey": "20 jaunpils jaunpils krejums pienotava skabais zelta|mass:400g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p6-340ea589",
@@ -4329,6 +4446,41 @@
       "identityKey": "itlv olivas|mass:110g volume:314ml"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-4c9ee998",
+      "name": "OLĪVEĻĻA DONNA SOFIA Extra Virgin 1 l",
+      "brand": "Donna Sofia",
+      "packageSize": "1 l",
+      "price": 6.99,
+      "regularPrice": 9.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.747,
+        0.397,
+        0.977,
+        0.584
+      ],
+      "cardName": "MEGO KARTI",
+      "priceEvidence": "699",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-4c9ee998.jpg",
+      "canonicalProductId": "donna-extra-olivella-sofia-virgin-volume-1000ml-dcb22560991d",
+      "identityKey": "donna extra olivella sofia virgin|volume:1000ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p10-c3a67875",
       "name": "OLĪVU IZSPAIDU ELLA GOCCIA D'ORO 1 l",
       "brand": "GOCCIA D'ORO",
@@ -4537,6 +4689,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p15-304946b1.jpg",
       "canonicalProductId": "hydralife-one-papildbariba-mass-50g-53e6bbef9db9",
       "identityKey": "hydralife one papildbariba|mass:50g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-1996c4b0",
+      "name": "PAPĪRA DVIELI RENOVA Extra XXL 1 iepak. = 2 ruļļi",
+      "brand": "Renova",
+      "packageSize": "",
+      "price": 1.99,
+      "regularPrice": 3.39,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.747,
+        0.771,
+        0.994,
+        0.959
+      ],
+      "cardName": "MEGO KARTI",
+      "priceEvidence": "199",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-1996c4b0.jpg",
+      "canonicalProductId": "1-2-dvieli-extra-iepak-papira-renova-rulli-xxl-32c1102096d2",
+      "identityKey": "1 2 dvieli extra iepak papira renova rulli xxl|"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p14-287cc279",
@@ -4900,35 +5087,6 @@
       "campaignId": "kas-labs-sonedel-buklets-nr-52",
       "source": "https://mego.lv/wp-content/uploads/2025/02/Buklets_W52.pdf",
       "pdfPage": 2,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "discountPercent": 34,
-      "priceEvidence": "399",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "filejas-karstas-kekava-kupinatas-rulete-mass-1000g-mass-450g-b3ae15e6f695",
-      "identityKey": "filejas karstas kekava kupinatas rulete|mass:1000g mass:450g"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-6f494919",
-      "name": "RULETE FILEJAS karstās, kūpinātas Kēkava, 450 g 1 kg",
-      "brand": "KEKAVA",
-      "packageSize": "1 kg, 450 g",
-      "price": 3.99,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
       "validFrom": "2026-12-21",
       "validUntil": "2026-12-27",
       "store": "mego",
@@ -5355,33 +5513,39 @@
       "identityKey": "atleet eesti juust siers skeles valio|mass:500g"
     },
     {
-      "offerId": "mego-tikai-3-dienas-p1-924e14d8",
-      "name": "SIERS ATLEET Eesti juust, šķēlēs Valio 500 g",
-      "brand": "Valio",
-      "packageSize": "500 g",
-      "price": 3.99,
-      "regularPrice": null,
+      "offerId": "mego-tikai-3-dienas-p1-92e047d7",
+      "name": "SIERS GOUDA 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 6.99,
+      "regularPrice": 12.99,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "tikai-3-dienas",
       "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
       "pdfPage": 1,
       "validFrom": "2026-12-21",
       "validUntil": "2026-12-27",
       "store": "mego",
       "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "discountPercent": 34,
-      "priceEvidence": "399",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.771,
+        0.264,
+        0.959
+      ],
+      "discountPercent": 46,
+      "priceEvidence": "699",
       "textCheck": {
         "name": true,
-        "price": true,
-        "byName": true
+        "price": true
       },
-      "canonicalProductId": "atleet-eesti-juust-siers-skeles-valio-mass-500g-220be3837428",
-      "identityKey": "atleet eesti juust siers skeles valio|mass:500g"
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-92e047d7.jpg",
+      "canonicalProductId": "gouda-siers-mass-1000g-d325038fd860",
+      "identityKey": "gouda siers|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p6-561411ba",
@@ -5664,35 +5828,6 @@
       "identityKey": "air svece wick|mass:105g"
     },
     {
-      "offerId": "mego-tikai-3-dienas-p1-92c21c0a",
-      "name": "SVIESTS DŽIUGAS saldākājuma, 82% Zemātijos Pienas 200 g",
-      "brand": "SVIESTS DŽIUGAS",
-      "packageSize": "200 g",
-      "price": 1.29,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "discountPercent": 59,
-      "priceEvidence": "129",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "82-dziugas-pienas-saldakajuma-sviests-zematijos-mass-200g-5d3866747a4f",
-      "identityKey": "82 dziugas pienas saldakajuma sviests zematijos|mass:200g"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p1-1689200e",
       "name": "SVIESTS JAUNPILS ZELTA 175 g",
       "brand": "JAUNPILS",
@@ -5865,6 +6000,41 @@
       "image": "data/mego-img/mego-brivdienas-jasvin-p1-1da6d579.jpg",
       "canonicalProductId": "biezpiena-torte-mass-1000g-b28187fbe32a",
       "identityKey": "biezpiena torte|mass:1000g"
+    },
+    {
+      "offerId": "mego-tikai-3-dienas-p1-d23145cf",
+      "name": "TORTE BIEZPIENA ar ķiršiem Pellija A 1 kg",
+      "brand": "Pellija A",
+      "packageSize": "1 kg",
+      "price": 8.99,
+      "regularPrice": 12.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.268,
+        0.585,
+        0.729,
+        0.77
+      ],
+      "discountPercent": 26,
+      "priceEvidence": "899",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-d23145cf.jpg",
+      "canonicalProductId": "a-ar-biezpiena-kirsiem-pellija-torte-mass-1000g-c9342649bcc3",
+      "identityKey": "a ar biezpiena kirsiem pellija torte|mass:1000g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p16-f4a27f9c",
@@ -6165,41 +6335,6 @@
       "priceSource": "vision",
       "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
       "visionConfidence": 0.98,
-      "discountPercent": 25,
-      "priceEvidence": "319",
-      "textCheck": {
-        "name": true,
-        "price": true,
-        "byName": true
-      },
-      "canonicalProductId": "elpozo-izlase-skeles-tapas-uzkodu-vienigas-mass-120g-fc6ed0717f2e",
-      "identityKey": "elpozo izlase skeles tapas uzkodu vienigas|mass:120g"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-7979a86c",
-      "name": "UZKODU IZLASE TAPAS vienīgās šķēlēs Elpozo 120 g",
-      "brand": "Elpozo",
-      "packageSize": "120 g",
-      "price": 3.19,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "cardBox": [
-        0.3,
-        0.3,
-        0.5,
-        0.6
-      ],
       "discountPercent": 25,
       "priceEvidence": "319",
       "textCheck": {
@@ -6606,6 +6741,41 @@
       "identityKey": "atri pinguin sasaldetas zemenes|mass:450g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-eb101313",
+      "name": "ZEĶES angoras vilnas sieviešu vai vīriešu dažādi izmēri 1 pāris",
+      "brand": null,
+      "packageSize": "",
+      "price": 0.99,
+      "regularPrice": 1.85,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.747,
+        0.586,
+        0.977,
+        0.77
+      ],
+      "cardName": "MEGO KARTI",
+      "priceEvidence": "099",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-eb101313.jpg",
+      "canonicalProductId": "1-angoras-dazadi-izmeri-paris-sieviesu-vai-vilnas-viri-133f27e46359",
+      "identityKey": "1 angoras dazadi izmeri paris sieviesu vai vilnas viriesu zekes|"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p2-b202d65f",
       "name": "ZIRNI VALDO pelēkās 1 kg",
       "brand": "VALDC",
@@ -6637,41 +6807,6 @@
         "price": true
       },
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-52-p2-b202d65f.png",
-      "canonicalProductId": "pelekas-valdo-zirni-mass-1000g-4ddd91e01c89",
-      "identityKey": "pelekas valdo zirni|mass:1000g"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-b202d65f",
-      "name": "ZIRNI VALDO pelēkās 1 kg",
-      "brand": "VALDC",
-      "packageSize": "1 kg",
-      "price": 1.49,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "cardBox": [
-        0.0,
-        0.0,
-        0.3,
-        0.3
-      ],
-      "discountPercent": 51,
-      "priceEvidence": "149",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "image": "data/mego-img/mego-tikai-3-dienas-p1-b202d65f.jpg",
       "canonicalProductId": "pelekas-valdo-zirni-mass-1000g-4ddd91e01c89",
       "identityKey": "pelekas valdo zirni|mass:1000g"
     },
@@ -7024,6 +7159,41 @@
       "identityKey": "dazadi milka no sokolade veidi|mass:90g"
     },
     {
+      "offerId": "mego-tikai-3-dienas-p1-396a4d68",
+      "name": "ŠPROTES OLD RIGA kūpinātas, eļļā 160/112 g",
+      "brand": "Old Riga",
+      "packageSize": "112 g",
+      "price": 2.29,
+      "regularPrice": 3.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "tikai-3-dienas",
+      "campaignId": "tikai-3-dienas",
+      "source": "https://mego.lv/wp-content/uploads/2024/07/OHO_W53.pdf",
+      "pdfPage": 1,
+      "validFrom": "2026-12-21",
+      "validUntil": "2026-12-27",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.268,
+        0.771,
+        0.497,
+        0.959
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "229",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-tikai-3-dienas-p1-396a4d68.jpg",
+      "canonicalProductId": "160-ella-kupinatas-old-riga-sprotes-mass-112g-d8c209772a8c",
+      "identityKey": "160 ella kupinatas old riga sprotes|mass:112g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p8-baf7273b",
       "name": "ŠĶIŅĶIS SULĪGAIS 1 kg",
       "brand": "Rīgas Miesnieks",
@@ -7293,39 +7463,6 @@
       "reviewReason": "percent_only"
     },
     {
-      "offerId": "mego-tikai-3-dienas-p1-d49324b6",
-      "name": "KREJUMS SMLITENE skābais, 20% Smitlenes Pienas 400 g",
-      "brand": "KREJUMS SMLITENE",
-      "packageSize": "400 g",
-      "price": 1.39,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "cardBox": [
-        0.3,
-        0.0,
-        0.5,
-        0.3
-      ],
-      "discountPercent": 36,
-      "priceEvidence": "139",
-      "textCheck": {
-        "name": false,
-        "price": false
-      },
-      "reviewReason": "price_not_in_text"
-    },
-    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-52-p3-27af2b5b",
       "name": "Krējums BALTAIS 400 g",
       "brand": "BALTAIS",
@@ -7583,38 +7720,6 @@
         0.71,
         0.6,
         0.87,
-        0.9
-      ],
-      "priceEvidence": "229",
-      "textCheck": {
-        "name": true,
-        "price": true
-      },
-      "reviewReason": "unit_price_suspected"
-    },
-    {
-      "offerId": "mego-tikai-3-dienas-p1-828d4e1c",
-      "name": "PAPIRA DVIELI RENOVA Extra XXL, 2 kārtas 1 iepak. = 2 šālīti 1 iepak. = 1.15 €/70 €",
-      "brand": "PAPIRA DVIELI RENOVA",
-      "packageSize": "1 iepak. = 2 šālīti",
-      "price": 2.29,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "tikai-3-dienas",
-      "campaignId": "tikai-3-dienas",
-      "source": "https://mego.lv/wp-content/uploads/2025/02/OHO_W52.pdf",
-      "pdfPage": 1,
-      "validFrom": "2026-12-21",
-      "validUntil": "2026-12-27",
-      "store": "mego",
-      "priceSource": "vision",
-      "visionModel": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
-      "visionConfidence": 0.98,
-      "cardBox": [
-        0.7,
-        0.6,
-        0.9,
         0.9
       ],
       "priceEvidence": "229",
@@ -7894,9 +7999,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 206,
-    "uniqueProducts": 191,
-    "reviewOffers": 25,
+    "offerVariants": 210,
+    "uniqueProducts": 202,
+    "reviewOffers": 23,
     "catalogues": 3
   }
 }
