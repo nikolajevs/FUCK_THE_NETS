@@ -41007,7 +41007,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p11|v2-fa952be8": {
    "at": "2026-12-22",
@@ -41436,7 +41436,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p12|v2-fa952be8": {
    "at": "2026-12-22",
@@ -41725,7 +41725,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p13|v2-fa952be8": {
    "at": "2026-12-22",
@@ -42086,7 +42086,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p14|v2-fa952be8": {
    "at": "2026-12-22",
@@ -42575,7 +42575,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p15|v2-fa952be8": {
    "at": "2026-12-22",
@@ -42764,7 +42764,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p16|v2-fa952be8": {
    "at": "2026-12-22",
@@ -43173,7 +43173,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p17|v2-fa952be8": {
    "at": "2026-12-22",
@@ -43662,7 +43662,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p18|v2-fa952be8": {
    "at": "2026-12-22",
@@ -43951,7 +43951,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p19|v2-fa952be8": {
    "at": "2026-12-22",
@@ -44160,7 +44160,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p1|v2-fa952be8": {
    "at": "2026-12-22",
@@ -44489,7 +44489,545 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
+  },
+  "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p20|v2-fa952be8": {
+   "at": "2026-12-23",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       18,
+       350,
+       199,
+       652
+      ],
+      "brand": "Colgate",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Zobu pasta COLGATE ADVANCED",
+      "packageSize": "75 ml",
+      "price": 1.99,
+      "regularPrice": 3.29,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       18,
+       668,
+       199,
+       972
+      ],
+      "brand": "LANEIGE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "12.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Lūpu maska LANEIGE BERRY",
+      "packageSize": "20 g",
+      "price": 12.99,
+      "regularPrice": 22.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       211,
+       28,
+       391,
+       333
+      ],
+      "brand": "L'OREAL",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4.69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šampūns vai kondicionieris L'OREAL ELSEVE DREAM LONG",
+      "packageSize": "400 ml",
+      "price": 4.69,
+      "regularPrice": 7.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       211,
+       349,
+       391,
+       654
+      ],
+      "brand": "OLD SPICE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dušas želeja OLD SPICE WHITEWATER",
+      "packageSize": "400 ml",
+      "price": 3.49,
+      "regularPrice": 5.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       211,
+       669,
+       391,
+       972
+      ],
+      "brand": "GILLETTE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Skušanās želeja GILLETTE FUSION SENSITIVE",
+      "packageSize": "200 ml",
+      "price": 4.49,
+      "regularPrice": 7.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       403,
+       28,
+       582,
+       333
+      ],
+      "brand": "BELLA",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1.69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ikdienas ieliktnīši BELLA SOFT DEO FRESH",
+      "packageSize": "1 iepak./60 gab.",
+      "price": 1.69,
+      "regularPrice": 2.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       403,
+       349,
+       582,
+       652
+      ],
+      "brand": "DUREX",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "8.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Prezervatīvi DUREX PLEASUREMAX",
+      "packageSize": "1 iepak./10 gab.",
+      "price": 8.49,
+      "regularPrice": 13.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       403,
+       668,
+       582,
+       973
+      ],
+      "brand": "DOVE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0.95",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziepes DOVE NOURISHING",
+      "packageSize": "90 g",
+      "price": 0.95,
+      "regularPrice": 1.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       593,
+       29,
+       772,
+       333
+      ],
+      "brand": "CHANTECLAIR",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Universāls tīrīšanas līdzeklis CHANTECLAIR",
+      "packageSize": "600 ml",
+      "price": 2.99,
+      "regularPrice": 4.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       593,
+       348,
+       773,
+       652
+      ],
+      "brand": "BREF",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2.49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes tīrīšanas līdzeklis BREF POWER AKTIV GEL FLOWER",
+      "packageSize": "750 ml",
+      "price": 2.49,
+      "regularPrice": 4.19,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       593,
+       669,
+       772,
+       973
+      ],
+      "brand": "SANO",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes bloks SANO LUXURY HOTEL",
+      "packageSize": "55 g",
+      "price": 1.99,
+      "regularPrice": 3.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       784,
+       28,
+       963,
+       333
+      ],
+      "brand": "BLOOM",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Papīra dvieļi BLOOM JUMBO",
+      "packageSize": "1 rullis/500 loksnes",
+      "price": 2.99,
+      "regularPrice": 4.7,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       784,
+       348,
+       963,
+       652
+      ],
+      "brand": "MAYERI",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Veļas mazgāšanas želeja MAYERI",
+      "packageSize": "3 l",
+      "price": 6.99,
+      "regularPrice": 15.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       784,
+       668,
+       964,
+       973
+      ],
+      "brand": "ARIEL",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "17.99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Veļas mazgāšanas kapsulas ARIEL COLOR",
+      "packageSize": "1 iepak./70 gab.",
+      "price": 17.99,
+      "regularPrice": 37.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-23"
+  },
+  "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p21|v2-fa952be8": {
+   "at": "2026-12-23",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       0,
+       0,
+       333,
+       399
+      ],
+      "brand": "Libresse",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 30,
+      "evidence": "-30%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Higiénas lidzekļiem LIBRESSE",
+      "packageSize": null,
+      "price": 0.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       0,
+       666,
+       399
+      ],
+      "brand": "Dzintars",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 35,
+      "evidence": "-35%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kosmētikai DZINTARS",
+      "packageSize": null,
+      "price": 0.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       0,
+       1000,
+       399
+      ],
+      "brand": "Nivea",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 40,
+      "evidence": "-40%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kosmētikai NIVEA",
+      "packageSize": null,
+      "price": 0.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       400,
+       333,
+       599
+      ],
+      "brand": "Nancy",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 27,
+      "evidence": "0,65",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ziepes NANCY",
+      "packageSize": "140 g",
+      "price": 0.65,
+      "regularPrice": 0.89,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       400,
+       666,
+       599
+      ],
+      "brand": "Syoss",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "4,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šampūns vai balzams SYOSS KERATIN",
+      "packageSize": "440 ml",
+      "price": 4.49,
+      "regularPrice": 7.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       400,
+       1000,
+       599
+      ],
+      "brand": "Palette",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5,69",
+      "multiBuyCount": 1,
+      "multiBuyTotal": 1,
+      "name": "Matu krāsa PALETTE",
+      "packageSize": "2x 1 iepak.",
+      "price": 5.69,
+      "regularPrice": 11.38,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       600,
+       333,
+       799
+      ],
+      "brand": "Bref",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tualetes bloks BREF COLOR AUTO ACTIVE",
+      "packageSize": "1 iepak./3x 50 g",
+      "price": 3.99,
+      "regularPrice": 8.39,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       600,
+       666,
+       799
+      ],
+      "brand": "Fairy",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Trauku mazgāšanas lidzeklis FAIRY",
+      "packageSize": "450 ml",
+      "price": 1.99,
+      "regularPrice": 3.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       600,
+       1000,
+       799
+      ],
+      "brand": "Pharma Market",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 40,
+      "evidence": "-40%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Uzture bagātinātājiem PHARMA MARKET",
+      "packageSize": null,
+      "price": 0.0,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       0,
+       800,
+       333,
+       999
+      ],
+      "brand": "Persil",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Veļas mazgāšanas kapsulas PERSIL DISCS",
+      "packageSize": "1 iepak./28 gab.",
+      "price": 9.99,
+      "regularPrice": 17.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       333,
+       800,
+       666,
+       999
+      ],
+      "brand": "Lenor",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "3,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Veļas mīkstinātājs LENOR",
+      "packageSize": "675 ml/32 m.r. GOLD ORCHID& VANILLA vai 798 ml/38 m.r. SPRING AWAKENING",
+      "price": 3.69,
+      "regularPrice": 5.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       666,
+       800,
+       1000,
+       999
+      ],
+      "brand": "Frosch",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Tiršanas lidzeklis virtuvei vai trauku mazgāšanas lidzeklis FROSCH",
+      "packageSize": "500 ml vai 1 l",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p22|v2-fa952be8": {
    "at": "2026-12-22",
@@ -44618,7 +45156,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p23|v2-fa952be8": {
    "at": "2026-12-22",
@@ -44767,7 +45305,196 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
+  },
+  "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p24|v2-fa952be8": {
+   "at": "2026-12-23",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       64,
+       29,
+       259,
+       339
+      ],
+      "brand": null,
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99 2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sviests",
+      "packageSize": "200 g",
+      "price": 0.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       64,
+       349,
+       259,
+       654
+      ],
+      "brand": "BIOVELA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "-20%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pārstrādātai gaļai BIOVELA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       64,
+       669,
+       259,
+       974
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "-30%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Pasaules virtuves produktiem",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       271,
+       29,
+       471,
+       339
+      ],
+      "brand": "R SEAFOOD",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99 19,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Garneles čaulā VANNAMEI R SEAFOOD",
+      "packageSize": "750 g",
+      "price": 9.99,
+      "regularPrice": 19.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       271,
+       349,
+       471,
+       654
+      ],
+      "brand": "VIČI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "-30%",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Produkcijai VIČI",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       271,
+       669,
+       471,
+       974
+      ],
+      "brand": "WELL DONE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "-25%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Konservējumiem WELL DONE",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       479,
+       29,
+       681,
+       339
+      ],
+      "brand": "WELL DONE",
+      "cardName": "PALDIES",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99 7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pistācijas WELL DONE",
+      "packageSize": "500 g",
+      "price": 5.99,
+      "regularPrice": 7.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       479,
+       349,
+       681,
+       654
+      ],
+      "brand": "LAVAZZA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "-20%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kafijai LAVAZZA",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       479,
+       669,
+       681,
+       974
+      ],
+      "brand": "FLORIOL",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Eļļām FLORIOL",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p2|v2-fa952be8": {
    "at": "2026-12-22",
@@ -45036,7 +45763,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p3|v2-fa952be8": {
    "at": "2026-12-22",
@@ -45185,7 +45912,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p4|v2-fa952be8": {
    "at": "2026-12-22",
@@ -45394,7 +46121,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p5|v2-fa952be8": {
    "at": "2026-12-22",
@@ -45743,7 +46470,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p6|v2-fa952be8": {
    "at": "2026-12-22",
@@ -46200,7 +46927,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p7|v2-fa952be8": {
    "at": "2026-12-22",
@@ -46549,7 +47276,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p8|v2-fa952be8": {
    "at": "2026-12-22",
@@ -46818,7 +47545,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a21728588e06d732fe14feacd68990e1d1110acbdeb156e429984fdd48808a06:p9|v2-fa952be8": {
    "at": "2026-12-22",
@@ -47107,7 +47834,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p10|v2-fa952be8": {
    "at": "2026-12-08",
@@ -47196,7 +47923,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p11|v2-fa952be8": {
    "at": "2026-12-08",
@@ -47385,7 +48112,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p12|v2-fa952be8": {
    "at": "2026-12-08",
@@ -47534,7 +48261,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p13|v2-fa952be8": {
    "at": "2026-12-08",
@@ -47723,7 +48450,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p14|v2-fa952be8": {
    "at": "2026-12-08",
@@ -47852,7 +48579,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p15|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48041,7 +48768,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p16|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48150,7 +48877,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p17|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48339,7 +49066,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p18|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48524,7 +49251,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p19|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48713,7 +49440,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p1|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48721,7 +49448,7 @@
    "result": {
     "results": []
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p20|v2-fa952be8": {
    "at": "2026-12-08",
@@ -48818,7 +49545,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p21|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49079,7 +49806,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p22|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49200,7 +49927,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p23|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49389,7 +50116,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p24|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49498,7 +50225,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p25|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49705,7 +50432,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p26|v2-fa952be8": {
    "at": "2026-12-08",
@@ -49802,7 +50529,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p27|v2-fa952be8": {
    "at": "2026-12-10",
@@ -49971,7 +50698,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p28|v2-fa952be8": {
    "at": "2026-12-09",
@@ -50100,7 +50827,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p29|v2-fa952be8": {
    "at": "2026-12-09",
@@ -50289,7 +51016,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p2|v2-fa952be8": {
    "at": "2026-12-08",
@@ -50430,7 +51157,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p30|v2-fa952be8": {
    "at": "2026-12-10",
@@ -50619,7 +51346,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p31|v2-fa952be8": {
    "at": "2026-12-10",
@@ -50880,7 +51607,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p32|v2-fa952be8": {
    "at": "2026-12-09",
@@ -51001,7 +51728,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p33|v2-fa952be8": {
    "at": "2026-12-10",
@@ -51170,7 +51897,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p34|v2-fa952be8": {
    "at": "2026-12-09",
@@ -51279,7 +52006,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p35|v2-fa952be8": {
    "at": "2026-12-09",
@@ -51408,7 +52135,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p36|v2-fa952be8": {
    "at": "2026-12-09",
@@ -51537,7 +52264,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p37|v2-fa952be8": {
    "at": "2026-12-10",
@@ -51666,7 +52393,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p38|v2-fa952be8": {
    "at": "2026-12-10",
@@ -51795,7 +52522,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p39|v2-fa952be8": {
    "at": "2026-12-10",
@@ -51924,7 +52651,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p3|v2-fa952be8": {
    "at": "2026-12-08",
@@ -52017,7 +52744,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p40|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52180,7 +52907,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p41|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52309,7 +53036,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p42|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52398,7 +53125,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p43|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52539,7 +53266,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p44|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52668,7 +53395,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p45|v2-fa952be8": {
    "at": "2026-12-08",
@@ -52797,7 +53524,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p46|v2-fa952be8": {
    "at": "2026-12-10",
@@ -52906,7 +53633,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p47|v2-fa952be8": {
    "at": "2026-12-10",
@@ -53015,7 +53742,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p48|v2-fa952be8": {
    "at": "2026-12-10",
@@ -53184,7 +53911,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p49|v2-fa952be8": {
    "at": "2026-12-10",
@@ -53373,7 +54100,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p4|v2-fa952be8": {
    "at": "2026-12-08",
@@ -53542,7 +54269,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p50|v2-fa952be8": {
    "at": "2026-12-10",
@@ -53671,7 +54398,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p51|v2-fa952be8": {
    "at": "2026-12-10",
@@ -53824,7 +54551,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p52|v2-fa952be8": {
    "at": "2026-12-09",
@@ -53953,7 +54680,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p53|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54062,7 +54789,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p54|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54211,7 +54938,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p55|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54400,7 +55127,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p56|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54549,7 +55276,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p57|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54738,7 +55465,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p58|v2-fa952be8": {
    "at": "2026-12-10",
@@ -54859,7 +55586,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p59|v2-fa952be8": {
    "at": "2026-12-10",
@@ -55108,7 +55835,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p5|v2-fa952be8": {
    "at": "2026-12-08",
@@ -55297,7 +56024,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p60|v2-fa952be8": {
    "at": "2026-12-10",
@@ -55504,7 +56231,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p6|v2-fa952be8": {
    "at": "2026-12-08",
@@ -55673,7 +56400,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p7|v2-fa952be8": {
    "at": "2026-12-08",
@@ -55842,7 +56569,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p8|v2-fa952be8": {
    "at": "2026-12-08",
@@ -56011,7 +56738,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:a8ad891c8b4d0a840524e6b70fd69160cd9c6dc7244fb5fab0c16b58c22aa220:p9|v2-fa952be8": {
    "at": "2026-12-08",
@@ -56200,7 +56927,7 @@
      }
     ]
    },
-   "usedAt": "2026-12-22"
+   "usedAt": "2026-12-23"
   },
   "pdf:bdadffb0ba7611a951db09c1023b18d453da7ff3e9cbb095a5a22fd491d5f345:p10|v2-a1b81d56": {
    "at": "2026-11-30",
