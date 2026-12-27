@@ -1,7 +1,7 @@
 {
   "source": "https://veskoveikals.lv/",
   "store": "vesko",
-  "updatedAt": "2026-12-26T11:00:00+00:00",
+  "updatedAt": "2026-12-27T11:11:56+00:00",
   "catalogues": [
     {
       "id": "vesko-93",
@@ -15,9 +15,91 @@
       "pageCount": 8,
       "visionPages": 8,
       "visionComplete": true
+    },
+    {
+      "id": "vesko-94",
+      "name": "Vesko buklets",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "verifiedOffers": 93,
+      "reviewOffers": 0,
+      "complete": true,
+      "pageCount": 8,
+      "visionPages": 8,
+      "visionComplete": true
     }
   ],
   "offers": [
+    {
+      "offerId": "vesko-vesko-94-p7-77805d30",
+      "name": "ATKRITUMU MAISI LABAIS MAISS 60 l = 15 gab. vai 100 l = 10 gab.",
+      "brand": "LABAIS MAISS",
+      "packageSize": "10 gab., 100 l, 15 gab., 60 l",
+      "price": 0.95,
+      "regularPrice": 1.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.083,
+        0.786,
+        0.342,
+        0.955
+      ],
+      "discountPercent": 20,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-77805d30.jpg",
+      "canonicalProductId": "atkritumu-labais-maisi-maiss-vai-count-10-count-15-volume-6fa6cc9ce73a",
+      "identityKey": "atkritumu labais maisi maiss vai|count:10 count:15 volume:100000ml volume:60000ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-37729e00",
+      "name": "BALTIMAIZE LATVIJAS ZELTENE 350 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "350 g",
+      "price": 0.99,
+      "regularPrice": 1.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.036,
+        0.349,
+        0.205
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "0 99 1 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-37729e00.jpg",
+      "canonicalProductId": "baltimaize-latvijas-zeltene-mass-350g-421cc87f35be",
+      "identityKey": "baltimaize latvijas zeltene|mass:350g"
+    },
     {
       "offerId": "vesko-vesko-93-p3-018843ef",
       "name": "BALTMAIZE BROKASTU 500 g",
@@ -52,6 +134,40 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-018843ef.jpg",
       "canonicalProductId": "baltmaize-brokastu-mass-500g-621e20a40f19",
       "identityKey": "baltmaize brokastu|mass:500g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-bdd6e755",
+      "name": "BALTMAIZE RUDENS 300 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "300 g",
+      "price": 0.55,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.21,
+        0.631,
+        0.354
+      ],
+      "priceEvidence": "0,55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-bdd6e755.jpg",
+      "canonicalProductId": "baltmaize-rudens-mass-300g-7bf3f82edfb1",
+      "identityKey": "baltmaize rudens|mass:300g"
     },
     {
       "offerId": "vesko-vesko-93-p8-b49c8ef0",
@@ -156,6 +272,60 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-238d99b9.jpg",
       "canonicalProductId": "alma-ar-biezpiena-garsu-krems-piparkuku-mass-380g-22623b9af672",
       "identityKey": "alma ar biezpiena garsu krems piparkuku|mass:380g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-e711dd7b",
+      "name": "BIEZPIENA KRĒMS BALTAIS 400 g",
+      "brand": "Baltais",
+      "packageSize": "400 g",
+      "price": 1.99,
+      "regularPrice": 2.65,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 24,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "baltais-biezpiena-krems-mass-400g-137bb599af5a",
+      "identityKey": "baltais biezpiena krems|mass:400g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-9c1c402b",
+      "name": "BIEZPIENA SIERIŅŠ ALMA 40 g",
+      "brand": "Alma",
+      "packageSize": "40 g",
+      "price": 0.35,
+      "regularPrice": 0.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 36,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "alma-biezpiena-sierins-mass-40g-9ea78a34738b",
+      "identityKey": "alma biezpiena sierins|mass:40g"
     },
     {
       "offerId": "vesko-vesko-93-p2-34dc5aa2",
@@ -263,6 +433,143 @@
       "identityKey": "barons cepetis klasiskais melnais|mass:1000g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-b4b7f936",
+      "name": "CEPUMI MARIA 1 kg",
+      "brand": "MARIA",
+      "packageSize": "1 kg",
+      "price": 2.69,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.408,
+        0.946,
+        0.566
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-b4b7f936.jpg",
+      "canonicalProductId": "cepumi-maria-mass-1000g-fe2a3e155bde",
+      "identityKey": "cepumi maria|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-6cfbbd4b",
+      "name": "CEPUMI PIACELLI kārtainās mīklas Glassate 200 g",
+      "brand": "Piicelli",
+      "packageSize": "200 g",
+      "price": 1.55,
+      "regularPrice": 1.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.4,
+        0.798,
+        0.642,
+        0.957
+      ],
+      "discountPercent": 16,
+      "priceEvidence": "1 55 1 85",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p1-6cfbbd4b.jpg",
+      "canonicalProductId": "cepumi-glassate-kartainas-miklas-piacelli-mass-200g-8f4b4f6772d3",
+      "identityKey": "cepumi glassate kartainas miklas piacelli|mass:200g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-380f06e0",
+      "name": "CEPUMI PIACELLI kārtainās mīklas La Pasticceria vai La Palma no 125 g",
+      "brand": "Piicelli",
+      "packageSize": "125 g",
+      "price": 2.05,
+      "regularPrice": 2.45,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.084,
+        0.798,
+        0.392,
+        0.958
+      ],
+      "discountPercent": 16,
+      "priceEvidence": "2 05 2 45",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p1-380f06e0.jpg",
+      "canonicalProductId": "cepumi-kartainas-la-la-miklas-no-palma-pasticceria-pia-mass-125g-34fb24da2d6f",
+      "identityKey": "cepumi kartainas la la miklas no palma pasticceria piacelli vai|mass:125g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-3b47bc86",
+      "name": "CEPUMI PIE TĒJAS 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.408,
+        0.622,
+        0.573
+      ],
+      "priceEvidence": "2 49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-3b47bc86.jpg",
+      "canonicalProductId": "cepumi-pie-tejas-mass-1000g-618abdd0c2fe",
+      "identityKey": "cepumi pie tejas|mass:1000g"
+    },
+    {
       "offerId": "vesko-vesko-93-p5-d3941b24",
       "name": "CEPUMI TVOROŽKA 1 kg",
       "brand": null,
@@ -295,6 +602,66 @@
       "image": "data/vesko-img/vesko-vesko-93-p5-d3941b24.jpg",
       "canonicalProductId": "cepumi-tvorozka-mass-1000g-d84c29db8d59",
       "identityKey": "cepumi tvorozka|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-d3941b24",
+      "name": "CEPUMI TVOROŽKA 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 5.29,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "cepumi-tvorozka-mass-1000g-d84c29db8d59",
+      "identityKey": "cepumi tvorozka|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-d6b205a9",
+      "name": "CEPUMI ZOOLOGICALS 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 2.65,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.628,
+        0.408,
+        0.908,
+        0.573
+      ],
+      "priceEvidence": "2 65",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-d6b205a9.jpg",
+      "canonicalProductId": "cepumi-zoologicals-mass-1000g-838cebbc13ec",
+      "identityKey": "cepumi zoologicals|mass:1000g"
     },
     {
       "offerId": "vesko-vesko-93-p4-afd67986",
@@ -331,6 +698,75 @@
       "identityKey": "cepumi zoologiskais|mass:1000g"
     },
     {
+      "offerId": "vesko-vesko-94-p1-2f73638f",
+      "name": "CĀĻA CEPETIS KLASISKAIS Rīgas Miesnieks 1 kg",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "1 kg",
+      "price": 5.59,
+      "regularPrice": 7.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.606,
+        0.354,
+        0.766
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "5 59 7 19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p1-2f73638f.jpg",
+      "canonicalProductId": "cala-cepetis-klasiskais-miesnieks-rigas-mass-1000g-acf2f6cc02c8",
+      "identityKey": "cala cepetis klasiskais miesnieks rigas|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-248887fe",
+      "name": "CĀĻA GAĻAS NAGETI BĒRNU 300 g",
+      "brand": "Adazi",
+      "packageSize": "300 g",
+      "price": 2.39,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.347,
+        0.408,
+        0.617,
+        0.549
+      ],
+      "priceEvidence": "2,39",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-248887fe.jpg",
+      "canonicalProductId": "bernu-cala-galas-nageti-mass-300g-f430fc49fff7",
+      "identityKey": "bernu cala galas nageti|mass:300g"
+    },
+    {
       "offerId": "vesko-vesko-93-p2-ba9f0725",
       "name": "CĀĻA ŠĶIŅĶI RĪGAS MIESNIEKS ar muguru atdzesēti 1 kg",
       "brand": "Rīgas Miesnieks",
@@ -364,6 +800,33 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-ba9f0725.jpg",
       "canonicalProductId": "ar-atdzeseti-cala-miesnieks-muguru-rigas-skinki-mass-1000g-8e867b24970c",
       "identityKey": "ar atdzeseti cala miesnieks muguru rigas skinki|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-cd977b1a",
+      "name": "CĪSIŅI FOREVERS 450 g",
+      "brand": "Forevers",
+      "packageSize": "450 g",
+      "price": 1.69,
+      "regularPrice": 2.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 28,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "cisini-forevers-mass-450g-3f6ed7204da5",
+      "identityKey": "cisini forevers|mass:450g"
     },
     {
       "offerId": "vesko-vesko-93-p2-90b851dc",
@@ -468,6 +931,102 @@
       "image": "data/vesko-img/vesko-vesko-93-p8-35489675.jpg",
       "canonicalProductId": "cukgalas-kupinats-ragu-mass-800g-57811b0540f8",
       "identityKey": "cukgalas kupinats ragu|mass:800g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-a15b5741",
+      "name": "DESA AKNU 300 g",
+      "brand": "Forevers",
+      "packageSize": "300 g",
+      "price": 0.95,
+      "regularPrice": 1.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.786,
+        0.349,
+        0.955
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "0 95 1 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-a15b5741.jpg",
+      "canonicalProductId": "aknu-desa-mass-300g-08309d1cefa5",
+      "identityKey": "aknu desa|mass:300g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-a40d8342",
+      "name": "DESA BROKASTU 900 g",
+      "brand": "Forevers",
+      "packageSize": "900 g",
+      "price": 2.69,
+      "regularPrice": 3.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 27,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "brokastu-desa-mass-900g-5b7c4abae517",
+      "identityKey": "brokastu desa|mass:900g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-896c540a",
+      "name": "DESA LAUKU pusžāvēta 450 g",
+      "brand": "Ādaži",
+      "packageSize": "450 g",
+      "price": 2.55,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.638,
+        0.4,
+        0.936,
+        0.548
+      ],
+      "priceEvidence": "2,55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-896c540a.jpg",
+      "canonicalProductId": "desa-lauku-puszaveta-mass-450g-9c02eadcf163",
+      "identityKey": "desa lauku puszaveta|mass:450g"
     },
     {
       "offerId": "vesko-vesko-93-p8-b93d4292",
@@ -608,6 +1167,74 @@
       "identityKey": "doktordesa majas|mass:600g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-02cab749",
+      "name": "DUŠAS ŽELEJA OLD SPICE 400 ml",
+      "brand": "OLD SPICE",
+      "packageSize": "400 ml",
+      "price": 4.25,
+      "regularPrice": 6.09,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.379,
+        0.036,
+        0.642,
+        0.205
+      ],
+      "discountPercent": 30,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-02cab749.jpg",
+      "canonicalProductId": "dusas-old-spice-zeleja-volume-400ml-4196387e47ee",
+      "identityKey": "dusas old spice zeleja|volume:400ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p7-7d4ca72b",
+      "name": "DVIELIS GRETA 30 x 60 cm 1 gab.",
+      "brand": "GRETA",
+      "packageSize": "1 gab.",
+      "price": 1.15,
+      "regularPrice": 1.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.379,
+        0.786,
+        0.642,
+        0.955
+      ],
+      "discountPercent": 25,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-7d4ca72b.jpg",
+      "canonicalProductId": "30-60-cm-dvielis-greta-x-count-1-7c8b707271fd",
+      "identityKey": "30 60 cm dvielis greta x|count:1"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-77f87086",
       "name": "DVIELIS MARY vai LINDA 30 x 50 cm",
       "brand": "MARY vai LINDA",
@@ -641,6 +1268,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-77f87086.jpg",
       "canonicalProductId": "30-50-cm-dvielis-linda-mary-vai-x-d03a5af8a3ad",
       "identityKey": "30 50 cm dvielis linda mary vai x|"
+    },
+    {
+      "offerId": "vesko-vesko-94-p6-f2720214",
+      "name": "DZĒRIENS PEPSI 1 l",
+      "brand": "PEPSI",
+      "packageSize": "1 l",
+      "price": 1.19,
+      "regularPrice": 1.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 6,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.649,
+        0.033,
+        0.917,
+        0.204
+      ],
+      "discountPercent": 33,
+      "priceEvidence": "1 19 1 79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p6-f2720214.jpg",
+      "canonicalProductId": "dzeriens-pepsi-volume-1000ml-8e9e4f64584f",
+      "identityKey": "dzeriens pepsi|volume:1000ml"
     },
     {
       "offerId": "vesko-vesko-93-p6-03966c76",
@@ -712,6 +1374,41 @@
       "identityKey": "cola dzeriens rc|volume:2000ml"
     },
     {
+      "offerId": "vesko-vesko-94-p4-b8e9c9aa",
+      "name": "DĀRZEŅU SALĀTI MUIŽKUNGU Karpatu gaumē vai ratatujs 480; 520 g",
+      "brand": "MUIŽKUNGU",
+      "packageSize": "520 g",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.648,
+        0.786,
+        0.916,
+        0.955
+      ],
+      "discountPercent": 33,
+      "priceEvidence": "1 99 2 99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-b8e9c9aa.jpg",
+      "canonicalProductId": "480-darzenu-gaume-karpatu-muizkungu-ratatujs-salati-va-mass-520g-0198038c04cf",
+      "identityKey": "480 darzenu gaume karpatu muizkungu ratatujs salati vai|mass:520g"
+    },
+    {
       "offerId": "vesko-vesko-93-p6-e07c3730",
       "name": "ENERĢIJAS DZĒRIENS DYNAMI:T 500 ml",
       "brand": "DYNAMI:T",
@@ -745,6 +1442,68 @@
       "image": "data/vesko-img/vesko-vesko-93-p6-e07c3730.jpg",
       "canonicalProductId": "dynami-dzeriens-energijas-t-volume-500ml-1ee57c5ee1a1",
       "identityKey": "dynami dzeriens energijas t|volume:500ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p6-b39f9da6",
+      "name": "ENERĢIJAS DZĒRIENS DYNAMI:T 500 ml",
+      "brand": "DYNAMI:T",
+      "packageSize": "500 ml",
+      "price": 0.99,
+      "regularPrice": 1.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 6,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.033,
+        0.323,
+        0.203
+      ],
+      "discountPercent": 36,
+      "priceEvidence": "0 99 1 55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p6-b39f9da6.jpg",
+      "canonicalProductId": "dynami-dzeriens-energijas-t-volume-500ml-1ee57c5ee1a1",
+      "identityKey": "dynami dzeriens energijas t|volume:500ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-45d411e9",
+      "name": "EĻĻA EĻORE 1 l",
+      "brand": "EĻORE",
+      "packageSize": "1 l",
+      "price": 2.59,
+      "regularPrice": 3.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 29,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ella-elore-volume-1000ml-3aa832b91516",
+      "identityKey": "ella elore|volume:1000ml"
     },
     {
       "offerId": "vesko-vesko-93-p5-6044d5cb",
@@ -816,6 +1575,40 @@
       "identityKey": "formas maize zemnieku|mass:600g"
     },
     {
+      "offerId": "vesko-vesko-94-p8-b92f3950",
+      "name": "FORMAS MAIZE ZEMNIEKU 600 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "600 g",
+      "price": 0.92,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.673,
+        0.187,
+        0.93,
+        0.354
+      ],
+      "priceEvidence": "0,92",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-b92f3950.jpg",
+      "canonicalProductId": "formas-maize-zemnieku-mass-600g-cf4355a1ed99",
+      "identityKey": "formas maize zemnieku|mass:600g"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-25c8c9a1",
       "name": "GAISA ATSVAIDZINĀTĀJS CACHÉ 300 ml",
       "brand": "CACHÉ",
@@ -849,6 +1642,35 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-25c8c9a1.jpg",
       "canonicalProductId": "atsvaidzinatajs-cache-gaisa-volume-300ml-03ea32704d66",
       "identityKey": "atsvaidzinatajs cache gaisa|volume:300ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-f15354e2",
+      "name": "GATAVAIS ĒDIENS SuSHEF GN Ādaži 350 g",
+      "brand": "SuSHEF",
+      "packageSize": "350 g",
+      "price": 2.89,
+      "regularPrice": 3.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "discountPercent": 27,
+      "priceEvidence": "2 89 3 99",
+      "textCheck": {
+        "name": true,
+        "price": true,
+        "byName": true
+      },
+      "canonicalProductId": "adazi-ediens-gatavais-gn-sushef-mass-350g-34fe24747380",
+      "identityKey": "adazi ediens gatavais gn sushef|mass:350g"
     },
     {
       "offerId": "vesko-vesko-93-p3-a6f04dfc",
@@ -921,6 +1743,41 @@
       "identityKey": "1000 3 950 gurki muizkungu vai veidi|mass:500g mass:510g"
     },
     {
+      "offerId": "vesko-vesko-94-p4-a162ec6c",
+      "name": "GURĶI LIEPMĀJAS marinēti 670/340 g vai 860/460 g",
+      "brand": "LIEPMĀJAS",
+      "packageSize": "340 g, 460 g",
+      "price": 1.85,
+      "regularPrice": 2.35,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.786,
+        0.617,
+        0.955
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "1 85 2 35",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-a162ec6c.jpg",
+      "canonicalProductId": "670-860-gurki-liepmajas-marineti-vai-mass-340g-mass-460g-f04a112225d5",
+      "identityKey": "670 860 gurki liepmajas marineti vai|mass:340g mass:460g"
+    },
+    {
       "offerId": "vesko-vesko-93-p4-d6c92ae5",
       "name": "GURĶI SPILVA marinēti 6-9 cm 670/370 g",
       "brand": "Spilva",
@@ -956,6 +1813,40 @@
       "identityKey": "6 670 9 cm gurki marineti spilva|mass:370g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-c3dd5b32",
+      "name": "HIGIĒNAS PAKETES LIBRESSE 1 iepak. = 8 vai 10 gab.",
+      "brand": "LIBRESSE",
+      "packageSize": "10 gab.",
+      "price": 1.85,
+      "regularPrice": 2.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.036,
+        0.939,
+        0.205
+      ],
+      "discountPercent": 25,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-c3dd5b32.jpg",
+      "canonicalProductId": "1-8-higienas-iepak-libresse-paketes-vai-count-10-6a3e242ba3e6",
+      "identityKey": "1 8 higienas iepak libresse paketes vai|count:10"
+    },
+    {
       "offerId": "vesko-vesko-93-p5-bf4741e9",
       "name": "IEVĀRĪJUMS LIEPMĀJAS 340 g",
       "brand": "Liepmājas",
@@ -989,6 +1880,87 @@
       "image": "data/vesko-img/vesko-vesko-93-p5-bf4741e9.jpg",
       "canonicalProductId": "ievarijums-liepmajas-mass-340g-3cd66cb7ccfc",
       "identityKey": "ievarijums liepmajas|mass:340g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-53fac167",
+      "name": "JOGURTA KOKTEILIS BALTAIS SHAKE 250 g",
+      "brand": "Baltais",
+      "packageSize": "250 g",
+      "price": 0.99,
+      "regularPrice": 1.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 16,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "baltais-jogurta-kokteilis-shake-mass-250g-369087c192bc",
+      "identityKey": "baltais jogurta kokteilis shake|mass:250g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-8ccbce66",
+      "name": "JOGURTS ACTIVIA 3 veidi, 1 iepak. = 4 x 120 g",
+      "brand": "Activia",
+      "packageSize": "120 g",
+      "price": 2.89,
+      "regularPrice": 3.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 18,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "1-3-4-activia-iepak-jogurts-veidi-x-mass-120g-160c9666f9b2",
+      "identityKey": "1 3 4 activia iepak jogurts veidi x|mass:120g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-101c187c",
+      "name": "JOGURTS BIFI 360 g",
+      "brand": "Rokiškio",
+      "packageSize": "360 g",
+      "price": 1.09,
+      "regularPrice": 1.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 15,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "bifi-jogurts-mass-360g-b26b33645c63",
+      "identityKey": "bifi jogurts|mass:360g"
     },
     {
       "offerId": "vesko-vesko-93-p3-bdf9d22a",
@@ -1130,6 +2102,41 @@
       "identityKey": "aviko fri kartupeli|mass:150g mass:750g"
     },
     {
+      "offerId": "vesko-vesko-94-p3-639983c6",
+      "name": "KARTUPEĻI FRĪ GOLDEN RIVER 1 kg",
+      "brand": "Golden River",
+      "packageSize": "1 kg",
+      "price": 2.49,
+      "regularPrice": 3.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.223,
+        0.646,
+        0.391
+      ],
+      "discountPercent": 37,
+      "priceEvidence": "2 49 3 99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-639983c6.jpg",
+      "canonicalProductId": "fri-golden-kartupeli-river-mass-1000g-a639cc61b614",
+      "identityKey": "fri golden kartupeli river|mass:1000g"
+    },
+    {
       "offerId": "vesko-vesko-93-p1-30307e4e",
       "name": "KONFEKTES RAFAELLO 150 g",
       "brand": "RAFAELLO",
@@ -1269,6 +2276,73 @@
       "identityKey": "blubo konservi|mass:415g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-b2f437a6",
+      "name": "KONSERVI BLUBO KĀĶIEM 415 g",
+      "brand": "BLUBO",
+      "packageSize": "415 g",
+      "price": 0.75,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.083,
+        0.408,
+        0.351,
+        0.566
+      ],
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-b2f437a6.jpg",
+      "canonicalProductId": "blubo-kakiem-konservi-mass-415g-c0a7cc80084f",
+      "identityKey": "blubo kakiem konservi|mass:415g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-cade40c5",
+      "name": "KONSERVI MEATFUL 250 g",
+      "brand": "Meatful",
+      "packageSize": "250 g",
+      "price": 1.19,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.037,
+        0.424,
+        0.333,
+        0.55
+      ],
+      "priceEvidence": "1,19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-cade40c5.jpg",
+      "canonicalProductId": "konservi-meatful-mass-250g-45045dc1f284",
+      "identityKey": "konservi meatful|mass:250g"
+    },
+    {
       "offerId": "vesko-vesko-93-p5-b6cfb081",
       "name": "KRAUKŠĶI ĀDAŽU 100 g",
       "brand": "Ādažu",
@@ -1302,6 +2376,60 @@
       "image": "data/vesko-img/vesko-vesko-93-p5-b6cfb081.jpg",
       "canonicalProductId": "adazu-kraukski-mass-100g-482a04d1481d",
       "identityKey": "adazu kraukski|mass:100g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-788f0114",
+      "name": "KREKERI TUC 100 g",
+      "brand": "TUC",
+      "packageSize": "100 g",
+      "price": 0.99,
+      "regularPrice": 1.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 36,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "krekeri-tuc-mass-100g-9f52582ce1ee",
+      "identityKey": "krekeri tuc|mass:100g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-17ca5125",
+      "name": "KRĒMSIERS PHILADELPHIA 175, 200 g",
+      "brand": "Philadelphia",
+      "packageSize": "200 g",
+      "price": 2.99,
+      "regularPrice": 4.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 31,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "175-kremsiers-philadelphia-mass-200g-bb8925b74103",
+      "identityKey": "175 kremsiers philadelphia|mass:200g"
     },
     {
       "offerId": "vesko-vesko-93-p1-11bd79cc",
@@ -1339,6 +2467,41 @@
       "identityKey": "dobele ekstra kviesu milti|mass:2000g"
     },
     {
+      "offerId": "vesko-vesko-94-p3-1d78f609",
+      "name": "KVIEŠU MILTI HERKULESS 2 kg",
+      "brand": "Herkuless",
+      "packageSize": "2 kg",
+      "price": 1.75,
+      "regularPrice": 2.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.786,
+        0.646,
+        0.955
+      ],
+      "discountPercent": 29,
+      "priceEvidence": "1 75 2 49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-1d78f609.jpg",
+      "canonicalProductId": "herkuless-kviesu-milti-mass-2000g-0350ca63bf95",
+      "identityKey": "herkuless kviesu milti|mass:2000g"
+    },
+    {
       "offerId": "vesko-vesko-93-p3-c9d332aa",
       "name": "KĀPOSTI DIMDIŅI ŠTOVĒTI 500 g",
       "brand": "Dimdiņi",
@@ -1372,6 +2535,170 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-c9d332aa.jpg",
       "canonicalProductId": "dimdini-kaposti-stoveti-mass-500g-dc7e0f09762d",
       "identityKey": "dimdini kaposti stoveti|mass:500g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-e7db1fc5",
+      "name": "KŪKA KŪKO Medus vai Medus-karameļu Latvijas Maiznieks 300 vai 350 g",
+      "brand": "KŪKO",
+      "packageSize": "350 g",
+      "price": 4.09,
+      "regularPrice": 4.89,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.544,
+        0.16,
+        0.685,
+        0.251
+      ],
+      "discountPercent": 16,
+      "priceEvidence": "4 09 4 89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "300-karamelu-kuka-kuko-latvijas-maiznieks-medus-medus-mass-350g-d9dbaf621b82",
+      "identityKey": "300 karamelu kuka kuko latvijas maiznieks medus medus vai vai|mass:350g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-62b551e3",
+      "name": "KŪKA KŪKO Vīnes šokolādes Latvijas Maiznieks 350 g",
+      "brand": "KŪKO",
+      "packageSize": "350 g",
+      "price": 3.89,
+      "regularPrice": 4.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.829,
+        0.318,
+        0.96,
+        0.41
+      ],
+      "priceEvidence": "3 89 4 29",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "kuka-kuko-latvijas-maiznieks-sokolades-vines-mass-350g-7ea04423e191",
+      "identityKey": "kuka kuko latvijas maiznieks sokolades vines|mass:350g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-da9a1a71",
+      "name": "KŪPINĀTA GAĻA SENČU 1 kg",
+      "brand": "Kurzemes Gaļaimnieks",
+      "packageSize": "1 kg",
+      "price": 7.59,
+      "regularPrice": 10.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 28,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "gala-kupinata-sencu-mass-1000g-23ab806a2d58",
+      "identityKey": "gala kupinata sencu|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-2463914a",
+      "name": "LASIS 240/168 g",
+      "brand": null,
+      "packageSize": "168 g",
+      "price": 1.75,
+      "regularPrice": 2.05,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.403,
+        0.646,
+        0.572
+      ],
+      "discountPercent": 14,
+      "priceEvidence": "1 75 2 05",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-2463914a.jpg",
+      "canonicalProductId": "240-lasis-mass-168g-0a98c85a849d",
+      "identityKey": "240 lasis|mass:168g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-21e49073",
+      "name": "LEČO LIEPMĀJAS 720 ml",
+      "brand": "LIEPMĀJAS",
+      "packageSize": "720 ml",
+      "price": 1.49,
+      "regularPrice": 1.95,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.648,
+        0.601,
+        0.916,
+        0.77
+      ],
+      "discountPercent": 23,
+      "priceEvidence": "1 49 1 95",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-21e49073.jpg",
+      "canonicalProductId": "leco-liepmajas-volume-720ml-220238c7c1dc",
+      "identityKey": "leco liepmajas|volume:720ml"
     },
     {
       "offerId": "vesko-vesko-93-p7-dff48c72",
@@ -1409,6 +2736,40 @@
       "identityKey": "ajax lidzeklis|volume:1000ml"
     },
     {
+      "offerId": "vesko-vesko-94-p7-7d81e897",
+      "name": "LĪDZEKLIS FAIRY 450 ml",
+      "brand": "FAIRY",
+      "packageSize": "450 ml",
+      "price": 2.15,
+      "regularPrice": 3.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.602,
+        0.939,
+        0.771
+      ],
+      "discountPercent": 34,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-7d81e897.jpg",
+      "canonicalProductId": "fairy-lidzeklis-volume-450ml-be68d9b3c14d",
+      "identityKey": "fairy lidzeklis|volume:450ml"
+    },
+    {
       "offerId": "vesko-vesko-93-p3-f9bd0ff1",
       "name": "MAIZE KURŠU PILNGRAUDU 390 g",
       "brand": "Hanzas Maiznīca",
@@ -1442,6 +2803,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-f9bd0ff1.jpg",
       "canonicalProductId": "kursu-maize-pilngraudu-mass-390g-3e50cc0cc6ae",
       "identityKey": "kursu maize pilngraudu|mass:390g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-75fe5b84",
+      "name": "MAIZE LIELMAIZE 600 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "600 g",
+      "price": 1.39,
+      "regularPrice": 2.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.036,
+        0.944,
+        0.205
+      ],
+      "discountPercent": 38,
+      "priceEvidence": "1 39 2 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-75fe5b84.jpg",
+      "canonicalProductId": "lielmaize-maize-mass-600g-833c924f53a3",
+      "identityKey": "lielmaize maize|mass:600g"
     },
     {
       "offerId": "vesko-vesko-93-p2-928d8105",
@@ -1479,6 +2875,41 @@
       "identityKey": "lido majoneze premium|mass:430g"
     },
     {
+      "offerId": "vesko-vesko-94-p3-57dea8ed",
+      "name": "MAJONĒZE SPILVA ROSOLA 250 g",
+      "brand": "Spilva",
+      "packageSize": "250 g",
+      "price": 1.09,
+      "regularPrice": 1.38,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.403,
+        0.349,
+        0.572
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "1 09 1 38",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-57dea8ed.jpg",
+      "canonicalProductId": "majoneze-rosola-spilva-mass-250g-7647ef129534",
+      "identityKey": "majoneze rosola spilva|mass:250g"
+    },
+    {
       "offerId": "vesko-vesko-93-p3-f89ac40b",
       "name": "MAKARONI DOBELE 500 g",
       "brand": "Dobele",
@@ -1512,6 +2943,109 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-f89ac40b.jpg",
       "canonicalProductId": "dobele-makaroni-mass-500g-e5e4e6c24157",
       "identityKey": "dobele makaroni|mass:500g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-312c209e",
+      "name": "MAKARONI LA VINA dažādi veidi 400 g",
+      "brand": "La Vina",
+      "packageSize": "400 g",
+      "price": 0.55,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.345,
+        0.597,
+        0.629,
+        0.739
+      ],
+      "priceEvidence": "0,55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-312c209e.jpg",
+      "canonicalProductId": "dazadi-la-makaroni-veidi-vina-mass-400g-7fa3a9bdfcd6",
+      "identityKey": "dazadi la makaroni veidi vina|mass:400g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-7522b063",
+      "name": "MAKARONI PASTA ZARA 500 g",
+      "brand": "Pasta Zara",
+      "packageSize": "500 g",
+      "price": 1.45,
+      "regularPrice": 1.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.602,
+        0.944,
+        0.771
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "1 45 1 85",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-7522b063.jpg",
+      "canonicalProductId": "makaroni-pasta-zara-mass-500g-216b60c17827",
+      "identityKey": "makaroni pasta zara|mass:500g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-3a04de2d",
+      "name": "MALTĀ KAFIJA JACOBS Krönung 250 g",
+      "brand": "JACOBS",
+      "packageSize": "250 g",
+      "price": 5.25,
+      "regularPrice": 6.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.071,
+        0.217,
+        0.345,
+        0.55
+      ],
+      "discountPercent": 21,
+      "priceEvidence": "5 25 6 69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "jacobs-kafija-kronung-malta-mass-250g-ff29b4ee3c09",
+      "identityKey": "jacobs kafija kronung malta|mass:250g"
     },
     {
       "offerId": "vesko-vesko-93-p4-059e0178",
@@ -1549,6 +3083,41 @@
       "identityKey": "cup in kafija malta merrild|mass:250g"
     },
     {
+      "offerId": "vesko-vesko-94-p1-81f3adaf",
+      "name": "MALTĀ KAFIJA MERRILD In-cup 400 g",
+      "brand": "Merrild",
+      "packageSize": "400 g",
+      "price": 7.95,
+      "regularPrice": 10.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.685,
+        0.794,
+        0.91,
+        0.955
+      ],
+      "discountPercent": 24,
+      "priceEvidence": "7 95 10 55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p1-81f3adaf.jpg",
+      "canonicalProductId": "cup-in-kafija-malta-merrild-mass-400g-71c78d5c9491",
+      "identityKey": "cup in kafija malta merrild|mass:400g"
+    },
+    {
       "offerId": "vesko-vesko-93-p2-ead7767e",
       "name": "MALTĀ MASA PREMIUM cūkgaļas 1 kg",
       "brand": "Kurzemes Gaļaimnieks",
@@ -1582,6 +3151,68 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-ead7767e.jpg",
       "canonicalProductId": "cukgalas-malta-masa-premium-mass-1000g-1217bfe1ab8e",
       "identityKey": "cukgalas malta masa premium|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-d7db9672",
+      "name": "MALTĀ MASA ĒD GARŠĪGI! 1 kg",
+      "brand": "Kurzemes Gaļaimnieks",
+      "packageSize": "1 kg",
+      "price": 4.19,
+      "regularPrice": 6.29,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 33,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ed-garsigi-malta-masa-mass-1000g-569ff190545b",
+      "identityKey": "ed garsigi malta masa|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-a84bf2c3",
+      "name": "MANNA DOBELE 500 g",
+      "brand": "Dobele",
+      "packageSize": "500 g",
+      "price": 0.69,
+      "regularPrice": 1.05,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.602,
+        0.646,
+        0.771
+      ],
+      "discountPercent": 34,
+      "priceEvidence": "0 69 1 05",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-a84bf2c3.jpg",
+      "canonicalProductId": "dobele-manna-mass-500g-46acf582f902",
+      "identityKey": "dobele manna|mass:500g"
     },
     {
       "offerId": "vesko-vesko-93-p5-3b7d3bd4",
@@ -1654,6 +3285,40 @@
       "identityKey": "4 bariba fiskies mitra x|mass:85g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-f359e84a",
+      "name": "MĪKSTĀ BARĪBA FELIX 1 iepak. = 4 x 85 g",
+      "brand": "FELIX",
+      "packageSize": "85 g",
+      "price": 1.89,
+      "regularPrice": 2.35,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.083,
+        0.036,
+        0.342,
+        0.205
+      ],
+      "discountPercent": 19,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-f359e84a.jpg",
+      "canonicalProductId": "1-4-bariba-felix-iepak-miksta-x-mass-85g-b1f688a1e212",
+      "identityKey": "1 4 bariba felix iepak miksta x|mass:85g"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-3fe35253",
       "name": "NEKTĀRS vai SULAS DZĒRIENS NATURALIS 1 l",
       "brand": "NATURALIS",
@@ -1686,6 +3351,33 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-3fe35253.jpg",
       "canonicalProductId": "dzeriens-naturalis-nektars-sulas-vai-volume-1000ml-7aa4120738c0",
       "identityKey": "dzeriens naturalis nektars sulas vai|volume:1000ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-015e4ae0",
+      "name": "NŪDELES MAGGI 59,2 g",
+      "brand": "MAGGI",
+      "packageSize": "59,2 g",
+      "price": 0.42,
+      "regularPrice": 0.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 23,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "maggi-nudeles-mass-59g-b79320202137",
+      "identityKey": "maggi nudeles|mass:59g"
     },
     {
       "offerId": "vesko-vesko-93-p4-d860203a",
@@ -1723,6 +3415,75 @@
       "identityKey": "280 dazadi explanada la olivas veidi|mass:120g"
     },
     {
+      "offerId": "vesko-vesko-94-p4-656afb46",
+      "name": "PAPRIKA LIEPMĀJAS marinēta 720 ml/315 g",
+      "brand": "LIEPMĀJAS",
+      "packageSize": "315 g, 720 ml",
+      "price": 1.65,
+      "regularPrice": 2.15,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.786,
+        0.322,
+        0.955
+      ],
+      "discountPercent": 23,
+      "priceEvidence": "1 65 2 15",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-656afb46.jpg",
+      "canonicalProductId": "liepmajas-marineta-paprika-mass-315g-volume-720ml-3d84600bcb2f",
+      "identityKey": "liepmajas marineta paprika|mass:315g volume:720ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p7-93a880d8",
+      "name": "PAPĪRA DVIĻI HARMONY 1 rullis",
+      "brand": "HARMONY",
+      "packageSize": "",
+      "price": 2.49,
+      "regularPrice": 3.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.222,
+        0.939,
+        0.391
+      ],
+      "discountPercent": 35,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-93a880d8.jpg",
+      "canonicalProductId": "1-dvili-harmony-papira-rullis-28426141456d",
+      "identityKey": "1 dvili harmony papira rullis|"
+    },
+    {
       "offerId": "vesko-vesko-93-p3-ee4b96ae",
       "name": "PELMENI NAMMĪKI 400 g",
       "brand": "RGK",
@@ -1756,6 +3517,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-ee4b96ae.jpg",
       "canonicalProductId": "nammiki-pelmeni-mass-400g-56b059db945f",
       "identityKey": "nammiki pelmeni|mass:400g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-f706853a",
+      "name": "PELMEŅI MAZULĪŠI 400 g",
+      "brand": "Ariols",
+      "packageSize": "400 g",
+      "price": 1.69,
+      "regularPrice": 2.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.223,
+        0.349,
+        0.391
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "1 69 2 19",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-f706853a.jpg",
+      "canonicalProductId": "mazulisi-pelmeni-mass-400g-9b64485bc15d",
+      "identityKey": "mazulisi pelmeni|mass:400g"
     },
     {
       "offerId": "vesko-vesko-93-p3-89a5419e",
@@ -1826,6 +3622,68 @@
       "image": "data/vesko-img/vesko-vesko-93-p3-29f58ccc.jpg",
       "canonicalProductId": "320-feliciana-pica-mass-360g-42a0c589e230",
       "identityKey": "320 feliciana pica|mass:360g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-00d02437",
+      "name": "PICA IGLOTEX no 310 g",
+      "brand": "Iglotex",
+      "packageSize": "310 g",
+      "price": 2.89,
+      "regularPrice": 4.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.223,
+        0.944,
+        0.391
+      ],
+      "discountPercent": 37,
+      "priceEvidence": "2 89 4 59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-00d02437.jpg",
+      "canonicalProductId": "iglotex-no-pica-mass-310g-b261c2a40d7d",
+      "identityKey": "iglotex no pica|mass:310g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-895fcdac",
+      "name": "PIENS ALMA LAUKU 3,6-4,2% 1 l",
+      "brand": "Alma",
+      "packageSize": "1 l",
+      "price": 1.19,
+      "regularPrice": 1.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 23,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "2-3-4-6-alma-lauku-piens-volume-1000ml-f64411efb4bc",
+      "identityKey": "2 3 4 6 alma lauku piens|volume:1000ml"
     },
     {
       "offerId": "vesko-vesko-93-p2-7d95c684",
@@ -1929,6 +3787,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p4-60a97357.jpg",
       "canonicalProductId": "2-liruna-prjaniki-veidi-mass-500g-f02cf8f048e7",
       "identityKey": "2 liruna prjaniki veidi|mass:500g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-7e11ee8a",
+      "name": "PUPIŅAS KOK konservētas 3 veidi 400/240 g",
+      "brand": "KOK",
+      "packageSize": "240 g",
+      "price": 0.85,
+      "regularPrice": 1.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.601,
+        0.322,
+        0.77
+      ],
+      "discountPercent": 32,
+      "priceEvidence": "0 85 1 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-7e11ee8a.jpg",
+      "canonicalProductId": "3-400-kok-konservetas-pupinas-veidi-mass-240g-789c49490614",
+      "identityKey": "3 400 kok konservetas pupinas veidi|mass:240g"
     },
     {
       "offerId": "vesko-vesko-93-p2-4b089ced",
@@ -2036,6 +3929,41 @@
       "identityKey": "rule rulete|mass:300g"
     },
     {
+      "offerId": "vesko-vesko-94-p3-c8694a1c",
+      "name": "RĪSI VALDO 1 kg",
+      "brand": "Valdo",
+      "packageSize": "1 kg",
+      "price": 1.75,
+      "regularPrice": 2.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.786,
+        0.944,
+        0.955
+      ],
+      "discountPercent": 31,
+      "priceEvidence": "1 75 2 55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-c8694a1c.jpg",
+      "canonicalProductId": "risi-valdo-mass-1000g-7164aae8b891",
+      "identityKey": "risi valdo|mass:1000g"
+    },
+    {
       "offerId": "vesko-vesko-93-p8-ef411504",
       "name": "SALAMI DĀNU 350 g",
       "brand": "Rīgas Miesnieks",
@@ -2068,6 +3996,33 @@
       "image": "data/vesko-img/vesko-vesko-93-p8-ef411504.jpg",
       "canonicalProductId": "danu-salami-mass-350g-8ddcd53cd56f",
       "identityKey": "danu salami|mass:350g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p2-247faa8f",
+      "name": "SALAMI SVĒTKU sver. 1 kg",
+      "brand": "Kurzemes Gaļaimnieks",
+      "packageSize": "1 kg",
+      "price": 5.49,
+      "regularPrice": 8.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 37,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "salami-sver-svetku-mass-1000g-612e55c6bb25",
+      "identityKey": "salami sver svetku|mass:1000g"
     },
     {
       "offerId": "vesko-vesko-93-p2-65ddb594",
@@ -2210,6 +4165,33 @@
       "identityKey": "33 33 cm ruta salvetes x|"
     },
     {
+      "offerId": "vesko-vesko-94-p5-e4de4485",
+      "name": "SALĀTI MUIŽKUNGU 490 g",
+      "brand": "MUIŽKUNGU",
+      "packageSize": "490 g",
+      "price": 2.79,
+      "regularPrice": 3.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 24,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "muizkungu-salati-mass-490g-42b68a793bd4",
+      "identityKey": "muizkungu salati|mass:490g"
+    },
+    {
       "offerId": "vesko-vesko-93-p2-8b4c8b92",
       "name": "SARDELES DE LUKSS 450 g",
       "brand": "Marno",
@@ -2243,6 +4225,101 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-8b4c8b92.jpg",
       "canonicalProductId": "de-lukss-sardeles-mass-450g-079ab8409269",
       "identityKey": "de lukss sardeles|mass:450g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-f7342e7b",
+      "name": "SARDELES KURZEMES 420 g",
+      "brand": "Kurzemes Gaļsaimnieks",
+      "packageSize": "420 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.045,
+        0.606,
+        0.329,
+        0.741
+      ],
+      "priceEvidence": "1,79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-f7342e7b.jpg",
+      "canonicalProductId": "kurzemes-sardeles-mass-420g-2b9ecf438a77",
+      "identityKey": "kurzemes sardeles|mass:420g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-1705da1b",
+      "name": "SAUSBARANKAS PODOĻSKAS 250 g",
+      "brand": null,
+      "packageSize": "250 g",
+      "price": 1.45,
+      "regularPrice": 1.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 14,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "podolskas-sausbarankas-mass-250g-5806055c1129",
+      "identityKey": "podolskas sausbarankas|mass:250g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p7-1acd94cc",
+      "name": "SAUSĀ BARĪBA DARLING 3 kg",
+      "brand": "DARLING",
+      "packageSize": "3 kg",
+      "price": 5.69,
+      "regularPrice": 6.95,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.083,
+        0.222,
+        0.342,
+        0.391
+      ],
+      "discountPercent": 18,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-1acd94cc.jpg",
+      "canonicalProductId": "bariba-darling-sausa-mass-3000g-3d557956a21c",
+      "identityKey": "bariba darling sausa|mass:3000g"
     },
     {
       "offerId": "vesko-vesko-93-p7-6d7a482b",
@@ -2280,6 +4357,33 @@
       "identityKey": "bariba fiskies sausa|mass:800g"
     },
     {
+      "offerId": "vesko-vesko-94-p2-125608ba",
+      "name": "SIERS ZELMAS PIENS Holandes vai Tilsit 150 g",
+      "brand": "Zelmas Piens",
+      "packageSize": "150 g",
+      "price": 1.45,
+      "regularPrice": 2.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 33,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "holandes-piens-siers-tilsit-vai-zelmas-mass-150g-113ba4068bb0",
+      "identityKey": "holandes piens siers tilsit vai zelmas|mass:150g"
+    },
+    {
       "offerId": "vesko-vesko-93-p2-98edb721",
       "name": "SIERS ZELMAS PIENS Holandes vai Tilsit 200 g",
       "brand": "Zelmas",
@@ -2313,6 +4417,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-98edb721.jpg",
       "canonicalProductId": "holandes-piens-siers-tilsit-vai-zelmas-mass-200g-07d1ea992fbf",
       "identityKey": "holandes piens siers tilsit vai zelmas|mass:200g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-b715b5c8",
+      "name": "SIĻKU FILĒJA ZIGMAS 240/192 g",
+      "brand": "Zigmas",
+      "packageSize": "192 g",
+      "price": 2.09,
+      "regularPrice": 2.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.677,
+        0.403,
+        0.944,
+        0.572
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "2 09 2 69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-b715b5c8.jpg",
+      "canonicalProductId": "240-fileja-silku-zigmas-mass-192g-765d98f7bc6c",
+      "identityKey": "240 fileja silku zigmas|mass:192g"
     },
     {
       "offerId": "vesko-vesko-93-p3-b715b5c8",
@@ -2350,6 +4489,33 @@
       "identityKey": "240 fileja silku zigmas|mass:192g"
     },
     {
+      "offerId": "vesko-vesko-94-p2-a91c3acc",
+      "name": "SKĀBAIS KRĒJUMS BALTAIS 20% 400 g",
+      "brand": "Baltais",
+      "packageSize": "400 g",
+      "price": 1.35,
+      "regularPrice": 1.95,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 30,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "20-baltais-krejums-skabais-mass-400g-c5589804e210",
+      "identityKey": "20 baltais krejums skabais|mass:400g"
+    },
+    {
       "offerId": "vesko-vesko-93-p2-c992c6fc",
       "name": "SKĀBAIS KRĒJUMS ZELMAS PIENS 20% 400 g",
       "brand": "Zelmas",
@@ -2383,6 +4549,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p2-c992c6fc.jpg",
       "canonicalProductId": "20-krejums-piens-skabais-zelmas-mass-400g-42da331cc996",
       "identityKey": "20 krejums piens skabais zelmas|mass:400g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-a64b1d8b",
+      "name": "SKĀBĒTI KĀPOSTI DIMDIŅI 550 g",
+      "brand": "Dimdiņi",
+      "packageSize": "550 g",
+      "price": 1.09,
+      "regularPrice": 1.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.082,
+        0.602,
+        0.349,
+        0.771
+      ],
+      "discountPercent": 26,
+      "priceEvidence": "1 09 1 49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-a64b1d8b.jpg",
+      "canonicalProductId": "dimdini-kaposti-skabeti-mass-550g-e2bbebc06521",
+      "identityKey": "dimdini kaposti skabeti|mass:550g"
     },
     {
       "offerId": "vesko-vesko-93-p6-8884d610",
@@ -2420,6 +4621,41 @@
       "identityKey": "cido nektars sula vai|volume:1000ml"
     },
     {
+      "offerId": "vesko-vesko-94-p6-3f80e948",
+      "name": "SULAS DZĒRIENS CIDO 1 l",
+      "brand": "CIDO",
+      "packageSize": "1 l",
+      "price": 0.99,
+      "regularPrice": 1.89,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 6,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.033,
+        0.622,
+        0.202
+      ],
+      "discountPercent": 47,
+      "priceEvidence": "0 99 1 89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p6-3f80e948.jpg",
+      "canonicalProductId": "cido-dzeriens-sulas-volume-1000ml-bd0d2f29c7ae",
+      "identityKey": "cido dzeriens sulas|volume:1000ml"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-8cf11086",
       "name": "SVECE AROMA DI ROGITO",
       "brand": "DI ROGITO",
@@ -2453,6 +4689,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-8cf11086.jpg",
       "canonicalProductId": "aroma-di-rogito-svece-23b891bbacce",
       "identityKey": "aroma di rogito svece|"
+    },
+    {
+      "offerId": "vesko-vesko-94-p3-78176cac",
+      "name": "SĒKLU MAIZE PĻAVAS 300 g",
+      "brand": "Hanzas Maiznīca",
+      "packageSize": "300 g",
+      "price": 1.15,
+      "regularPrice": 1.43,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 3,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.379,
+        0.036,
+        0.646,
+        0.205
+      ],
+      "discountPercent": 19,
+      "priceEvidence": "1 15 1 43",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p3-78176cac.jpg",
+      "canonicalProductId": "maize-plavas-seklu-mass-300g-ebf089e87699",
+      "identityKey": "maize plavas seklu|mass:300g"
     },
     {
       "offerId": "vesko-vesko-93-p4-cd963f12",
@@ -2560,6 +4831,33 @@
       "identityKey": "muizkungu sava sula tomati|mass:1000g"
     },
     {
+      "offerId": "vesko-vesko-94-p5-9fa2f623",
+      "name": "TOMĀTU MĒRCE DIMDIŅI 250 g",
+      "brand": "DIMDIŅI",
+      "packageSize": "250 g",
+      "price": 1.09,
+      "regularPrice": 2.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 51,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "dimdini-merce-tomatu-mass-250g-b23b46a82e6d",
+      "identityKey": "dimdini merce tomatu|mass:250g"
+    },
+    {
       "offerId": "vesko-vesko-93-p5-445a69e5",
       "name": "TOMĀTU MĒRCE SPILVA 510 g",
       "brand": "Spilva",
@@ -2591,6 +4889,33 @@
         "price": true
       },
       "image": "data/vesko-img/vesko-vesko-93-p5-445a69e5.jpg",
+      "canonicalProductId": "merce-spilva-tomatu-mass-510g-65b6d2aac6b1",
+      "identityKey": "merce spilva tomatu|mass:510g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-40848d51",
+      "name": "TOMĀTU MĒRCE SPILVA 510 g",
+      "brand": "Spilva",
+      "packageSize": "510 g",
+      "price": 1.39,
+      "regularPrice": 2.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 41,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
       "canonicalProductId": "merce-spilva-tomatu-mass-510g-65b6d2aac6b1",
       "identityKey": "merce spilva tomatu|mass:510g"
     },
@@ -2628,6 +4953,40 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-b55e26a7.jpg",
       "canonicalProductId": "8-harmony-papirs-rulli-tualetes-63633c3a43ed",
       "identityKey": "8 harmony papirs rulli tualetes|"
+    },
+    {
+      "offerId": "vesko-vesko-94-p7-717187ee",
+      "name": "TUALETES PAPĪRS RENOVA 4 rullī",
+      "brand": "RENOVA",
+      "packageSize": "",
+      "price": 0.89,
+      "regularPrice": 1.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.379,
+        0.222,
+        0.642,
+        0.391
+      ],
+      "discountPercent": 35,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-717187ee.jpg",
+      "canonicalProductId": "4-papirs-renova-rulli-tualetes-e2d977940961",
+      "identityKey": "4 papirs renova rulli tualetes|"
     },
     {
       "offerId": "vesko-vesko-93-p3-83510c73",
@@ -2733,6 +5092,74 @@
       "identityKey": "1 iepak komplekts lovare stories tejas winter|count:32 mass:64g"
     },
     {
+      "offerId": "vesko-vesko-94-p7-b4001d4b",
+      "name": "TĒJAS SVECES HANSA CANDLE 1 iepak. = 100 gab.",
+      "brand": "HANSA CANDLE",
+      "packageSize": "100 gab.",
+      "price": 5.69,
+      "regularPrice": 6.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.677,
+        0.786,
+        0.939,
+        0.955
+      ],
+      "discountPercent": 18,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-b4001d4b.jpg",
+      "canonicalProductId": "1-candle-hansa-iepak-sveces-tejas-count-100-211127d23ba4",
+      "identityKey": "1 candle hansa iepak sveces tejas|count:100"
+    },
+    {
+      "offerId": "vesko-vesko-94-p7-17362559",
+      "name": "TĪRĪŠANAS LĪDZEKLIS THE PINK STUFF 750 ml",
+      "brand": "THE PINK STUFF",
+      "packageSize": "750 ml",
+      "price": 2.59,
+      "regularPrice": 3.35,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.083,
+        0.602,
+        0.342,
+        0.771
+      ],
+      "discountPercent": 22,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-17362559.jpg",
+      "canonicalProductId": "lidzeklis-pink-stuff-the-tirisanas-volume-750ml-a039f76d7072",
+      "identityKey": "lidzeklis pink stuff the tirisanas|volume:750ml"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-286ebdd9",
       "name": "TĪRĪŠANAS PASTA SPODRA 350 g",
       "brand": "SPODRA",
@@ -2766,6 +5193,113 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-286ebdd9.jpg",
       "canonicalProductId": "pasta-spodra-tirisanas-mass-350g-0d7ed313be3f",
       "identityKey": "pasta spodra tirisanas|mass:350g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-7dadeb6a",
+      "name": "VAFELES AR ŠOKOLĀDES VAI PIENA GARŠU 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 4.29,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "ar-garsu-piena-sokolades-vafeles-vai-mass-1000g-7d0eddfbfec9",
+      "identityKey": "ar garsu piena sokolades vafeles vai|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-c2671b2e",
+      "name": "VAFELES HAPPY HONEY 140 g",
+      "brand": "HAPPY",
+      "packageSize": "140 g",
+      "price": 1.35,
+      "regularPrice": 1.85,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 27,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "happy-honey-vafeles-mass-140g-bf67ccde1909",
+      "identityKey": "happy honey vafeles|mass:140g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-78f5535d",
+      "name": "VAFELES TUMŠĀS 347 g",
+      "brand": null,
+      "packageSize": "347 g",
+      "price": 1.45,
+      "regularPrice": 1.75,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 17,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "tumsas-vafeles-mass-347g-57c83227fd40",
+      "identityKey": "tumsas vafeles|mass:347g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-aab33181",
+      "name": "VAFEĻU TORTE SELGA 350 g",
+      "brand": "Selga",
+      "packageSize": "350 g",
+      "price": 3.55,
+      "regularPrice": 5.19,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 31,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "selga-torte-vafelu-mass-350g-7db0e4e1093c",
+      "identityKey": "selga torte vafelu|mass:350g"
     },
     {
       "offerId": "vesko-vesko-93-p5-d16d30d3",
@@ -2838,6 +5372,40 @@
       "identityKey": "lenor mikstinatajs velas|volume:798ml"
     },
     {
+      "offerId": "vesko-vesko-94-p7-65739506",
+      "name": "VEĻAS PULVERIS ARIEL 330 g",
+      "brand": "ARIEL",
+      "packageSize": "330 g",
+      "price": 1.95,
+      "regularPrice": 2.45,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 7,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "cardBox": [
+        0.379,
+        0.602,
+        0.642,
+        0.771
+      ],
+      "discountPercent": 20,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p7-65739506.jpg",
+      "canonicalProductId": "ariel-pulveris-velas-mass-330g-50537963ee6d",
+      "identityKey": "ariel pulveris velas|mass:330g"
+    },
+    {
       "offerId": "vesko-vesko-93-p4-748348d2",
       "name": "ZAĻIE ZIRNĪŠI VAI KUKURŪZA LIEPMĀJAS 340/280 vai 285 g",
       "brand": "Liepmājas",
@@ -2871,6 +5439,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p4-748348d2.jpg",
       "canonicalProductId": "280-340-kukuruza-liepmajas-vai-vai-zalie-zirnisi-mass-285g-2c4eb36823f2",
       "identityKey": "280 340 kukuruza liepmajas vai vai zalie zirnisi|mass:285g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-780df2f8",
+      "name": "ZAĻIE ZIRNĪŠI vai KUKURŪZA SUN VALLEY 425/255 g",
+      "brand": "SUN VALLEY",
+      "packageSize": "255 g",
+      "price": 0.89,
+      "regularPrice": 1.15,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.601,
+        0.617,
+        0.77
+      ],
+      "discountPercent": 22,
+      "priceEvidence": "0 89 1 15",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-780df2f8.jpg",
+      "canonicalProductId": "425-kukuruza-sun-vai-valley-zalie-zirnisi-mass-255g-3fc40d69aa2a",
+      "identityKey": "425 kukuruza sun vai valley zalie zirnisi|mass:255g"
     },
     {
       "offerId": "vesko-vesko-93-p5-b0f17703",
@@ -2943,6 +5546,33 @@
       "identityKey": "ielas tornu zefirs|mass:250g"
     },
     {
+      "offerId": "vesko-vesko-94-p5-9c55bc64",
+      "name": "ZIRŅI MEATFUL 325 g",
+      "brand": "MEATFUL",
+      "packageSize": "325 g",
+      "price": 1.45,
+      "regularPrice": 1.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 27,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "meatful-zirni-mass-325g-8a06e3d12308",
+      "identityKey": "meatful zirni|mass:325g"
+    },
+    {
       "offerId": "vesko-vesko-93-p8-e7293689",
       "name": "ZIVJU PIRKSTIŅI SMART CHOICE 250 g",
       "brand": "VIČI",
@@ -2975,6 +5605,101 @@
       "image": "data/vesko-img/vesko-vesko-93-p8-e7293689.jpg",
       "canonicalProductId": "choice-pirkstini-smart-zivju-mass-250g-99bb60c089a4",
       "identityKey": "choice pirkstini smart zivju|mass:250g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p8-e7293689",
+      "name": "ZIVJU PIRKSTIŅI SMART CHOICE 250 g",
+      "brand": "Viči",
+      "packageSize": "250 g",
+      "price": 1.05,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 8,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.637,
+        0.628,
+        0.932,
+        0.744
+      ],
+      "priceEvidence": "1,05",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p8-e7293689.jpg",
+      "canonicalProductId": "choice-pirkstini-smart-zivju-mass-250g-99bb60c089a4",
+      "identityKey": "choice pirkstini smart zivju|mass:250g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p1-7e73b241",
+      "name": "ZUPA SuSHEF GN Ādaži 350 g",
+      "brand": "SuSHEF",
+      "packageSize": "350 g",
+      "price": 2.89,
+      "regularPrice": 3.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 1,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.9,
+      "cardBox": [
+        0.378,
+        0.603,
+        0.499,
+        0.771
+      ],
+      "discountPercent": 19,
+      "priceEvidence": "2 89 3 59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "adazi-gn-sushef-zupa-mass-350g-96d57d961fc7",
+      "identityKey": "adazi gn sushef zupa|mass:350g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p5-83952a1a",
+      "name": "ČIPSI LAY'S 130 g",
+      "brand": "Lay's",
+      "packageSize": "130 g",
+      "price": 1.69,
+      "regularPrice": 2.69,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 37,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "cipsi-lay-s-mass-130g-166ab0d0ca7b",
+      "identityKey": "cipsi lay s|mass:130g"
     },
     {
       "offerId": "vesko-vesko-93-p5-87ff4bc9",
@@ -3012,6 +5737,33 @@
       "identityKey": "cipsi lay s|mass:180g"
     },
     {
+      "offerId": "vesko-vesko-94-p5-ea61ee49",
+      "name": "ČIPSI ĀDAŽU 130 g",
+      "brand": "Ādažu",
+      "packageSize": "130 g",
+      "price": 1.75,
+      "regularPrice": 2.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 5,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 32,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "adazu-cipsi-mass-130g-f612e630479c",
+      "identityKey": "adazu cipsi|mass:130g"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-7647720b",
       "name": "ŠAMPŪNS MONDAY 350 ml",
       "brand": "MONDAY",
@@ -3045,6 +5797,76 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-7647720b.jpg",
       "canonicalProductId": "monday-sampuns-volume-350ml-bfcf5ca4f871",
       "identityKey": "monday sampuns|volume:350ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-19cc5ed4",
+      "name": "ŠERBERTS KLASISKAIS 1 kg",
+      "brand": null,
+      "packageSize": "1 kg",
+      "price": 5.99,
+      "regularPrice": 8.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.648,
+        0.22,
+        0.916,
+        0.391
+      ],
+      "discountPercent": 33,
+      "priceEvidence": "5 99 8 99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-19cc5ed4.jpg",
+      "canonicalProductId": "klasiskais-serberts-mass-1000g-5c84146f4c5b",
+      "identityKey": "klasiskais serberts|mass:1000g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-bfc6b5e7",
+      "name": "ŠOKOLĀDE LAIMA 3 veidi, 90 g",
+      "brand": "LAIMA",
+      "packageSize": "90 g",
+      "price": 1.95,
+      "regularPrice": 2.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.648,
+        0.036,
+        0.916,
+        0.205
+      ],
+      "discountPercent": 30,
+      "priceEvidence": "1 95 2 79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-bfc6b5e7.jpg",
+      "canonicalProductId": "3-laima-sokolade-veidi-mass-90g-a5310a8b6452",
+      "identityKey": "3 laima sokolade veidi|mass:90g"
     },
     {
       "offerId": "vesko-vesko-93-p4-096d3cf6",
@@ -3115,6 +5937,41 @@
       "image": "data/vesko-img/vesko-vesko-93-p4-4e0b07e4.jpg",
       "canonicalProductId": "batonins-dazadi-kat-kit-no-sokolades-veidi-mass-40g-50caff05ed2f",
       "identityKey": "batonins dazadi kat kit no sokolades veidi|mass:40g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-99bf3cbb",
+      "name": "ŠOKOLĀDES BATONIŅŠ LION 2 pack, 3 veidi, no 60 g",
+      "brand": "LION",
+      "packageSize": "60 g",
+      "price": 0.99,
+      "regularPrice": 1.25,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.036,
+        0.617,
+        0.205
+      ],
+      "discountPercent": 20,
+      "priceEvidence": "0 99 1 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-99bf3cbb.jpg",
+      "canonicalProductId": "2-3-batonins-lion-no-pack-sokolades-veidi-mass-60g-1767233fd28c",
+      "identityKey": "2 3 batonins lion no pack sokolades veidi|mass:60g"
     },
     {
       "offerId": "vesko-vesko-93-p4-7683f606",
@@ -3216,6 +6073,33 @@
       "identityKey": "230 350 52 krems nutella sokolades|mass:600g"
     },
     {
+      "offerId": "vesko-vesko-94-p2-5cfabf7c",
+      "name": "ŠĶIŅĶIS SULĪGAIS 1 kg",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "1 kg",
+      "price": 4.39,
+      "regularPrice": 6.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 2,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.5,
+      "discountPercent": 37,
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "canonicalProductId": "skinkis-suligais-mass-1000g-968ce3caeeb9",
+      "identityKey": "skinkis suligais|mass:1000g"
+    },
+    {
       "offerId": "vesko-vesko-93-p4-a98ab613",
       "name": "ŠĶĪSTOŠĀ KAFIJA JACOBS Cronat Gold 200 g",
       "brand": "Jacobs",
@@ -3251,6 +6135,41 @@
       "identityKey": "cronat gold jacobs kafija skistosa|mass:200g"
     },
     {
+      "offerId": "vesko-vesko-94-p4-a823e77a",
+      "name": "ŠĶĪSTOŠĀ KIFIJA NESCAFÉ Classic, Strong 250 g",
+      "brand": "NESCAFÉ",
+      "packageSize": "250 g",
+      "price": 9.45,
+      "regularPrice": 11.59,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.036,
+        0.322,
+        0.205
+      ],
+      "discountPercent": 18,
+      "priceEvidence": "9 45 11 59",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-a823e77a.jpg",
+      "canonicalProductId": "classic-kifija-nescafe-skistosa-strong-mass-250g-934862ee5c06",
+      "identityKey": "classic kifija nescafe skistosa strong|mass:250g"
+    },
+    {
       "offerId": "vesko-vesko-93-p7-1f11b82f",
       "name": "ŽELEJA GRÜNWALD 2 l",
       "brand": "GRÜNWALD",
@@ -3284,6 +6203,76 @@
       "image": "data/vesko-img/vesko-vesko-93-p7-1f11b82f.jpg",
       "canonicalProductId": "grunwald-zeleja-volume-2000ml-803e4e274258",
       "identityKey": "grunwald zeleja|volume:2000ml"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-c7ea721c",
+      "name": "ŽELEJAS KONFEKTES BUBS dažādi veidi 155 g",
+      "brand": "BUBS",
+      "packageSize": "155 g",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.22,
+        0.617,
+        0.391
+      ],
+      "discountPercent": 28,
+      "priceEvidence": "1 99 2 79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-c7ea721c.jpg",
+      "canonicalProductId": "bubs-dazadi-konfektes-veidi-zelejas-mass-155g-62b68b7e65ea",
+      "identityKey": "bubs dazadi konfektes veidi zelejas|mass:155g"
+    },
+    {
+      "offerId": "vesko-vesko-94-p4-0c69ade1",
+      "name": "ŽELEJAS KONFEKTES RANDOMS 3 veidi Rowntrees no 130 g",
+      "brand": "Rowntrees",
+      "packageSize": "130 g",
+      "price": 1.35,
+      "regularPrice": 1.55,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "Vesko buklets",
+      "campaignId": "vesko-94",
+      "source": "https://veskoveikals.lv/booklets/94/lv/pdf_download",
+      "pdfPage": 4,
+      "validFrom": "2026-11-28",
+      "validUntil": "2027-01-24",
+      "store": "vesko",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.056,
+        0.22,
+        0.322,
+        0.391
+      ],
+      "discountPercent": 12,
+      "priceEvidence": "1 35 1 55",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/vesko-img/vesko-vesko-94-p4-0c69ade1.jpg",
+      "canonicalProductId": "3-konfektes-no-randoms-rowntrees-veidi-zelejas-mass-130g-3b77312cd66b",
+      "identityKey": "3 konfektes no randoms rowntrees veidi zelejas|mass:130g"
     }
   ],
   "reviewOffers": [
@@ -3322,9 +6311,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 94,
-    "uniqueProducts": 94,
+    "offerVariants": 187,
+    "uniqueProducts": 181,
     "reviewOffers": 1,
-    "catalogues": 1
+    "catalogues": 2
   }
 }
