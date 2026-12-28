@@ -1,7 +1,7 @@
 {
   "source": "https://etop.lv/lv/visi-akcijas-produkti",
   "store": "top",
-  "updatedAt": "2026-12-27T11:10:47+00:00",
+  "updatedAt": "2026-12-28T13:07:37+00:00",
   "campaigns": [
     {
       "id": "top-cena",
@@ -1303,6 +1303,27 @@
       "canonicalProductId": "ar-bakalejas-briedi-stikla-trauks-zsv26-volume-1100ml-f702f0e4fae4",
       "identityKey": "ar bakalejas briedi stikla trauks zsv26|volume:1100ml",
       "packageSize": "1,1 l"
+    },
+    {
+      "offerId": "top-t16987",
+      "name": "Baltmaize Druva Mākoņmaize 500g",
+      "brand": "Druva",
+      "price": 0.79,
+      "regularPrice": 0.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Akcija",
+      "campaignId": "akcija",
+      "source": "https://etop.lv/lv/visi-akcijas-produkti",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-29",
+      "store": "top",
+      "image": "https://cdn.etop.lv/products/4750212902079-328x328.png",
+      "ean": "4750212902079",
+      "cardName": "mans top!",
+      "canonicalProductId": "baltmaize-druva-makonmaize-mass-500g-08e2e22d9c44",
+      "identityKey": "baltmaize druva makonmaize|mass:500g",
+      "packageSize": "500 g"
     },
     {
       "offerId": "top-t103373",
@@ -27723,6 +27744,27 @@
       "packageSize": ""
     },
     {
+      "offerId": "top-t106890",
+      "name": "Papīra Dvieļi Grite Family 2 Kārtas 2 Ruļļi",
+      "brand": "Grite",
+      "price": 1.09,
+      "regularPrice": 1.99,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Akcija",
+      "campaignId": "akcija",
+      "source": "https://etop.lv/lv/visi-akcijas-produkti",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-29",
+      "store": "top",
+      "image": "https://cdn.etop.lv/products/4770023348583-328x328.png",
+      "ean": "4770023348583",
+      "cardName": "mans top!",
+      "canonicalProductId": "2-2-dvieli-family-grite-kartas-papira-rulli-77b86543ea29",
+      "identityKey": "2 2 dvieli family grite kartas papira rulli|",
+      "packageSize": ""
+    },
+    {
       "offerId": "top-tig-000000898",
       "name": "Papīra Dvieļi Zewa W&W 2kārtas 2ruļļi",
       "brand": "Zewa",
@@ -43094,6 +43136,27 @@
       "packageSize": "90 g"
     },
     {
+      "offerId": "top-tig-000008936",
+      "name": "Čipsi LAY'S Ar Krējuma Un Zaļo Lociņu Garšu 130g",
+      "brand": "LAY'S",
+      "price": 1.48,
+      "regularPrice": 2.69,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Akcija",
+      "campaignId": "akcija",
+      "source": "https://etop.lv/lv/visi-akcijas-produkti",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-29",
+      "store": "top",
+      "image": "https://cdn.etop.lv/products/5900259128409-328x328.png",
+      "ean": "5900259128409",
+      "cardName": "mans top!",
+      "canonicalProductId": "ar-cipsi-garsu-krejuma-lay-locinu-s-un-zalo-mass-130g-a5f3efaec7eb",
+      "identityKey": "ar cipsi garsu krejuma lay locinu s un zalo|mass:130g",
+      "packageSize": "130 g"
+    },
+    {
       "offerId": "top-tig-000025072",
       "name": "Čipsi LAY'S Ar Krējuma Un Zaļo Lociņu Garšu 180g",
       "brand": "LAY'S",
@@ -43112,6 +43175,27 @@
       "canonicalProductId": "ar-cipsi-garsu-krejuma-lay-locinu-s-un-zalo-mass-180g-816aa165f9b2",
       "identityKey": "ar cipsi garsu krejuma lay locinu s un zalo|mass:180g",
       "packageSize": "180 g"
+    },
+    {
+      "offerId": "top-tig-000008937",
+      "name": "Čipsi LAY'S Ar Siera Garšu 130g",
+      "brand": "LAY'S",
+      "price": 1.48,
+      "regularPrice": 2.69,
+      "requiresCard": true,
+      "onlyInApp": false,
+      "campaign": "Akcija",
+      "campaignId": "akcija",
+      "source": "https://etop.lv/lv/visi-akcijas-produkti",
+      "validFrom": "2026-12-28",
+      "validUntil": "2026-12-29",
+      "store": "top",
+      "image": "https://cdn.etop.lv/products/5900259130693-328x328.png",
+      "ean": "5900259130693",
+      "cardName": "mans top!",
+      "canonicalProductId": "ar-cipsi-garsu-lay-s-siera-mass-130g-3505f1787ee1",
+      "identityKey": "ar cipsi garsu lay s siera|mass:130g",
+      "packageSize": "130 g"
     },
     {
       "offerId": "top-tig-000025073",
@@ -46848,8 +46932,8 @@
     }
   ],
   "summary": {
-    "offerVariants": 2320,
-    "uniqueProducts": 2316,
+    "offerVariants": 2324,
+    "uniqueProducts": 2320,
     "reviewOffers": 7,
     "catalogues": 2
   }
