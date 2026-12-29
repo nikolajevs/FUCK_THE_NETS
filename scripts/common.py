@@ -18,7 +18,7 @@ import json
 import os
 import re
 import unicodedata
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 try:
@@ -56,6 +56,42 @@ def is_alcohol_name(name: str) -> bool:
     if ALCOHOL_PHRASE_RE.search(folded):
         return True
     return bool(ALCOHOL_RE.search(folded))
+
+
+# --- booklet periods -------------------------------------------------------------
+
+UPCOMING_DAYS = 60  # how far ahead a booklet may be announced
+
+
+def period_dates(d1, m1, y1, d2, m2, y2, today: date) -> tuple[str | None, str | None]:
+    """ISO dates of a "D.M – D.M" booklet period whose years may be missing.
+
+    A printed year is trusted. Without one, take the latest period that starts
+    no later than UPCOMING_DAYS from today, so "28.12. – 03.01." reads the same
+    in December and in January.
+    """
+    d1, m1, d2, m2 = int(d1), int(m1), int(d2), int(m2)
+    wraps = 1 if m2 < m1 else 0
+
+    def period(start_year: int, end_year: int) -> tuple[date, date] | None:
+        try:
+            start, end = date(start_year, m1, d1), date(end_year, m2, d2)
+        except ValueError:
+            return None
+        return (start, end) if start <= end else None
+
+    if y2:
+        found = period(int(y1) if y1 else int(y2) - wraps, int(y2))
+    elif y1:
+        found = period(int(y1), int(y1) + wraps)
+    else:
+        latest_start = today + timedelta(days=UPCOMING_DAYS)
+        candidates = [period(year, year + wraps)
+                      for year in range(today.year - 2, today.year + 2)]
+        found = max((c for c in candidates if c and c[0] <= latest_start), default=None)
+    if not found:
+        return None, None
+    return found[0].isoformat(), found[1].isoformat()
 
 
 # --- Europe/Riga local dates ------------------------------------------------------

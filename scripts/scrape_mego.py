@@ -28,13 +28,13 @@ except ImportError:
 
 try:
     from scripts.product_identity import build_product_groups
-    from scripts.common import write_feed
+    from scripts.common import period_dates, write_feed
     from scripts.booklet_vision import HybridReader, meta_for_booklet
     from scripts.booklet_images import prune_images
     from scripts.stores import by_id
 except ModuleNotFoundError:
     from product_identity import build_product_groups
-    from common import write_feed
+    from common import period_dates, write_feed
     from booklet_vision import HybridReader, meta_for_booklet
     from booklet_images import prune_images
     from stores import by_id
@@ -67,14 +67,7 @@ def parse_period(text: str, today: date | None = None) -> tuple[str | None, str 
     if not m:
         return None, None
     d1, m1, y1, d2, m2, y2 = m.groups()
-    year2 = int(y2) if y2 else today.year
-    year1 = int(y1) if y1 else (year2 - 1 if int(m2) < int(m1) else year2)
-    try:
-        start = date(year1, int(m1), int(d1))
-        end = date(year2, int(m2), int(d2))
-        return start.isoformat(), end.isoformat()
-    except ValueError:
-        return None, None
+    return period_dates(d1, m1, y1, d2, m2, y2, today)
 
 
 def discover_booklets(sess: requests.Session) -> list[dict]:

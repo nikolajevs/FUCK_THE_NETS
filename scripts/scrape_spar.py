@@ -43,14 +43,14 @@ try:
     from scripts.booklet_vision import (
         PageReader, VisionCache, gemini_client, open_pdf_pages, pending_dir_from_env, read_booklet,
     )
-    from scripts.common import is_expired, riga_today, write_feed
+    from scripts.common import period_dates, is_expired, riga_today, write_feed
     from scripts.product_identity import build_product_groups
     from scripts.stores import by_id
 except ModuleNotFoundError:
     from booklet_vision import (
         PageReader, VisionCache, gemini_client, open_pdf_pages, pending_dir_from_env, read_booklet,
     )
-    from common import is_expired, riga_today, write_feed
+    from common import period_dates, is_expired, riga_today, write_feed
     from product_identity import build_product_groups
     from stores import by_id
 
@@ -91,12 +91,7 @@ def parse_period(text: str, today: date | None = None) -> tuple[str | None, str 
     if not m:
         return None, None
     d1, m1, y1, d2, m2, y2 = m.groups()
-    year2 = int(y2) if y2 else today.year
-    year1 = int(y1) if y1 else (year2 - 1 if int(m2) < int(m1) else year2)
-    try:
-        return date(year1, int(m1), int(d1)).isoformat(), date(year2, int(m2), int(d2)).isoformat()
-    except ValueError:
-        return None, None
+    return period_dates(d1, m1, y1, d2, m2, y2, today)
 
 
 def parse_subperiod(text: str) -> tuple[str | None, str | None]:
@@ -104,14 +99,9 @@ def parse_subperiod(text: str) -> tuple[str | None, str | None]:
     if not m:
         return None, None
     start_dm, end_dm, year = m.groups()
-    year = int(year) if year else date.today().year
-    try:
-        sd, sm = (int(x) for x in start_dm.split("."))
-        ed, em = (int(x) for x in end_dm.split("."))
-        sy = year - 1 if (sm, sd) > (em, ed) else year
-        return date(sy, sm, sd).isoformat(), date(year, em, ed).isoformat()
-    except ValueError:
-        return None, None
+    sd, sm = start_dm.split(".")
+    ed, em = end_dm.split(".")
+    return period_dates(sd, sm, None, ed, em, year, date.today())
 
 
 def discover_booklets(html_text: str) -> list[dict]:

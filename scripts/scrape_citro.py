@@ -44,9 +44,9 @@ except ModuleNotFoundError:
     from product_identity import build_product_groups
 
 try:
-    from scripts.common import write_feed, is_alcohol_name
+    from scripts.common import period_dates, write_feed, is_alcohol_name
 except ModuleNotFoundError:
-    from common import write_feed, is_alcohol_name
+    from common import period_dates, write_feed, is_alcohol_name
 
 try:
     from scripts.booklet_vision import HybridReader, meta_for_booklet
@@ -136,14 +136,9 @@ def parse_period_text(text: str) -> tuple[str | None, str | None]:
     if not m:
         return None, None
     start_dm, end_dm, year = m.groups()
-    year = int(year) if year else date.today().year
-    try:
-        sd, sm = (int(x) for x in start_dm.split("."))
-        ed, em = (int(x) for x in end_dm.split("."))
-        sy = year - 1 if (sm, sd) > (em, ed) else year
-        return date(sy, sm, sd).isoformat(), date(year, em, ed).isoformat()
-    except ValueError:
-        return None, None
+    sd, sm = start_dm.split(".")
+    ed, em = end_dm.split(".")
+    return period_dates(sd, sm, None, ed, em, year, date.today())
 
 
 def parse_period_from_pdf(doc) -> tuple[str | None, str | None]:

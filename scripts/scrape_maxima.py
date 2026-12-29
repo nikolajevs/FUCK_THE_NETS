@@ -27,9 +27,9 @@ except ModuleNotFoundError:  # Running the file directly from the scripts/ direc
     from product_identity import build_product_groups, product_identity
 
 try:
-    from scripts.common import fold, write_feed
+    from scripts.common import period_dates, fold, write_feed
 except ModuleNotFoundError:
-    from common import fold, write_feed
+    from common import period_dates, fold, write_feed
 
 try:
     from scripts.booklet_images import prune_images
@@ -216,8 +216,7 @@ def offer_dates(text: str, today: date | None = None) -> tuple[str | None, str |
         year1 = int(start_year_match.group(1))
         year2 = year1 + (1 if month2 < month1 else 0)
     else:
-        year1 = today.year
-        year2 = year1 + (1 if month2 < month1 else 0)
+        return period_dates(d1, month1, None, d2, month2, None, today)
 
     try:
         start_date = date(year1, month1, int(d1))
