@@ -110815,6 +110815,3979 @@
     ]
    },
    "usedAt": "2026-12-28"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p10|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       256,
+       695,
+       485,
+       994
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Krautšķīgs virtulis ar karameli",
+      "packageSize": "83 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       493,
+       0,
+       718,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "0,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Šokolādes pīne ar vaniļas garšu",
+      "packageSize": "90 g",
+      "price": 0.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       493,
+       333,
+       718,
+       666
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5 gab. 2 €",
+      "multiBuyCount": 5,
+      "multiBuyTotal": 2.0,
+      "name": "Maizīte ar magonēm",
+      "packageSize": "5 x 100 g",
+      "price": null,
+      "regularPrice": 2.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       493,
+       666,
+       718,
+       1000
+      ],
+      "brand": "TASTINO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 21,
+      "evidence": "0,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rudzu tostermaize",
+      "packageSize": "500 g",
+      "price": 0.85,
+      "regularPrice": 1.08,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       0,
+       944,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "0,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Brioša kruasāns ar olu krēmu",
+      "packageSize": "100 g",
+      "price": 0.89,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       333,
+       944,
+       666
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "2 gab. 2 €",
+      "multiBuyCount": 2,
+      "multiBuyTotal": 2.0,
+      "name": "Virtulis ar pistāciju garšu",
+      "packageSize": "2 x 90 g",
+      "price": null,
+      "regularPrice": 2.58,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       666,
+       944,
+       1000
+      ],
+      "brand": "FAZER",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 23,
+      "evidence": "0,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mini tostermaize",
+      "packageSize": "240 g",
+      "price": 0.69,
+      "regularPrice": 0.9,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p11|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       306,
+       686,
+       528,
+       998
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "2,24",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Bumbieru, vīģu un lazdu riekstu bagete",
+      "packageSize": "400 g",
+      "price": 2.24,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       538,
+       686,
+       718,
+       997
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Mafins ar citronu krēmu un magonēm",
+      "packageSize": "130 g",
+      "price": 1.49,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       0,
+       945,
+       483
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sēklu un graudu maize",
+      "packageSize": "400 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       483,
+       945,
+       1000
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "2,24",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Maize ar griķiem",
+      "packageSize": "500 g",
+      "price": 2.24,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p12|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p13|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       242,
+       566,
+       487,
+       965
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Angus liellopa muguras daļas steiks Striploin",
+      "packageSize": "250 g",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       498,
+       49,
+       715,
+       479
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "7,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Angus liellopa muguras daļas steiks Sirloin",
+      "packageSize": "200 g",
+      "price": 7.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       498,
+       499,
+       715,
+       970
+      ],
+      "brand": "DELUXE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "13,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DELUXE Angus liellopa muguras daļas steiks Rib Eye",
+      "packageSize": "250 g",
+      "price": 13.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       729,
+       49,
+       946,
+       479
+      ],
+      "brand": "LINNAMÄE",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LINNAMÄE Brieža steiks",
+      "packageSize": "240 g",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       729,
+       521,
+       946,
+       965
+      ],
+      "brand": "RGK",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RGK Brieža steiks",
+      "packageSize": "500 g",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p14|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p15|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p16|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       339,
+       415,
+       484,
+       960
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cālis marinādē ar kūpinātu bekonu",
+      "packageSize": "2,0 kg",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       0,
+       717,
+       464
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 22,
+      "evidence": "4,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Liellopa maltā gaļa Dry Aged",
+      "packageSize": "450 g",
+      "price": 4.69,
+      "regularPrice": 5.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       467,
+       717,
+       1000
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.9,
+      "discountPercent": 21,
+      "evidence": "1,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa spārnu vidusdaļas",
+      "packageSize": "550 g",
+      "price": 1.89,
+      "regularPrice": 2.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       718,
+       0,
+       944,
+       464
+      ],
+      "brand": "GRILL&FUN",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": 20,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "GRILL&FUN Cūkgaļas kakla karbonādes šašliks",
+      "packageSize": "800 g",
+      "price": 3.99,
+      "regularPrice": 4.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       718,
+       467,
+       944,
+       1000
+      ],
+      "brand": "GRILL&FUN",
+      "cardName": "Lidl Plus",
+      "confidence": 0.9,
+      "discountPercent": 21,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "GRILL&FUN Cūku ribiņas marinādē",
+      "packageSize": "700 g",
+      "price": 5.49,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p17|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       338,
+       533,
+       467,
+       961
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgaļas karbonāde bez kaula",
+      "packageSize": "apt. svars: 2,30 kg",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       797,
+       715,
+       988
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 27,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa krūtiņas fileja",
+      "packageSize": "apt. svars: 0,85–2,5 kg",
+      "price": 4.99,
+      "regularPrice": 6.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       715,
+       5,
+       943,
+       500
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgaļas un liellopa gaļas desiņas",
+      "packageSize": "440 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       716,
+       517,
+       943,
+       999
+      ],
+      "brand": "MAKS & MOORITS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MAKS & MOORITS Cūkgaļas cepetis",
+      "packageSize": "apt. svars: 1,80 kg",
+      "price": 5.29,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p18|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       210,
+       711,
+       485,
+       987
+      ],
+      "brand": "ZEELAND'S ROEM",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ZEELAND'S ROEM FRISCHE Austeres",
+      "packageSize": "6 gab.",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       488,
+       0,
+       716,
+       333
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ķīdāts sams",
+      "packageSize": "1-1,5 kg",
+      "price": 5.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       488,
+       333,
+       716,
+       666
+      ],
+      "brand": "SALAS ZIVIS",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SALAS ZIVIS Karpa ar galvu",
+      "packageSize": "1,2-1,7 kg",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       488,
+       666,
+       716,
+       1000
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Vārītas baltkāju garneles XXL",
+      "packageSize": "400 g",
+      "price": 5.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       716,
+       0,
+       945,
+       333
+      ],
+      "brand": "PELICANO",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PELICANO Garneles medus un kaņepju marinādē",
+      "packageSize": "300 g",
+      "price": 5.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       716,
+       333,
+       945,
+       666
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 24,
+      "evidence": "8,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Laša fileja ar ādu gabalos",
+      "packageSize": "500 g",
+      "price": 8.39,
+      "regularPrice": 10.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       716,
+       666,
+       945,
+       1000
+      ],
+      "brand": "ZEELAND'S ROEM",
+      "cardName": null,
+      "confidence": 0.9,
+      "discountPercent": null,
+      "evidence": "4,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ZEELAND'S ROEM Svaigas mīdijas",
+      "packageSize": "1 kg",
+      "price": 4.69,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p19|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       408,
+       463,
+       479,
+       973
+      ],
+      "brand": "SELECT & GO",
+      "cardName": null,
+      "confidence": 0.99,
+      "discountPercent": 26,
+      "evidence": "4,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SELECT & GO Suši Sapporo",
+      "packageSize": "462,5 g",
+      "price": 4.79,
+      "regularPrice": 6.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       495,
+       1,
+       715,
+       495,
+       495
+      ],
+      "brand": "SUSHI TOKYO",
+      "cardName": "Lidl Plus",
+      "confidence": 0.99,
+      "discountPercent": null,
+      "evidence": "1,69",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "SUSHI TOKYO Onigiri",
+      "packageSize": "115 g",
+      "price": 1.69,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       497,
+       500,
+       717,
+       1000
+      ],
+      "brand": "SELECT & GO",
+      "cardName": null,
+      "confidence": 0.99,
+      "discountPercent": 21,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SELECT & GO Suši",
+      "packageSize": "200 g vai 190 g",
+      "price": 2.49,
+      "regularPrice": 3.15,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       717,
+       1,
+       946,
+       497
+      ],
+      "brand": "SUSHI TOKYO",
+      "cardName": null,
+      "confidence": 0.99,
+      "discountPercent": null,
+      "evidence": "8,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUSHI TOKYO Suši Kampai",
+      "packageSize": "610 g",
+      "price": 8.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       717,
+       500,
+       946,
+       1000
+      ],
+      "brand": "SUSHI TOKYO",
+      "cardName": null,
+      "confidence": 0.99,
+      "discountPercent": null,
+      "evidence": "12,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUSHI TOKYO Suši komplekts",
+      "packageSize": "1100 g",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p1|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        231,
+        [
+         23,
+         448,
+         314
+        ]
+       ],
+       0.95,
+       "11,99"
+      ],
+      "brand": "STABURADZE",
+      "cardName": "Lidl Plus",
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "STABURADZE Torte Cielaviņa",
+      "packageSize": "1 kg",
+      "price": 11.99,
+      "regularPrice": 12.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        178,
+        [
+         331,
+         461,
+         687
+        ]
+       ],
+       0.95,
+       "1,29"
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "discountPercent": 35,
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Gāzēts dzēriens",
+      "packageSize": "2 l",
+      "price": 1.29,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        141,
+        [
+         716,
+         464,
+         989
+        ]
+       ],
+       0.95,
+       "1,19"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 40,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ananass",
+      "packageSize": "1 kg",
+      "price": 1.19,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        468,
+        [
+         20,
+         740,
+         318
+        ]
+       ],
+       0.95,
+       "3,35"
+      ],
+      "brand": "ALESTO",
+      "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ALESTO Kalifornijas pistācijas",
+      "packageSize": "250 g",
+      "price": 3.35,
+      "regularPrice": 4.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        470,
+        [
+         536,
+         735,
+         992
+        ]
+       ],
+       0.95,
+       "4,99"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 27,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cāļa krūtiņas fileja",
+      "packageSize": "apt. svars: 0,85–2,5 kg",
+      "price": 4.99,
+      "regularPrice": 6.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        752,
+        [
+         23,
+         946,
+         321
+        ]
+       ],
+       0.95,
+       "14,99"
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sālīta Atlantijas laša fileja ar ādu",
+      "packageSize": "apt. svars: 1,2 kg",
+      "price": 14.99,
+      "regularPrice": 15.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        741,
+        [
+         345,
+         946,
+         615
+        ]
+       ],
+       0.95,
+       "1,79"
+      ],
+      "brand": "ĀDAŽU",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ĀDAŽU Čipsi",
+      "packageSize": "180 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p20|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       107,
+       322,
+       485,
+       542
+      ],
+      "brand": "DULANO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DULANO Salami šķēlēs XXL",
+      "packageSize": "170 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       155,
+       546,
+       482,
+       965
+      ],
+      "brand": "PIKOK",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PIKOK Vārīta desa XXL",
+      "packageSize": "720 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       197,
+       693,
+       344
+      ],
+      "brand": "DULANO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DULANO Salami šķēlēs",
+      "packageSize": "300 g",
+      "price": 2.59,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       513,
+       467,
+       693,
+       613
+      ],
+      "brand": "EL POZO 1954",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "EL POZO 1954 Vitināta desa ar trifelēm",
+      "packageSize": "150 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       499,
+       658,
+       693,
+       939
+      ],
+      "brand": "PIKOK",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 16,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PIKOK Frankfurtes desinas XXL",
+      "packageSize": "450 g",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       737,
+       198,
+       923,
+       383
+      ],
+      "brand": "MAKS & MOORITS",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MAKS & MOORITS Asinsdesa",
+      "packageSize": "500 g",
+      "price": 1.49,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       737,
+       479,
+       939,
+       620
+      ],
+      "brand": "EL POZO 1954",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "EL POZO 1954 Ibērijas cūkgaļas desa",
+      "packageSize": "150 g",
+      "price": 3.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       737,
+       660,
+       935,
+       957
+      ],
+      "brand": "DULANO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "3,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DULANO Bio salami desa XXL",
+      "packageSize": "150 g",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p21|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        72,
+        18,
+        483,
+        335
+       ],
+       [
+        72,
+        18,
+        483,
+        335
+       ]
+      ],
+      "brand": "MELNAIS BARONS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "1,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MELNAIS BARONS Doktordesa ar sieru",
+      "packageSize": "400 g",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        57,
+        345,
+        275,
+        638
+       ],
+       [
+        57,
+        345,
+        275,
+        638
+       ]
+      ],
+      "brand": "CHEF SELECT",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT Kijivas kotletes",
+      "packageSize": "780 g",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        57,
+        650,
+        275,
+        966
+       ],
+       [
+        57,
+        650,
+        275,
+        966
+       ]
+      ],
+      "brand": "DIMDIŅI",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DIMDIŅI Tomātu salsa Pico de Gallo",
+      "packageSize": "250 g",
+      "price": 2.39,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        283,
+        350,
+        482,
+        642
+       ],
+       [
+        283,
+        350,
+        482,
+        642
+       ]
+      ],
+      "brand": "RĪGAS MIESNIEKS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RĪGAS MIESNIEKS Karsti kūpināts cālis",
+      "packageSize": "apt. svars: 1,5 kg",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        283,
+        663,
+        482,
+        980
+       ],
+       [
+        283,
+        663,
+        482,
+        980
+       ]
+      ],
+      "brand": "SUDRABLĪNIS",
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUDRABLĪNIS Dabīgie foreļu ikri",
+      "packageSize": "200 g",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        506,
+        274,
+        725,
+        638
+       ],
+       [
+        506,
+        274,
+        725,
+        638
+       ]
+      ],
+      "brand": "NAUTICA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.98,
+      "discountPercent": 26,
+      "evidence": "1,85",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "NAUTICA Siļķu filejas rolmopši etiķa marinādē",
+      "packageSize": "400 g / neto 220 g",
+      "price": 1.85,
+      "regularPrice": 2.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        727,
+        26,
+        942,
+        642
+       ],
+       [
+        727,
+        26,
+        942,
+        642
+       ]
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.98,
+      "discountPercent": 29,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Jūras kāpostu salāti dažādi veidi",
+      "packageSize": "240 g",
+      "price": 0.99,
+      "regularPrice": 1.39,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p22|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       107,
+       28,
+       484,
+       418
+      ],
+      "brand": "Pilos",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 12,
+      "evidence": "2,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pilpniena biezpiens XXL Pilos",
+      "packageSize": "550 g",
+      "price": 2.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       58,
+       493,
+       484,
+       946
+      ],
+      "brand": "Baltais",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kulinārijas biezpiens Baltais",
+      "packageSize": "1 kg",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       508,
+       30,
+       939,
+       372
+      ],
+      "brand": "Limbažu piens",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kefīrs Limbazu Piens",
+      "packageSize": "1 l",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       508,
+       411,
+       711,
+       617
+      ],
+      "brand": "Hochland",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Kausētais siers Mixtett Hochland",
+      "packageSize": "140 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       527,
+       628,
+       700,
+       834
+      ],
+      "brand": "Pilos",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bio jogurts Pilos",
+      "packageSize": "400 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       717,
+       395,
+       938,
+       965
+      ],
+      "brand": "Kikas",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siera bumbiņas ar halapenjo vai panējumā Kikas",
+      "packageSize": "300 g / 360 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p23|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       60,
+       22,
+       261,
+       342
+      ],
+      "brand": "Su Shef",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 22,
+      "evidence": "2,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siera salāti ar ķiplokiem vai ar burkāniem",
+      "packageSize": "300 g",
+      "price": 2.19,
+      "regularPrice": 2.79,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       53,
+       360,
+       256,
+       642
+      ],
+      "brand": "Vita D'or",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bio Kokosriekstu eļļa",
+      "packageSize": "500 ml",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       266,
+       452,
+       485,
+       591
+      ],
+      "brand": "Akadia",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siers ar pētersīļiem un ķiplokiem eļļā",
+      "packageSize": "100 g",
+      "price": 1.39,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       377,
+       653,
+       508,
+       975
+      ],
+      "brand": "Pilos",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 29,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cietais siers",
+      "packageSize": "180 g",
+      "price": 1.99,
+      "regularPrice": 2.79,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       505,
+       438,
+       720,
+       591
+      ],
+      "brand": "Pik-Nik",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Siera nūjiņas",
+      "packageSize": "140 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       731,
+       425,
+       946,
+       584
+      ],
+      "brand": "Valio",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Rivēts siers",
+      "packageSize": "500 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p24|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       97,
+       21,
+       485,
+       508
+      ],
+      "brand": "PRINGLES",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PRINGLES Čipsi",
+      "packageSize": "165 g",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       57,
+       536,
+       478,
+       974
+      ],
+      "brand": "SONDEY",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 33,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SONDEY Maizes nūjiņas Grissini",
+      "packageSize": "250 g",
+      "price": 1.99,
+      "regularPrice": 2.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       489,
+       22,
+       711,
+       329
+      ],
+      "brand": "ALESTO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "0,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ALESTO Zemesrieksti ar garšvielām",
+      "packageSize": "150 g",
+      "price": 0.79,
+      "regularPrice": 0.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       354,
+       708,
+       655
+      ],
+      "brand": "ALESTO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "0,95",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ALESTO Grauzdēti un sālīti zemesrieksti",
+      "packageSize": "250 g",
+      "price": 0.95,
+      "regularPrice": 1.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       518,
+       683,
+       707,
+       972
+      ],
+      "brand": "JĒGA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,19",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JĒGA Zemesrieksti",
+      "packageSize": "200 g",
+      "price": 1.19,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       723,
+       21,
+       946,
+       342
+      ],
+      "brand": "AYATANA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "AYATANA Bio melnā tēja",
+      "packageSize": "330 ml",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       715,
+       363,
+       946,
+       667
+      ],
+      "brand": "FLINT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "0,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FLINT Grauzdiņi",
+      "packageSize": "70 g",
+      "price": 0.49,
+      "regularPrice": 0.65,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       726,
+       695,
+       940,
+       990
+      ],
+      "brand": "MARIO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "1,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MARIO Grauzdiņi",
+      "packageSize": "180 g",
+      "price": 1.59,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p25|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       185,
+       14,
+       479,
+       342,
+       0.95,
+       "1,19"
+      ],
+      "brand": "SNACK DAY",
+      "cardName": null,
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SNACK DAY Sāļie cepumi",
+      "packageSize": "160 g vai 180 g",
+      "price": 1.19,
+      "regularPrice": 1.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       57,
+       349,
+       256,
+       642,
+       0.95,
+       "2,29"
+      ],
+      "brand": "SALEKS",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SALEKS Vafeles ar karameli",
+      "packageSize": "400 g",
+      "price": 2.29,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       57,
+       656,
+       244,
+       994,
+       0.95,
+       "1,59"
+      ],
+      "brand": "FIN CARRÉ",
+      "cardName": null,
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FIN CARRÉ Piena šokolādes glazūra",
+      "packageSize": "200 g",
+      "price": 1.59,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       256,
+       353,
+       488,
+       642,
+       0.95,
+       "1,99"
+      ],
+      "brand": "LAGOOM",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LAGOOM Zefiri",
+      "packageSize": "370 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       261,
+       657,
+       484,
+       981,
+       0.95,
+       "1,19"
+      ],
+      "brand": "SWEET CORNER",
+      "cardName": null,
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SWEET CORNER Želejkonfektes Tropical Fruits",
+      "packageSize": "300 g",
+      "price": 1.19,
+      "regularPrice": 1.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       508,
+       175,
+       711,
+       606,
+       0.95,
+       "0,99"
+      ],
+      "brand": "FIN CARRÉ",
+      "cardName": "Ar Lidl Plus",
+      "discountPercent": 29,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FIN CARRÉ Tumšā šokolāde",
+      "packageSize": "100 g",
+      "price": 0.99,
+      "regularPrice": 1.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       715,
+       23,
+       924,
+       632,
+       0.95,
+       "1,29"
+      ],
+      "brand": "ĀDAŽU",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ĀDAŽU Čipsi",
+      "packageSize": "100 g",
+      "price": 1.29,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p26|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       155,
+       18,
+       485,
+       488,
+       0.98,
+       "0,85"
+      ],
+      "brand": "Freshona",
+      "cardName": "Lidl Plus",
+      "discountPercent": 22,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FRESHONA Saldā kukurūza",
+      "packageSize": "425 ml / neto 285 g",
+      "price": 0.85,
+      "regularPrice": 1.09,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       32,
+       478,
+       486,
+       965,
+       0.98,
+       "0,99"
+      ],
+      "brand": "Spilva",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SPILVA Majonēze",
+      "packageSize": "250 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       499,
+       28,
+       711,
+       344,
+       0.98,
+       "3,79"
+      ],
+      "brand": "Heinz",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "HEINZ Ķiploku mērce",
+      "packageSize": "420 g",
+      "price": 3.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       500,
+       358,
+       711,
+       654,
+       0.98,
+       "1,29"
+      ],
+      "brand": "Nixe",
+      "cardName": null,
+      "discountPercent": 24,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "NIXE Siļķu filejas mērcē",
+      "packageSize": "200 g",
+      "price": 1.29,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       499,
+       673,
+       714,
+       987,
+       0.98,
+       "1,11"
+      ],
+      "brand": "Nixe",
+      "cardName": null,
+      "discountPercent": 23,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "NIXE Tunzivs gabaliņi saulespuķu eļļā",
+      "packageSize": "145 g",
+      "price": 1.11,
+      "regularPrice": 1.45,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       730,
+       18,
+       946,
+       317,
+       0.98,
+       "2,99"
+      ],
+      "brand": "Hellmann's",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "HELLMANN'S Klasiskais kečups",
+      "packageSize": "833 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       731,
+       333,
+       945,
+       656,
+       0.98,
+       "1,89"
+      ],
+      "brand": "Spilva",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SPILVA Marinēti gurķi",
+      "packageSize": "670 g / neto 360 g",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       731,
+       663,
+       946,
+       988,
+       0.98,
+       "0,99"
+      ],
+      "brand": "Sol&Mar",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SOL&MAR Turku zirņi",
+      "packageSize": "540 g / neto 400 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p27|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        75,
+        23,
+        255,
+        321
+       ],
+       [
+        75,
+        23,
+        255,
+        321
+       ]
+      ],
+      "brand": "LAVAZZA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "11,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LAVAZZA Malta kafija Oro",
+      "packageSize": "2 x 250 g",
+      "price": 11.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        78,
+        335,
+        256,
+        672
+       ],
+       [
+        78,
+        335,
+        256,
+        672
+       ]
+      ],
+      "brand": "MERRILD",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "14,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MERRILD Kafijas pupiņas Creme Dolce",
+      "packageSize": "1 kg",
+      "price": 14.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        271,
+        16,
+        483,
+        319
+       ],
+       [
+        271,
+        16,
+        483,
+        319
+       ]
+      ],
+      "brand": "COCA-COLA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "COCA-COLA Gāzēts dzēriens Regular vai Zero",
+      "packageSize": "6 x 330 ml",
+      "price": 2.59,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        266,
+        324,
+        485,
+        666
+       ],
+       [
+        266,
+        324,
+        485,
+        666
+       ]
+      ],
+      "brand": "AKVILE",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 35,
+      "evidence": "2,94",
+      "multiBuyCount": 6,
+      "multiBuyTotal": null,
+      "name": "AKVILE Ūdens",
+      "packageSize": "1,8 l",
+      "price": 2.94,
+      "regularPrice": 4.5,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        276,
+        692,
+        478,
+        974
+       ],
+       [
+        276,
+        692,
+        478,
+        974
+       ]
+      ],
+      "brand": "SUN365",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUN365 Bio kombuča",
+      "packageSize": "0,5 l",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        503,
+        31,
+        934,
+        328
+       ],
+       [
+        503,
+        31,
+        934,
+        328
+       ]
+      ],
+      "brand": "SOLEVITA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 26,
+      "evidence": "1,25",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SOLEVITA Apelsīnu sula",
+      "packageSize": "1 l",
+      "price": 1.25,
+      "regularPrice": 1.69,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        503,
+        335,
+        939,
+        638
+       ],
+       [
+        503,
+        335,
+        939,
+        638
+       ]
+      ],
+      "brand": "NABEGHLAVI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,89",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "NABEGHLAVI Gāzēts minerālūdens",
+      "packageSize": "1 l",
+      "price": 0.89,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p28|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       138,
+       0,
+       492,
+       499
+      ],
+      "brand": "OCEAN SEA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 29,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "OCEAN SEA Kalmāru gredzeni panējumā",
+      "packageSize": "500 g",
+      "price": 2.39,
+      "regularPrice": 3.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       47,
+       500,
+       490,
+       999
+      ],
+      "brand": "VICI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "VICI Baltkāju garneles",
+      "packageSize": "1 kg",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       0,
+       523,
+       499
+      ],
+      "brand": "NOWACO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "NOWACO Karaliskās garneles",
+      "packageSize": "300 g",
+      "price": 5.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       500,
+       723,
+       999
+      ],
+      "brand": "CULINEA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,59",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CULINEA Dārzeņu rullīši, saldēti",
+      "packageSize": "400 g",
+      "price": 2.59,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       491,
+       601,
+       723,
+       999
+      ],
+      "brand": "CHEF SELECT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT Vistu spārniņi",
+      "packageSize": "1 kg",
+      "price": 5.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       0,
+       944,
+       499
+      ],
+      "brand": "CHEF SELECT",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 20,
+      "evidence": "2,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT Uzkodas Easy Snacks",
+      "packageSize": "250 g",
+      "price": 2.39,
+      "regularPrice": 2.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       350,
+       944,
+       649
+      ],
+      "brand": "VICI",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "VICI Picas uzkoda",
+      "packageSize": "300 g",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       724,
+       650,
+       944,
+       999
+      ],
+      "brand": "FRESHONA",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "4,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FRESHONA Bio ātri saldētas ogas",
+      "packageSize": "400 g",
+      "price": 4.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p29|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       57,
+       28,
+       251,
+       330,
+       0.95,
+       "2,99"
+      ],
+      "brand": "TESORI D'ORIENTE",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TESORI D'ORIENTE Veļas mīkstinātājs",
+      "packageSize": "760 ml",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       58,
+       363,
+       256,
+       684,
+       0.95,
+       "1,59"
+      ],
+      "brand": "CIEN",
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CIEN Vates kociņi",
+      "packageSize": "400 gab.",
+      "price": 1.59,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       60,
+       710,
+       254,
+       965,
+       0.95,
+       "3,49"
+      ],
+      "brand": "KH7",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KH7 Tīrīšanas līdzeklis",
+      "packageSize": "750 ml",
+      "price": 3.49,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       258,
+       27,
+       472,
+       316,
+       0.95,
+       "1,19"
+      ],
+      "brand": "LUPILU",
+      "cardName": "Lidl Plus",
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LUPILU Mitrās salvetes bērniem",
+      "packageSize": "80 gab.",
+      "price": 1.19,
+      "regularPrice": 1.49,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       292,
+       321,
+       483,
+       664,
+       0.95,
+       "4,99"
+      ],
+      "brand": "MAYERI",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MAYERI Veļas mazgāšanas kapsulas Sensitive",
+      "packageSize": "32 gab.",
+      "price": 4.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       264,
+       741,
+       482,
+       980,
+       0.95,
+       "12,99"
+      ],
+      "brand": "PERSIL",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PERSIL Veļas mazgāšanas kapsulas XXL",
+      "packageSize": "44 gab.",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       503,
+       49,
+       731,
+       400,
+       0.95,
+       "12,99"
+      ],
+      "brand": "ARIEL",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ARIEL Līdzeklis veļas mazgāšanai Mountain Spring vai Color",
+      "packageSize": "2,7 l",
+      "price": 12.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       751,
+       99,
+       927,
+       367,
+       0.95,
+       "1,89"
+      ],
+      "brand": "DIONA",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DIONA Papīra dvielis",
+      "packageSize": "1 gab.",
+      "price": 1.89,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p2|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       339,
+       521,
+       647,
+       927
+      ],
+      "brand": "SOLEVITA",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 26,
+      "evidence": "1,25",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SOLEVITA Apelsīnu sula 100%",
+      "packageSize": "1 l",
+      "price": 1.25,
+      "regularPrice": 1.69,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p30|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       233,
+       343,
+       425,
+       542
+      ],
+      "brand": "RĪGAS",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RĪGAS Dzirkstošais vīns Oriģinālais",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       233,
+       561,
+       425,
+       761
+      ],
+      "brand": "BOSCA",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BOSCA Dzirkstošais vīns",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       233,
+       778,
+       425,
+       981
+      ],
+      "brand": "MIONETTO",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MIONETTO Dzirkstošais vīns Prosecco",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       439,
+       329,
+       631,
+       542
+      ],
+      "brand": "ALLINI",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ALLINI Dzirkstošais vīns Prosecco Valdobbiadene Superiore DOCG",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       439,
+       559,
+       631,
+       761
+      ],
+      "brand": "MARTINI",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MARTINI Dzirkstošais vīns Asti",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       435,
+       778,
+       631,
+       981
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sausais sarkanvīns Primitivo Puglia",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       397,
+       29,
+       729,
+       301
+      ],
+      "brand": "ALLINI",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ALLINI Dzirkstošais sausais vīns Prosecco Frizzante",
+      "packageSize": "0,75 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       642,
+       333,
+       820,
+       528
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Aromatizēts vīna dzēriens Glühwein",
+      "packageSize": "1 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       642,
+       544,
+       820,
+       739
+      ],
+      "brand": "RIGA BLACK BALSAM",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "RIGA BLACK BALSAM Balzams",
+      "packageSize": "0,5 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       653,
+       753,
+       820,
+       981
+      ],
+      "brand": "JÄGERMEISTER",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": null,
+      "evidence": "",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "JÄGERMEISTER Liķeris",
+      "packageSize": "0,7 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p31|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": []
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p32|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        243,
+        560,
+        483,
+        966
+       ]
+      ],
+      "brand": "LET'S HAVE A PARTY!",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LET'S HAVE A PARTY! Veiksmes cepumi",
+      "packageSize": "60 g",
+      "price": 1.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        512,
+        21,
+        706,
+        458
+       ]
+      ],
+      "brand": "LET'S HAVE A PARTY!",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LET'S HAVE A PARTY! Mīklas standziņas Churros",
+      "packageSize": "200 g",
+      "price": 2.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        512,
+        521,
+        706,
+        883
+       ]
+      ],
+      "brand": "LET'S HAVE A PARTY!",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LET'S HAVE A PARTY! Sīpolu gredzeni panējumā",
+      "packageSize": "450 g",
+      "price": 1.79,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        728,
+        21,
+        936,
+        458
+       ]
+      ],
+      "brand": "LET'S HAVE A PARTY!",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LET'S HAVE A PARTY! Mini picas ar sieru",
+      "packageSize": "360 g vai 12 x 30 g",
+      "price": 2.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        766,
+        511,
+        937,
+        966
+       ]
+      ],
+      "brand": "LET'S HAVE A PARTY!",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "LET'S HAVE A PARTY! Panētu uzkodu izlase XXL",
+      "packageSize": "640 g",
+      "price": 6.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p35|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       48,
+       63,
+       470,
+       270
+      ],
+      "brand": "KONG",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 25,
+      "evidence": "-25%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "KONG STRONG energijas dzērienu izlasei",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       500,
+       63,
+       970,
+       270
+      ],
+      "brand": "J.D. GROSS",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "-30%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "J.D. GROSS produktu izlasei",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       48,
+       350,
+       470,
+       550
+      ],
+      "brand": "TRATTORIA ALFREDO",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "-30%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "TRATTORIA ALFREDO picu izlasei",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       500,
+       350,
+       970,
+       550
+      ],
+      "brand": "SAGUARO",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 50,
+      "evidence": "-50%",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SAGUARO dzērienu izlasei",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p36|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "Qwen3-VL-4B-Instruct-Q4_K_M (local llama.cpp)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       600,
+       280,
+       900,
+       500
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 28,
+      "evidence": "Mellenes 125 g iepakojums 1 kg = 14,32 € 80820",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mellenes",
+      "packageSize": "125 g",
+      "price": 1.79,
+      "regularPrice": 2.49,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       600,
+       450,
+       900,
+       650
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.98,
+      "discountPercent": 29,
+      "evidence": "Cūkgaļas pavēdere bez kaula apt. svars: 700 g 7612333",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Cūkgaļas pavēdere bez kaula",
+      "packageSize": "1 kg",
+      "price": 3.89,
+      "regularPrice": 5.49,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p3|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       [
+        57,
+        33,
+        260,
+        287
+       ],
+       [
+        98,
+        159,
+        259,
+        290
+       ]
+      ],
+      "brand": "CORONA CERO",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,09",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CORONA CERO Bezalkoholisks alus",
+      "packageSize": "0,33 l",
+      "price": 1.09,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        63,
+        332,
+        260,
+        601
+       ],
+       [
+        203,
+        461,
+        260,
+        603
+       ]
+      ],
+      "brand": "BLANC",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BLANC Bezalkoholisks alus",
+      "packageSize": "0,33 l",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        59,
+        638,
+        292,
+        992
+       ],
+       [
+        236,
+        792,
+        281,
+        936
+       ]
+      ],
+      "brand": "FORMIL",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 24,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FORMIL Veļas mazgāšanas līdzeklis Universal vai Color",
+      "packageSize": "2.2 l",
+      "price": 4.99,
+      "regularPrice": 6.59,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        281,
+        33,
+        517,
+        323
+       ],
+       [
+        458,
+        194,
+        517,
+        323
+       ]
+      ],
+      "brand": "SCHWEPPES",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SCHWEPPES Gāzēts dzēriens Tonic Water vai Pink Mixer",
+      "packageSize": "1,5 litrs",
+      "price": 1.39,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        300,
+        336,
+        514,
+        622
+       ],
+       [
+        457,
+        473,
+        513,
+        597
+       ]
+      ],
+      "brand": "SNACK DAY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 32,
+      "evidence": "1,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SNACK DAY Mērce uzkodām Salsa Dip",
+      "packageSize": "300 g",
+      "price": 1.49,
+      "regularPrice": 2.19,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        315,
+        638,
+        517,
+        989
+       ],
+       [
+        460,
+        829,
+        517,
+        966
+       ]
+      ],
+      "brand": "FLORALYS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "6,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FLORALYS Tualetes papīrs",
+      "packageSize": "40 gab.",
+      "price": 6.39,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        537,
+        336,
+        725,
+        622
+       ],
+       [
+        665,
+        473,
+        724,
+        599
+       ]
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 24,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Sāļo uzkodu maisījums",
+      "packageSize": "250 g",
+      "price": 1.29,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        531,
+        638,
+        762,
+        989
+       ],
+       [
+        689,
+        781,
+        740,
+        922
+       ]
+      ],
+      "brand": "W5",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 29,
+      "evidence": "4,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "W5 Trauku mazgājamās mašīnas kapsulas",
+      "packageSize": "40 gab.",
+      "price": 4.99,
+      "regularPrice": 6.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       [
+        752,
+        458,
+        942,
+        622
+       ],
+       [
+        877,
+        465,
+        936,
+        592
+       ]
+      ],
+      "brand": "ITLV",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "1,69",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "ITLV Olivas bez kauliņiem",
+      "packageSize": "314 ml",
+      "price": 1.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       [
+        748,
+        638,
+        944,
+        989
+       ],
+       [
+        888,
+        797,
+        946,
+        928
+       ]
+      ],
+      "brand": "FAIRY",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "FAIRY Trauku mazgāšanas līdzeklis",
+      "packageSize": "900 ml",
+      "price": 2.49,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p4|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       333,
+       32,
+       551,
+       438
+      ],
+      "brand": "PILOS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PILOS Sviests 82%",
+      "packageSize": "200 g",
+      "price": 0.99,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       332,
+       529,
+       642,
+       936
+      ],
+      "brand": "CHEF SELECT & YOU",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 30,
+      "evidence": "1,39",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT & YOU Svaiga picas mikla XXL",
+      "packageSize": "550 g",
+      "price": 1.39,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       648,
+       31,
+       943,
+       462
+      ],
+      "brand": "PIKOK",
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "2+1",
+      "multiBuyCount": 3,
+      "multiBuyTotal": null,
+      "name": "PIKOK Kabanos desiņu izlasei",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       648,
+       529,
+       943,
+       935
+      ],
+      "brand": "SUDRABLĪNIS",
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": null,
+      "evidence": "9,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SUDRABLĪNIS Dabīgie foreļu ikri",
+      "packageSize": "200 g",
+      "price": 9.99,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p5|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       55,
+       18,
+       253,
+       342,
+       0.98,
+       "1,99"
+      ],
+      "brand": "CHEF SELECT",
+      "cardName": null,
+      "discountPercent": 23,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT Dārzeņu uzkodas",
+      "packageSize": "150 g",
+      "price": 1.99,
+      "regularPrice": 2.59,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       70,
+       342,
+       253,
+       642,
+       0.98,
+       "0,53"
+      ],
+      "brand": null,
+      "cardName": null,
+      "discountPercent": 21,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Bagete ar ķiploku sviestu",
+      "packageSize": "165 g",
+      "price": 0.53,
+      "regularPrice": 0.67,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       66,
+       673,
+       290,
+       987,
+       0.98,
+       "2,39"
+      ],
+      "brand": "OCEAN SEA",
+      "cardName": "Lidl Plus",
+      "discountPercent": 29,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "OCEAN SEA Kalmāru gredzeni",
+      "packageSize": "500 g",
+      "price": 2.39,
+      "regularPrice": 3.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       294,
+       18,
+       493,
+       323,
+       0.98,
+       "1,59"
+      ],
+      "brand": "SNACK DAY",
+      "cardName": null,
+      "discountPercent": 20,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SNACK DAY Siera ķiploku mērcē",
+      "packageSize": "280 g",
+      "price": 1.59,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       295,
+       333,
+       497,
+       634,
+       0.98,
+       "2,69"
+      ],
+      "brand": "BALTICOVO",
+      "cardName": null,
+      "discountPercent": null,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "BALTICOVO Kūtī dētas olas",
+      "packageSize": "18 gab.",
+      "price": 2.69,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       294,
+       674,
+       508,
+       987,
+       0.98,
+       "1,69"
+      ],
+      "brand": "CHEF SELECT",
+      "cardName": "Lidl Plus",
+      "discountPercent": 26,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "CHEF SELECT Gvakamole",
+      "packageSize": "150 g",
+      "price": 1.69,
+      "regularPrice": 2.29,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       530,
+       18,
+       933,
+       326,
+       0.98,
+       "1,49"
+      ],
+      "brand": "MILBONA",
+      "cardName": null,
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "MILBONA Putukrējums",
+      "packageSize": "250 g",
+      "price": 1.49,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       514,
+       344,
+       727,
+       642,
+       0.98,
+       "2,15"
+      ],
+      "brand": "PIKOK",
+      "cardName": "Lidl Plus",
+      "discountPercent": 26,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PIKOK Vitināta desa",
+      "packageSize": "200 g",
+      "price": 2.15,
+      "regularPrice": 2.89,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       513,
+       674,
+       727,
+       987,
+       0.95,
+       "-25%"
+      ],
+      "brand": "SNACK DAY",
+      "cardName": "Lidl Plus",
+      "discountPercent": 25,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "SNACK DAY Tortiljas",
+      "packageSize": "370 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       739,
+       348,
+       938,
+       606,
+       0.98,
+       "2,59"
+      ],
+      "brand": "DULANO",
+      "cardName": null,
+      "discountPercent": 28,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "DULANO Salami šķēlēs",
+      "packageSize": "300 g",
+      "price": 2.59,
+      "regularPrice": null,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       730,
+       673,
+       943,
+       987,
+       0.98,
+       "2,99"
+      ],
+      "brand": "PIKOK",
+      "cardName": "Lidl Plus",
+      "discountPercent": 21,
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "PIKOK Desiņas Kabanossi XXL",
+      "packageSize": "480 g",
+      "price": 2.99,
+      "regularPrice": 3.79,
+      "requiresCard": true
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p6|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       299,
+       674,
+       493,
+       999
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 44,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Dzeltenās melones",
+      "packageSize": "1 gab.",
+      "price": 1.29,
+      "regularPrice": 2.29,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       681,
+       206,
+       944,
+       518
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 77,
+      "evidence": "0,45",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Mango",
+      "packageSize": "1 gab.",
+      "price": 0.45,
+      "regularPrice": 1.99,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       786,
+       716,
+       944,
+       996
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 45,
+      "evidence": "5,49",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Līčes",
+      "packageSize": "1 kg",
+      "price": 5.49,
+      "regularPrice": 9.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p7|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       226,
+       563,
+       490,
+       977
+      ],
+      "brand": null,
+      "cardName": "Lidl Plus",
+      "confidence": 0.95,
+      "discountPercent": 72,
+      "evidence": "0,39",
+      "multiBuyCount": 2,
+      "multiBuyTotal": null,
+      "name": "Zaļie avokado",
+      "packageSize": "1 gab.",
+      "price": 0.39,
+      "regularPrice": 1.39,
+      "requiresCard": true
+     },
+     {
+      "box_2d": [
+       531,
+       21,
+       942,
+       535
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 41,
+      "evidence": "0,99",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Ledussalāti",
+      "packageSize": "1 gab.",
+      "price": 0.99,
+      "regularPrice": 1.69,
+      "requiresCard": false
+     },
+     {
+      "box_2d": [
+       517,
+       549,
+       943,
+       970
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 35,
+      "evidence": "1,29",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Brokoļi",
+      "packageSize": "1 gab.",
+      "price": 1.29,
+      "regularPrice": 1.99,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p8|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       297,
+       697,
+       508,
+       970
+      ],
+      "brand": null,
+      "cardName": null,
+      "confidence": 0.95,
+      "discountPercent": 34,
+      "evidence": "0,79",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Gurķi",
+      "packageSize": "1 gab.",
+      "price": 0.79,
+      "regularPrice": 1.19,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
+  },
+  "pdf:ef4d025632091a90edcfad01c21c51d309cf6c117cfa73dfcedfa01c44afd769:p9|v2-040281a9": {
+   "at": "2026-12-29",
+   "model": "gemini-3.5-flash-lite (Gemini API)",
+   "result": {
+    "results": [
+     {
+      "box_2d": [
+       472,
+       453,
+       617,
+       829
+      ],
+      "brand": "Pikok",
+      "cardName": null,
+      "confidence": 0.8,
+      "discountPercent": 2,
+      "evidence": "-2 €",
+      "multiBuyCount": null,
+      "multiBuyTotal": null,
+      "name": "Pork Bacon, W5 Wet Wipes, Pilos Butter 82%",
+      "packageSize": null,
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false
+     }
+    ]
+   },
+   "usedAt": "2026-12-29"
   }
  },
  "promptVersion": "2"
