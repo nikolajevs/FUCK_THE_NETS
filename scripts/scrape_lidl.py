@@ -69,9 +69,9 @@ except ModuleNotFoundError:
     from product_identity import build_product_groups
 
 try:
-    from scripts.common import write_feed
+    from scripts.common import plain_cents, write_feed
 except ModuleNotFoundError:
-    from common import write_feed
+    from common import plain_cents, write_feed
 
 try:
     from scripts.booklet_vision import HybridReader, meta_for_booklet
@@ -205,7 +205,7 @@ def current_pdf_version(sess: requests.Session, url: str) -> str | None:
 
 
 def dec_val(token: str) -> float | None:
-    m = DEC_RE.match(token)
+    m = DEC_RE.match(plain_cents(token))
     if not m:
         return None
     value = float(f"{m.group(1)}.{m.group(2)}")

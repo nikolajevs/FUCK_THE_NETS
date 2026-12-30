@@ -191,7 +191,9 @@ and Vesko are read by it alone (`vision`); Lidl, Rimi and Citro are
   `price_mismatch`, `unit_price_suspected` (a "cenas no" or "€/kg" price was
   read), `price_not_in_text`, `name_not_in_text` or `low_confidence`.
 - **Cache per page** in `data/vision-cache/<store>.json`, keyed by the page
-  content (PDF sha256 + page number, or the image's sha256) and the chain's
+  content (its text layer when that carries the prices, so a booklet the chain
+  uploads again is not read anew; else PDF sha256 + page number, or the
+  image's sha256) and the chain's
   `prompt_id` (`PROMPT_VERSION` plus a hash of the prompt with its hint);
   entries unused for 45 days are pruned. Each new answer is saved at once
   (written aside, then swapped in), so a scraper the runner kills on its

@@ -75,7 +75,7 @@ RETRIES = 3
 
 PDF_LINK_RE = re.compile(r'href="([^"]+\.pdf)"', re.I)
 PERIOD_RE = re.compile(
-    r"spēkā\s+no\s*(\d{1,2}\.\d{1,2})\.?\s*līdz\s*(\d{1,2}\.\d{1,2})\.?(\d{4})?", re.I)
+    r"spēkā\s+no\s*(\d{1,2}\.\d{1,2})\.?(\d{4})?\.?\s*līdz\s*(\d{1,2}\.\d{1,2})\.?(\d{4})?", re.I)
 ANCHOR_RE = re.compile(r"^€?(\d{2,4})€?$")
 DECIMAL_RE = re.compile(r"^(\d+[,.]\d+)(?:\s*[-–]\s*(\d+[,.]\d+))?$")
 DISCOUNT_RE = re.compile(r"^-(\d{1,2})%$")
@@ -135,10 +135,10 @@ def parse_period_text(text: str) -> tuple[str | None, str | None]:
     m = PERIOD_RE.search(text or "")
     if not m:
         return None, None
-    start_dm, end_dm, year = m.groups()
+    start_dm, start_year, end_dm, year = m.groups()
     sd, sm = start_dm.split(".")
     ed, em = end_dm.split(".")
-    return period_dates(sd, sm, None, ed, em, year, date.today())
+    return period_dates(sd, sm, start_year, ed, em, year, date.today())
 
 
 def parse_period_from_pdf(doc) -> tuple[str | None, str | None]:

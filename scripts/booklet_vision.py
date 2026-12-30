@@ -20,8 +20,8 @@ page images. Everything else is the same for every chain:
    nearer to another card the model gave the same price. Cards that fail go
    to ``reviewOffers`` with a reason.
 3. **A cache per page** (``data/vision-cache/<store>.json``) keyed by the page
-   content (PDF sha256 + page number, or the image's sha256) and
-   the chain's prompt (``prompt_id``: ``PROMPT_VERSION`` plus a hash of the
+   content (its text layer, so a PDF uploaded again costs nothing; else PDF
+   sha256 + page number, or the image's sha256) and the chain's prompt (``prompt_id``: ``PROMPT_VERSION`` plus a hash of the
    prompt with its hint). A page is sent to a model once; unchanged booklets
    cost nothing on later runs, and changing the prompt deliberately re-reads
    — page by page as the quota allows, the old answer standing in meanwhile.
@@ -62,7 +62,7 @@ except ImportError:  # pragma: no cover
         fitz = None
 
 try:
-    from scripts.common import fold, is_alcohol_name, riga_today
+    from scripts.common import fold, is_alcohol_name, plain_cents, riga_today
     from scripts.gemini_pdf_review import (
         DEFAULT_MODEL, GeminiClient, _daily_budget, load_api_key, release_requests, reserve_requests,
         wait_turn,
@@ -70,7 +70,7 @@ try:
     from scripts.stores import ROOT, Store, by_id
     from scripts import usage_history
 except ModuleNotFoundError:
-    from common import fold, is_alcohol_name, riga_today
+    from common import fold, is_alcohol_name, plain_cents, riga_today
     from gemini_pdf_review import (
         DEFAULT_MODEL, GeminiClient, _daily_budget, load_api_key, release_requests, reserve_requests,
         wait_turn,
@@ -81,6 +81,7 @@ except ModuleNotFoundError:
 PROMPT_VERSION = "2"
 CACHE_DIR = ROOT / "data" / "vision-cache"
 CACHE_KEEP_DAYS = 45
+MIN_KEY_WORDS = 30           # a page with less text is known by its PDF file instead
 PAGE_DPI = 150
 BOX_MARGIN = 0.02            # widen the model's card box by 2 % of the page
 WIDE_BOX_MARGIN = 0.08       # second look when the box was tight or shifted
@@ -110,6 +111,7 @@ class Page:
     words: list = field(default_factory=list)
     source_page: str | None = None
     pdf_page: object = None        # the PyMuPDF page, for card photos
+    file_key: str | None = None    # key tied to the PDF file, when ``key`` is the page text's
 
 
 @dataclass
@@ -122,13 +124,23 @@ class BookletResult:
 
 # --- pages ---------------------------------------------------------------------------
 
+def text_key(words: list) -> str | None:
+    """A cache key from a page's printed text, or ``None`` when it has too little."""
+    if len(words) < MIN_KEY_WORDS:
+        return None
+    text = "\n".join(str(word[4]) for word in words)
+    return f"text:{hashlib.sha256(text.encode('utf-8')).hexdigest()}"
+
+
 @contextmanager
 def open_pdf_pages(content: bytes, meta_for: Callable[[int, str], dict | None],
-                   dpi: int = PAGE_DPI) -> Iterator[list[Page]]:
+                   dpi: int = PAGE_DPI, key_by_text: bool = False) -> Iterator[list[Page]]:
     """Pages of a PDF with their text layer; images are rendered on demand.
 
     ``meta_for(page_number, page_text)`` returns the page's campaign metadata,
-    or ``None`` to skip the page.
+    or ``None`` to skip the page. With ``key_by_text`` a page is known by its
+    text layer, so it keeps its answer when the chain uploads the PDF again;
+    only for chains whose text layer carries the prices.
     """
     if fitz is None:
         raise RuntimeError("PyMuPDF is not installed (pip install pymupdf)")
@@ -142,15 +154,17 @@ def open_pdf_pages(content: bytes, meta_for: Callable[[int, str], dict | None],
                 continue
             width, height = pdf_page.rect.width or 1, pdf_page.rect.height or 1
             words = [
-                (x0 / width, y0 / height, x1 / width, y1 / height, text)
+                (x0 / width, y0 / height, x1 / width, y1 / height, plain_cents(text))
                 for x0, y0, x1, y1, text, *_ in pdf_page.get_text("words")
             ]
 
             def render(page=pdf_page) -> bytes:
                 return page.get_pixmap(dpi=dpi, alpha=False).tobytes("png")
 
-            pages.append(Page(f"pdf:{digest}:p{index + 1}", index + 1, meta, render, "image/png", words,
-                              pdf_page=pdf_page))
+            file_key = f"pdf:{digest}:p{index + 1}"
+            by_text = text_key(words) if key_by_text else None
+            pages.append(Page(by_text or file_key, index + 1, meta, render, "image/png", words,
+                              pdf_page=pdf_page, file_key=file_key if by_text else None))
         yield pages
     finally:
         document.close()
@@ -609,6 +623,13 @@ class VisionCache:
             self.changed = True
         return entry
 
+    def adopt(self, page_key: str, file_key: str) -> None:
+        """Keep under ``page_key`` the answers stored for the PDF file's page."""
+        for key in [k for k in self.pages if k.startswith(f"{file_key}|")]:
+            entry = self.pages.pop(key)
+            self.pages.setdefault(f"{page_key}|{key[len(file_key) + 1:]}", entry)
+            self.changed = True
+
     def put(self, page_key: str, result: dict, model: str) -> None:
         self.pages[self._key(page_key)] = {
             "model": model, "at": self.today, "usedAt": self.today, "result": result,
@@ -670,6 +691,8 @@ class PageReader:
         self.pending_dir = Path(pending_dir) if pending_dir else None
 
     def read(self, page: Page) -> tuple[dict | None, str | None]:
+        if page.file_key:
+            self.cache.adopt(page.key, page.file_key)
         entry = self.cache.get(page.key)
         if entry and not (self.client is not None and is_weak(entry)):
             return entry["result"], entry["model"]
@@ -896,7 +919,7 @@ class HybridReader:
 
     def _read(self, content: bytes, meta) -> tuple[BookletResult, int]:
         meta_for = meta if callable(meta) else (lambda number, text: dict(meta))
-        with open_pdf_pages(content, meta_for) as pages:
+        with open_pdf_pages(content, meta_for, key_by_text=self.store.prices_in_text) as pages:
             outcome = read_booklet(pages, self.reader)
             if self.photo_dir is not None:
                 attach_photos(pages, outcome.offers, self.photo_dir)

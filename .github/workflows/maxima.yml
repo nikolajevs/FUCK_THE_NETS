@@ -9,7 +9,8 @@ on:
 
 concurrency:
   group: maxima-pages
-  cancel-in-progress: true
+  # A cancelled run loses everything it collected, so the next one waits.
+  cancel-in-progress: false
 
 env:
   # Print scraper progress as it happens; buffered output gave every log line
@@ -66,6 +67,9 @@ jobs:
       issues: write
     steps:
       - uses: actions/checkout@v7
+        with:
+          # A run that waited in the queue must not start from an old commit.
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
@@ -171,6 +175,8 @@ jobs:
           git add data/
           if ! git diff --cached --quiet; then
             git commit -m "Update store offers"
+            # main may have moved while the booklets were read.
+            git pull --rebase origin main
             git push
           fi
 
