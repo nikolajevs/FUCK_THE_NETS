@@ -150,6 +150,37 @@ class HybridPdfTests(unittest.TestCase):
         self.assertEqual((vision["pdfPage"], vision["price"], vision["campaignId"]), (1, 0.99, "demo-1"))
         self.assertEqual(vision["cardBox"], [0.1, 0.1, 0.4, 0.3])
 
+    @staticmethod
+    def booklet(price="0,99", title="demo"):
+        document = fitz.open()
+        page = document.new_page(width=600, height=800)
+        for line in range(12):
+            page.insert_text((70, 300 + 20 * line), f"PRECE NUMURS {line}", fontsize=10)
+        page.insert_text((70, 220), price, fontsize=20)
+        document.set_metadata({"title": title})
+        content = document.tobytes()
+        document.close()
+        return content
+
+    def page_of(self, content):
+        with open_pdf_pages(content, lambda n, t: {}, key_by_text=True) as pages:
+            return pages[0]
+
+    def test_uploaded_again_pdf_keeps_its_answers(self):
+        first, again = self.booklet(title="a"), self.booklet(title="b")
+        self.assertNotEqual(first, again)
+        with tempfile.TemporaryDirectory() as temp:
+            cache = VisionCache("demo", Path(temp), prompt="t")
+            # Stored before pages were known by their text.
+            cache.put(f"pdf:{hashlib.sha256(first).hexdigest()}:p1", {"results": [card()]}, "m")
+            reader = PageReader(HYBRID, cache)
+            self.assertEqual(reader.read(self.page_of(first))[1], "m")
+            self.assertEqual(reader.read(self.page_of(again))[1], "m")
+            self.assertEqual(reader.read(self.page_of(self.booklet(price="0,89"))), (None, None))
+
+    def test_page_with_little_text_is_known_by_its_file(self):
+        self.assertTrue(self.page_of(self.pdf(pages=1)).key.startswith("pdf:"))
+
     def test_photo_inside_the_card_box(self):
         # The card box covers x 0.1-0.4, y 0.1-0.3 of a 600 x 800 page.
         content = self.pdf(pages=1, photo=(80, 120, 200, 220))

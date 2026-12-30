@@ -29,7 +29,7 @@ except ModuleNotFoundError:
     from stores import ROOT, STORES
 
 __all__ = [
-    "FeedContractError", "fold", "is_alcohol_name", "is_expired", "load_previous_feed",
+    "FeedContractError", "fold", "is_alcohol_name", "is_expired", "load_previous_feed", "plain_cents",
     "riga_date", "riga_offset", "riga_today", "store_id_for", "write_feed",
 ]
 
@@ -40,6 +40,19 @@ def fold(text: str) -> str:
     """Casefold and strip diacritics: "Vīns" -> "vins"."""
     normalized = unicodedata.normalize("NFKD", str(text or "").casefold())
     return "".join(ch for ch in normalized if not unicodedata.combining(ch))
+
+
+_SUPERSCRIPTS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹", "0123456789")
+_SUPERSCRIPT_CENTS_RE = re.compile(r"(?<=\d[.,])[⁰¹²³⁴-⁹]{2}(?![⁰¹²³⁴-⁹])")
+
+
+def plain_cents(text: str) -> str:
+    """Superscript cents as ordinary digits: "2,³⁹" -> "2,39".
+
+    Only a full pair right after the decimal separator is a price; a footnote
+    mark ("1,99¹") stays as it is.
+    """
+    return _SUPERSCRIPT_CENTS_RE.sub(lambda m: m.group().translate(_SUPERSCRIPTS), text)
 
 
 # Standalone alcoholic-drink words (non-alcoholic "bezalkoholisk..." is kept).

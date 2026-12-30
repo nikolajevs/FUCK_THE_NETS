@@ -59,6 +59,11 @@ class PeriodTests(unittest.TestCase):
         vf, vu = parse_period_text("Piedāvājums spēkā no 19.11. līdz 02.12.2026.")
         self.assertEqual((vf, vu), ("2026-11-19", "2026-12-02"))
 
+    def test_period_with_both_years(self):
+        # The newspaper of 17.12.2026 prints a year after each date.
+        vf, vu = parse_period_text("Piedāvājums spēkā no 17.12.2026. līdz 06.01.2027.")
+        self.assertEqual((vf, vu), ("2026-12-17", "2027-01-06"))
+
     def test_period_missing(self):
         self.assertEqual(parse_period_text("nav datuma"), (None, None))
 
