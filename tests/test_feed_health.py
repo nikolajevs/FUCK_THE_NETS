@@ -88,6 +88,30 @@ class AssessTests(unittest.TestCase):
         self.assertEqual((status, restore), ("degraded", False))
         self.assertIn("no offers although 1 booklet(s) are current", notes)
 
+    def test_empty_feed_without_current_booklet_is_degraded(self):
+        # The old booklet ran out and the scraper found no new one: nothing is
+        # worth restoring, but the store has vanished from the site.
+        ended = "2026-11-27"
+        old = feed([offer(i, until=ended) for i in range(50)], catalogue_until=ended)
+        empty = feed([], catalogue_until=ended)
+        no_booklet = dict(feed([]), catalogues=[])
+        for before, after in ((old, empty), (old, no_booklet), (empty, empty), (None, no_booklet)):
+            self.assertEqual(self.judge(before, after),
+                             ("degraded", False, ["no offers and no current booklet"]))
+
+    def test_feed_with_only_expired_offers_is_degraded(self):
+        old = feed([offer(i, until="2026-11-27") for i in range(30)], catalogue_until="2026-11-27")
+        self.assertEqual(self.judge(old, old), ("degraded", False, ["all 30 offers have expired"]))
+        # Valid through today, or without a printed end date: still on the site.
+        for until in (TODAY, None):
+            self.assertEqual(self.judge(old, feed([offer(1, until=until)]))[0], "ok")
+
+    def test_empty_feed_after_a_scraper_error_stays_failed(self):
+        empty = dict(feed([]), catalogues=[])
+        status, restore, notes = self.judge(empty, empty, ok=False)
+        self.assertEqual((status, restore), ("failed", False))
+        self.assertEqual(notes, ["no offers and no current booklet", "scraper exited with an error"])
+
     def test_broken_files_restore_previous(self):
         good = feed([offer(1)])
         self.assertEqual(self.judge(good, b"{not json")[:2], ("restored", True))
