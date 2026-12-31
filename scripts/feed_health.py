@@ -13,8 +13,9 @@ the one it replaces:
 - **failed**: the scraper exited with an error (its feed stays as it was).
 - **degraded**: the feed is published but looks worse than before: the share
   of offers with a regular price, pack size or photo fell by more than half,
-  the review queue swallowed most cards, or no offers are left while a
-  booklet is current and there is nothing to restore.
+  the review queue swallowed most cards, or the feed has no valid offers and
+  there is nothing to restore — the store is then missing from the site,
+  whether its booklet was misread or the chain has not published a new one.
 - **ok**: none of the above.
 
 Every run is appended to ``data/health.json`` (last ``HISTORY_LIMIT`` runs per
@@ -152,6 +153,10 @@ def assess(store: Store, before: bytes | None, after: bytes | None, scraper_ok: 
                 restore = True
             else:
                 degraded = True
+        elif new_metrics["currentOffers"] == 0:
+            notes.append(f"all {new_metrics['offers']} offers have expired" if new_metrics["offers"]
+                         else "no offers and no current booklet")
+            degraded = True
         if not restore and prev_metrics and new_metrics["offers"] >= MIN_OFFERS:
             for key, name in SHARE_NAMES.items():
                 old, new = prev_metrics.get(key), new_metrics.get(key)

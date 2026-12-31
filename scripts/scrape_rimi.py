@@ -72,7 +72,10 @@ PAGE_DELAY = 0.4
 # Rimi needs ~3 s to render each 100-card page, so a few pages are fetched at
 # once; this keeps the scrape at ~1-2 minutes instead of ~6.
 PAGE_WORKERS = 4
-RETRIES = 3
+# Seconds to wait before each further try of a page. Rimi answers 502 for a
+# minute or so at times, and one lost page of ~55 fails the whole scrape, so
+# the waits have to outlast that.
+RETRY_DELAYS = (5, 15, 45, 90)
 
 PRICE_TEXT_RE = re.compile(r"(?<![\d.,])([\d.,]+)\s*€")
 
@@ -244,7 +247,7 @@ def card_to_offer(card: dict) -> dict | None:
 def fetch_page(sess: requests.Session, page: int) -> str:
     url = f"{OFFERS_PAGE}?currentPage={page}&pageSize={PAGE_SIZE}"
     last_error: Exception | None = None
-    for attempt in range(RETRIES):
+    for delay in (*RETRY_DELAYS, None):
         try:
             r = sess.get(url, timeout=90)
             r.raise_for_status()
@@ -255,8 +258,11 @@ def fetch_page(sess: requests.Session, page: int) -> str:
             last_error = RuntimeError(f"page {page}: no product cards (bot check?)")
         except requests.RequestException as exc:
             last_error = exc
-        time.sleep(2 * (attempt + 1))
-    raise RuntimeError(f"Rimi listing page {page} failed after {RETRIES} attempts: {last_error}")
+        if delay is not None:
+            print(f"  page {page}: {last_error}; next try in {delay} s")
+            time.sleep(delay)
+    raise RuntimeError(
+        f"Rimi listing page {page} failed after {len(RETRY_DELAYS) + 1} attempts: {last_error}")
 
 
 def fetch_offers(sess: requests.Session) -> tuple[list[dict], int]:

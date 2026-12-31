@@ -445,6 +445,10 @@ collected from the HTML listing — no PDF parsing and no login required:
   — every product that currently carries a price label (100 cards per page is
   the server maximum; the last page number is read from the pagination).
 
+A page that fails (Rimi answers 502 for a minute or so at times) is tried five
+times with waits of 5, 15, 45 and 90 s. If it still fails, the scrape fails and
+the previous feed stays: a listing with a hole in it is never published.
+
 Two kinds of promotion cards are recognized:
 
 - **Mans Rimi card price** — the `price-label` block ("Piedāvājums spēkā tikai
@@ -643,7 +647,7 @@ with the one it replaced (the runner keeps the old bytes):
 |---|---|---|
 | `restored` | the new feed is unreadable or breaks the contract, its offers fell below 40 % of the previous feed's still-valid offers (feeds of 20+ offers), or it is empty while a booklet is current | the previous feed is written back with `"health": {"status": "stale"}`; photos the scraper pruned come back from git |
 | `failed` | the scraper exited with an error | its feed stays as it was |
-| `degraded` | the share of offers with a regular price, pack size or photo fell by more than half, the review queue took most cards, or the feed is empty with a current booklet and nothing to restore | the feed is published, the problem is reported |
+| `degraded` | the share of offers with a regular price, pack size or photo fell by more than half, the review queue took most cards, or the feed has no valid offers and nothing to restore (booklet misread, expired, or no new one published yet) | the feed is published, the problem is reported |
 | `ok` | none of the above | — |
 
 Expired offers do not count, so a weekly booklet switch is not a collapse.

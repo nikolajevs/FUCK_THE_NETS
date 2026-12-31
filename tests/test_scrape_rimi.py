@@ -1,7 +1,16 @@
+import re
+import threading
 import unittest
+from unittest import mock
 
+import requests
+
+from scripts import scrape_rimi
 from scripts.scrape_rimi import (
+    RETRY_DELAYS,
     card_to_offer,
+    fetch_offers,
+    fetch_page,
     is_alcohol,
     last_page,
     parse_cards,
@@ -234,6 +243,68 @@ class OfferConversionTests(unittest.TestCase):
         self.assertEqual(offer["price"], 1.59)
         self.assertIsNone(offer["regularPrice"])
         self.assertEqual(offer["reviewReason"], "no_discount")
+
+
+class FakeRimi:
+    """A listing of one-card pages; ``failures`` maps a page to its bad answers."""
+
+    def __init__(self, pages=1, failures=None):
+        self.pages = pages
+        self.failures = dict(failures or {})
+        self.calls = []
+        self.lock = threading.Lock()
+
+    def get(self, url, timeout=None):
+        page = int(re.search(r"currentPage=(\d+)", url).group(1))
+        with self.lock:
+            self.calls.append(page)
+            bad = self.failures.get(page, 0) > 0
+            if bad:
+                self.failures[page] -= 1
+        response = requests.Response()
+        response.url = url
+        response.status_code = 502 if bad else 200
+        response.encoding = "utf-8"
+        response._content = b"" if bad else (
+            card(code=str(1000 + page)) + f'<a data-page="{self.pages}"></a>').encode("utf-8")
+        return response
+
+
+class RetryTests(unittest.TestCase):
+    def setUp(self):
+        self.waits = []
+        for patcher in (mock.patch.object(scrape_rimi.time, "sleep", self.waits.append),
+                        mock.patch("builtins.print")):
+            patcher.start()
+            self.addCleanup(patcher.stop)
+
+    def test_page_is_retried_with_growing_waits(self):
+        site = FakeRimi(failures={9: len(RETRY_DELAYS)})
+        self.assertIn('data-product-code="1009"', fetch_page(site, 9))
+        self.assertEqual(self.waits, list(RETRY_DELAYS))
+        self.assertEqual(sorted(RETRY_DELAYS), list(RETRY_DELAYS))
+        # A bad minute at Rimi must not cost the whole scrape.
+        self.assertGreater(sum(RETRY_DELAYS), 120)
+
+    def test_page_that_never_recovers_fails_without_a_last_wait(self):
+        site = FakeRimi(failures={9: 100})
+        with self.assertRaisesRegex(RuntimeError, "page 9 failed after 5 attempts: 502"):
+            fetch_page(site, 9)
+        self.assertEqual(len(site.calls), len(RETRY_DELAYS) + 1)
+        self.assertEqual(self.waits, list(RETRY_DELAYS))
+
+    def test_listing_survives_a_flaky_page_and_keeps_its_order(self):
+        site = FakeRimi(pages=12, failures={9: 4, 3: 1})
+        with mock.patch.object(scrape_rimi, "session", lambda: site):
+            cards, pages = fetch_offers(site)
+        self.assertEqual(pages, 12)
+        self.assertEqual([c["code"] for c in cards], [str(1000 + n) for n in range(1, 13)])
+
+    def test_listing_with_a_lost_page_is_not_published(self):
+        site = FakeRimi(pages=6, failures={4: 100})
+        with mock.patch.object(scrape_rimi, "session", lambda: site):
+            with self.assertRaisesRegex(RuntimeError, "page 4 failed"):
+                fetch_offers(site)
 
 
 if __name__ == "__main__":
