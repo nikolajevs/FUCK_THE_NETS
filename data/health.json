@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-30T12:34:53+00:00",
+  "updatedAt": "2026-12-31T12:21:50+00:00",
   "stores": {
     "maxima": {
       "label": "Maxima",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 44,
+      "streak": 45,
       "notes": [],
       "history": [
         {
@@ -535,6 +535,18 @@
           "regularShare": 0.853,
           "sizeShare": 0.922,
           "imageShare": 0.898
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 1762,
+          "review": 34,
+          "currentOffers": 1722,
+          "activeCatalogues": 5,
+          "reviewShare": 0.019,
+          "regularShare": 0.853,
+          "sizeShare": 0.922,
+          "imageShare": 0.898
         }
       ]
     },
@@ -542,7 +554,7 @@
       "label": "Mego",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 40,
+      "streak": 41,
       "notes": [],
       "history": [
         {
@@ -1024,6 +1036,18 @@
           "regularShare": 0.916,
           "sizeShare": 0.934,
           "imageShare": 0.689
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 533,
+          "review": 98,
+          "currentOffers": 533,
+          "activeCatalogues": 5,
+          "reviewShare": 0.155,
+          "regularShare": 0.916,
+          "sizeShare": 0.934,
+          "imageShare": 0.689
         }
       ]
     },
@@ -1031,7 +1055,7 @@
       "label": "Top!",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 36,
+      "streak": 37,
       "notes": [],
       "history": [
         {
@@ -1465,6 +1489,18 @@
           "regularShare": 0.806,
           "sizeShare": 0.821,
           "imageShare": 1.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 2324,
+          "review": 7,
+          "currentOffers": 2324,
+          "activeCatalogues": 2,
+          "reviewShare": 0.003,
+          "regularShare": 0.806,
+          "sizeShare": 0.821,
+          "imageShare": 1.0
         }
       ]
     },
@@ -1472,21 +1508,9 @@
       "label": "Lidl",
       "status": "ok",
       "since": "2026-12-30T12:23:22+00:00",
-      "streak": 2,
+      "streak": 3,
       "notes": [],
       "history": [
-        {
-          "at": "2026-11-28T20:01:59+00:00",
-          "status": "ok",
-          "offers": 558,
-          "review": 2,
-          "currentOffers": 558,
-          "activeCatalogues": 5,
-          "reviewShare": 0.004,
-          "regularShare": 0.142,
-          "sizeShare": 0.645,
-          "imageShare": 0.392
-        },
         {
           "at": "2026-11-29T13:38:31+00:00",
           "status": "ok",
@@ -2194,6 +2218,18 @@
           "regularShare": 0.293,
           "sizeShare": 0.898,
           "imageShare": 0.76
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 246,
+          "review": 22,
+          "currentOffers": 246,
+          "activeCatalogues": 2,
+          "reviewShare": 0.082,
+          "regularShare": 0.293,
+          "sizeShare": 0.898,
+          "imageShare": 0.76
         }
       ]
     },
@@ -2201,7 +2237,7 @@
       "label": "Rimi",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 48,
+      "streak": 49,
       "notes": [],
       "history": [
         {
@@ -2779,15 +2815,29 @@
           "regularShare": 0.945,
           "sizeShare": 0.918,
           "imageShare": 0.815
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 525,
+          "review": 68,
+          "currentOffers": 525,
+          "activeCatalogues": 3,
+          "reviewShare": 0.115,
+          "regularShare": 0.945,
+          "sizeShare": 0.918,
+          "imageShare": 0.815
         }
       ]
     },
     "rimi-eveikals": {
       "label": "Rimi e-veikals",
-      "status": "ok",
-      "since": "2026-12-13T19:10:59+00:00",
-      "streak": 19,
-      "notes": [],
+      "status": "failed",
+      "since": "2026-12-31T12:21:50+00:00",
+      "streak": 1,
+      "notes": [
+        "scraper exited with an error"
+      ],
       "history": [
         {
           "at": "2026-11-28T19:02:04+00:00",
@@ -3220,6 +3270,18 @@
           "regularShare": 1.0,
           "sizeShare": 0.863,
           "imageShare": 1.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "failed",
+          "offers": 3550,
+          "review": 1986,
+          "currentOffers": 3550,
+          "activeCatalogues": 0,
+          "reviewShare": 0.359,
+          "regularShare": 1.0,
+          "sizeShare": 0.863,
+          "imageShare": 1.0
         }
       ]
     },
@@ -3227,7 +3289,7 @@
       "label": "Elvi",
       "status": "ok",
       "since": "2026-12-16T15:33:07+00:00",
-      "streak": 16,
+      "streak": 17,
       "notes": [],
       "history": [
         {
@@ -3661,6 +3723,18 @@
           "regularShare": 0.9,
           "sizeShare": 1.0,
           "imageShare": 1.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 10,
+          "review": 2,
+          "currentOffers": 10,
+          "activeCatalogues": 1,
+          "reviewShare": 0.167,
+          "regularShare": 0.9,
+          "sizeShare": 1.0,
+          "imageShare": 1.0
         }
       ]
     },
@@ -3668,7 +3742,7 @@
       "label": "LaTS",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 36,
+      "streak": 37,
       "notes": [],
       "history": [
         {
@@ -4102,6 +4176,18 @@
           "regularShare": 0.726,
           "sizeShare": 0.864,
           "imageShare": 1.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 586,
+          "review": 0,
+          "currentOffers": 586,
+          "activeCatalogues": 3,
+          "reviewShare": 0.0,
+          "regularShare": 0.722,
+          "sizeShare": 0.865,
+          "imageShare": 1.0
         }
       ]
     },
@@ -4109,7 +4195,7 @@
       "label": "Vesko",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 37,
+      "streak": 38,
       "notes": [],
       "history": [
         {
@@ -4555,6 +4641,18 @@
           "regularShare": 0.849,
           "sizeShare": 0.978,
           "imageShare": 0.624
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 93,
+          "review": 0,
+          "currentOffers": 93,
+          "activeCatalogues": 1,
+          "reviewShare": 0.0,
+          "regularShare": 0.849,
+          "sizeShare": 0.978,
+          "imageShare": 0.624
         }
       ]
     },
@@ -4562,7 +4660,7 @@
       "label": "Aibe",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 36,
+      "streak": 37,
       "notes": [],
       "history": [
         {
@@ -4996,6 +5094,18 @@
           "regularShare": 1.0,
           "sizeShare": 0.727,
           "imageShare": 1.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 11,
+          "review": 0,
+          "currentOffers": 11,
+          "activeCatalogues": 1,
+          "reviewShare": 0.0,
+          "regularShare": 1.0,
+          "sizeShare": 0.727,
+          "imageShare": 1.0
         }
       ]
     },
@@ -5003,7 +5113,7 @@
       "label": "Citro",
       "status": "ok",
       "since": "2026-12-17T11:12:15+00:00",
-      "streak": 15,
+      "streak": 16,
       "notes": [],
       "history": [
         {
@@ -5449,6 +5559,18 @@
           "regularShare": 0.937,
           "sizeShare": 0.99,
           "imageShare": 0.966
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 205,
+          "review": 15,
+          "currentOffers": 205,
+          "activeCatalogues": 1,
+          "reviewShare": 0.068,
+          "regularShare": 0.937,
+          "sizeShare": 0.99,
+          "imageShare": 0.966
         }
       ]
     },
@@ -5456,7 +5578,7 @@
       "label": "Spar",
       "status": "ok",
       "since": "2026-11-28T19:02:04+00:00",
-      "streak": 36,
+      "streak": 37,
       "notes": [],
       "history": [
         {
@@ -5890,6 +6012,18 @@
           "regularShare": null,
           "sizeShare": null,
           "imageShare": null
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
+          "status": "ok",
+          "offers": 0,
+          "review": 0,
+          "currentOffers": 0,
+          "activeCatalogues": 0,
+          "reviewShare": null,
+          "regularShare": null,
+          "sizeShare": null,
+          "imageShare": null
         }
       ]
     },
@@ -5897,7 +6031,7 @@
       "label": "Beta",
       "status": "ok",
       "since": "2026-11-29T13:38:31+00:00",
-      "streak": 35,
+      "streak": 36,
       "notes": [],
       "history": [
         {
@@ -6322,6 +6456,18 @@
         },
         {
           "at": "2026-12-30T12:34:53+00:00",
+          "status": "ok",
+          "offers": 188,
+          "review": 49,
+          "currentOffers": 188,
+          "activeCatalogues": 1,
+          "reviewShare": 0.207,
+          "regularShare": 0.936,
+          "sizeShare": 0.835,
+          "imageShare": 0.0
+        },
+        {
+          "at": "2026-12-31T12:21:50+00:00",
           "status": "ok",
           "offers": 188,
           "review": 49,
