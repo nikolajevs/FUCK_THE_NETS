@@ -1,8 +1,22 @@
 {
   "source": "https://mego.lv/akcijas-un-piedavajumi/",
   "store": "mego",
-  "updatedAt": "2026-12-31T22:40:17+00:00",
+  "updatedAt": "2027-01-01T12:50:42+00:00",
   "catalogues": [
+    {
+      "id": "11-pasteidzies",
+      "name": "11-pasteidzies",
+      "pdf": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "periodText": "04.01. &#8211; 17.01.",
+      "verifiedOffers": 39,
+      "reviewOffers": 15,
+      "complete": true,
+      "pageCount": 4,
+      "visionPages": 4,
+      "visionComplete": true
+    },
     {
       "id": "esi-gatavs-svetkiem",
       "name": "esi-gatavs-svetkiem",
@@ -204,6 +218,41 @@
       "identityKey": "atkritumu labais maisi maiss|count:10"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-1c65476d",
+      "name": "AUGLU STRĒMELĪTE KOSSA FRUIT 2 gab. x 15 g",
+      "brand": "KOSSA FRUIT",
+      "packageSize": "15 g, 2 gab.",
+      "price": 1.0,
+      "regularPrice": 1.2,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.269,
+        0.037,
+        0.492,
+        0.198
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 00",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-1c65476d.jpg",
+      "canonicalProductId": "auglu-fruit-kossa-stremelite-x-count-2-mass-15g-18d30086b28c",
+      "identityKey": "auglu fruit kossa stremelite x|count:2 mass:15g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p4-7f365c22",
       "name": "Auksti kūpināta desa JŪRMALAS / SALAMI 230 g",
       "brand": "BIOVELA",
@@ -336,6 +385,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p10-69af7007.jpg",
       "canonicalProductId": "baklazani-sipan-mass-350g-cfc2bc6838ca",
       "identityKey": "baklazani sipan|mass:350g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-5ddf5867",
+      "name": "BATERIJAS ENERGIZER 2 x 1 iepak.",
+      "brand": "ENERGIZER",
+      "packageSize": "",
+      "price": 3.6,
+      "regularPrice": 7.2,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.739,
+        0.394,
+        0.963,
+        0.572
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "3 60",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-5ddf5867.jpg",
+      "canonicalProductId": "1-2-baterijas-energizer-iepak-x-d78a34bf0630",
+      "identityKey": "1 2 baterijas energizer iepak x|"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p11-9c9e654a",
@@ -541,6 +625,41 @@
       "identityKey": "auksti bekons kupinats rakvere skeles|mass:150g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p2-13a15244",
+      "name": "BIEZPIENA KRĒMS ALMA 2 gab. x 300 g",
+      "brand": "Alma",
+      "packageSize": "2 gab., 300 g",
+      "price": 1.0,
+      "regularPrice": 4.0,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.344,
+        0.203,
+        0.654,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 200",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-13a15244.jpg",
+      "canonicalProductId": "alma-biezpiena-krems-x-count-2-mass-300g-962f3b5c802b",
+      "identityKey": "alma biezpiena krems x|count:2 mass:300g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p6-299c3813",
       "name": "BIEZPIENA KRĒMS BALTAIS 400 g",
       "brand": "BALTAIS",
@@ -645,6 +764,41 @@
       "identityKey": "ariols biezpiena placenisi|mass:500g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p2-5596de28",
+      "name": "BIEZPIENA SIERIŅŠ ALMA 2 gab. x 40 g",
+      "brand": "Alma",
+      "packageSize": "2 gab., 40 g",
+      "price": 0.28,
+      "regularPrice": 1.1,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.66,
+        0.203,
+        0.972,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 055",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-5596de28.jpg",
+      "canonicalProductId": "alma-biezpiena-sierins-x-count-2-mass-40g-0d24450e5a95",
+      "identityKey": "alma biezpiena sierins x|count:2 mass:40g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p6-eff59070",
       "name": "BIEZPIENA SIERIŅŠ BALTAIS 3 veidi 38 g",
       "brand": "BALTAIS",
@@ -743,6 +897,111 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-53-p6-d6df4091.jpg",
       "canonicalProductId": "annele-biezpiens-graudainais-mass-350g-505bf56d3663",
       "identityKey": "annele biezpiens graudainais|mass:350g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-b8d3a7b3",
+      "name": "BIEZPIENS ANNELE graudainais 7% 2 gab. x 180 g",
+      "brand": "Annele",
+      "packageSize": "180 g, 2 gab.",
+      "price": 0.74,
+      "regularPrice": 2.96,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.66,
+        0.018,
+        0.971,
+        0.203
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 148",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-b8d3a7b3.jpg",
+      "canonicalProductId": "7-annele-biezpiens-graudainais-x-count-2-mass-180g-b66d8071c7a0",
+      "identityKey": "7 annele biezpiens graudainais x|count:2 mass:180g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p1-a3a19539",
+      "name": "BIEZPIENS ANNELE graudainais ar mellenēm, ķiršiem vai aprikozēm 2 gab. x 150 g",
+      "brand": "ANNELE",
+      "packageSize": "150 g, 2 gab.",
+      "price": 0.83,
+      "regularPrice": 3.32,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.499,
+        0.333,
+        0.723
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 66",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-a3a19539.jpg",
+      "canonicalProductId": "annele-aprikozem-ar-biezpiens-graudainais-kirsiem-mell-count-2-mass-150g-aa565f8ac18f",
+      "identityKey": "annele aprikozem ar biezpiens graudainais kirsiem mellenem vai x|count:2 mass:150g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-09eb1fc8",
+      "name": "BIEZPIENS ANNELE GRIEĶU Amforā protein 2 gab. x 200 g",
+      "brand": "Annele",
+      "packageSize": "2 gab., 200 g",
+      "price": 1.0,
+      "regularPrice": 4.0,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.203,
+        0.336,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 200",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-09eb1fc8.jpg",
+      "canonicalProductId": "amfora-annele-biezpiens-grieku-protein-x-count-2-mass-200g-1aba87563897",
+      "identityKey": "amfora annele biezpiens grieku protein x|count:2 mass:200g"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p3-43707b68",
@@ -2074,6 +2333,41 @@
       "identityKey": "cala cepetis kekava kiploku marinade olivellas un|mass:1000g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p1-22595c2e",
+      "name": "CĀĻA DESA ĶEKAVA Klasiskā 2 gab. x 400 g",
+      "brand": "ĶEKAVA",
+      "packageSize": "2 gab., 400 g",
+      "price": 1.4,
+      "regularPrice": 5.5,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.018,
+        0.231,
+        0.448,
+        0.48
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "279",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-22595c2e.jpg",
+      "canonicalProductId": "cala-desa-kekava-klasiska-x-count-2-mass-400g-3001f16eac09",
+      "identityKey": "cala desa kekava klasiska x|count:2 mass:400g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p8-20b8e2df",
       "name": "CĀĻA FILEJAS STEIKS RĪGAS MIESNIEKS 500 g",
       "brand": "RĪGAS MIESNIEKS",
@@ -2522,6 +2816,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p8-126c6292.jpg",
       "canonicalProductId": "cisini-mini-mass-450g-43e588b8f90a",
       "identityKey": "cisini mini|mass:450g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-51f5f385",
+      "name": "CĪSIŅI RAKVERES 2 gab. x 500 g",
+      "brand": "Rakveres",
+      "packageSize": "2 gab., 500 g",
+      "price": 2.5,
+      "regularPrice": 7.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.344,
+        0.57,
+        0.654,
+        0.755
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "499",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-51f5f385.jpg",
+      "canonicalProductId": "cisini-rakveres-x-count-2-mass-500g-8106e94c6268",
+      "identityKey": "cisini rakveres x|count:2 mass:500g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p8-119325f7",
@@ -3179,6 +3508,41 @@
       "identityKey": "desa noo salami|mass:90g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p2-8fba4f12",
+      "name": "DESA SAPNIS 2 gab. x 230 g",
+      "brand": "Biovela",
+      "packageSize": "2 gab., 230 g",
+      "price": 2.0,
+      "regularPrice": 7.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.343,
+        0.755,
+        0.655,
+        0.938
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "399",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-8fba4f12.jpg",
+      "canonicalProductId": "desa-sapnis-x-count-2-mass-230g-9f8a14ac0c77",
+      "identityKey": "desa sapnis x|count:2 mass:230g"
+    },
+    {
       "offerId": "mego-esi-gatavs-svetkiem-p7-c882d087",
       "name": "Desa SERVELĀDE, SALAMI vai JŪRMALAS 110 g",
       "brand": "Biovela",
@@ -3237,6 +3601,41 @@
       "priceEvidence": "219",
       "canonicalProductId": "desa-salami-svetku-mass-400g-6fd28f94efc4",
       "identityKey": "desa salami svetku|mass:400g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-4b4aa294",
+      "name": "DESA TĒJAS 2 gab. x 500 g",
+      "brand": "RGK",
+      "packageSize": "2 gab., 500 g",
+      "price": 1.4,
+      "regularPrice": 4.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.755,
+        0.335,
+        0.937
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "279",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-4b4aa294.jpg",
+      "canonicalProductId": "desa-tejas-x-count-2-mass-500g-349351d6ce2f",
+      "identityKey": "desa tejas x|count:2 mass:500g"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p3-6af2f3ee",
@@ -3682,6 +4081,41 @@
       "identityKey": "dzeriens kinderpunsch|volume:1000ml"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-611340c2",
+      "name": "DZĒRIENS MANGALI FITAFRUIT 2 gab. x 1,5 l",
+      "brand": "MANGALI",
+      "packageSize": "1,5 l, 2 gab.",
+      "price": 1.69,
+      "regularPrice": 3.38,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.739,
+        0.581,
+        0.963,
+        0.759
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-611340c2.jpg",
+      "canonicalProductId": "dzeriens-fitafruit-mangali-x-count-2-volume-1500ml-66886f570df2",
+      "identityKey": "dzeriens fitafruit mangali x|count:2 volume:1500ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p13-6eb85f69",
       "name": "DZĒRIENS MANGAĻI ISOTONIC 750 ml",
       "brand": "MANGAĻI",
@@ -3744,6 +4178,41 @@
       "priceEvidence": "2 89",
       "canonicalProductId": "dzeriens-mezezers-volume-750ml-4527a02f7a84",
       "identityKey": "dzeriens mezezers|volume:750ml"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-d5527097",
+      "name": "DZĒRIENS PEPSI 2 gab. x 500 ml",
+      "brand": "PEPSI",
+      "packageSize": "2 gab., 500 ml",
+      "price": 1.25,
+      "regularPrice": 2.5,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.581,
+        0.729,
+        0.759
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 25",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-d5527097.jpg",
+      "canonicalProductId": "dzeriens-pepsi-x-count-2-volume-500ml-0c9f952c1e49",
+      "identityKey": "dzeriens pepsi x|count:2 volume:500ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p13-74ecc18b",
@@ -4816,6 +5285,41 @@
       "identityKey": "670 gurki spilva|mass:370g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p1-dcaa7d1c",
+      "name": "GURĶI VALDO marinēti, Voldemārs 2 gab. x 720 ml/340 g",
+      "brand": "VALDO",
+      "packageSize": "2 gab., 340 g, 720 ml",
+      "price": 1.4,
+      "regularPrice": 5.6,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.737,
+        0.333,
+        0.962
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "2 80",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-dcaa7d1c.jpg",
+      "canonicalProductId": "gurki-marineti-valdo-voldemars-x-count-2-mass-340g-volume-91cc9a4876f9",
+      "identityKey": "gurki marineti valdo voldemars x|count:2 mass:340g volume:720ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p5-64465dca",
       "name": "HEKA FILEJA dārzeņu marinādē 1 kg",
       "brand": null,
@@ -5058,6 +5562,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p6-6091b04f.jpg",
       "canonicalProductId": "3-4-activia-jogurts-veidi-x-mass-120g-55b2ef700121",
       "identityKey": "3 4 activia jogurts veidi x|mass:120g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-25cf7b6d",
+      "name": "JOGURTS ANNELE GRIEĶU 2 gab. x 150 g",
+      "brand": "Annele",
+      "packageSize": "150 g, 2 gab.",
+      "price": 0.65,
+      "regularPrice": 2.58,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.386,
+        0.655,
+        0.571
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 129",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-25cf7b6d.jpg",
+      "canonicalProductId": "annele-grieku-jogurts-x-count-2-mass-150g-090bc0aab8df",
+      "identityKey": "annele grieku jogurts x|count:2 mass:150g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p6-b751106d",
@@ -5432,6 +5971,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-53-p1-5dfe796b.jpg",
       "canonicalProductId": "3-kafija-lavazza-malta-veidi-mass-250g-6bb6bb985d4b",
       "identityKey": "3 kafija lavazza malta veidi|mass:250g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p1-76db49aa",
+      "name": "KAFIJA LAVAZZA ORO maltā, dubultpaka 2 gab. x 250 g",
+      "brand": "LAVAZZA",
+      "packageSize": "2 gab., 250 g",
+      "price": 6.0,
+      "regularPrice": 17.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.737,
+        0.651,
+        0.962
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "11 99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-76db49aa.jpg",
+      "canonicalProductId": "dubultpaka-kafija-lavazza-malta-oro-x-count-2-mass-250g-c4bcedb92019",
+      "identityKey": "dubultpaka kafija lavazza malta oro x|count:2 mass:250g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p11-72c0a775",
@@ -6400,6 +6974,41 @@
       "identityKey": "kecups originalais spilva|mass:1000g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p1-3c54cc2b",
+      "name": "KHINKALI VIČI pelmeņi ar jēra gaļu 2 gab. x 350 g",
+      "brand": "VIČI",
+      "packageSize": "2 gab., 350 g",
+      "price": 2.75,
+      "regularPrice": 10.98,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.666,
+        0.499,
+        0.967,
+        0.723
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "5 49",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-3c54cc2b.jpg",
+      "canonicalProductId": "ar-galu-jera-khinkali-pelmeni-vici-x-count-2-mass-350g-be02d625fd3c",
+      "identityKey": "ar galu jera khinkali pelmeni vici x|count:2 mass:350g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p1-3f89bd8c",
       "name": "KIPLOKI 1 kg",
       "brand": null,
@@ -7191,6 +7800,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p12-92bd7242.jpg",
       "canonicalProductId": "1-gumija-iepak-koslajama-orbit-refreshers-count-30-f2f94d032717",
       "identityKey": "1 gumija iepak koslajama orbit refreshers|count:30"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-ae784bfc",
+      "name": "KREKERI DELICIOUS 2 gab. x no 320 g",
+      "brand": "DELICIOUS",
+      "packageSize": "2 gab., 320 g",
+      "price": 2.0,
+      "regularPrice": 4.0,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.208,
+        0.258,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "2 00",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-ae784bfc.jpg",
+      "canonicalProductId": "delicious-krekeri-no-x-count-2-mass-320g-b3c022644eab",
+      "identityKey": "delicious krekeri no x|count:2 mass:320g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p11-788f0114",
@@ -8852,6 +9496,41 @@
       "identityKey": "domestos lidzeklis|volume:750ml"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-33f6975b",
+      "name": "LĪDZEKLIS FAIRY 2 gab. x 1,35 l",
+      "brand": "FAIRY",
+      "packageSize": "1,35 l, 2 gab.",
+      "price": 8.79,
+      "regularPrice": 14.89,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.394,
+        0.729,
+        0.572
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "8 79",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-33f6975b.jpg",
+      "canonicalProductId": "fairy-lidzeklis-x-count-2-volume-1350ml-c49a75dc0064",
+      "identityKey": "fairy lidzeklis x|count:2 volume:1350ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p14-ccf5b07f",
       "name": "LĪDZEKLIS FAIRY 450 ml",
       "brand": "Fairy",
@@ -9788,6 +10467,41 @@
       "identityKey": "bariba mitra sheba x|count:4 mass:85g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-78d098b8",
+      "name": "MITRĀS SALVETES MOMO 2 x 1 iepak.",
+      "brand": "MOMO",
+      "packageSize": "",
+      "price": 1.8,
+      "regularPrice": 3.6,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.269,
+        0.208,
+        0.492,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 80",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-78d098b8.jpg",
+      "canonicalProductId": "1-2-iepak-mitras-momo-salvetes-x-3fbfe766b38d",
+      "identityKey": "1 2 iepak mitras momo salvetes x|"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p6-916399e5",
       "name": "MUSS PROFEEL proteīna 150 g",
       "brand": "VALIO",
@@ -9996,6 +10710,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-53-p9-1ca58c2c.jpg",
       "canonicalProductId": "izcep-mikla-pats-mass-400g-5e989576649c",
       "identityKey": "izcep mikla pats|mass:400g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-608240eb",
+      "name": "NAGETI ĶEKAVA 2 gab. x 310 g",
+      "brand": "Ķekava",
+      "packageSize": "2 gab., 310 g",
+      "price": 1.9,
+      "regularPrice": 5.99,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.57,
+        0.335,
+        0.755
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "379",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-608240eb.jpg",
+      "canonicalProductId": "kekava-nageti-x-count-2-mass-310g-55d917a457e8",
+      "identityKey": "kekava nageti x|count:2 mass:310g"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p20-0a168ed6",
@@ -10498,6 +11247,41 @@
       "identityKey": "bella herbs paketes|count:12"
     },
     {
+      "offerId": "mego-11-pasteidzies-p1-2428347b",
+      "name": "PANINU BIEZPIENS ANNĖLE 2 gab. x 130 g",
+      "brand": "ANNĖLE",
+      "packageSize": "130 g, 2 gab.",
+      "price": 0.62,
+      "regularPrice": 2.48,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.35,
+        0.498,
+        0.651,
+        0.723
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 24",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-2428347b.jpg",
+      "canonicalProductId": "annele-biezpiens-paninu-x-count-2-mass-130g-929e7582072a",
+      "identityKey": "annele biezpiens paninu x|count:2 mass:130g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p9-400485ee",
       "name": "PANKŪKAS EKSPRESSO 500 g",
       "brand": "EKSPRESSO",
@@ -10772,6 +11556,41 @@
       "identityKey": "2 dvieli extra papira renova rullisi xxl|"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-a9454712",
+      "name": "PAPĪRA DVIELI ZEWA 2 x 1 iepak.",
+      "brand": "ZEWA",
+      "packageSize": "",
+      "price": 4.1,
+      "regularPrice": 8.2,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.208,
+        0.729,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "4 10",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-a9454712.jpg",
+      "canonicalProductId": "1-2-dvieli-iepak-papira-x-zewa-fcf022759313",
+      "identityKey": "1 2 dvieli iepak papira x zewa|"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p14-b5dcf4a1",
       "name": "PAPĪRA DVIEĻI RUTA 3 kārtas",
       "brand": "RUTA",
@@ -10910,6 +11729,41 @@
       "image": "data/mego-img/mego-brivdienas-jasvin-p1-88dbe79b.jpg",
       "canonicalProductId": "2-aknu-cala-pastete-svetku-vai-veidi-mass-120g-79a43a7474ef",
       "identityKey": "2 aknu cala pastete svetku vai veidi|mass:120g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-f6e7ede4",
+      "name": "PASTĒTE ĶEKAVA 2 gab. x 120 g",
+      "brand": "Ķekava",
+      "packageSize": "120 g, 2 gab.",
+      "price": 0.69,
+      "regularPrice": 2.76,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.658,
+        0.755,
+        0.972,
+        0.937
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 138",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-f6e7ede4.jpg",
+      "canonicalProductId": "kekava-pastete-x-count-2-mass-120g-b8a48c4b8c00",
+      "identityKey": "kekava pastete x|count:2 mass:120g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p9-5e2ca25b",
@@ -11187,6 +12041,41 @@
       "identityKey": "3 atri no pica ristorante sasaldeta veidi|mass:340g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p2-882c66da",
+      "name": "PIENA DZĒRIENS ANNELE 2 gab. x 450 ml",
+      "brand": "Annele",
+      "packageSize": "2 gab., 450 ml",
+      "price": 0.9,
+      "regularPrice": 3.6,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.018,
+        0.335,
+        0.203
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 180",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-882c66da.jpg",
+      "canonicalProductId": "annele-dzeriens-piena-x-count-2-volume-450ml-8ed85d422d3c",
+      "identityKey": "annele dzeriens piena x|count:2 volume:450ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p6-1b2d986a",
       "name": "PIENA DZĒRIENS MÜLLERMILCH 400 g",
       "brand": "MÜLLERMILCH",
@@ -11220,6 +12109,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p6-1b2d986a.jpg",
       "canonicalProductId": "dzeriens-mullermilch-piena-mass-400g-f3720dcff51d",
       "identityKey": "dzeriens mullermilch piena|mass:400g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-41ec564f",
+      "name": "PIENA UN KAFIJAS DZĒRIENS JO 2 gab. x 450 ml",
+      "brand": "JO",
+      "packageSize": "2 gab., 450 ml",
+      "price": 1.15,
+      "regularPrice": 4.6,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.344,
+        0.018,
+        0.655,
+        0.203
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 230",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-41ec564f.jpg",
+      "canonicalProductId": "dzeriens-jo-kafijas-piena-un-x-count-2-volume-450ml-4e76ac4839bf",
+      "identityKey": "dzeriens jo kafijas piena un x|count:2 volume:450ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p6-0fc90420",
@@ -11621,6 +12545,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-53-p12-d7eeda1e.jpg",
       "canonicalProductId": "check-mr-no-popkorns-mass-150g-8b3e2f07b3a5",
       "identityKey": "check mr no popkorns|mass:150g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-90b5d4cc",
+      "name": "PUDIŅŠ ALMA 2 gab. x 230 g",
+      "brand": "Alma",
+      "packageSize": "2 gab., 230 g",
+      "price": 0.7,
+      "regularPrice": 2.8,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.657,
+        0.386,
+        0.972,
+        0.57
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 140",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-90b5d4cc.jpg",
+      "canonicalProductId": "alma-pudins-x-count-2-mass-230g-39a29c970eed",
+      "identityKey": "alma pudins x|count:2 mass:230g"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p3-815d4269",
@@ -13001,6 +13960,41 @@
       "identityKey": "salati vinegrets|mass:1000g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p2-d4630bf0",
+      "name": "SARDELES AUGSTĀKĀ LABUMA 2 gab. x 400 g",
+      "brand": "RGK",
+      "packageSize": "2 gab., 400 g",
+      "price": 2.4,
+      "regularPrice": 6.49,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.658,
+        0.57,
+        0.972,
+        0.755
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "479",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-d4630bf0.jpg",
+      "canonicalProductId": "augstaka-labuma-sardeles-x-count-2-mass-400g-ab3d642c713e",
+      "identityKey": "augstaka labuma sardeles x|count:2 mass:400g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p8-0e92ebff",
       "name": "SARDELES KURZEMES 420 g",
       "brand": "Kurzemes Gaļsaimnieks",
@@ -13034,6 +14028,41 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p8-0e92ebff.jpg",
       "canonicalProductId": "kurzemes-sardeles-mass-420g-2b9ecf438a77",
       "identityKey": "kurzemes sardeles|mass:420g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-fe890940",
+      "name": "SAUSMAIZĪTES CRISPERIA 2 gab. x 130 g",
+      "brand": "CRISPERIA",
+      "packageSize": "130 g, 2 gab.",
+      "price": 2.0,
+      "regularPrice": 4.0,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.739,
+        0.037,
+        0.963,
+        0.198
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "2 00",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-fe890940.jpg",
+      "canonicalProductId": "crisperia-sausmaizites-x-count-2-mass-130g-175ab597d49d",
+      "identityKey": "crisperia sausmaizites x|count:2 mass:130g"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p15-78d385ac",
@@ -13308,6 +14337,41 @@
       "image": "data/mego-img/mego-tikai-3-dienas-p1-92e047d7.jpg",
       "canonicalProductId": "gouda-siers-mass-1000g-d325038fd860",
       "identityKey": "gouda siers|mass:1000g"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p2-1c9970e0",
+      "name": "SIERS GOUDA Hochland 2 gab. x 135 g",
+      "brand": "Hochland",
+      "packageSize": "135 g, 2 gab.",
+      "price": 1.09,
+      "regularPrice": 4.38,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 2,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.023,
+        0.386,
+        0.335,
+        0.569
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1+1 219",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p2-1c9970e0.jpg",
+      "canonicalProductId": "gouda-hochland-siers-x-count-2-mass-135g-d782ef211bfe",
+      "identityKey": "gouda hochland siers x|count:2 mass:135g"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p3-77c26173",
@@ -13714,6 +14778,41 @@
       "identityKey": "la rive smarzas|volume:30ml"
     },
     {
+      "offerId": "mego-11-pasteidzies-p1-2316cfaa",
+      "name": "SMILTIS KINGSTAR katķiem, silikona 2 gab. x 3,8 l",
+      "brand": "KINGSTAR",
+      "packageSize": "2 gab., 3,8 l",
+      "price": 2.99,
+      "regularPrice": 7.98,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.5,
+        0.174,
+        0.981,
+        0.48
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "598",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-2316cfaa.jpg",
+      "canonicalProductId": "katkiem-kingstar-silikona-smiltis-x-count-2-volume-3800ml-4973e810bd2a",
+      "identityKey": "katkiem kingstar silikona smiltis x|count:2 volume:3800ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p4-eb7c739a",
       "name": "Speķis IBERICO sālīts fas. sver. 1 kg",
       "brand": null,
@@ -13905,6 +15004,76 @@
       "image": "data/mego-img/mego-kas-labs-sonedel-buklets-nr-1-p16-513141b3.jpg",
       "canonicalProductId": "granatabolu-reynar-sula-volume-1000ml-c6c7874facb5",
       "identityKey": "granatabolu reynar sula|volume:1000ml"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p1-e4a762fc",
+      "name": "SULA vai SULAS DZĒRIENS CIDO 2 gab. x 1 l",
+      "brand": "CIDO",
+      "packageSize": "1 l, 2 gab.",
+      "price": 1.34,
+      "regularPrice": 5.38,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 1,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.667,
+        0.737,
+        0.967,
+        0.962
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "2 69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p1-e4a762fc.jpg",
+      "canonicalProductId": "cido-dzeriens-sula-sulas-vai-x-count-2-volume-1000ml-89d3674e1bcf",
+      "identityKey": "cido dzeriens sula sulas vai x|count:2 volume:1000ml"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-ca3c1240",
+      "name": "SULAS DZĒRIENS CIDO KIDS 2 gab. x 200 ml",
+      "brand": "CIDO KIDS",
+      "packageSize": "2 gab., 200 ml",
+      "price": 0.64,
+      "regularPrice": 1.1,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.269,
+        0.581,
+        0.492,
+        0.759
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "0 64",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-ca3c1240.jpg",
+      "canonicalProductId": "cido-dzeriens-kids-sulas-x-count-2-volume-200ml-058e44568e11",
+      "identityKey": "cido dzeriens kids sulas x|count:2 volume:200ml"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p9-c0d8b1e1",
@@ -14853,6 +16022,41 @@
       "identityKey": "8 papirs rullisi serla tualetes|"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-44ff611e",
+      "name": "TUALETES PAPĪRS ZEWA 2 x 1 iepak.",
+      "brand": "ZEWA",
+      "packageSize": "",
+      "price": 4.7,
+      "regularPrice": 9.4,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.739,
+        0.208,
+        0.963,
+        0.386
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "4 70",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-44ff611e.jpg",
+      "canonicalProductId": "1-2-iepak-papirs-tualetes-x-zewa-fb9eaeed1571",
+      "identityKey": "1 2 iepak papirs tualetes x zewa|"
+    },
+    {
       "offerId": "mego-esi-gatavs-svetkiem-p16-81885711",
       "name": "Tualetes ūdens LA RIVE 75 ml",
       "brand": "LA RIVE",
@@ -15559,6 +16763,41 @@
       "identityKey": "bella diski vates|count:120"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-18b2ba17",
+      "name": "VELAS MĪKSTINĀTĀJS LENOR 2 gab. x 987 ml",
+      "brand": "LENOR",
+      "packageSize": "2 gab., 987 ml",
+      "price": 8.69,
+      "regularPrice": 13.39,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.269,
+        0.394,
+        0.492,
+        0.572
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "8 69",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-18b2ba17.jpg",
+      "canonicalProductId": "lenor-mikstinatajs-velas-x-count-2-volume-987ml-1266647a7d6f",
+      "identityKey": "lenor mikstinatajs velas x|count:2 volume:987ml"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p8-75107f38",
       "name": "VILTOTAIS ZAĶIS BAUSKA cāļa gaļas, ar olu 450 g",
       "brand": "BAUSKA",
@@ -16073,6 +17312,41 @@
       "identityKey": "vanilas zefirs|mass:350g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-41490610",
+      "name": "ZEKBIKSES GLAMOUR 2 x 1 iepak.",
+      "brand": "GLAMOUR",
+      "packageSize": "",
+      "price": 4.0,
+      "regularPrice": 8.0,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.581,
+        0.258,
+        0.759
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "4 00",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-41490610.jpg",
+      "canonicalProductId": "1-2-glamour-iepak-x-zekbikses-9be6d191b87a",
+      "identityKey": "1 2 glamour iepak x zekbikses|"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p9-6aa1fea3",
       "name": "ZEMENES PINGUIN ātri sasaldētas 450 g",
       "brand": "PINGUIN",
@@ -16583,6 +17857,41 @@
       },
       "canonicalProductId": "caries-elmex-pasta-protection-zobu-volume-75ml-462e17d42245",
       "identityKey": "caries elmex pasta protection zobu|volume:75ml"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p4-e72beb49",
+      "name": "ZOBU PASTA ORAL-B 2 x 1 iepak.",
+      "brand": "ORAL-B",
+      "packageSize": "",
+      "price": 5.99,
+      "regularPrice": 11.98,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.394,
+        0.258,
+        0.572
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "5 99",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-e72beb49.jpg",
+      "canonicalProductId": "1-2-b-iepak-oral-pasta-x-zobu-4e7389f9337d",
+      "identityKey": "1 2 b iepak oral pasta x zobu|"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p10-26c9c395",
@@ -17216,6 +18525,41 @@
       "identityKey": "dazadi ritter sokolade sport veidi|mass:100g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-c24a997a",
+      "name": "ŠOKOLĀDE ROSHEN 2 gab. x 43 g",
+      "brand": "ROSHEN",
+      "packageSize": "2 gab., 43 g",
+      "price": 0.89,
+      "regularPrice": 1.38,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.033,
+        0.037,
+        0.258,
+        0.198
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "0 89",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-c24a997a.jpg",
+      "canonicalProductId": "roshen-sokolade-x-count-2-mass-43g-f2379a9fcaa2",
+      "identityKey": "roshen sokolade x|count:2 mass:43g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p11-d8c5404c",
       "name": "ŠOKOLĀDE SWEET BAR 90 g",
       "brand": "Sweet Bar",
@@ -17524,6 +18868,41 @@
       "identityKey": "bajaru skinkis|mass:1000g"
     },
     {
+      "offerId": "mego-11-pasteidzies-p4-ca6cec29",
+      "name": "ŽELEJAS KONFEKTES TUTTI FRUTTI 2 gab. x 90 g",
+      "brand": "Fazer",
+      "packageSize": "2 gab., 90 g",
+      "price": 1.8,
+      "regularPrice": 3.58,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 4,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.503,
+        0.037,
+        0.729,
+        0.198
+      ],
+      "multiBuy": "2",
+      "priceEvidence": "1 80",
+      "textCheck": {
+        "name": true,
+        "price": true
+      },
+      "image": "data/mego-img/mego-11-pasteidzies-p4-ca6cec29.jpg",
+      "canonicalProductId": "frutti-konfektes-tutti-x-zelejas-count-2-mass-90g-5417f1c51006",
+      "identityKey": "frutti konfektes tutti x zelejas|count:2 mass:90g"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p12-b74121a5",
       "name": "ŽELEJKONFEKTES BUBS DIAMOND 155 g",
       "brand": "BUBS DIAMOND",
@@ -17691,6 +19070,38 @@
   ],
   "reviewOffers": [
     {
+      "offerId": "mego-11-pasteidzies-p3-3878d867",
+      "name": "APRIKOZES vai MELNPLŪMES ALIS CO žāvētas 2 gab. x 200 g",
+      "brand": "ALIS CO",
+      "packageSize": "2 gab. x 200 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.656,
+        0.763,
+        0.965,
+        0.945
+      ],
+      "priceEvidence": "3 00",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p6-2b0fca5f",
       "name": "AUGU DZĒRIENI ALPRO 1 l",
       "brand": "ALPRO",
@@ -17789,6 +19200,70 @@
         "price": true
       },
       "reviewReason": "price_mismatch"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-97613c83",
+      "name": "BATONIŅŠ GO ON PROTEIN Panna Cotta 2 gab. x 50 g",
+      "brand": "GO ON",
+      "packageSize": "2 gab. x 50 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.578,
+        0.335,
+        0.759
+      ],
+      "priceEvidence": "2 30",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-7d902298",
+      "name": "BEKONS AMERIKĀŅU GAUMĒ auksti kūpināts Rakvere 3 gab. x 150 g",
+      "brand": "Rakvere",
+      "packageSize": "3 gab. x 150 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.021,
+        0.342,
+        0.202
+      ],
+      "priceEvidence": "5 39",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p9-bc3e1951",
@@ -17987,6 +19462,38 @@
         "price": false
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-94b044d4",
+      "name": "CĀĻA FRIŠKAS vai NAGETI 2 veidi Rīgas Miesnieks 2 gab. x 500 g",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "2 gab. x 500 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.206,
+        0.335,
+        0.388
+      ],
+      "priceEvidence": "7 38",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p4-fb0f9d03",
@@ -18676,6 +20183,38 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "mego-11-pasteidzies-p3-9916a766",
+      "name": "KAFIJA JACOBS Cronat Gold vai Krönung šķīstošā 2 gab. x 200 g",
+      "brand": "JACOBS",
+      "packageSize": "2 gab. x 200 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.656,
+        0.578,
+        0.965,
+        0.759
+      ],
+      "priceEvidence": "14 98",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p3-81a2e24f",
       "name": "Kafija MERRILD In-Cup, maltā 500 g",
       "brand": "Merrild",
@@ -18771,6 +20310,38 @@
         "price": false
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-dfdb058c",
+      "name": "KARTUPELU PLĀKSNĪTES LONG CHIPS dažādi veidi 2 gab. x 75 g",
+      "brand": "LONG CHIPS",
+      "packageSize": "2 gab. x 75 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.763,
+        0.335,
+        0.945
+      ],
+      "priceEvidence": "1 20",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p9-c1b9cf82",
@@ -19326,6 +20897,38 @@
       "reviewReason": "price_mismatch"
     },
     {
+      "offerId": "mego-11-pasteidzies-p3-79bf512e",
+      "name": "NŪDELES GARNENKA ātri pagatavojamas 3 veidi 2 gab. x 60 g",
+      "brand": "GARNENKA",
+      "packageSize": "2 gab. x 60 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.656,
+        0.392,
+        0.965,
+        0.574
+      ],
+      "priceEvidence": "0 40",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p16-4bd712a4",
       "name": "Olas BALTICOVO S/M/L izmērs 18 gab.",
       "brand": "BALTICOVO",
@@ -19356,6 +20959,70 @@
         "price": false
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-3e643372",
+      "name": "OLĪVEĻĻA COSTA D'ORO Extra Virgin 2 gab. x 500 ml",
+      "brand": "COSTA D'ORO",
+      "packageSize": "2 gab. x 500 ml",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.031,
+        0.392,
+        0.335,
+        0.574
+      ],
+      "priceEvidence": "9 99",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-f6aad0a6",
+      "name": "OLĪVU IZSPAIDU ELLA FARCHIONI 2 gab. x 1 l",
+      "brand": "FARCHIONI",
+      "packageSize": "2 gab. x 1 l",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.392,
+        0.652,
+        0.574
+      ],
+      "priceEvidence": "10 00",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p11-9828d26d",
@@ -19485,6 +21152,70 @@
         "price": null
       },
       "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-0e3603cf",
+      "name": "PELMEŅI RGK 2 veidi 2 gab. x 350 g",
+      "brand": "RGK",
+      "packageSize": "2 gab. x 350 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.656,
+        0.021,
+        0.965,
+        0.202
+      ],
+      "priceEvidence": "3 79",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-45b43c62",
+      "name": "PICA HOT DOG STYLE 2 veidi Rīgas Miesnieks 2 gab. x no 531 g",
+      "brand": "Rīgas Miesnieks",
+      "packageSize": "2 gab. x no 531 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.206,
+        0.652,
+        0.388
+      ],
+      "priceEvidence": "7 98",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-53-p6-d1219d4f",
@@ -19828,6 +21559,38 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "mego-11-pasteidzies-p3-b79d006a",
+      "name": "SAUSINI FLINT 3 veidi 2 gab. x 150 g",
+      "brand": "FLINT",
+      "packageSize": "2 gab. x 150 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.763,
+        0.652,
+        0.945
+      ],
+      "priceEvidence": "1 60",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p4-9f4d4149",
       "name": "Servelāde ĪSTĀS RECEPTES k/kūp. 400 g",
       "brand": null,
@@ -20087,6 +21850,38 @@
       "reviewReason": "percent_only"
     },
     {
+      "offerId": "mego-11-pasteidzies-p3-4400f387",
+      "name": "TOMĀTI MUIŽKUNGU marinēti 2 veidi 2 gab. x 1000 ml/520 g",
+      "brand": "MUIŽKUNGU",
+      "packageSize": "2 gab. x 1000 ml/520 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.656,
+        0.206,
+        0.965,
+        0.388
+      ],
+      "priceEvidence": "3 60",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
+    },
+    {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p3-0433fed9",
       "name": "Torte ROKO Staburadze 750 g",
       "brand": "Staburadze",
@@ -20119,6 +21914,38 @@
         "price": false
       },
       "reviewReason": "price_not_in_text"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-52a213e8",
+      "name": "TORTILLA SUPERTASTY 3 veidi Latvijas Maiznieks 2 gab. x 360 g",
+      "brand": "Latvijas Maiznieks",
+      "packageSize": "2 gab. x 360 g",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.348,
+        0.021,
+        0.651,
+        0.202
+      ],
+      "priceEvidence": "2 59",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-esi-gatavs-svetkiem-p9-00ed8758",
@@ -20233,6 +22060,38 @@
       "discountPercent": 30,
       "priceEvidence": "-30%",
       "reviewReason": "percent_only"
+    },
+    {
+      "offerId": "mego-11-pasteidzies-p3-e24e5a49",
+      "name": "TĒJA BIG ACTIVE melnā tēja, 2 veidi, 1 iepak. = 25 x 1,5 g 2 x 1 iepak.",
+      "brand": "BIG ACTIVE",
+      "packageSize": "2 x 1 iepak.",
+      "price": null,
+      "regularPrice": null,
+      "requiresCard": false,
+      "onlyInApp": false,
+      "campaign": "11-pasteidzies",
+      "campaignId": "11-pasteidzies",
+      "source": "https://mego.lv/wp-content/uploads/2024/11/KOMPL_04.01.-17.01.2027._buklets-WEB.pdf",
+      "pdfPage": 3,
+      "validFrom": "2027-01-04",
+      "validUntil": "2027-01-17",
+      "store": "mego",
+      "priceSource": "vision",
+      "visionModel": "gemini-3.5-flash-lite (Gemini API)",
+      "visionConfidence": 0.95,
+      "cardBox": [
+        0.342,
+        0.578,
+        0.652,
+        0.759
+      ],
+      "priceEvidence": "2 49",
+      "textCheck": {
+        "name": true,
+        "price": null
+      },
+      "reviewReason": "missing_price"
     },
     {
       "offerId": "mego-kas-labs-sonedel-buklets-nr-1-p11-fc8cb972",
@@ -20737,9 +22596,9 @@
     }
   ],
   "summary": {
-    "offerVariants": 533,
-    "uniqueProducts": 487,
-    "reviewOffers": 98,
-    "catalogues": 5
+    "offerVariants": 572,
+    "uniqueProducts": 526,
+    "reviewOffers": 113,
+    "catalogues": 6
   }
 }

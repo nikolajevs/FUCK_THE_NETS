@@ -1,7 +1,7 @@
 {
   "source": "https://www.e-latts.lv/products.sale.ppl",
   "store": "latts",
-  "updatedAt": "2026-12-31T22:40:50+00:00",
+  "updatedAt": "2027-01-01T12:51:15+00:00",
   "campaigns": [
     {
       "id": "akcijas",
@@ -1025,7 +1025,7 @@
       "name": "Barība kaķiem sausā Senior ar vistas gaļu 800g, Whiskas",
       "brand": "Whiskas",
       "price": 3.75,
-      "regularPrice": null,
+      "regularPrice": 4.69,
       "requiresCard": false,
       "onlyInApp": false,
       "campaign": "Akcijas",
@@ -5980,25 +5980,6 @@
       "packageSize": "500 g"
     },
     {
-      "offerId": "latts-8710",
-      "name": "Piecu piparu maisījums 25g, Santa Maria",
-      "brand": "Santa Maria",
-      "price": 1.55,
-      "regularPrice": null,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Akcijas",
-      "campaignId": "akcijas",
-      "source": "https://www.e-latts.lv/piecu-piparu-maisijums-25g-santa-maria.8710.p",
-      "validFrom": null,
-      "validUntil": null,
-      "store": "latts",
-      "image": "https://www.e-latts.lv/i/piecu-piparu-maisijums-25g-santa-maria.spm.282031-m1a.jpeg",
-      "canonicalProductId": "maisijums-maria-piecu-piparu-santa-mass-25g-34dce0cfb34a",
-      "identityKey": "maisijums maria piecu piparu santa|mass:25g",
-      "packageSize": "25 g"
-    },
-    {
       "offerId": "latts-8298",
       "name": "Piena šokolādes izlase 250g, Merci",
       "brand": "Merci",
@@ -10842,31 +10823,12 @@
       "canonicalProductId": "donuts-gummi-roshen-yumm-zelejkonfektes-mass-70g-dc8641dbdf01",
       "identityKey": "donuts gummi roshen yumm zelejkonfektes|mass:70g",
       "packageSize": "70 g"
-    },
-    {
-      "offerId": "latts-20477",
-      "name": "Žāvētas aprikozes bez kauliņiem 300g, Alis Co",
-      "brand": "Alis Co",
-      "price": 2.79,
-      "regularPrice": 3.09,
-      "requiresCard": false,
-      "onlyInApp": false,
-      "campaign": "Akcijas",
-      "campaignId": "akcijas",
-      "source": "https://www.e-latts.lv/zavetas-aprikozes-bez-kauliniem-300g-alis-co.20477.p",
-      "validFrom": null,
-      "validUntil": null,
-      "store": "latts",
-      "image": "https://www.e-latts.lv/i/zavetas-aprikozes-bez-kauliniem-300g-alis-co.spm.265849-m1f.jpeg",
-      "canonicalProductId": "alis-aprikozes-bez-co-kauliniem-zavetas-mass-300g-42a2351b8f4b",
-      "identityKey": "alis aprikozes bez co kauliniem zavetas|mass:300g",
-      "packageSize": "300 g"
     }
   ],
   "reviewOffers": [],
   "summary": {
-    "offerVariants": 570,
-    "uniqueProducts": 569,
+    "offerVariants": 568,
+    "uniqueProducts": 567,
     "reviewOffers": 0,
     "catalogues": 3
   }
